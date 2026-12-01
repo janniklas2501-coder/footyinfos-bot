@@ -265,11 +265,6 @@ def make_audio(clips, total, out, cheers):
     for c in cheers:
         env += 1.6 * np.exp(-((t - c - 0.9) / 1.0) ** 2) * (t > c - 0.2)
     sfx = crowd * env
-    for sc in TIMELINE[1:]:  # Wisch-Geräusch
-        w0 = sc["start"] - TRANS
-        m = (t > w0) & (t < w0 + TRANS)
-        u = (t[m] - w0) / TRANS
-        sfx[m] += lowpass(rng.standard_normal(m.sum()), 2500) * np.sin(np.pi * u) * 1.2
     # Ducking: ~25 dB unter der Stimme, sonst etwas lauter
     venv = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(venv > 0.01, 0.056, 0.16)

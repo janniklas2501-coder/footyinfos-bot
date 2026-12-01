@@ -1,0 +1,62 @@
+name: Tägliches Video
+on:
+  schedule:
+    - cron: "10 9 * * *"    # ~10:10 Uhr (Winter) -> Post 12:00
+    - cron: "10 16 * * *"   # ~17:10 Uhr (Winter) -> Post 19:00
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur testen, nicht posten"
+        type: boolean
+        default: true
+      topic:
+        description: "Thema erzwingen (leer = nächstes aus der Liste)"
+        default: ""
+permissions:
+  contents: write
+concurrency: daily
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pakete
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
+          mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f
+          pip install -q piper-tts numpy scipy faster-whisper pillow
+          mkdir -p render/voices && B=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high
+          curl -sfL -o render/voices/de_DE-thorsten-high.onnx $B/de_DE-thorsten-high.onnx || true
+          curl -sfL -o render/voices/de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json || true
+      - name: Skript schreiben (Gemini + Google-Suche)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.topic }}" ]; then python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; else python auto/plan.py out/plan.json; fi
+      - name: Video rendern
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Fenrir' }}
+          PLAN: ${{ github.workspace }}/out/plan.json
+        run: cd render && python build.py episode_auto ../out --tts gemini --model voices/de_DE-thorsten-high.onnx
+      - name: Veröffentlichen (Buffer)
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+        run: python auto/publish.py out
+      - name: Ergebnis sichern
+        if: always()
+        run: |
+          mkdir -p runs/$(date +%F_%H%M) && cp out/plan.json out/meta.json out/kontaktbogen.png runs/$(date +%F_%H%M)/ 2>/dev/null || true
+          [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 runs/$(date +%F_%H%M)/ 2>/dev/null || true
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add state runs && git commit -m "Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video
+          path: out/video.mp4
+          if-no-files-found: ignore

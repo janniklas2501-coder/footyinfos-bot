@@ -6,6 +6,17 @@ FONT = "Montserrat"
 RED, WHITE, GOLD, NAVY = "#d0122f", "#f4f4f4", "#ffd23f", "#101828"
 
 
+def lum(c):
+    c = c.lstrip("#")
+    if len(c) == 3:
+        c = "".join(x * 2 for x in c)
+    try:
+        r, g, b = (int(c[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    except ValueError:
+        return 0.5
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
 
@@ -173,7 +184,7 @@ def goal_top(ripple=0.0):
 
 
 def token(x, y, color, num, p, label=None, label_t=1.0, numcol=None, ring=0.0):
-    numcol = numcol or ("#111" if color in (WHITE, GOLD, "#9ad14b") else "#fff")
+    numcol = numcol or ("#111" if lum(color) > 0.6 else "#fff")
     s = (f'<ellipse cx="{x:.1f}" cy="{y+30:.1f}" rx="30" ry="9" fill="#000" opacity="0.25"/>'
          f'<circle cx="{x:.1f}" cy="{y:.1f}" r="32" fill="{color}" stroke="#fff" stroke-width="5"/>'
          + txt(x, y + 12, str(num), 32, numcol, 900))
@@ -199,12 +210,17 @@ def ball_top(x, y, h, rot, p, trail=()):
     return s
 
 
-def scorebug(score, minute, t_goal, t, p):
+TEAMS = {"A": dict(short="LIV", color=RED, text="#fff"), "B": dict(short="MIL", color=WHITE, text="#111")}
+
+
+def scorebug(score, minute, t_goal, t, p, teams=None):
+    teams = teams or TEAMS
+    A, B = teams["A"], teams["B"]
     k = clamp(1 - (t - t_goal) / 0.5) if t >= t_goal else 0
     sc = 1 + 0.35 * k
     return (f'<g filter="url(#{p}sh)"><rect x="250" y="70" width="580" height="150" rx="34" fill="{NAVY}"/>'
-            f'<circle cx="320" cy="145" r="40" fill="{RED}"/>' + txt(320, 157, "LIV", 30)
-            + f'<circle cx="760" cy="145" r="40" fill="{WHITE}"/>' + txt(760, 157, "MIL", 30, "#111")
+            f'<circle cx="320" cy="145" r="40" fill="{A["color"]}" stroke="#fff" stroke-width="3"/>' + txt(320, 157, A["short"], 28, A["text"])
+            + f'<circle cx="760" cy="145" r="40" fill="{B["color"]}" stroke="#fff" stroke-width="3"/>' + txt(760, 157, B["short"], 28, B["text"])
             + f'<g transform="translate(540 180) scale({sc:.2f})">' + txt(0, 0, score, 96) + '</g></g>'
             + (f'<rect x="470" y="225" width="140" height="56" rx="28" fill="{GOLD}"/>' + txt(540, 265, minute, 36, NAVY)
                if minute else ""))

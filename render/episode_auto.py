@@ -1,0 +1,390 @@
+"""Automatische Folge: liest plan.json (von Gemini) und baut die Szenen aus Bausteinen.
+
+Szenentypen: hook, matchup, goals_list, fans, goal_replay, big_stat, facts, shootout, trophy, outro
+"""
+import json, math, os
+from gfx import *
+from episode_istanbul import trophy, stars, confetti, star_pts, keeper_front
+
+PLAN = json.load(open(os.environ.get("PLAN", "plan.json"), encoding="utf-8"))
+T = PLAN["teams"]
+for k in ("A", "B"):
+    T[k].setdefault("text", "#111" if lum(T[k]["color"]) > 0.6 else "#fff")
+    T[k]["bg"] = "#16233f" if lum(T[k]["color"]) > 0.75 else T[k]["color"]
+    T[k]["short"] = T[k]["short"][:3].upper()
+
+import gfx
+gfx.TEAMS = T
+
+TITLE = PLAN["title"]
+HASHTAGS = PLAN.get("hashtags", "")
+SOURCES = PLAN.get("sources", [])
+SEGMENTS = [(s["text"], s.get("spoken") or None) for s in PLAN["segments"]]
+WT = {}
+KEEPER = "#9ad14b"
+KEEPER2 = "#9aa3ad"
+
+
+def wt(p, key, default, nth=1):
+    i = int(p[1:-1])
+    key = (key or "").lower().strip(".,!?:;…")
+    if not key:
+        return default
+    c = 0
+    for t0, w in WT.get(i, []):
+        if key in w.lower():
+            c += 1
+            if c == nth:
+                return t0
+    return default
+
+
+def team(k):
+    return T.get(k, T["A"])
+
+
+def badge(k, r=80):
+    tm = team(k)
+    return (f'<circle r="{r}" fill="{tm["color"]}" stroke="#fff" stroke-width="8"/>'
+            + (f'<path d="M{-r*0.35:.0f} {-r*0.94:.0f} L{-r*0.35:.0f} {r*0.94:.0f} M{r*0.35:.0f} {-r*0.94:.0f} L{r*0.35:.0f} {r*0.94:.0f}" '
+               f'stroke="{tm["color2"]}" stroke-width="{r*0.28:.0f}" opacity="0.9"/>' if tm.get("color2") else "")
+            + otxt(0, r * 0.18, tm["short"], int(r * 0.55), tm["text"], sw=0 if tm["text"] != "#fff" else 6))
+
+
+# ---------------- Bausteine ----------------
+def s_hook(t, d, p, P):
+    k = wt(p, P.get("reveal_word", ""), d * 0.5) - 0.2
+    shake = math.sin(t * 50) * 10 * clamp(1 - abs(t - 0.6) / 0.25)
+    out = (f'<defs><radialGradient id="{p}bg" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#3b0d22"/>'
+           f'<stop offset="1" stop-color="#0d0410"/></radialGradient></defs><rect width="{W}" height="{H}" fill="url(#{p}bg)"/>'
+           + "".join(f'<polygon points="540,700 {540+1500*math.cos(math.radians(a+t*8)):.0f},{700+1500*math.sin(math.radians(a+t*8)):.0f} '
+                     f'{540+1500*math.cos(math.radians(a+7+t*8)):.0f},{700+1500*math.sin(math.radians(a+7+t*8)):.0f}" fill="#fff" opacity="0.04"/>'
+                     for a in range(0, 360, 18)))
+    board = (f'<rect x="-430" y="-190" width="860" height="380" rx="44" fill="{NAVY}" stroke="{GOLD}" stroke-width="10"/>'
+             + txt(0, -110, P.get("label", "").upper()[:22], 44, GOLD, 800, extra='letter-spacing="6"')
+             + f'<g transform="translate(-290 30)">{badge("A", 78)}</g><g transform="translate(290 30)">{badge("B", 78)}</g>'
+             + txt(0, 85, P.get("big", ""), 150 if len(P.get("big", "")) <= 5 else 96))
+    out += pop(540 + shake, 640, 0.1, t, board, 0.7)
+    if t > k and P.get("line"):
+        out += fade(k, t, otxt(540, 1120, P["line"], 62 if len(P["line"]) < 26 else 48, GOLD))
+        u = ease_out((t - k) / 0.9)
+        if P.get("icon") == "trophy":
+            out += f'<g transform="translate(540 {1520 - 120*u:.0f}) scale({0.5*u:.2f})">{trophy(p)}</g>'
+    return defs_common(p) + out + vignette(p)
+
+
+def stadium(t, p):
+    return ("".join(f'<circle cx="{x}" cy="{1180 - abs(x-540)*0.12:.0f}" r="90" fill="url(#{p}glow)" opacity="{0.5+0.2*math.sin(t*3+x):.2f}"/>'
+                    f'<rect x="{x-30}" y="{1160 - abs(x-540)*0.12:.0f}" width="60" height="30" rx="6" fill="#fff8d6"/>'
+                    for x in (140, 400, 680, 940))
+            + f'<path d="M-50 1250 Q540 1080 1130 1250 L1130 1920 L-50 1920Z" fill="#1a2138"/>'
+            + "".join(f'<circle cx="{i*48+10}" cy="{1250 - 60*math.sin(i/22*math.pi) + math.sin(t*5+i)*5:.0f}" r="18" '
+                      f'fill="{[team("A")["color"], team("B")["color"], "#2a3150"][i % 3]}"/>' for i in range(23))
+            + f'<path d="M60 1300 Q540 1170 1020 1300 L1020 1420 Q540 1330 60 1420Z" fill="#2c7a3f"/>')
+
+
+def s_matchup(t, d, p, P):
+    sky = (f'<defs><linearGradient id="{p}sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070d24"/>'
+           f'<stop offset="0.7" stop-color="#1c2e5c"/><stop offset="1" stop-color="#3b3f75"/></linearGradient></defs>'
+           f'<rect width="{W}" height="{H}" fill="url(#{p}sky)"/>' + stars(t)
+           + f'<circle cx="820" cy="240" r="60" fill="#fdf3c4"/><circle cx="846" cy="222" r="54" fill="#0f1a3d"/>')
+    title = (pop(540, 480, 0.3, t, otxt(0, 0, P.get("competition", "").upper()[:26], 48, GOLD, sw=8))
+             + pop(540, 600, 0.6, t, otxt(0, 0, P.get("headline", "")[:16], 92 if len(P.get("headline", "")) < 13 else 70))
+             + pop(540, 690, 0.8, t, txt(0, 0, P.get("place", ""), 40, "#cfd6ff", 700))
+             + pop(290, 860, 1.1, t, badge("A"))
+             + pop(540, 875, 1.3, t, otxt(0, 0, "vs", 54))
+             + pop(790, 860, 1.5, t, badge("B"))
+             + pop(290, 1000, 1.2, t, otxt(0, 0, team("A")["name"][:14], 40, "#fff", 800, sw=7))
+             + pop(790, 1000, 1.6, t, otxt(0, 0, team("B")["name"][:14], 40, "#fff", 800, sw=7)))
+    return sky + stadium(t, p) + title + vignette(p)
+
+
+def s_goals_list(t, d, p, P):
+    bg = pitch_top(p) + f'<rect width="{W}" height="{H}" fill="#06140c" opacity="0.72"/>'
+    goals = P.get("goals", [])[:4]
+    seen = {}
+    score = [int(x) for x in P.get("score_from", "0:0").replace(" ", "").split(":")]
+    cur, tg, cards = f"{score[0]} : {score[1]}", -9, ""
+    n = max(1, len(goals))
+    for i, g in enumerate(goals):
+        nm = g.get("scorer", "")
+        key = nm.split()[-1] if nm else ""
+        seen[key] = seen.get(key, 0) + 1
+        tgi = wt(p, key, d * (0.2 + 0.6 * i / n), seen[key])
+        if t >= tgi:
+            if g.get("team", "A") == "A":
+                score[0] += 1
+            else:
+                score[1] += 1
+            cur, tg = f"{score[0]} : {score[1]}", tgi
+            k = ease_back((t - tgi) / 0.6)
+            x = lerp(1300, 540, clamp(k, 0, 1.2))
+            tm = team(g.get("team", "A"))
+            cards += (f'<g transform="translate({x:.0f} {520 + i*190})" filter="url(#{p}sh)">'
+                      f'<rect x="-410" y="-72" width="820" height="144" rx="40" fill="#fff"/>'
+                      f'<rect x="-410" y="-72" width="180" height="144" rx="40" fill="{tm["color"]}"/>'
+                      + txt(-320, 18, g.get("minute", ""), 50, tm["text"]) + txt(70, 20, (nm.split()[-1] if nm else "").upper()[:12], 56, "#111")
+                      + ball(330, 0, 40, t * 90 + i * 30, f"{p}c{i}") + '</g>')
+    return bg + defs_common(p) + scorebug(cur, "", tg, t, p, T) + cards + vignette(p)
+
+
+def s_fans(t, d, p, P):
+    tm = team(P.get("team", "A"))
+    mood = P.get("mood", "sing")
+    up_t = wt(p, P.get("cue_word", ""), d * 0.35)
+    up = smooth((t - up_t + 0.3) / 0.8) if mood != "sad" else 0
+    if mood == "cheer":
+        up = smooth(t / 0.6)
+    bg = (f'<rect width="{W}" height="{H}" fill="#0b1226"/>' + stars(t, 25, 7)
+          + "".join(f'<circle cx="{x}" cy="160" r="170" fill="url(#{p}glow)" opacity="0.45"/>' for x in (180, 900)))
+    rows = ""
+    for r, (yy, sc, n) in enumerate([(820, 0.8, 7), (1080, 0.95, 6), (1360, 1.15, 5)]):
+        off = math.sin(t * 0.8 + r) * 20
+        for i in range(n):
+            x = (i + 0.5) * W / n + off + (r % 2) * 40
+            rows += fan(x, yy, tm["color"], t, i + r * 3, up, sc,
+                        skin=["#f1c39b", "#d9a27a", "#8d5a3b"][(i + r) % 3], hair=["#4a3222", "#c98b3b", "#1d1410"][(i * 2 + r) % 3],
+                        scarf=tm["color"] if up > 0.3 and (i + r) % 2 == 0 else None)
+    notes = ""
+    if up > 0 and mood == "sing":
+        for i in range(10):
+            yy = 900 - ((t * 120 + i * 90) % 700)
+            x = 100 + i * 95 + math.sin(t * 2 + i) * 30
+            notes += (f'<g opacity="{up*0.9:.2f}" transform="translate({x:.0f} {yy:.0f}) rotate({math.sin(t*3+i)*15:.0f})">'
+                      f'<ellipse cx="0" cy="0" rx="20" ry="15" fill="{GOLD}"/><rect x="16" y="-70" width="7" height="70" fill="{GOLD}"/></g>')
+    if mood == "cheer":
+        notes += confetti(t, 40, (tm["color"], GOLD, "#fff"))
+    banner = ""
+    if P.get("banner"):
+        banner = pop(540, 330, 0.2, t, f'<rect x="-420" y="-80" width="840" height="160" rx="40" fill="{NAVY}" stroke="{GOLD}" stroke-width="8"/>'
+                     + txt(0, 25, P["banner"][:18], 70 if len(P["banner"]) < 15 else 54))
+    return bg + defs_common(p) + notes + rows + banner + vignette(p)
+
+
+def s_big_stat(t, d, p, P):
+    tm = team(P.get("team", "A"))
+    bg = f'<rect width="{W}" height="{H}" fill="{tm["bg"]}"/>' + confetti(t, 30, ("#fff", GOLD))
+    big = P.get("big", "")
+    return (bg + defs_common(p) + f'<rect width="{W}" height="{H}" fill="#000" opacity="0.25"/>'
+            + pop(540, 680, 0.0, t, otxt(0, 0, big[:12], 150 if len(big) <= 7 else 100, "#fff", sw=14))
+            + pop(540, 860, 0.4, t, otxt(0, 0, P.get("small", "")[:24], 72, GOLD, sw=12)) + vignette(p))
+
+
+def s_facts(t, d, p, P):
+    items = P.get("items", [])[:3]
+    out = (f'<defs><linearGradient id="{p}bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10213f"/>'
+           f'<stop offset="1" stop-color="#050b18"/></linearGradient></defs><rect width="{W}" height="{H}" fill="url(#{p}bg)"/>'
+           + pop(540, 330, 0.1, t, otxt(0, 0, P.get("title", "")[:18], 76, GOLD, sw=10)))
+    for i, it in enumerate(items):
+        ti = wt(p, it.get("cue", ""), 0.5 + i * d * 0.25)
+        out += fade(ti, t, f'<g transform="translate(540 {560 + i*230})" filter="url(#{p}sh)">'
+                    f'<rect x="-440" y="-90" width="880" height="180" rx="40" fill="#fff"/>'
+                    + txt(0, 25 if not it.get("sub") else 0, it.get("big", "")[:18], 70 if len(it.get("big", "")) < 12 else 52, NAVY)
+                    + (txt(0, 55, it["sub"][:34], 34, "#445", 700) if it.get("sub") else "") + '</g>')
+    return defs_common(p) + out + vignette(p)
+
+
+# ----- Tor-Nachstellungen -----
+def mir(path, m):
+    return [(q[0], 1080 - q[1], *q[2:]) for q in path] if m else path
+
+
+def replay_spec(P):
+    att, dfn = P.get("team", "A"), ("B" if P.get("team", "A") == "A" else "A")
+    A, D = team(att)["color"], team(dfn)["color"]
+    sc = P.get("scorer", {}); asn = P.get("assist") or {}
+    sn, snum = sc.get("name", "").split()[-1].upper() if sc.get("name") else "", sc.get("num", 9)
+    an, anum = (asn.get("name", "").split()[-1].upper() if asn.get("name") else None), asn.get("num", 7)
+    kname = (P.get("keeper") or "").split()[-1].upper() if P.get("keeper") else None
+    pat = P.get("pattern", "long_shot")
+    m = P.get("side", "left") == "right"
+    D2 = [dict(color=D, num=n, path=mir(pth, m)) for n, pth in
+          ((4, [(0, 500, 520), (0.6, 520, 470)]), (5, [(0, 640, 540), (0.6, 610, 480)]), (3, [(0, 430, 600), (0.6, 450, 540)]))]
+    K = lambda path: dict(color=KEEPER2, num=1, path=mir(path, m), label=kname, label_u=(0.45, 0.8))
+    if pat == "header_cross":
+        tok = [dict(color=A, num=anum, path=mir([(0, 250, 980), (0.3, 215, 690)], m), label=an, label_u=(0.1, 0.5)),
+               dict(color=A, num=snum, path=mir([(0, 720, 860), (0.35, 660, 640), (0.58, 565, 430), (1, 560, 420)], m), label=sn, label_u=(0.42, 1)),
+               dict(color=D, num=2, path=mir([(0, 340, 600), (0.35, 275, 670)], m)),
+               K([(0, 540, 345), (0.45, 500, 345), (0.7, 560, 335), (0.77, 600, 325)])] + D2
+        bl = mir([(0, 265, 1000, 0), (0.3, 228, 705, 0), (0.34, 235, 690, 0), (0.47, 370, 540, 0.9), (0.6, 560, 430, 0.3),
+                  (0.76, 602, 300, 0.25), (0.82, 605, 268, 0.1), (1, 605, 265, 0)], m)
+        gu, ev = 0.76, []
+    elif pat == "tap_in":
+        tok = [dict(color=A, num=anum, path=mir([(0, 760, 560), (0.3, 840, 330)], m), label=an, label_u=(0.05, 0.45)),
+               dict(color=A, num=snum, path=mir([(0, 420, 640), (0.55, 545, 375), (1, 545, 370)], m), label=sn, label_u=(0.4, 1)),
+               K([(0, 540, 345), (0.4, 600, 345), (0.62, 560, 330)])] + D2
+        bl = mir([(0, 740, 580, 0), (0.3, 830, 340, 0), (0.5, 560, 370, 0.05), (0.62, 545, 290, 0), (1, 545, 285, 0)], m)
+        gu, ev = 0.62, []
+    elif pat == "free_kick":
+        wall = [dict(color=D, num=n, path=[(0, 470 + i * 46, 560), (1, 470 + i * 46, 560)]) for i, n in enumerate((4, 6, 8, 10))]
+        tok = [dict(color=A, num=snum, path=mir([(0, 600, 820), (0.35, 575, 720), (1, 575, 715)], m), label=sn, label_u=(0.05, 1)),
+               K([(0, 520, 345), (0.5, 520, 345), (0.66, 600, 330)])] + wall
+        bl = mir([(0, 560, 700, 0), (0.38, 560, 700, 0), (0.5, 540, 540, 0.9), (0.66, 600, 300, 0.55), (0.72, 602, 270, 0.3), (1, 602, 268, 0)], m)
+        gu, ev = 0.66, [(0.1, "banner", "FREISTOSS!")]
+    elif pat == "solo_run":
+        tok = [dict(color=A, num=snum, path=mir([(0, 300, 1050), (0.2, 380, 880), (0.35, 330, 730), (0.5, 470, 600), (0.62, 560, 470), (1, 560, 460)], m), label=sn, label_u=(0.05, 1)),
+               dict(color=D, num=6, path=mir([(0, 420, 860), (0.25, 380, 860)], m)),
+               dict(color=D, num=8, path=mir([(0, 300, 700), (0.4, 360, 700)], m)),
+               dict(color=D, num=4, path=mir([(0, 520, 560), (0.55, 480, 580)], m)),
+               K([(0, 540, 345), (0.55, 545, 360), (0.7, 500, 340)])]
+        bl = mir([(0, 315, 1030, 0), (0.2, 395, 862, 0), (0.35, 345, 712, 0), (0.5, 485, 582, 0), (0.62, 572, 452, 0), (0.72, 610, 290, 0.05), (1, 612, 268, 0)], m)
+        gu, ev = 0.72, []
+    elif pat == "counter":
+        tok = [dict(color=A, num=anum, path=mir([(0, 760, 1150), (0.3, 700, 900)], m), label=an, label_u=(0.05, 0.45)),
+               dict(color=A, num=snum, path=mir([(0, 380, 1000), (0.45, 450, 650), (0.62, 520, 470), (1, 525, 460)], m), label=sn, label_u=(0.35, 1)),
+               dict(color=D, num=5, path=mir([(0, 620, 800), (0.6, 560, 560)], m)), dict(color=D, num=3, path=mir([(0, 300, 700), (0.6, 430, 520)], m)),
+               K([(0, 540, 345), (0.6, 530, 370), (0.72, 470, 340)])]
+        bl = mir([(0, 770, 1170, 0), (0.3, 712, 918, 0), (0.45, 462, 650, 0.1), (0.62, 532, 452, 0), (0.72, 600, 290, 0.05), (1, 602, 268, 0)], m)
+        gu, ev = 0.72, []
+    elif pat == "chip":
+        tok = [dict(color=A, num=anum, path=mir([(0, 640, 950), (0.3, 640, 880)], m), label=an, label_u=(0.05, 0.4)),
+               dict(color=A, num=snum, path=mir([(0, 400, 820), (0.5, 500, 520), (1, 505, 500)], m), label=sn, label_u=(0.3, 1)),
+               dict(color=D, num=4, path=mir([(0, 560, 700), (0.6, 520, 600)], m)),
+               K([(0, 540, 345), (0.5, 520, 440), (0.75, 515, 450)])]
+        bl = mir([(0, 640, 900, 0), (0.3, 640, 860, 0), (0.48, 505, 525, 0.05), (0.52, 505, 520, 0), (0.64, 530, 400, 1.2), (0.78, 545, 290, 0.3), (0.84, 548, 268, 0), (1, 548, 266, 0)], m)
+        gu, ev = 0.78, []
+    elif pat in ("penalty", "penalty_rebound"):
+        tok = [dict(color=A, num=snum, path=[(0, 545, 660), (0.4, 545, 660), (0.5, 545, 560), (0.64, 515, 430), (1, 505, 400)], label=sn, label_u=(0.05, 1)),
+               dict(color=D, num=4, path=[(0, 640, 640), (1, 600, 540)]), dict(color=A, num=10, path=[(0, 430, 640), (0.7, 450, 480)]),
+               dict(color=KEEPER2, num=1, path=[(0, 540, 345), (0.5, 540, 345), (0.57, 470, 345), (0.75, 480, 350)], label=kname, label_u=(0.45, 0.66))]
+        if pat == "penalty":
+            bl = [(0, 540, 510, 0), (0.5, 540, 510, 0), (0.6, 625, 300, 0.1), (0.65, 628, 272, 0), (1, 628, 270, 0)]
+            tok[-1]["path"] = [(0, 540, 345), (0.5, 540, 345), (0.58, 470, 345)]
+            gu, ev = 0.6, [(0.1, "banner", "ELFMETER!")]
+        else:
+            bl = [(0, 540, 510, 0), (0.5, 540, 510, 0), (0.57, 475, 360, 0.2), (0.64, 505, 420, 0.1), (0.66, 505, 420, 0),
+                  (0.74, 495, 300, 0.7), (0.8, 495, 268, 0.5), (1, 495, 266, 0)]
+            gu, ev = 0.74, [(0.1, "banner", "ELFMETER!"), (0.57, "save", "GEHALTEN …", 560, 640)]
+    elif pat == "save":
+        tok = [dict(color=A, num=snum, path=[(0, 600, 640), (0.5, 560, 420), (0.6, 548, 395), (0.68, 565, 400)], label=sn, label_u=(0.4, 1)),
+               dict(color=D, num=4, path=[(0, 480, 600), (0.6, 500, 430)]),
+               dict(color=KEEPER, num=1, path=[(0, 540, 345), (0.55, 548, 345), (0.75, 548, 340)], label=kname, label_u=(0.55, 1))]
+        bl = [(0, 840, 760, 0), (0.38, 820, 575, 0), (0.55, 552, 395, 0.6), (0.62, 548, 368, 0.2), (0.66, 562, 395, 0.05),
+              (0.74, 550, 352, 0.4), (0.86, 520, 200, 1.0), (1, 500, 120, 1.3)]
+        gu, ev = 2.0, [(0.62, "save", "PARADE!", 430, 620)]
+    else:  # long_shot
+        tok = [dict(color=A, num=anum, path=mir([(0, 780, 860), (0.3, 720, 780)], m)),
+               dict(color=A, num=snum, path=mir([(0, 400, 860), (0.25, 465, 730), (1, 470, 715)], m), label=sn, label_u=(0.18, 1)),
+               dict(color=D, num=8, path=mir([(0, 540, 580), (0.45, 505, 620)], m)),
+               K([(0, 540, 345), (0.45, 515, 345), (0.6, 560, 335), (0.68, 590, 335)])] + D2
+        bl = mir([(0, 750, 840, 0), (0.25, 475, 712, 0.05), (0.38, 482, 695, 0), (0.62, 598, 302, 0.05), (0.68, 600, 270, 0), (1, 600, 268, 0)], m)
+        gu, ev = 0.62, []
+    for x in tok:
+        if not x.get("label"):
+            x.pop("label", None)
+    return dict(goal_u=gu, sync=(P.get("goal_word") or sn, gu if gu <= 1 else 0.62), score_before=P.get("score_before", ""),
+                score_after=P.get("score_after", ""), minute=P.get("minute", ""), tokens=tok, ball=bl, events=ev,
+                goal_text=P.get("goal_text", "TOR!"))
+
+
+def s_goal_replay(t, d, p, P):
+    from episode_istanbul import replay
+    import episode_istanbul as ei
+    ei.WT = WT
+    spec = replay_spec(P)
+    return replay(t, d, p, spec)
+
+
+def s_shootout(t, d, p, P):
+    from episode_istanbul import goal_front
+    kicks = P.get("kicks", [])[:12]
+    seen = {}
+    times = []
+    for i, k in enumerate(kicks):
+        key = k.get("name", "").split()[-1] if k.get("name") else ""
+        seen[key] = seen.get(key, 0) + 1
+        times.append(wt(p, key, d * (0.2 + 0.7 * i / max(1, len(kicks))), seen[key]) + 0.25)
+    cur = -1
+    for i, tk in enumerate(times):
+        if t >= tk - 0.9:
+            cur = i
+    n = sum(1 for tk in times if t > tk + 0.45)
+    out = defs_common(p) + goal_front(t)
+    if cur < 0:
+        out += keeper_front(540 + math.sin(t * 2.4) * 120, 700, 0, t, 26, p, KEEPER)
+    else:
+        k = kicks[cur]
+        tk = times[cur]
+        res = k.get("result", "goal")
+        dirn = -1 if cur % 3 == 0 else 1
+        tx, ty = {"goal": (540 + dirn * 230, 560 + (cur % 2) * 180), "saved": (540 + dirn * 180, 620),
+                  "over": (600, 300), "post": (160 if dirn < 0 else 920, 600)}.get(res, (700, 600))
+        kt = k.get("team", "A")
+        kcol = KEEPER if kt == "B" else KEEPER2
+        dive = ease_out((t - tk - 0.12) / 0.35) if t > tk + 0.12 else 0
+        kx = 540 + (-dirn if res == "goal" else dirn) * 200 * dive
+        flip = -1 if (-dirn if res == "goal" else dirn) > 0 else 1
+        out += (f'<g transform="translate({kx:.0f} 700) scale({flip} 1) translate({-kx:.0f} -700)">'
+                + keeper_front(kx, 700, dive, t, 22, p, kcol) + '</g>')
+        u = clamp((t - tk) / 0.42)
+        if res == "saved" and t > tk + 0.42:
+            v = clamp((t - tk - 0.42) / 0.7)
+            bx, by, br = tx - dirn * 300 * v, ty + 380 * v - 250 * math.sin(v * math.pi), 38 + 12 * v
+        elif res == "post" and t > tk + 0.42:
+            v = clamp((t - tk - 0.42) / 0.7)
+            bx, by, br = tx + (-dirn if tx < 540 else 1) * 0 - (1 if tx > 540 else -1) * 200 * v, ty + 500 * v, 34 + 10 * v
+        else:
+            bx, by, br = lerp(540, tx, ease_out(u)), lerp(1180, ty, ease_out(u)), lerp(60, 34, u)
+        tm = team(kt)
+        nm = k.get("name", "").split()[-1].upper() if k.get("name") else ""
+        out += (f'<g opacity="{1 - smooth((t - tk) / 0.4) * 0.6:.2f}"><circle cx="540" cy="1330" r="70" fill="{tm["color"]}" stroke="#fff" stroke-width="8"/>'
+                + txt(540, 1352, str(k.get("num", "")), 66, tm["text"]) + '</g>' + otxt(540, 1465, nm[:14], 50, "#fff", sw=9))
+        out += ball(bx, by, br, t * 700 * (u > 0), f"{p}k{cur}")
+        if t > tk + 0.42:
+            lab, c = {"goal": ("TOR", "#2ecc71"), "saved": ("GEHALTEN!", GOLD), "over": ("DRÜBER!", "#e74c3c"),
+                      "post": ("PFOSTEN!", "#e74c3c")}.get(res, ("VERSCHOSSEN", "#e74c3c"))
+            out += pop(540, 1010, tk + 0.42, t, f'<rect x="-240" y="-60" width="480" height="120" rx="34" fill="{c}" stroke="{NAVY}" stroke-width="8"/>'
+                       + txt(0, 24, lab, 58, NAVY), 0.35, rot=-4)
+    # Anzeige
+    out += (f'<rect x="100" y="40" width="880" height="170" rx="30" fill="{NAVY}" filter="url(#{p}sh)"/>'
+            + txt(190, 108, team("A")["short"], 34, "#fff", 800) + txt(190, 172, team("B")["short"], 34, "#fff", 800))
+    ia = ib = sa = sb = 0
+    for k in kicks[:n]:
+        ok = k.get("result") == "goal"
+        if k.get("team", "A") == "A":
+            x, y = 290 + ia * 84, 96; ia += 1; sa += ok
+        else:
+            x, y = 290 + ib * 84, 160; ib += 1; sb += ok
+        if x < 800:
+            out += f'<circle cx="{x}" cy="{y}" r="25" fill="{"#2ecc71" if ok else "#e74c3c"}"/>' + txt(x, y + 12, "✓" if ok else "✗", 34, "#fff")
+    out += txt(900, 150, f"{sa}:{sb}", 60, GOLD)
+    return out + vignette(p)
+
+
+def s_trophy(t, d, p, P):
+    tm = team(P.get("team", "A"))
+    return (f'<rect width="{W}" height="{H}" fill="{tm["bg"]}"/><rect width="{W}" height="{H}" fill="#000" opacity="0.3"/>'
+            + "".join(f'<polygon points="540,760 {540+1400*math.cos(math.radians(a+t*15)):.0f},{760+1400*math.sin(math.radians(a+t*15)):.0f} '
+                      f'{540+1400*math.cos(math.radians(a+8+t*15)):.0f},{760+1400*math.sin(math.radians(a+8+t*15)):.0f}" fill="#fff" opacity="0.06"/>'
+                      for a in range(0, 360, 20))
+            + confetti(t, 60, (tm["color"], GOLD, "#fff")) + defs_common(p)
+            + pop(540, 820, 0.1, t, f'<circle cx="0" cy="-120" r="360" fill="url(#{p}glow)" opacity="0.6"/>' + trophy(p), 0.7)
+            + pop(540, 1230, 0.6, t, otxt(0, 0, P.get("title", "")[:14], 110 if len(P.get("title", "")) < 10 else 80, GOLD, sw=14))
+            + pop(540, 1340, 0.9, t, otxt(0, 0, P.get("sub", "")[:26], 56, "#fff", sw=9)) + vignette(p))
+
+
+def s_outro(t, d, p, P):
+    by = 470 - abs(math.sin(t * 3.2)) * 170
+    l1, l2 = P.get("line1", "")[:16], P.get("line2", "")[:16]
+    return (f'<defs><radialGradient id="{p}bg" cx="50%" cy="35%" r="80%"><stop offset="0" stop-color="#1f8a4c"/>'
+            f'<stop offset="1" stop-color="#062615"/></radialGradient></defs><rect width="{W}" height="{H}" fill="url(#{p}bg)"/>'
+            + f'<ellipse cx="540" cy="570" rx="{90 - abs(math.sin(t*3.2))*40:.0f}" ry="16" fill="#000" opacity="0.3"/>'
+            + ball(540, by, 95, t * 100, p + "b")
+            + pop(540, 780, 0.2, t, otxt(0, 0, l1, 100 if len(l1) < 13 else 80, "#fff", sw=12)
+                  + otxt(0, 112, l2, 100 if len(l2) < 13 else 80, GOLD, sw=12))
+            + pop(540, 1110, d * 0.45, t, f'<rect x="-430" y="-70" width="860" height="140" rx="70" fill="#fff"/>'
+                  + txt(0, 20, (P.get("question", "Deine Meinung?")[:26] + " 👇"), 50 if len(P.get("question", "")) < 20 else 40, NAVY, 900))
+            + pop(540, 1290, d * 0.6, t, txt(0, 0, "@footyinfos", 60, GOLD, 800)))
+
+
+TYPES = dict(hook=s_hook, matchup=s_matchup, goals_list=s_goals_list, fans=s_fans, goal_replay=s_goal_replay,
+             big_stat=s_big_stat, facts=s_facts, shootout=s_shootout, trophy=s_trophy, outro=s_outro)
+
+
+def _mk(fn, P):
+    return lambda t, d, p: fn(t, d, p, P)
+
+
+SCENES = [_mk(TYPES.get(s["scene"].get("type"), s_facts), s["scene"]) for s in PLAN["segments"]]
+CHEERS = tuple(i for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") in ("goal_replay", "trophy"))
+WIPES = ["circle", "slide", "ball", "slide", "circle", "slide", "ball", "circle", "slide", "ball", "circle", "slide", "circle"]

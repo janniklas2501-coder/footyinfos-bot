@@ -1,8 +1,6 @@
 name: Test-Render
 on:
   workflow_dispatch:
-  push:
-    paths: ["render/**", ".github/workflows/test-render.yml"]
 permissions:
   contents: write
 concurrency: render

@@ -306,8 +306,17 @@ def main():
                     "-i", f"{a.out}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", f"{a.out}/video.mp4"], check=True)
     pick = [int(total * FPS * k / 12) + 15 for k in range(12)]
-    subprocess.run(["montage"] + [f"{a.out}/frames/{f:05d}.png" for f in pick] +
-                   ["-tile", "6x2", "-geometry", "270x480+6+6", "-background", "#222", f"{a.out}/kontaktbogen.png"], check=True)
+    try:
+        from PIL import Image
+        sheet = Image.new("RGB", (6 * 276, 2 * 486), "#222222")
+        for k, f in enumerate(pick):
+            fp = f"{a.out}/frames/{min(f, int(total*FPS)-1):05d}.png"
+            if os.path.exists(fp):
+                im = Image.open(fp).convert("RGB").resize((270, 480))
+                sheet.paste(im, ((k % 6) * 276 + 3, (k // 6) * 486 + 3))
+        sheet.save(f"{a.out}/kontaktbogen.png")
+    except Exception as e:
+        print("Kontaktbogen fehlgeschlagen:", e)
     json.dump(dict(length=total, title=EP.TITLE, hashtags=EP.HASHTAGS, sources=EP.SOURCES,
                    text=" ".join(s for s, _ in EP.SEGMENTS)), open(f"{a.out}/meta.json", "w"), ensure_ascii=False, indent=1)
     shutil.rmtree(f"{a.out}/frames")

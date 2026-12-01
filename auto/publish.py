@@ -96,7 +96,7 @@ def main():
     posted = json.load(open(f"{ROOT}/state/posted.json"))
     if key in posted:
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return
-    caption = f"{plan['title']}\n\n{plan.get('caption', '')}\n\n{hashtags(plan)}".strip()[:2150]
+    caption = f"{plan.get('caption') or plan['title']}\n\n{hashtags(plan)}".strip()[:2150]
     dry = os.environ.get("DRY_RUN") == "1"
     if not dry and not (os.environ.get("BUFFER_API_KEY") and os.environ.get("VIDEOS_TOKEN")):
         print("BUFFER_API_KEY oder VIDEOS_TOKEN fehlt – nur Testlauf.")

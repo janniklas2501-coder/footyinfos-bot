@@ -51,7 +51,7 @@ THEMA: {topic}
 Antworte NUR mit einem JSON-Block:
 ```json
 {{"title": "TikTok-Titel mit Emoji, max 90 Zeichen",
- "caption": "1–2 Sätze für die Beschreibung",
+ "caption": "TikTok-Caption, 2–3 kurze Zeilen (zusammen max. 220 Zeichen), getrennt mit \\n: Zeile 1 = neugierig machender Satz mit 1 Emoji, der nicht das Ende verrät; Zeile 2 = ein überraschender Fakt aus dem Spiel; Zeile 3 = Frage an die Zuschauer, die zu Kommentaren einlädt",
  "hashtags": "5–6 passende Hashtags: Teams, Wettbewerb+Jahr (z. B. #wm2014), wichtigste Spieler; klein geschrieben",
  "sources": ["URL", "URL"],
  "teams": {{"A": {{"short": "...", "name": "...", "color": "#......", "color2": null}}, "B": {{...}}}},

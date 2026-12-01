@@ -201,7 +201,14 @@ def replay_spec(P):
     D2 = [dict(color=D, num=n, path=mir(pth, m)) for n, pth in
           ((4, [(0, 500, 520), (0.6, 520, 470)]), (5, [(0, 640, 540), (0.6, 610, 480)]), (3, [(0, 430, 600), (0.6, 450, 540)]))]
     K = lambda path: dict(color=KEEPER2, num=1, path=mir(path, m), label=kname, label_u=(0.45, 0.8))
-    if pat == "header_cross":
+    if pat == "rebound":
+        tok = [dict(color=A, num=snum, path=mir([(0, 420, 760), (0.3, 470, 560), (0.55, 520, 420), (1, 525, 410)], m), label=sn, label_u=(0.1, 1)),
+               dict(color=D, num=4, path=mir([(0, 600, 620), (0.6, 580, 470)], m)),
+               K([(0, 540, 345), (0.3, 520, 345), (0.42, 470, 350), (0.75, 480, 355)])] + D2[1:]
+        bl = mir([(0, 430, 740, 0), (0.3, 480, 545, 0), (0.42, 478, 362, 0.1), (0.5, 515, 430, 0.05), (0.55, 522, 425, 0),
+                  (0.68, 590, 290, 0.1), (0.73, 592, 268, 0), (1, 592, 266, 0)], m)
+        gu, ev = 0.68, [(0.42, "save", "PARIERT …", 560, 640)]
+    elif pat == "header_cross":
         tok = [dict(color=A, num=anum, path=mir([(0, 250, 980), (0.3, 215, 690)], m), label=an, label_u=(0.1, 0.5)),
                dict(color=A, num=snum, path=mir([(0, 720, 860), (0.35, 660, 640), (0.58, 565, 430), (1, 560, 420)], m), label=sn, label_u=(0.42, 1)),
                dict(color=D, num=2, path=mir([(0, 340, 600), (0.35, 275, 670)], m)),

@@ -7,15 +7,19 @@ import json, os, re, sys, time, urllib.request, urllib.error
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIGS = [("gemini-3.8-flash", True), ("gemini-3-flash-preview", True), ("gemini-3.8-flash", False), ("gemini-3-flash-preview", False)]
 TYPES = {"hook", "matchup", "goals_list", "fans", "goal_replay", "big_stat", "facts", "shootout", "trophy", "outro"}
-PATTERNS = {"header_cross", "tap_in", "free_kick", "solo_run", "counter", "chip", "penalty", "penalty_rebound", "long_shot", "save"}
+PATTERNS = {"rebound", "header_cross", "tap_in", "free_kick", "solo_run", "counter", "chip", "penalty", "penalty_rebound", "long_shot", "save"}
 
 PROMPT = """Du schreibst Skripte für den TikTok-Kanal @footyinfos: animierte Kurzvideos über legendäre Fußballspiele
 mit spannendem Spielverlauf. Sprache Deutsch, Du-Ansprache, packend, leicht humorvoll, wie ein guter Doku-Erzähler.
 
 THEMA: {topic}
 
-1. Recherchiere das Spiel mit der Google-Suche. Jede Zahl, jeder Torschütze, jede Minute, jede Rückennummer muss stimmen.
-   Wenn du dir bei einem Detail nicht sicher bist, lass es weg. Keine erfundenen Zitate.
+1. QUELLEN (Wikipedia-Auszüge zu diesem Spiel):
+<<<
+{sources}
+>>>
+   Nutze für Fakten NUR, was in diesen Quellen steht (oder was du per Google-Suche sicher bestätigst). Jede Zahl, jeder
+   Torschütze, jede Minute, jede Rückennummer, jede Torentstehung muss stimmen. Bei Unsicherheit: weglassen. Keine erfundenen Zitate.
 2. Schreibe das Skript: 180–210 Wörter gesprochener Text, 10–13 Segmente (je 1–3 kurze Sätze).
    - Segment 1 = Hook, max. 12 Wörter, muss in 2 Sekunden packen.
    - In der Mitte ein Spannungsmoment („Doch dann…“).
@@ -24,13 +28,18 @@ THEMA: {topic}
      gesprochen wird („vierundfünfzigste Minute“, „drei zu zwei“). Fremde Namen in "spoken" so schreiben, dass eine
      deutsche Stimme sie richtig ausspricht (z. B. „Schmitzer“ für Šmicer). Wenn nichts anders ist: "spoken": null.
 3. Wähle zu jedem Segment eine Szene. Szenentypen und Parameter:
-   - hook: label (z. B. "WM-HALBFINALE"), big (Ergebnis wie "7 : 1", max 6 Zeichen), line (max 26 Zeichen), reveal_word (Wort aus dem Segment, ab dem line erscheint), icon ("trophy" oder null)
+   WICHTIG: Jedes Ergebnis (big, score_before, score_after, score_from) IMMER in der Reihenfolge Team A : Team B.
+   - hook: label (z. B. "WM-HALBFINALE"), big (Ergebnis A : B, z. B. "1 : 7", max 6 Zeichen), line (max 26 Zeichen), reveal_word (Wort aus dem Segment, ab dem line erscheint), icon ("trophy" oder null)
    - matchup: competition, headline (max 15 Zeichen, z. B. Stadt + Jahr), place (Stadion)
    - goals_list: score_from ("0:0"), goals: [{{minute:"23'", scorer:"Voller Name", team:"A"|"B"}}] (max 4; Nachname muss im Segmenttext vorkommen)
    - fans: team, mood ("sing"|"sad"|"cheer"), banner (max 16 Zeichen), cue_word
    - goal_replay: pattern ({patterns}), team (Team des Schützen), side ("left"|"right"), scorer {{name, num}}, assist {{name, num}} oder null,
      keeper (Name des gegnerischen Torwarts), minute ("54'"), score_before ("0 : 3", Reihenfolge A : B), score_after, goal_word (Wort im Segment, bei dem der Ball reingeht), goal_text ("TOR!")
-     -> Für jedes wichtige Tor eine eigene goal_replay-Szene, Muster passend zum echten Tor wählen.
+     -> Für jedes wichtige Tor eine eigene goal_replay-Szene, Muster passend zum echten Tor wählen:
+        rebound = Schuss pariert, Nachschuss drin; penalty / penalty_rebound NUR bei echtem Elfmeter;
+        header_cross = Kopfball nach Flanke; tap_in = Abstauber/Querpass am Fünfer (auch Volley nach Ecke);
+        long_shot = Distanzschuss; solo_run = Dribbling; counter = Konter mit Pass; chip = Lupfer; free_kick = direkter Freistoß;
+        save = große Parade ohne Tor.
    - big_stat: team, big (max 10 Zeichen, z. B. "3 TORE"), small (max 22 Zeichen)
    - facts: title (max 16 Zeichen), items: [{{big (max 16), sub (max 32), cue (Wort aus dem Segment)}}] (max 3)
    - shootout: kicks: [{{name, num, team:"A"|"B", result:"goal"|"saved"|"over"|"post"}}] in echter Reihenfolge; jeder Nachname muss im Segmenttext vorkommen
@@ -105,6 +114,31 @@ def check(plan):
     return errs, words
 
 
+def wiki_sources(topic, limit=14000):
+    """Wikipedia-Artikel (de + en) zum Thema holen – kostenlose, belegbare Faktenbasis."""
+    import urllib.parse
+    q = re.sub(r"[()]", " ", topic)
+    texts, urls = [], []
+    for lang, query in (("de", q), ("en", q)):
+        try:
+            u = (f"https://{lang}.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=2&srsearch="
+                 + urllib.parse.quote(query))
+            hits = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
+            for h in hits["query"]["search"][:2]:
+                title = h["title"]
+                u2 = (f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles="
+                      + urllib.parse.quote(title))
+                pages = json.load(urllib.request.urlopen(urllib.request.Request(u2, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
+                ext = next(iter(pages["query"]["pages"].values())).get("extract", "")
+                if ext:
+                    texts.append(f"### {title} ({lang})\n{ext[:6000]}")
+                    urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_")))
+        except Exception as e:
+            print("Wikipedia-Fehler:", e)
+    print("Quellen:", urls)
+    return "\n\n".join(texts)[:limit], urls
+
+
 def next_topic():
     topics = [x.strip() for x in open(f"{ROOT}/state/topics.txt", encoding="utf-8") if x.strip()]
     done = {x.strip() for x in open(f"{ROOT}/state/done.txt", encoding="utf-8") if x.strip()}
@@ -119,7 +153,8 @@ def main():
     topic = sys.argv[sys.argv.index("--topic") + 1] if "--topic" in sys.argv else next_topic()
     print("Thema:", topic)
     key = os.environ["GEMINI_API_KEY"]
-    prompt = PROMPT.format(topic=topic, patterns=", ".join(sorted(PATTERNS)))
+    src_txt, src_urls = wiki_sources(topic)
+    prompt = PROMPT.format(topic=topic, patterns=", ".join(sorted(PATTERNS)), sources=src_txt or "(keine gefunden)")
     plan, errs = None, ["noch nicht erzeugt"]
     for attempt in range(3):
         try:
@@ -136,6 +171,10 @@ def main():
     if plan is None or any("Szenentyp" in e or "color" in e or "Segmente" in e for e in errs):
         raise SystemExit(f"Plan unbrauchbar: {errs}")
     plan["topic"] = topic
+    plan["sources"] = list(dict.fromkeys(src_urls + [u for u in plan.get("sources", []) if isinstance(u, str) and u.startswith("http")]))[:6]
+    for sg in plan["segments"]:
+        if sg["scene"].get("type") == "goal_replay":
+            sg["scene"]["goal_text"] = "TOR!"
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     json.dump(plan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

@@ -10,8 +10,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from gfx import W, H, FPS, GOLD, ease_out, ease_in_out, clamp, subtitle, ball
 
 TRANS = 0.55
-LEAD = 0.25   # Pause vor jedem Satz
-TAIL = 0.45   # Pause nach jedem Satz
+LEAD = 0.15   # Pause vor jedem Satz
+TAIL = 0.3   # Pause nach jedem Satz
 SR = 24000
 
 EP = None
@@ -25,25 +25,55 @@ def tts_piper(text, path, model):
     with wave.open(path, "wb") as wf:
         try:
             from piper import SynthesisConfig
-            voice.synthesize_wav(text, wf, syn_config=SynthesisConfig(length_scale=1.06))
+            voice.synthesize_wav(text, wf, syn_config=SynthesisConfig(length_scale=0.9))
         except ImportError:
-            voice.synthesize(text, wf, length_scale=1.06)
+            voice.synthesize(text, wf, length_scale=0.9)
+
+
+GEMINI_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+GEMINI_VOICE = os.environ.get("GEMINI_VOICE", "Fenrir")
+STYLE = ("Read the following German text aloud as a native German football documentary narrator: "
+         "energetic, gripping, fast-paced but clear, perfect German pronunciation of player names. "
+         "Do not read this instruction.\n\n")
 
 
 def tts_gemini(text, path):
-    import base64, urllib.request
+    import base64, time, urllib.request, urllib.error
     key = os.environ["GEMINI_API_KEY"]
-    body = {"contents": [{"parts": [{"text": "Sprich wie ein packender, warmer deutscher Fußball-Doku-Erzähler, "
-                                              "ruhig, mit Spannung, nicht zu schnell: " + text}]}],
+    body = {"contents": [{"parts": [{"text": STYLE + text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
-                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}}
-    req = urllib.request.Request(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent",
-        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    data = json.load(urllib.request.urlopen(req, timeout=120))
-    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-    with wave.open(path, "wb") as wf:
-        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(24000); wf.writeframes(pcm)
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
+    last = None
+    for model in GEMINI_MODELS:
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+                data = json.load(urllib.request.urlopen(req, timeout=300))
+                pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                with wave.open(path, "wb") as wf:
+                    wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(24000); wf.writeframes(pcm)
+                print("Stimme:", model, GEMINI_VOICE)
+                return
+            except urllib.error.HTTPError as e:
+                last = f"{model}: {e.code} {e.read()[:300]}"
+                print("Gemini-Fehler", last)
+                if e.code in (400, 404):
+                    break
+                time.sleep(20 * (attempt + 1))
+    raise RuntimeError(last)
+
+
+def whisper_words(path):
+    from faster_whisper import WhisperModel
+    m = WhisperModel("small", device="cpu", compute_type="int8")
+    segs, _ = m.transcribe(path, language="de", word_timestamps=True)
+    return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
+
+
+def norm(w):
+    return re.sub(r"[^a-zäöüß0-9]", "", w.lower())
 
 
 def read_wav(path):
@@ -62,37 +92,95 @@ def read_wav(path):
     return x
 
 
+def tempo(path, factor):
+    if abs(factor - 1) < 0.01:
+        return
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-filter:a", f"atempo={factor:.3f}", path + ".t.wav"], check=True)
+    os.replace(path + ".t.wav", path)
+
+
 def make_voice(segs, out, mode, model):
-    clips = []
-    for i, (sub, spoken) in enumerate(segs):
-        path = f"{out}/voice_{i:02d}.wav"
-        text = spoken or sub
-        if mode == "piper":
-            tts_piper(text, path, model)
-        elif mode == "gemini":
-            try:
-                tts_gemini(text, path)
-            except Exception as e:  # Ersatz
-                print("Gemini-TTS fehlgeschlagen, nehme Piper:", e)
-                tts_piper(text, path, model)
-        if mode == "none":
-            clips.append(np.zeros(int(SR * max(2.5, len(text) / 14.5))))
+    """-> clips (je Segment) und Wortzeiten je Segment (relativ zum Clip)."""
+    texts = [sp or sub for sub, sp in segs]
+    if mode == "none":
+        clips = [np.zeros(int(SR * max(2.5, len(x) / 15.5))) for x in texts]
+        return clips, [None] * len(segs)
+    full = f"{out}/voice_full.wav"
+    if mode == "gemini":
+        try:
+            tts_gemini(" ".join(texts), full)
+        except Exception as e:
+            print("Gemini-TTS fehlgeschlagen, nehme Piper:", e)
+            mode = "piper"
+    if mode == "piper":
+        parts = []
+        for i, x in enumerate(texts):
+            pth = f"{out}/voice_{i:02d}.wav"
+            tts_piper(x, pth, model)
+            parts.append(read_wav(pth))
+            parts.append(np.zeros(int(SR * 0.3)))
+        y = np.concatenate(parts)
+        with wave.open(full, "wb") as wf:
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
+            wf.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
+    dur = len(read_wav(full)) / SR
+    target = float(os.environ.get("VOICE_MAX", "74"))
+    if dur > target:
+        tempo(full, min(1.15, dur / target))
+    audio = read_wav(full)
+    # Wortzeiten per Whisper und Zuordnung zum Skript
+    ww = whisper_words(full)
+    import difflib
+    script = [(si, w) for si, x in enumerate(texts) for w in x.split()]
+    a = [norm(w) for _, w in script]
+    b = [norm(w[2]) for w in ww]
+    times = [None] * len(script)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            times[blk.a + k] = ww[blk.b + k][:2]
+    # Lücken interpolieren
+    known = [i for i, x in enumerate(times) if x]
+    for i in range(len(times)):
+        if times[i] is None:
+            lo = max([k for k in known if k < i], default=None)
+            hi = min([k for k in known if k > i], default=None)
+            t0 = times[lo][1] if lo is not None else 0.0
+            t1 = times[hi][0] if hi is not None else len(audio) / SR
+            nl = (i - (lo if lo is not None else -1))
+            nn = ((hi if hi is not None else len(times)) - (lo if lo is not None else -1))
+            x = t0 + (t1 - t0) * nl / nn
+            times[i] = (x, x + 0.2)
+    clips, wts = [], []
+    for si in range(len(segs)):
+        idx = [i for i, (s_, _) in enumerate(script) if s_ == si]
+        st = max(0.0, times[idx[0]][0] - 0.08)
+        en = times[idx[-1]][1] + 0.12
+        if si + 1 < len(segs):
+            nxt = times[idx[-1] + 1][0] - 0.05
+            en = min(max(en, st + 0.3), nxt) if nxt > st else en
         else:
-            clips.append(read_wav(path))
-    return clips
+            en = len(audio) / SR
+        clips.append(audio[int(st * SR):int(en * SR)])
+        wts.append([(times[i][0] - st, times[i][1] - st) for i in idx])
+    return clips, wts
 
 
 # ---------------- Timeline ----------------
-def build_timeline(clips, segs):
+def build_timeline(clips, segs, wts):
     tl, t = [], 0.0
-    for i, (c, (sub, _)) in enumerate(zip(clips, segs)):
+    for i, (c, (sub, sp)) in enumerate(zip(clips, segs)):
         dur = len(c) / SR
         length = LEAD + dur + TAIL
         words = sub.split()
         weights = [len(w) + 2 for w in words]
         tot = sum(weights)
         wt, acc = [], 0
-        for w, k in zip(words, weights):
+        spw = wts[i]
+        for j, (w, k) in enumerate(zip(words, weights)):
+            if spw:
+                kk = min(len(spw) - 1, round(j * len(spw) / len(words)))
+                wt.append((t + LEAD + spw[kk][0], t + LEAD + spw[kk][1], w))
+                continue
             s0 = t + LEAD + dur * acc / tot
             acc += k
             wt.append((s0, t + LEAD + dur * acc / tot, w))
@@ -199,8 +287,9 @@ def main():
     a = ap.parse_args()
     EP = importlib.import_module(a.episode)
     os.makedirs(f"{a.out}/frames", exist_ok=True)
-    clips = make_voice(EP.SEGMENTS, a.out, a.tts, a.model)
-    TIMELINE, total = build_timeline(clips, EP.SEGMENTS)
+    clips, wts = make_voice(EP.SEGMENTS, a.out, a.tts, a.model)
+    TIMELINE, total = build_timeline(clips, EP.SEGMENTS, wts)
+    set_wt(EP, TIMELINE)
     print(f"Länge: {total:.1f} s")
     frames = [int(x) for x in a.frames.split(",")] if a.frames else list(range(int(total * FPS)))
     with Pool(a.workers, initializer=_init, initargs=(a.episode, TIMELINE)) as pool:
@@ -222,10 +311,18 @@ def main():
     shutil.rmtree(f"{a.out}/frames")
 
 
+def set_wt(ep, tl):
+    if hasattr(ep, "WT"):
+        for i, sc in enumerate(tl):
+            pre = TRANS if i > 0 else 0
+            ep.WT[i] = [(w[0] - sc["start"] + pre, w[2]) for w in sc["words"]]
+
+
 def _init(ep, tl):
     global EP, TIMELINE
     EP = importlib.import_module(ep)
     TIMELINE = tl
+    set_wt(EP, tl)
 
 
 if __name__ == "__main__":

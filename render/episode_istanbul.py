@@ -20,8 +20,10 @@ SEGMENTS = [
      "Nur zwei Minuten später zieht Schmitzer aus der Distanz ab. Flach, platziert, Dida ist zu spät. Zwei zu drei!"),
     ("Dann stürmt Gerrard in den Strafraum, Gattuso bringt ihn zu Fall. Elfmeter! Alonso scheitert an Dida, doch den Nachschuss hämmert er rein. Drei zu drei!", None),
     ("Drei Tore in sechs Minuten! In der Verlängerung rettet Dudek dann sogar doppelt gegen Schewtschenko.", None),
-    ("Elfmeterschießen. Dudek zappelt auf der Linie wie ein Gummimann. Serginho schießt drüber, Pirlo und Riise scheitern. Dann tritt Schewtschenko an …", None),
-    ("… und Dudek hält! Liverpool ist Champions-League-Sieger.", None),
+    ("Elfmeterschießen. Dudek zappelt auf der Linie wie ein Gummimann. Serginho schießt drüber, Hamann trifft. Dudek hält gegen Pirlo, Cissé trifft. Tomasson trifft, Riise scheitert an Dida. Kaká und Šmicer treffen. Jetzt muss Schewtschenko treffen …",
+     "Elfmeterschießen. Dudek zappelt auf der Linie wie ein Gummimann. Serginho schießt drüber, Hamann trifft. Dudek hält gegen Pirlo, Cissé trifft. Tomasson trifft, Riise scheitert an Dida. Kaká und Schmitzer treffen. Jetzt muss Schewtschenko treffen …"),
+    ("… doch Dudek hält! Liverpool gewinnt das Elfmeterschießen mit 3:2 und ist Champions-League-Sieger!",
+     "… doch Dudek hält! Liverpool gewinnt das Elfmeterschießen mit drei zu zwei und ist Champions-League-Sieger!"),
     ("Das Wunder von Istanbul. Größtes Comeback aller Zeiten – oder kennst du ein besseres? Schreib's in die Kommentare!", None),
 ]
 
@@ -58,6 +60,22 @@ def confetti(t, n=60, cols=(RED, GOLD, "#ffffff")):
     return s
 
 
+WT = {}  # wird von build.py gesetzt: Szene -> [(lokale Zeit, Wort)]
+
+
+def wt(p, key, default, nth=1):
+    """Zeitpunkt (lokal) an dem ein Wort in der Szene gesprochen wird."""
+    i = int(p[1:-1])
+    key = key.lower()
+    c = 0
+    for t0, w in WT.get(i, []):
+        if key in w.lower():
+            c += 1
+            if c == nth:
+                return t0
+    return default
+
+
 # ---------------- Szenen: f(t, d, p) ----------------
 def s_hook(t, d, p):
     shake = math.sin(t * 50) * 10 * clamp(1 - abs(t - 0.6) / 0.25)
@@ -73,7 +91,7 @@ def s_hook(t, d, p):
              + f'<circle cx="290" cy="30" r="78" fill="{WHITE}"/>' + txt(290, 46, "MIL", 46, "#111")
              + txt(0, 85, "0 : 3", 170))
     tro = ""
-    k = d * 0.5
+    k = wt(p, "trotzdem", d * 0.5) - 0.2
     if t > k:
         u = ease_out((t - k) / 0.9)
         glow = f'<circle cx="0" cy="-120" r="330" fill="url(#{p}glow)" opacity="{0.5*u:.2f}"/>'
@@ -113,14 +131,15 @@ def s_istanbul(t, d, p):
 
 def s_milan(t, d, p):
     bg = pitch_top(p) + f'<rect width="{W}" height="{H}" fill="#06140c" opacity="0.72"/>'
-    goals = [(0.22, "1'", "MALDINI", "0 : 1"), (0.66, "39'", "CRESPO", "0 : 2"), (0.82, "44'", "CRESPO", "0 : 3")]
-    u = t / d
+    goals = [(wt(p, "Maldini", d*0.22), "1'", "MALDINI", "0 : 1"), (wt(p, "Crespo", d*0.66), "39'", "CRESPO", "0 : 2"),
+             (wt(p, "zweimal", d*0.82) + 0.2, "44'", "CRESPO", "0 : 3")]
+    u = t
     score, tg = "0 : 0", -9
     cards = ""
     for i, (g, m, n, sc) in enumerate(goals):
         if u >= g:
-            score, tg = sc, g * d
-            k = ease_back((t - g * d) / 0.6)
+            score, tg = sc, g
+            k = ease_back((t - g) / 0.6)
             x = lerp(1300, 540, clamp(k, 0, 1.2))
             y = 560 + i * 200
             cards += (f'<g transform="translate({x:.0f} {y})" filter="url(#{p}sh)">'
@@ -136,7 +155,7 @@ def s_halftime(t, d, p):
     u = t / d
     bg = (f'<rect width="{W}" height="{H}" fill="#0b1226"/>' + stars(t, 25, 7)
           + "".join(f'<circle cx="{x}" cy="160" r="170" fill="url(#{p}glow)" opacity="0.45"/>' for x in (180, 900)))
-    up = smooth((u - 0.35) / 0.25)
+    up = smooth((t - wt(p, 'singen', d * 0.35) + 0.3) / 0.8)
     rows = ""
     for r, (yy, sc, n) in enumerate([(820, 0.8, 7), (1080, 0.95, 6), (1360, 1.15, 5)]):
         off = math.sin(t * 0.8 + r) * 20
@@ -159,8 +178,13 @@ def s_halftime(t, d, p):
 
 
 # ----- Tor-Nachstellungen (von oben) -----
-def replay(t, d, p, spec):
+def replay(t, d, p, spec, off=0.0):
     a0, a1 = 0.5, d - 1.6
+    if "sync" in spec:
+        ts = wt(p, spec["sync"][0], None)
+        if ts is not None:
+            ts -= off
+            a1 = max(a0 + 1.5, a0 + (ts + 0.05 - a0) / spec["sync"][1])
     u = clamp((t - a0) / (a1 - a0))
     gu = spec["goal_u"]
     t_goal = a0 + gu * (a1 - a0)
@@ -216,7 +240,7 @@ def replay(t, d, p, spec):
 MIL_K = "#9aa3ad"  # Mailänder Torwart
 LIV_K = "#9ad14b"  # Liverpooler Torwart
 
-GERRARD = dict(goal_u=0.76, score_before="0 : 3", score_after="1 : 3", minute="54'", tokens=[
+GERRARD = dict(goal_u=0.76, sync=("Eck", 0.76), score_before="0 : 3", score_after="1 : 3", minute="54'", tokens=[
     dict(color=RED, num=6, path=[(0, 250, 980), (0.3, 215, 690)], label="RIISE", label_u=(0.1, 0.5)),
     dict(color=RED, num=8, path=[(0, 720, 860), (0.35, 660, 640), (0.58, 565, 430), (1, 560, 420)], label="GERRARD", label_u=(0.42, 1)),
     dict(color=RED, num=10, path=[(0, 430, 760), (0.6, 420, 500)]),
@@ -229,7 +253,7 @@ GERRARD = dict(goal_u=0.76, score_before="0 : 3", score_after="1 : 3", minute="5
 ], ball=[(0, 265, 1000, 0), (0.3, 228, 705, 0), (0.34, 235, 690, 0), (0.47, 370, 540, 0.9), (0.6, 560, 430, 0.3),
          (0.76, 602, 300, 0.25), (0.82, 605, 268, 0.1), (1, 605, 265, 0)])
 
-SMICER = dict(goal_u=0.62, score_before="1 : 3", score_after="2 : 3", minute="56'", tokens=[
+SMICER = dict(goal_u=0.62, sync=("platziert", 0.62), score_before="1 : 3", score_after="2 : 3", minute="56'", tokens=[
     dict(color=RED, num=16, path=[(0, 780, 860), (0.3, 720, 780)]),
     dict(color=RED, num=11, path=[(0, 400, 860), (0.25, 465, 730), (1, 470, 715)], label="ŠMICER", label_u=(0.18, 1)),
     dict(color=RED, num=8, path=[(0, 640, 900), (0.6, 660, 640)]),
@@ -240,7 +264,7 @@ SMICER = dict(goal_u=0.62, score_before="1 : 3", score_after="2 : 3", minute="56
     dict(color=MIL_K, num=1, path=[(0, 540, 345), (0.45, 515, 345), (0.6, 560, 335), (0.68, 590, 335)], label="DIDA", label_u=(0.5, 0.75)),
 ], ball=[(0, 750, 840, 0), (0.25, 475, 712, 0.05), (0.38, 482, 695, 0), (0.62, 598, 302, 0.05), (0.68, 600, 270, 0), (1, 600, 268, 0)])
 
-ALONSO = dict(goal_u=0.74, score_before="2 : 3", score_after="3 : 3", minute="60'", tokens=[
+ALONSO = dict(goal_u=0.74, sync=("rein", 0.74), score_before="2 : 3", score_after="3 : 3", minute="60'", tokens=[
     dict(color=RED, num=8, path=[(0, 740, 920), (0.25, 610, 590), (0.28, 612, 600)], vis=(0, 0.36), label="GERRARD", label_u=(0.02, 0.3)),
     dict(color=WHITE, num=8, path=[(0, 480, 720), (0.25, 585, 600)], vis=(0, 0.36), label="GATTUSO", label_u=(0.18, 0.3)),
     dict(color=WHITE, num=13, path=[(0, 520, 470), (0.3, 560, 520)], vis=(0, 0.36)),
@@ -252,7 +276,7 @@ ALONSO = dict(goal_u=0.74, score_before="2 : 3", score_after="3 : 3", minute="60
          (0.57, 475, 360, 0.2), (0.64, 505, 420, 0.1), (0.66, 505, 420, 0), (0.74, 495, 300, 0.7), (0.8, 495, 268, 0.5), (1, 495, 266, 0)],
     events=[(0.26, "foul", 610, 590), (0.3, "banner", "ELFMETER!"), (0.57, "save", "GEHALTEN …", 560, 640)])
 
-DUDEK = dict(goal_u=2.0, score_before="3 : 3", score_after="3 : 3", minute="117'", tokens=[
+DUDEK = dict(goal_u=2.0, sync=("doppelt", 0.62), score_before="3 : 3", score_after="3 : 3", minute="117'", tokens=[
     dict(color=WHITE, num=7, path=[(0, 600, 640), (0.5, 560, 420), (0.6, 548, 395), (0.68, 565, 400)], label="SCHEWTSCHENKO", label_u=(0.4, 1)),
     dict(color=RED, num=23, path=[(0, 480, 600), (0.6, 500, 430)]),
     dict(color=RED, num=4, path=[(0, 700, 520), (0.6, 640, 440)]),
@@ -276,13 +300,13 @@ def s_alonso(t, d, p):
 
 
 def s_dudek(t, d, p):
-    k = d * 0.32
+    k = wt(p, "Verlängerung", d * 0.32) - 0.4
     if t < k:
         bg = f'<rect width="{W}" height="{H}" fill="{RED}"/>' + confetti(t, 40, ("#fff", GOLD))
         n = min(6, int(t / (k * 0.8) * 6) + 1)
         return (bg + defs_common(p) + pop(540, 640, 0.0, t, otxt(0, 0, "3 TORE", 150, "#fff", sw=14))
                 + pop(540, 820, 0.4, t, otxt(0, 0, f"in {n} Minuten", 90, GOLD, sw=12)) + vignette(p))
-    sub = replay(t - k, d - k, p, DUDEK)
+    sub = replay(t - k, d - k, p, DUDEK, off=k)
     return sub
 
 
@@ -313,52 +337,98 @@ def goal_front(t):
             f'<line x1="100" y1="842" x2="980" y2="842" stroke="#fff" stroke-width="8"/>')
 
 
-def ticker(n, t, p):
-    seq = [("M", 0), ("L", 1), ("M", 0), ("L", 1), ("M", 1), ("L", 0), ("M", 1), ("L", 1)]
-    out = (f'<rect x="140" y="40" width="800" height="160" rx="30" fill="{NAVY}" filter="url(#{p}sh)"/>'
-           + txt(230, 108, "MIL", 36, "#fff", 800) + txt(230, 170, "LIV", 36, RED, 800))
+KICKS = [  # (Stichwort, Team, Ergebnis, Ziel-x, Ziel-y, Torwart-Richtung, Name, Nummer)
+    ("Serginho", "M", "over", 610, 300, 1, "SERGINHO", 27),
+    ("Hamann", "L", "goal", 770, 540, -1, "HAMANN", 16),
+    ("Pirlo", "M", "saved", 370, 620, -1, "PIRLO", 21),
+    ("Cissé", "L", "goal", 300, 700, 1, "CISSÉ", 9),
+    ("Tomasson", "M", "goal", 780, 720, -1, "TOMASSON", 15),
+    ("Riise", "L", "saved", 720, 560, 1, "RIISE", 6),
+    ("Kaká", "M", "goal", 310, 540, 1, "KAKÁ", 22),
+    ("Šmicer", "L", "goal", 770, 760, -1, "ŠMICER", 11),
+]
+
+
+def ticker(n, p, extra=None):
+    out = (f'<rect x="120" y="40" width="840" height="170" rx="30" fill="{NAVY}" filter="url(#{p}sh)"/>'
+           + txt(215, 108, "MIL", 36, "#fff", 800) + txt(215, 172, "LIV", 36, RED, 800))
     mi = li = 0
-    for i, (team, ok) in enumerate(seq[:n]):
+    ms = ls = 0
+    for k in KICKS[:n] + ([extra] if extra else []):
+        team, res = k[1], k[2]
+        ok = res == "goal"
         if team == "M":
-            x, y = 330 + mi * 90, 96; mi += 1
+            x, y = 320 + mi * 92, 96; mi += 1; ms += ok
         else:
-            x, y = 330 + li * 90, 158; li += 1
-        col = "#2ecc71" if ok else "#e74c3c"
-        sym = "✓" if ok else "✗"
-        out += f'<circle cx="{x}" cy="{y}" r="26" fill="{col}"/>' + txt(x, y + 13, sym, 36, "#fff")
-    out += f'<circle cx="{330 + 4*90}" cy="96" r="26" fill="none" stroke="{GOLD}" stroke-width="5" stroke-dasharray="8 6"/>' if n >= 8 else ""
+            x, y = 320 + li * 92, 160; li += 1; ls += ok
+        out += f'<circle cx="{x}" cy="{y}" r="27" fill="{"#2ecc71" if ok else "#e74c3c"}"/>' + txt(x, y + 13, "✓" if ok else "✗", 36, "#fff")
+    out += txt(880, 150, f"{ms}:{ls}", 64, GOLD)
+    return out
+
+
+def kick_anim(t, tk, k, p, wob):
+    """Ein Elfmeter: Schütze unten, Ball fliegt ab tk, Torwart taucht."""
+    key, team, res, tx, ty, dirn, name, num = k
+    dudek = team == "M"
+    kcol = LIV_K if dudek else MIL_K
+    dive = ease_out((t - tk - 0.12) / 0.35) if t > tk + 0.12 else 0
+    if res == "goal":
+        dive *= 0.8
+    reach = 230 if res == "saved" else 200
+    kx = 540 + dirn * reach * dive
+    u = clamp((t - tk) / 0.42)
+    if res == "saved" and t > tk + 0.42:
+        v = clamp((t - tk - 0.42) / 0.7)
+        bx, by, br = tx - dirn * 300 * v, ty + 380 * v - 250 * math.sin(v * math.pi), 38 + 12 * v
+    else:
+        bx, by, br = lerp(540, tx, ease_out(u)), lerp(1180, ty, ease_out(u)), lerp(60, 34, u)
+    shooter_y = 1330 + (1 - smooth((t - tk + 0.8) / 0.6)) * 0
+    out = f'<g transform="translate({kx:.0f} 700) scale({-1 if dirn > 0 else 1} 1) translate({-kx:.0f} -700)">'            + keeper_front(kx, 700, dive, t, wob if dudek else 6, p, kcol) + '</g>'
+    out += txt(kx, 540 - 90 * (1 - dive), "DUDEK" if dudek else "DIDA", 34, "#fff", 800,
+               extra='stroke="#000" stroke-width="7" paint-order="stroke"') if dive < 0.3 else ""
+    col = WHITE if team == "M" else RED
+    out += (f'<g opacity="{1 - smooth((t - tk) / 0.4) * 0.6:.2f}"><circle cx="540" cy="{shooter_y:.0f}" r="70" fill="{col}" stroke="{"#111" if team == "M" else "#fff"}" stroke-width="8"/>'
+            + txt(540, shooter_y + 22, str(num), 66, "#111" if team == "M" else "#fff") + '</g>'
+            + otxt(540, shooter_y + 135, name, 50, "#fff", sw=9))
+    out += ball(bx, by, br, t * 700 * (u > 0), f"{p}k{num}")
+    if t > tk + 0.42:
+        lab, c = {"goal": ("TOR", "#2ecc71"), "saved": ("GEHALTEN!", GOLD), "over": ("DRÜBER!", "#e74c3c")}[res]
+        out += pop(540, 1010, tk + 0.42, t, f'<rect x="-230" y="-60" width="460" height="120" rx="34" fill="{c}" stroke="{NAVY}" stroke-width="8"/>'
+                   + txt(0, 24, lab, 62, NAVY), 0.35, rot=-4)
     return out
 
 
 def s_shootout(t, d, p):
-    u = t / d
-    n = min(8, int(clamp((u - 0.35) / 0.5) * 8) + (1 if u > 0.35 else 0))
-    taker = fade(d * 0.82, t, f'<g transform="translate(540 1330)">'
-                 f'<circle cx="0" cy="0" r="85" fill="{WHITE}" stroke="#111" stroke-width="8"/>' + txt(0, 26, "7", 80, "#111")
-                 + '</g>' + otxt(540, 1480, "SCHEWTSCHENKO", 52, "#fff"))
-    return (defs_common(p) + goal_front(t) + keeper_front(540 + math.sin(t * 2.2) * 120, 700, 0, t, 26, p)
-            + ball(540, 1180, 60, 0, p + "b") + ticker(n, t, p) + taker + vignette(p))
+    times = [wt(p, k[0], d * (0.3 + 0.08 * i)) + 0.25 for i, k in enumerate(KICKS)]
+    cur = -1
+    for i, tk in enumerate(times):
+        if t >= tk - 0.9:
+            cur = i
+    n = sum(1 for tk in times if t > tk + 0.45)
+    if cur < 0:
+        body = (keeper_front(540 + math.sin(t * 2.4) * 140, 700, 0, t, 34, p, LIV_K)
+                + pop(540, 1200, 0.3, t, otxt(0, 0, "DUDEK", 80, LIV_K, sw=12) + otxt(0, 80, "der Gummimann", 54, "#fff", sw=9)))
+    else:
+        body = kick_anim(t, times[cur], KICKS[cur], p, 30)
+    return defs_common(p) + goal_front(t) + body + ticker(n, p) + vignette(p)
+
+
+SHEVA = ("Schewtschenko", "M", "saved", 470, 640, -1, "SCHEWTSCHENKO", 7)
 
 
 def s_save(t, d, p):
-    dive = ease_out((t - 0.35) / 0.4) if t > 0.35 else 0
-    u = clamp((t - 0.1) / 0.6)
-    if t < 0.7:
-        bx, by, br = lerp(540, 330, u), lerp(1180, 640, u), lerp(60, 36, u)
+    ts = wt(p, "hält", 1.0) - 0.45
+    k = ts + 1.9
+    if t < k:
+        scene = goal_front(t) + kick_anim(t, ts, SHEVA, p, 30)
+        done = t > ts + 0.45
+        scene += ticker(len(KICKS), p, SHEVA if done else None)
     else:
-        v = clamp((t - 0.7) / 0.8)
-        bx, by, br = 330 - 260 * v, 640 + 300 * v - 380 * math.sin(v * math.pi), 36 + 10 * v
-    scene = goal_front(t) + keeper_front(540 - 220 * dive, 700, dive, t, 20, p) + ball(bx, by, br, t * 700, p + "b")
-    k = d * 0.42
-    if t > k:
         w = ease_out((t - k) / 0.8)
-        scene += (f'<rect width="{W}" height="{H}" fill="{RED}" opacity="{w:.2f}"/>' + confetti(t - k, 70)
-                  + f'<g transform="translate(540 {1300 - 520*w:.0f}) scale({0.9*w:.2f})"><circle cx="0" cy="-120" r="360" fill="url(#{p}glow)" opacity="0.7"/>{trophy(p)}</g>'
-                  + pop(540, 1240, k + 0.5, t, otxt(0, 0, "CHAMPION!", 120, GOLD, sw=14)))
-    scene += ticker(9, t, p) if t <= k else ""
-    if 0.6 < t < k + 0.4:
-        scene += pop(540, 1020, 0.6, t, f'<g transform="rotate(-6)"><polygon points="{star_pts(390, 280)}" fill="{GOLD}" stroke="{NAVY}" stroke-width="10"/>'
-                     + txt(0, 30, "GEHALTEN!", 84, NAVY) + '</g>')
+        scene = (goal_front(t) + f'<rect width="{W}" height="{H}" fill="{RED}" opacity="{w:.2f}"/>' + confetti(t - k, 70)
+                 + f'<g transform="translate(540 {1300 - 520*w:.0f}) scale({0.9*w:.2f})"><circle cx="0" cy="-120" r="360" fill="url(#{p}glow)" opacity="0.7"/>{trophy(p)}</g>'
+                 + pop(540, 1240, k + 0.5, t, otxt(0, 0, "CHAMPION!", 120, GOLD, sw=14))
+                 + pop(540, 1360, k + 0.8, t, otxt(0, 0, "3:2 i.E.", 64, "#fff", sw=10)))
     return defs_common(p) + scene + vignette(p)
 
 

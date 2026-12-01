@@ -15,9 +15,9 @@ jobs:
       - name: Pakete
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q librsvg2-bin ffmpeg imagemagick fonts-noto-color-emoji fonts-dejavu-core
+          sudo apt-get install -y -q --no-install-recommends librsvg2-bin ffmpeg imagemagick fonts-noto-color-emoji fonts-dejavu-core
           mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f
-          pip install -q piper-tts numpy scipy
+          pip install -q piper-tts numpy scipy faster-whisper
       - name: Stimme laden
         run: |
           mkdir -p render/voices && cd render/voices

@@ -5,7 +5,7 @@ python auto/plan.py out/plan.json [--topic "..."]
 import json, os, re, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS = ["gemini-3-flash-preview", "gemini-2.5-flash"]
+CONFIGS = [("gemini-3.8-flash", True), ("gemini-3-flash-preview", True), ("gemini-3.8-flash", False), ("gemini-3-flash-preview", False)]
 TYPES = {"hook", "matchup", "goals_list", "fans", "goal_replay", "big_stat", "facts", "shootout", "trophy", "outro"}
 PATTERNS = {"header_cross", "tap_in", "free_kick", "solo_run", "counter", "chip", "penalty", "penalty_rebound", "long_shot", "save"}
 
@@ -51,25 +51,26 @@ Antworte NUR mit einem JSON-Block:
 
 
 def gemini(prompt, key):
-    body = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-            "generationConfig": {"temperature": 0.6}}
     last = None
-    for model in MODELS:
-        for attempt in range(3):
+    for model, search in CONFIGS:
+        body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.6}}
+        if search:
+            body["tools"] = [{"google_search": {}}]
+        for attempt in range(2):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
                 data = json.load(urllib.request.urlopen(req, timeout=300))
                 parts = data["candidates"][0]["content"]["parts"]
-                print("Skript-Modell:", model)
+                print("Skript-Modell:", model, "mit Google-Suche" if search else "OHNE Google-Suche")
                 return "".join(p.get("text", "") for p in parts)
             except urllib.error.HTTPError as e:
-                last = f"{model}: {e.code} {e.read()[:300]}"
+                last = f"{model}/{search}: {e.code} {e.read()[:600]}"
                 print("Gemini-Fehler", last)
-                if e.code in (400, 404):
+                if e.code in (400, 403, 404):
                     break
-                time.sleep(30 * (attempt + 1))
+                time.sleep(25)
     raise RuntimeError(last)
 
 

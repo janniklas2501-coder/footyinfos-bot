@@ -1,11 +1,12 @@
 {
- "2026-12-02_1200": {
+ "2026-12-01_test": {
   "topic": "WM 2014 Halbfinale: Brasilien – Deutschland 1:7 (Belo Horizonte)",
   "title": "Das 7:1 Wunder von Belo Horizonte 🇩🇪🇧🇷",
-  "slot": "2026-12-02T12:00:00+01:00",
+  "slot": "2026-12-01T20:14:57.000Z",
   "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-02_1200.mp4",
   "buffer_id": "6b0f287cd8d608a754f066e1",
   "length": 78.1,
-  "dry_run": false
+  "dry_run": false,
+  "moved_to": "6b0f2a0dafe7d4ff7a88e274"
  }
 }

@@ -46,13 +46,19 @@ def tts_gemini(text, path):
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
     for model in GEMINI_MODELS:
-        for attempt in range(3):
+        for attempt in range(5):
             try:
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
                 data = json.load(urllib.request.urlopen(req, timeout=300))
-                pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                try:
+                    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                except (KeyError, IndexError):
+                    last = f"{model}: keine Audiodaten ({json.dumps(data)[:300]})"
+                    print("Gemini-TTS leer:", last)
+                    time.sleep(15)
+                    continue
                 with wave.open(path, "wb") as wf:
                     wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(24000); wf.writeframes(pcm)
                 print("Stimme:", model, GEMINI_VOICE)
@@ -113,6 +119,8 @@ def make_voice(segs, out, mode, model):
         try:
             tts_gemini(" ".join(texts), full)
         except Exception as e:
+            if os.environ.get("ALLOW_PIPER", "0") != "1":
+                raise SystemExit(f"Gemini-Stimme fehlgeschlagen ({e}) – kein Video mit Ersatzstimme.")
             print("Gemini-TTS fehlgeschlagen, nehme Piper:", e)
             mode = "piper"
     if mode == "piper":

@@ -1,0 +1,209 @@
+{
+ "title": "Brasilien vs. Deutschland 1:7 🇧🇷🇩🇪 | Der Schock von Belo Horizonte",
+ "caption": "Das legendäre 7:1 von 2014. Wie Deutschland die Seleção im eigenen Land demütigte und Fußballgeschichte schrieb.",
+ "hashtags": "#fußball #wm2014 #deutschland #brasilien #klose #kroos #schürrle #footyinfos",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-WM-Halbfinale_Brasilien_%E2%80%93_Deutschland_2014",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Brasilien"
+ ],
+ "teams": {
+  "A": {
+   "short": "BRA",
+   "name": "Brasilien",
+   "color": "#FFDF00",
+   "color2": "#002776"
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#000000",
+   "color2": "#FF0000"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das wohl verrückteste Spiel der Fußballgeschichte. 7 zu 1!",
+   "spoken": "Das wohl verrückteste Spiel der Fußball-Geschichte. Sieben zu eins!",
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "1 : 7",
+    "line": "Das verrückteste Spiel",
+    "reveal_word": "verrückteste",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Halbfinale 2014 im Hexenkessel von Belo Horizonte. Ganz Brasilien träumt vom sechsten WM-Titel im eigenen Land.",
+   "spoken": "Halbfinale zwei tausend vierzehn im Hexenkessel von Bello Horrisonte. Ganz Brasilien träumt vom sechsten We-Em Titel im eigenen Land.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "Belo Horizonte",
+    "place": "Mineirão"
+   }
+  },
+  {
+   "text": "Doch der Schock sitzt tief: Superstar Neymar fehlt verletzt und Kapitän Thiago Silva ist gesperrt.",
+   "spoken": "Doch der Schock sitzt tief: Super-Star Neymar fehlt verletzt und Kapitän Ti-ago Silva ist gesperrt.",
+   "scene": {
+    "type": "facts",
+    "title": "BRASILIENS SCHOCK",
+    "items": [
+     {
+      "big": "NEYMAR",
+      "sub": "Lendenwirbelbruch",
+      "cue": "Neymar"
+     },
+     {
+      "big": "THIAGO SILVA",
+      "sub": "Gelbsperre",
+      "cue": "Silva"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der 11. Minute schlägt Deutschland eiskalt zu. Thomas Müller trifft nach einer Ecke völlig unbedrängt.",
+   "spoken": "In der elften Minute schlägt Deutschland eiskalt zu. Thomas Müller trifft nach einer Ecke völlig unbedrängt.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Müller",
+     "num": 13
+    },
+    "assist": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "keeper": "Júlio César",
+    "minute": "11'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "trifft",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "In der 23. Minute macht Miroslav Klose den Deckel fast schon drauf und holt sich den WM-Torrekord.",
+   "spoken": "In der drei und zwanzigsten Minute macht Miroslav Klose den Deckel fast schon drauf und holt sich den We-Em Tor-Rekord.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Klose",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Júlio César",
+    "minute": "23'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "Torrekord",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Doch dann folgt der totale Kollaps. Brasilien zerfällt innerhalb von nur 6 Minuten in alle Einzelteile.",
+   "spoken": "Doch dann folgt der totale Kollaps. Brasilien zerfällt innerhalb von nur sechs Minuten in alle Einzelteile.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "MINEIRAÇO",
+    "cue_word": "Kollaps"
+   }
+  },
+  {
+   "text": "Toni Kroos schnürt einen Doppelpack innerhalb von nur zwei Minuten. Die brasilianischen Fans können es nicht fassen.",
+   "spoken": "Toni Kroos schnürt einen Doppel-Pack innerhalb von nur zwei Minuten. Die brasilianischen Fans können es nicht fassen.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "2 TORE",
+    "small": "innerhalb 2 Minuten"
+   }
+  },
+  {
+   "text": "Sami Khedira erhöht in der 29. Minute sogar auf 5:0. Es ist die höchste Halbfinal-Niederlage der Geschichte.",
+   "spoken": "Sami Khedira erhöht in der neun und zwanzigsten Minute sogar auf fünf zu null. Es ist die höchste Halbfinal-Niederlage der Geschichte.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Khedira",
+     "num": 6
+    },
+    "assist": {
+     "name": "Özil",
+     "num": 8
+    },
+    "keeper": "Júlio César",
+    "minute": "29'",
+    "score_before": "0 : 4",
+    "score_after": "0 : 5",
+    "goal_word": "erhöht",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nach der Pause demütigt André Schürrle die Seleção mit zwei weiteren Toren bis zum unglaublichen 7:0.",
+   "spoken": "Nach der Pause demütigt André Schürrle die Selles-sau mit zwei weiteren Toren bis zum unglaublichen sieben zu null.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:5",
+    "goals": [
+     {
+      "minute": "69'",
+      "scorer": "André Schürrle",
+      "team": "B"
+     },
+     {
+      "minute": "79'",
+      "scorer": "André Schürrle",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Oscars Ehrentreffer kurz vor Schluss interessiert niemanden mehr. Brasilien weint, Deutschland feiert den Finaleinzug.",
+   "spoken": "Oscars Ehren-Treffer kurz vor Schluss interessiert niemanden mehr. Brasilien weint, Deutschland feiert den Final-Einzug.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Oscar",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Neuer",
+    "minute": "90'",
+    "score_before": "0 : 7",
+    "score_after": "1 : 7",
+    "goal_word": "Ehrentreffer",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "War das die krasseste Zerstörung, die du je im Fußball gesehen hast? Schreib’s in die Kommentare!",
+   "spoken": "War das die krasseste Zerstörung, die du je im Fußball gesehen hast? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "7:1 Schock",
+    "line2": "Mineiraço",
+    "question": "Deine Meinung?"
+   }
+  }
+ ],
+ "topic": "WM 2014 Halbfinale: Brasilien – Deutschland 1:7 (Belo Horizonte)"
+}

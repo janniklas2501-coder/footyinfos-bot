@@ -125,11 +125,11 @@ def make_voice(segs, out, mode, model):
         with wave.open(full, "wb") as wf:
             wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
             wf.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
-    dur = len(read_wav(full)) / SR
+    dur = len(read_wav(full, trim=False)) / SR
     target = float(os.environ.get("VOICE_MAX", "74"))
     if dur > target:
         tempo(full, min(1.15, dur / target))
-    audio = read_wav(full)
+    audio = read_wav(full, trim=False)
     # Wortzeiten per Whisper und Zuordnung zum Skript
     ww = whisper_words(full)
     import difflib

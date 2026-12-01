@@ -16,6 +16,7 @@ SR = 24000
 
 EP = None
 TIMELINE = None
+ORIG = []
 
 
 # ---------------- Stimme ----------------
@@ -186,7 +187,7 @@ def build_timeline(clips, segs, wts):
             s0 = t + LEAD + dur * acc / tot
             acc += k
             wt.append((s0, t + LEAD + dur * acc / tot, w))
-        tl.append(dict(start=t, length=length, voice_at=t + LEAD, voice_dur=dur, words=wt))
+        tl.append(dict(start=t, length=length, voice_at=t + LEAD, voice_dur=dur, words=wt, orig=ORIG[i]))
         t += length
     return tl, t
 
@@ -202,7 +203,7 @@ def draw_scene(i, t):
     sc = TIMELINE[i]
     pre = TRANS if i > 0 else 0
     lt = t - sc["start"] + pre
-    return EP.SCENES[i](max(0.0, lt), sc["length"] + pre, f"s{i}x")
+    return EP.SCENES[sc["orig"]](max(0.0, lt), sc["length"] + pre, f"s{sc['orig']}x")
 
 
 def frame_svg(fi):
@@ -285,10 +286,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode"); ap.add_argument("out")
     ap.add_argument("--tts", default="none"); ap.add_argument("--model", default="voices/de_DE-thorsten-high.onnx")
-    ap.add_argument("--frames", default=""); ap.add_argument("--workers", type=int, default=os.cpu_count())
+    ap.add_argument("--frames", default=""); ap.add_argument("--segments", default=""); ap.add_argument("--workers", type=int, default=os.cpu_count())
     a = ap.parse_args()
     EP = importlib.import_module(a.episode)
     os.makedirs(f"{a.out}/frames", exist_ok=True)
+    global ORIG
+    ORIG = [int(x) for x in a.segments.split(",")] if a.segments else list(range(len(EP.SEGMENTS)))
+    EP.SEGMENTS = [EP.SEGMENTS[i] for i in ORIG]
     clips, wts = make_voice(EP.SEGMENTS, a.out, a.tts, a.model)
     TIMELINE, total = build_timeline(clips, EP.SEGMENTS, wts)
     set_wt(EP, TIMELINE)
@@ -300,7 +304,7 @@ def main():
     if a.frames:
         return
     # Jubel-Zeitpunkte: Tore + Parade
-    cheers = [TIMELINE[i]["start"] + 0.3 for i in (4, 5, 6, 9)]
+    cheers = [sc["start"] + 0.3 for sc in TIMELINE if sc["orig"] in getattr(EP, "CHEERS", ())]
     make_audio(clips, total, a.out, cheers)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{a.out}/frames/%05d.png",
                     "-i", f"{a.out}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -326,7 +330,7 @@ def set_wt(ep, tl):
     if hasattr(ep, "WT"):
         for i, sc in enumerate(tl):
             pre = TRANS if i > 0 else 0
-            ep.WT[i] = [(w[0] - sc["start"] + pre, w[2]) for w in sc["words"]]
+            ep.WT[sc["orig"]] = [(w[0] - sc["start"] + pre, w[2]) for w in sc["words"]]
 
 
 def _init(ep, tl):

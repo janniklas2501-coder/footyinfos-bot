@@ -1,0 +1,36 @@
+name: Stimmen-Vergleich
+on:
+  workflow_dispatch:
+    inputs:
+      voices:
+        default: "Fenrir Charon Orus Puck Kore"
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pakete
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
+          mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f
+          pip install -q piper-tts numpy scipy faster-whisper pillow
+      - name: Rendern
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          mkdir -p test_output/stimmen
+          cd render
+          for v in ${{ github.event.inputs.voices }}; do
+            GEMINI_VOICE=$v VOICE_MAX=999 python build.py episode_istanbul ../out_$v --tts gemini --segments 0,2,4 || continue
+            cp ../out_$v/video.mp4 ../test_output/stimmen/stimme_$v.mp4
+            sleep 25
+          done
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add test_output && git commit -m "Stimmen-Vergleich [skip ci]" && git pull --rebase && git push

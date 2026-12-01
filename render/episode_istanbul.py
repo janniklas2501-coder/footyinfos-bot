@@ -450,5 +450,6 @@ def s_outro(t, d, p):
             + pop(540, 1290, d * 0.6, t, txt(0, 0, "@footyinfos", 60, GOLD, 800)))
 
 
+CHEERS = (4, 5, 6, 9)
 SCENES = [s_hook, s_istanbul, s_milan, s_halftime, s_gerrard, s_smicer, s_alonso, s_dudek, s_shootout, s_save, s_outro]
 WIPES = ["circle", "slide", "ball", "circle", "slide", "slide", "ball", "circle", "ball", "circle"]

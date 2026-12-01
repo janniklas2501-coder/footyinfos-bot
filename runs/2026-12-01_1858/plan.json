@@ -1,0 +1,244 @@
+{
+ "title": "Das 7:1 Wunder von Belo Horizonte 🇩🇪🇧🇷 #wm2014 #deutschland",
+ "caption": "Der Tag, an dem Deutschland Fußball-Geschichte schrieb und Brasilien schockte. Das legendäre 7:1 im WM-Halbfinale 2014.",
+ "hashtags": "#fußball #wm2014 #deutschland #brasilien #fussballgeschichte #klose #müller #footyinfos",
+ "sources": [
+  "https://www.fifa.com/de/tournaments/mens/worldcup/2014brazil/match-center/300186474",
+  "https://www.dfb.de/die-mannschaft/turniere/weltmeisterschaften/wm-2014/spielplan/?spid=1724945"
+ ],
+ "teams": {
+  "A": {
+   "short": "BRA",
+   "name": "Brasilien",
+   "color": "#FCEC00",
+   "color2": null
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#000000",
+   "color2": "#FF0000"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das Spiel, das eine ganze Nation in Tränen stürzte.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "7 : 1",
+    "line": "Brasiliens größtes Trauma",
+    "reveal_word": "Tränen",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "WM-Halbfinale 2014: Gastgeber Brasilien gegen Deutschland in Belo Horizonte.",
+   "spoken": "We-Em Halbfinale zwei-tausend-vierzehn: Gastgeber Brasilien gegen Deutschland in Belo Horisont-e.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "Belo Horizonte",
+    "place": "Estádio Mineirão"
+   }
+  },
+  {
+   "text": "In der 11. Minute beginnt der Albtraum für die Seleção: Thomas Müller steht nach einer Ecke völlig frei und schiebt zum 0:1 ein.",
+   "spoken": "In der elften Minute beginnt der Albtraum für die Selessa-u: Thomas Müller steht nach einer Ecke völlig frei und schiebt zum null zu eins ein.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Müller",
+     "num": 13
+    },
+    "assist": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "keeper": "Chulio Sesa-r",
+    "minute": "11'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "ein",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Doch dann bricht innerhalb von nur sechs Minuten alles zusammen. Miroslav Klose erzielt in der 23. Minute das 0:2 und wird damit alleiniger WM-Rekordtorschütze.",
+   "spoken": "Doch dann bricht innerhalb von nur sechs Minuten alles zusammen. Miroslav Klose erzielt in der dreiundzwanzigsten Minute das null zu zwei und wird damit alleiniger We-Em Rekordtorschütze.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty_rebound",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Klose",
+     "num": 11
+    },
+    "assist": {
+     "name": "Müller",
+     "num": 13
+    },
+    "keeper": "Chulio Sesa-r",
+    "minute": "23'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "Rekordtorschütze",
+    "goal_text": "REKORD!"
+   }
+  },
+  {
+   "text": "Nur Sekunden später schlägt Toni Kroos doppelt zu. Erst per Fernschuss, dann nach einem Ballverlust von Fernandinho zum 0:4.",
+   "spoken": "Nur Sekunden später schlägt Toni Kroos doppelt zu. Erst per Fernschuss, dann nach einem Ballverlust von Fernandinnio zum null zu vier.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "assist": {
+     "name": "Kedira",
+     "num": 6
+    },
+    "keeper": "Chulio Sesa-r",
+    "minute": "26'",
+    "score_before": "0 : 3",
+    "score_after": "0 : 4",
+    "goal_word": "0:4",
+    "goal_text": "WAHNSINN!"
+   }
+  },
+  {
+   "text": "Die brasilianische Abwehr existiert nicht mehr. Sami Khedira erhöht in der 29. Minute auf 0:5 – die Zuschauer im Stadion weinen fassungslos.",
+   "spoken": "Die brasilianische Abwehr existiert nicht mehr. Sami Kedira erhöht in der neunundzwanzigsten Minute auf null zu fünf – die Zuschauer im Stadion weinen fassungslos.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "MINEIRAZO",
+    "cue_word": "weinen"
+   }
+  },
+  {
+   "text": "Müller, Klose, Kroos und Khedira – fünf Tore in der ersten halben Stunde. So etwas hat die Fußballwelt noch nie gesehen.",
+   "spoken": "Müller, Klose, Kroos und Kedira – fünf Tore in der ersten halben Stunde. So etwas hat die Fußballwelt noch nie gesehen.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "11'",
+      "scorer": "Thomas Müller",
+      "team": "B"
+     },
+     {
+      "minute": "23'",
+      "scorer": "Miroslav Klose",
+      "team": "B"
+     },
+     {
+      "minute": "24'",
+      "scorer": "Toni Kroos",
+      "team": "B"
+     },
+     {
+      "minute": "26'",
+      "scorer": "Toni Kroos",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deutschland schaltet einen Gang zurück, aber der Hunger ist noch da. Der eingewechselte André Schürrle macht in der 69. Minute das halbe Dutzend voll.",
+   "spoken": "Deutschland schaltet einen Gang zurück, aber der Hunger ist noch da. Der eingewechselte André Schürle macht in der neunundsechzigsten Minute das halbe Dutzend voll.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Schürrle",
+     "num": 9
+    },
+    "assist": {
+     "name": "Lahm",
+     "num": 16
+    },
+    "keeper": "Chulio Sesa-r",
+    "minute": "69'",
+    "score_before": "0 : 5",
+    "score_after": "0 : 6",
+    "goal_word": "voll",
+    "goal_text": "0 : 6"
+   }
+  },
+  {
+   "text": "Zehn Minuten später hämmert Schürrle den Ball unter die Latte zum 0:7. Manuel Neuer ärgert sich am Ende sogar über den Ehrentreffer von Oscar zum 1:7.",
+   "spoken": "Zehn Minuten später hämmert Schürle den Ball unter die Latte zum null zu sieben. Manuel Noier ärgert sich am Ende sogar über den Ehrentreffer von Oska zum eins zu sieben.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Schürrle",
+     "num": 9
+    },
+    "assist": {
+     "name": "Müller",
+     "num": 13
+    },
+    "keeper": "Chulio Sesa-r",
+    "minute": "79'",
+    "score_before": "0 : 6",
+    "score_after": "0 : 7",
+    "goal_word": "0:7",
+    "goal_text": "7 : 0!"
+   }
+  },
+  {
+   "text": "Es ist die höchste Halbfinal-Niederlage der Geschichte und das Ende aller brasilianischen Träume im eigenen Land.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "HISTORISCH",
+    "items": [
+     {
+      "big": "7:1 Sieg",
+      "sub": "Höchste HF-Niederlage",
+      "cue": "Halbfinal-Niederlage"
+     },
+     {
+      "big": "16. WM-Tor",
+      "sub": "Klose ist Rekordhalter",
+      "cue": "Geschichte"
+     },
+     {
+      "big": "Finale",
+      "sub": "Deutschland wird Weltmeister",
+      "cue": "Träume"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Wo hast du dieses historische Spiel damals verfolgt? Schreib’s in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "UNVERGESSEN",
+    "line2": "7 : 1 WAHNSINN",
+    "question": "Wo hast du es geschaut?"
+   }
+  }
+ ],
+ "topic": "WM 2014 Halbfinale: Brasilien – Deutschland 1:7 (Belo Horizonte)"
+}

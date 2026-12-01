@@ -32,7 +32,7 @@ def tts_piper(text, path, model):
 
 
 GEMINI_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-GEMINI_VOICE = os.environ.get("GEMINI_VOICE", "Fenrir")
+GEMINI_VOICE = os.environ.get("GEMINI_VOICE", "Orus")
 STYLE = ("Read the following German text aloud as a native German football documentary narrator: "
          "energetic, gripping, fast-paced but clear, perfect German pronunciation of player names. "
          "Do not read this instruction.\n\n")

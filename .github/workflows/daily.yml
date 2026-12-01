@@ -38,7 +38,7 @@ jobs:
       - name: Video rendern
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Fenrir' }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Orus' }}
           PLAN: ${{ github.workspace }}/out/plan.json
         run: cd render && python build.py episode_auto ../out --tts gemini --model voices/de_DE-thorsten-high.onnx
       - name: Veröffentlichen (Buffer)

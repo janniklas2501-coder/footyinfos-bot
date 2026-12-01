@@ -68,7 +68,9 @@ def tts_gemini(text, path):
 def whisper_words(path):
     from faster_whisper import WhisperModel
     m = WhisperModel("small", device="cpu", compute_type="int8")
-    segs, _ = m.transcribe(path, language="de", word_timestamps=True)
+    x = read_wav(path, trim=False)
+    x16 = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)
+    segs, _ = m.transcribe(x16, language="de", word_timestamps=True)
     return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
 
 
@@ -76,7 +78,7 @@ def norm(w):
     return re.sub(r"[^a-zäöüß0-9]", "", w.lower())
 
 
-def read_wav(path):
+def read_wav(path, trim=True):
     with wave.open(path) as wf:
         sr, n, ch = wf.getframerate(), wf.getnframes(), wf.getnchannels()
         x = np.frombuffer(wf.readframes(n), dtype=np.int16).astype(np.float32) / 32768
@@ -87,7 +89,7 @@ def read_wav(path):
         x = np.interp(idx, np.arange(len(x)), x)
     # Stille an den Rändern kürzen
     nz = np.where(np.abs(x) > 0.01)[0]
-    if len(nz):
+    if trim and len(nz):
         x = x[max(0, nz[0] - 200): nz[-1] + 400]
     return x
 

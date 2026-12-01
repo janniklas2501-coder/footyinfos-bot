@@ -1,0 +1,224 @@
+{
+ "title": "Das 7:1-Wunder: Als Deutschland Brasilien schockierte! 🇩🇪🇧🇷",
+ "caption": "Das legendärste WM-Halbfinale aller Zeiten. In nur 18 Minuten zerlegte die DFB-Elf den Gastgeber Brasilien in seine Einzelteile.",
+ "hashtags": "#fußball #wm2014 #deutschland #brasilien #klose #müller #mineiraco #footyinfos",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-WM-Halbfinale_Brasilien_%E2%80%93_Deutschland_2014",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Brasilien"
+ ],
+ "teams": {
+  "A": {
+   "short": "BRA",
+   "name": "Brasilien",
+   "color": "#FDE910",
+   "color2": "#002776"
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#000000",
+   "color2": "#FF0000"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das größte Debakel der Fußballgeschichte – in nur 18 Minuten.",
+   "spoken": "Das größte Debakel der Fußballgeschichte – in nur achtzehn Minuten.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "1 : 7",
+    "line": "DAS GRÖSSTE DEBAKEL",
+    "reveal_word": "Debakel",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "WM-Halbfinale 2014 in Belo Horizonte. Ganz Brasilien träumt vom Titel im eigenen Land, doch der Schock folgt sofort.",
+   "spoken": "We-Em Halbfinale zweitausendvierzehn in Belo Horizonte. Ganz Brasilien träumt vom Titel im eigenen Land, doch der Schock folgt sofort.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "BELO HORIZONTE",
+    "place": "Estádio Mineirão"
+   }
+  },
+  {
+   "text": "In der 11. Minute lässt die Abwehr Thomas Müller nach einer Ecke allein. Volley, Tor, 0:1!",
+   "spoken": "In der elften Minute lässt die Abwehr Thomas Müller nach einer Ecke allein. Volley, Tor, null zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Müller",
+     "num": 13
+    },
+    "assist": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "keeper": "Schu-li-o Se-sar",
+    "minute": "11'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Tor",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Dann der Moment für die Geschichtsbücher: Miroslav Klose scheitert erst, versenkt aber den Abpraller zum 0:2.",
+   "spoken": "Dann der Moment für die Geschichtsbücher: Miroslav Klose scheitert erst, versenkt aber den Abpraller zum null zu zwei.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Klose",
+     "num": 11
+    },
+    "assist": {
+     "name": "Müller",
+     "num": 13
+    },
+    "keeper": "Schu-li-o Se-sar",
+    "minute": "23'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "Abpraller",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Damit ist Klose mit 16 Treffern der alleinige WM-Rekordtorschütze. Doch Deutschland hat gerade erst angefangen.",
+   "spoken": "Damit ist Klose mit sechzehn Treffern der alleinige We-Em Rekordtorschütze. Doch Deutschland hat gerade erst angefangen.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "16 TORE",
+    "small": "WM-REKORD FÜR KLOSE"
+   }
+  },
+  {
+   "text": "Nur eine Minute später schlägt Toni Kroos zu. Per Direktabnahme trifft er flach ins linke Eck.",
+   "spoken": "Nur eine Minute später schlägt Toni Kroos zu. Per Direktabnahme trifft er flach ins linke Eck.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "assist": {
+     "name": "Lahm",
+     "num": 16
+    },
+    "keeper": "Schu-li-o Se-sar",
+    "minute": "24'",
+    "score_before": "0 : 2",
+    "score_after": "0 : 3",
+    "goal_word": "trifft",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Wahnsinn! Direkt nach Wiederanpfiff klaut Kroos den Ball, Doppelpass mit Khedira und es steht 0:4.",
+   "spoken": "Wahnsinn! Direkt nach Wiederanpfiff klaut Kroos den Ball, Doppelpass mit Che-di-ra und es steht null zu vier.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Kroos",
+     "num": 18
+    },
+    "assist": {
+     "name": "Khedira",
+     "num": 6
+    },
+    "keeper": "Schu-li-o Se-sar",
+    "minute": "26'",
+    "score_before": "0 : 3",
+    "score_after": "0 : 4",
+    "goal_word": "steht",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "In der 29. Minute schiebt Sami Khedira zum 0:5 ein. Brasilien weint, das Stadion steht unter Schock.",
+   "spoken": "In der neunundzwanzigsten Minute schiebt Sami Che-di-ra zum null zu fünf ein. Brasilien weint, das Stadion steht unter Schock.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Khedira",
+     "num": 6
+    },
+    "assist": {
+     "name": "Özil",
+     "num": 8
+    },
+    "keeper": "Schu-li-o Se-sar",
+    "minute": "29'",
+    "score_before": "0 : 4",
+    "score_after": "0 : 5",
+    "goal_word": "einschiebt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nach der Pause erhöht André Schürrle sogar auf 0:7, bevor Oscar den wertlosen Ehrentreffer erzielt.",
+   "spoken": "Nach der Pause erhöht André Schürrle sogar auf null zu sieben, bevor Os-kar den wertlosen Ehrentreffer erzielt.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:5",
+    "goals": [
+     {
+      "minute": "69'",
+      "scorer": "André Schürrle",
+      "team": "B"
+     },
+     {
+      "minute": "79'",
+      "scorer": "André Schürrle",
+      "team": "B"
+     },
+     {
+      "minute": "90'",
+      "scorer": "Oscar",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "1:7! Der Mineiraço ist das größte Trauma der Seleção und Deutschlands Weg zum vierten Stern.",
+   "spoken": "Eins zu sieben! Der Mi-nei-ra-sso ist das größte Trauma der Se-le-ssau und Deutschlands Weg zum vierten Stern.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "MINEIRAÇO",
+    "cue_word": "Trauma"
+   }
+  },
+  {
+   "text": "Wo hast du dieses legendäre Spiel damals verfolgt? Schreib’s in die Kommentare!",
+   "spoken": "Wo hast du dieses legendäre Spiel damals verfolgt? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "7:1 WAHNSINN",
+    "line2": "DEUTSCHLAND",
+    "question": "Wo hast du es gesehen?"
+   }
+  }
+ ],
+ "topic": "WM 2014 Halbfinale: Brasilien – Deutschland 1:7 (Belo Horizonte)"
+}

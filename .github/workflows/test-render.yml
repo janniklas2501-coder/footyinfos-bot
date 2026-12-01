@@ -1,0 +1,37 @@
+name: Test-Render
+on:
+  workflow_dispatch:
+  push:
+    paths: ["render/**", ".github/workflows/test-render.yml"]
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pakete
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q librsvg2-bin ffmpeg imagemagick fonts-noto-color-emoji fonts-dejavu-core
+          mkdir -p ~/.local/share/fonts && cp fonts/*.ttf ~/.local/share/fonts/ && fc-cache -f
+          pip install -q piper-tts numpy scipy
+      - name: Stimme laden
+        run: |
+          mkdir -p render/voices && cd render/voices
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high
+          curl -sfL -o de_DE-thorsten-high.onnx $B/de_DE-thorsten-high.onnx
+          curl -sfL -o de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json
+      - name: Rendern
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          MODE=piper; [ -n "$GEMINI_API_KEY" ] && MODE=gemini
+          cd render && python build.py episode_istanbul ../out --tts $MODE --model voices/de_DE-thorsten-high.onnx
+      - name: Ergebnis speichern
+        run: |
+          mkdir -p test_output && cp out/video.mp4 out/kontaktbogen.png out/meta.json test_output/
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add test_output && git commit -m "Testvideo gerendert [skip ci]" && git push

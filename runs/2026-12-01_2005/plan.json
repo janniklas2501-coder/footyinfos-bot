@@ -1,0 +1,216 @@
+{
+ "title": "Das 7:1 Wunder von Belo Horizonte 🇩🇪🇧🇷",
+ "caption": "Der Tag, an dem die Fußballwelt stillstand. Deutschland demütigt Brasilien im eigenen Land.",
+ "hashtags": "#fußball #wm2014 #deutschland #brasilien #klose #müller #mineiraco #footyinfos",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-WM-Halbfinale_Brasilien_%E2%80%93_Deutschland_2014",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Brasilien"
+ ],
+ "teams": {
+  "A": {
+   "short": "BRA",
+   "name": "Brasilien",
+   "color": "#FFDF00",
+   "color2": "#002776"
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#000000",
+   "color2": "#FF0000"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das Spiel, das eine ganze Nation in Tränen stürzte.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "1 : 7",
+    "line": "DER SCHOCK VON MINEIRÃO",
+    "reveal_word": "Nation",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Halbfinale 2014. Brasilien gegen Deutschland. Doch zwei Stars fehlen: Neymar ist verletzt und Kapitän Thiago Silva gesperrt.",
+   "spoken": "Halbfinale zweitausendvierzehn. Brasilien gegen Deutschland. Doch zwei Stars fehlen: Neimar ist verletzt und Kapitän Tiago Silwa gesperrt.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "Belo Horizonte",
+    "place": "Mineirão"
+   }
+  },
+  {
+   "text": "In Belo Horizonte geht es los, aber die Party endet schnell. 11. Minute: Ecke Kroos, Thomas Müller steht völlig frei und volley – drin!",
+   "spoken": "In Belo Horisonte geht es los, aber die Party endet schnell. Elfte Minute: Ecke Kroos, Thomas Müller steht völlig frei und wolle – drin!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Thomas Müller",
+     "num": 13
+    },
+    "assist": {
+     "name": "Toni Kroos",
+     "num": 18
+    },
+    "keeper": "Júlio César",
+    "minute": "11'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "drin",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Brasilien versucht zu antworten, doch dann bricht der Damm komplett. 23. Minute: Miroslav Klose scheitert erst an Júlio César, aber der Nachschuss sitzt.",
+   "spoken": "Brasilien versucht zu antworten, doch dann bricht der Damm komplett. Dreiundzwanzigste Minute: Miroslaw Klose scheitert erst an Schulio Säsar, aber der Nachschuss sitzt.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Miroslav Klose",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Júlio César",
+    "minute": "23'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "sitzt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Damit ist Klose mit 16 Treffern der alleinige WM-Rekordtorschütze – und das ausgerechnet gegen Brasilien.",
+   "spoken": "Damit ist Klose mit sechzehn Treffern der alleinige WM-Rekordtorschütze – und das ausgerechnet gegen Brasilien.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "16 TORE",
+    "small": "WM-REKORDTORSCHÜTZE"
+   }
+  },
+  {
+   "text": "Nur eine Minute später: Lahm flankt, Toni Kroos nimmt den Ball direkt mit links. 0:3. Die Fans im Mineirão können es nicht fassen.",
+   "spoken": "Nur eine Minute später: Lahm flankt, Toni Kroos nimmt den Ball direkt mit links. Null zu drei. Die Fans im Mineirasso können es nicht fassen.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Toni Kroos",
+     "num": 18
+    },
+    "assist": {
+     "name": "Philipp Lahm",
+     "num": 16
+    },
+    "keeper": "Júlio César",
+    "minute": "24'",
+    "score_before": "0 : 2",
+    "score_after": "0 : 3",
+    "goal_word": "links",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Es wird zum Albtraum. Wieder Kroos, Balleroberung, Doppelpass mit Khedira und das 0:4. Ganze 20 Sekunden nach dem Wiederanpfiff!",
+   "spoken": "Es wird zum Albtraum. Wieder Kroos, Balleroberung, Doppelpass mit Kedira und das Null zu vier. Ganze zwanzig Sekunden nach dem Wiederanpfiff!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Toni Kroos",
+     "num": 18
+    },
+    "assist": {
+     "name": "Sami Khedira",
+     "num": 6
+    },
+    "keeper": "Júlio César",
+    "minute": "26'",
+    "score_before": "0 : 3",
+    "score_after": "0 : 4",
+    "goal_word": "vier",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Deutschland spielt wie im Rausch. 29. Minute: Sami Khedira kombiniert sich durch und schiebt zum 0:5 ein. Fünf Tore in 18 Minuten!",
+   "spoken": "Deutschland spielt wie im Rausch. Neunundzwanzigste Minute: Sami Kedira kombiniert sich durch und schiebt zum Null zu fünf ein. Fünf Tore in achtzehn Minuten!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Sami Khedira",
+     "num": 6
+    },
+    "assist": {
+     "name": "Mesut Özil",
+     "num": 8
+    },
+    "keeper": "Júlio César",
+    "minute": "29'",
+    "score_before": "0 : 4",
+    "score_after": "0 : 5",
+    "goal_word": "fünf",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Die Kameras fangen weinende Kinder und fassungslose Gesichter ein. Das Stadion wird zum Friedhof der Träume.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "MINEIRAÇO",
+    "cue_word": "Friedhof"
+   }
+  },
+  {
+   "text": "Am Ende steht ein historisches 1:7. Der „Mineiraço“ ist geboren – die größte Demütigung in Brasiliens Geschichte.",
+   "spoken": "Am Ende steht ein historisches eins zu sieben. Der Mineirasso ist geboren – die größte Demütigung in Brasiliens Geschichte.",
+   "scene": {
+    "type": "facts",
+    "title": "DAS DEBAKEL",
+    "items": [
+     {
+      "big": "1:7",
+      "sub": "Höchste Halbfinal-Niederlage",
+      "cue": "historisches"
+     },
+     {
+      "big": "MINEIRAÇO",
+      "sub": "Schock von Mineirão",
+      "cue": "geboren"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deutschland wird Weltmeister, Brasilien bleibt das Trauma. Wo hast du dieses Wahnsinnsspiel damals verfolgt? Schreib’s in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "DEUTSCHLAND",
+    "line2": "WELTMEISTER",
+    "question": "Wo hast du es gesehen?"
+   }
+  }
+ ],
+ "topic": "WM 2014 Halbfinale: Brasilien – Deutschland 1:7 (Belo Horizonte)"
+}

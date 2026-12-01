@@ -52,7 +52,7 @@ Antworte NUR mit einem JSON-Block:
 ```json
 {{"title": "TikTok-Titel mit Emoji, max 90 Zeichen",
  "caption": "1–2 Sätze für die Beschreibung",
- "hashtags": "#fußball #... (6–8 Hashtags, immer #footyinfos)",
+ "hashtags": "5–6 passende Hashtags: Teams, Wettbewerb+Jahr (z. B. #wm2014), wichtigste Spieler; klein geschrieben",
  "sources": ["URL", "URL"],
  "teams": {{"A": {{"short": "...", "name": "...", "color": "#......", "color2": null}}, "B": {{...}}}},
  "segments": [{{"text": "...", "spoken": null, "scene": {{"type": "...", ...}}}}]}}

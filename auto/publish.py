@@ -12,6 +12,25 @@ USER = os.environ.get("GITHUB_USER", "janniklas2501-coder")
 VREPO = f"{USER}/footyinfos-videos"
 
 
+BASE_TAGS = ["#fußball", "#footyinfos", "#fußballgeschichte", "#legendärespiele"]
+
+
+def hashtags(plan):
+    """Passende Hashtags: von Gemini (Teams, Wettbewerb, Spieler) + feste Kanal-Tags, ohne Doppelte, max. 9."""
+    import re
+    tags = re.findall(r"#[\wäöüÄÖÜß]+", plan.get("hashtags", ""))
+    for tm in plan.get("teams", {}).values():
+        name = re.sub(r"[^\wäöüÄÖÜß]", "", tm.get("name", "").replace("FC", "").replace(" ", ""))
+        if name:
+            tags.append("#" + name.lower())
+    out, seen = [], set()
+    for t in tags[:6] + BASE_TAGS:
+        k = t.lower()
+        if k not in seen:
+            seen.add(k); out.append(t)
+    return " ".join(out[:9])
+
+
 def next_slot(now=None):
     now = now or dt.datetime.now(TZ)
     for h in SLOTS:
@@ -77,7 +96,7 @@ def main():
     posted = json.load(open(f"{ROOT}/state/posted.json"))
     if key in posted:
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return
-    caption = f"{plan['title']}\n\n{plan.get('caption', '')}\n\n{plan.get('hashtags', '')}".strip()[:2150]
+    caption = f"{plan['title']}\n\n{plan.get('caption', '')}\n\n{hashtags(plan)}".strip()[:2150]
     dry = os.environ.get("DRY_RUN") == "1"
     if not dry and not (os.environ.get("BUFFER_API_KEY") and os.environ.get("VIDEOS_TOKEN")):
         print("BUFFER_API_KEY oder VIDEOS_TOKEN fehlt – nur Testlauf.")

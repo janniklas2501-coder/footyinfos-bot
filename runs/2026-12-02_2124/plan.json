@@ -1,0 +1,300 @@
+{
+ "title": "Das Wunder von Barcelona! 6:1 nach 0:4?! 🤯",
+ "caption": "Hättest du dieses Comeback jemals für möglich gehalten? 😱\nBarca holte im Achtelfinal-Rückspiel einen Vier-Tore-Rückstand auf.\nWas war deine krasseste Erinnerung an diesen Abend?",
+ "hashtags": "#fcbarcelona #psg #championsleague #remontada #neymar #messi",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2016/17",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_Paris_Saint-Germain_am_8._M%C3%A4rz_2017"
+ ],
+ "teams": {
+  "A": {
+   "short": "BAR",
+   "name": "FC Barcelona",
+   "color": "#004D98",
+   "color2": "#A50044"
+  },
+  "B": {
+   "short": "PSG",
+   "name": "Paris Saint-Germain",
+   "color": "#004170",
+   "color2": "#DA291C"
+  }
+ },
+ "segments": [
+  {
+   "text": "Die größte Aufholjagd der Fußball-Geschichte?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "CL-ACHTELFINALE",
+    "big": "4:0",
+    "line": "Das Wunder vom Camp Nou",
+    "reveal_word": "Aufholjagd",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Im Achtelfinal-Rückspiel brauchte der FC Barcelona gegen Paris Saint-Germain ein echtes Wunder im Camp Nou.",
+   "spoken": null,
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Barca vs PSG",
+    "place": "Camp Nou"
+   }
+  },
+  {
+   "text": "Schon in der dritten Minute traf Luis Suárez per Kopfball zum 1:0 für die Spanier.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Luis Suárez",
+     "num": 9
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "top_right",
+    "minute": "3'",
+    "score_before": "0 : 4",
+    "score_after": "1 : 4",
+    "goal_word": "Kopfball",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Vor der Pause half PSG dann kräftig mit: Kurzawa traf in der vierzigsten Minute zum 2:0 ins eigene Tor.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Layvin Kurzawa",
+     "num": 20
+    },
+    "assist": {
+     "name": "Andrés Iniesta",
+     "num": 8
+    },
+    "keeper": null,
+    "target": "center",
+    "minute": "40'",
+    "score_before": "1 : 4",
+    "score_after": "2 : 4",
+    "goal_word": "Tor",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Direkt nach dem Seitenwechsel gab es in der fünfzigsten Minute Elfmeter für Barcelona.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_left",
+    "minute": "50'",
+    "score_before": "2 : 4",
+    "score_after": "3 : 4",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Lionel Messi schnappte sich den Ball und verwandelte eiskalt zum umjubelten 3:0!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_left",
+    "minute": "50'",
+    "score_before": "2 : 4",
+    "score_after": "3 : 4",
+    "goal_word": "verwandelte",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Doch dann schlug Paris zurück: Edinson Cavani traf in der zweiundsechzigsten Minute zum 3:1.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Edinson Cavani",
+     "num": 9
+    },
+    "assist": {
+     "name": "Layvin Kurzawa",
+     "num": 20
+    },
+    "keeper": null,
+    "target": "top_right",
+    "minute": "62'",
+    "score_before": "3 : 4",
+    "score_after": "3 : 5",
+    "goal_word": "traf",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Wegen der Auswärtstorregel brauchte Barca nach diesem Gegentreffer plötzlich fünf Tore zum Weiterkommen.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "5 TORE",
+    "small": "Benötigt für das Weiterkommen"
+   }
+  },
+  {
+   "text": "Die Uhr tickte gnadenlos herunter und drei Minuten vor dem Ende fehlten immer noch drei Treffer.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "Die Schlussphase",
+    "items": [
+     {
+      "big": "88. Minute",
+      "sub": "Neymar trifft zum 4:1",
+      "cue": "herunter"
+     },
+     {
+      "big": "90. Minute",
+      "sub": "Elfmeter nach Foul an Suárez",
+      "cue": "Ende"
+     },
+     {
+      "big": "95. Minute",
+      "sub": "Sergi Roberto zum 6:1",
+      "cue": "Treffer"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der achtundachtzigsten Minute schlenzte Neymar einen genialen Freistoß zum 4:1 unhaltbar ins Netz!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Neymar",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "top_left",
+    "minute": "88'",
+    "score_before": "3 : 5",
+    "score_after": "4 : 5",
+    "goal_word": "Freistoß",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Und nur wenig später gab es nach einem Foul an Suárez erneut Elfmeter für die Gastgeber.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Neymar",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_right",
+    "minute": "90'+1",
+    "score_before": "4 : 5",
+    "score_after": "5 : 5",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Neymar blieb absolut cool und traf in der neunzigsten Minute vom Punkt zum 5:1!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Neymar",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_right",
+    "minute": "90'+1",
+    "score_before": "4 : 5",
+    "score_after": "5 : 5",
+    "goal_word": "Punkt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "In der fünfundneunzigsten Minute flankte Neymar butterweich – und Sergi Roberto erzielte das historische 6:1!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Sergi Roberto",
+     "num": 20
+    },
+    "assist": {
+     "name": "Neymar",
+     "num": 11
+    },
+    "keeper": null,
+    "target": "center",
+    "minute": "95'",
+    "score_before": "5 : 5",
+    "score_after": "6 : 5",
+    "goal_word": "erzielte",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "War das das krasseste Comeback aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "La Remontada",
+    "line2": "Barcelona 6:1 PSG",
+    "question": "Dein Comeback-Favorit?"
+   }
+  }
+ ],
+ "topic": "CL-Achtelfinale 2017: FC Barcelona – Paris Saint-Germain 6:1 (die Remontada)"
+}

@@ -42,7 +42,11 @@ THEMA: {topic}
         save = große Parade ohne Tor.
    - big_stat: team, big (max 10 Zeichen, z. B. "3 TORE"), small (max 22 Zeichen)
    - facts: title (max 16 Zeichen), items: [{{big (max 16), sub (max 32), cue (Wort aus dem Segment)}}] (max 3)
-   - shootout: kicks: [{{name, num, team:"A"|"B", result:"goal"|"saved"|"over"|"post"}}] in echter Reihenfolge; jeder Nachname muss im Segmenttext vorkommen
+   - shootout: kicks: [{{name, num, team:"A"|"B", result:"goal"|"saved"|"over"|"post"}}] = ALLE Schüsse in echter Reihenfolge (in jeder shootout-Szene dieselbe Liste),
+     from / to = welche Schüsse (Index ab 0, to exklusiv) diese Szene zeigt; jeder Nachname dieser Schüsse muss im Segmenttext vorkommen.
+     ELFMETERSCHIESSEN SPANNEND ERZÄHLEN, NICHT HETZEN: auf 2–3 Segmente verteilen, max. 3 Schüsse pro Segment, unwichtige
+     Schüsse knapp zusammenfassen und dafür nicht animieren (nicht in from/to). Den entscheidenden Schuss in ein EIGENES Segment
+     mit Spannungsaufbau („Er legt sich den Ball zurecht … läuft an …“), das Ergebnis erst im nächsten Segment auflösen.
    - trophy: team, title (max 12 Zeichen), sub (max 24 Zeichen)
    - outro: line1 (max 14), line2 (max 14), question (max 24)
    Szene 1 ist immer hook, die letzte immer outro. Nutze möglichst viele goal_replay-Szenen für die entscheidenden Tore.

@@ -181,7 +181,7 @@ def build_timeline(clips, segs, wts):
     tl, t = [], 0.0
     for i, (c, (sub, sp)) in enumerate(zip(clips, segs)):
         dur = len(c) / SR
-        length = LEAD + dur + TAIL
+        length = LEAD + dur + TAIL + getattr(EP, "EXTRA", {}).get(ORIG[i] if ORIG else i, 0)
         words = sub.split()
         weights = [len(w) + 2 for w in words]
         tot = sum(weights)

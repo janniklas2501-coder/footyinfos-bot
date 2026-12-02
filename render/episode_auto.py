@@ -293,60 +293,88 @@ def s_goal_replay(t, d, p, P):
 
 
 def s_shootout(t, d, p, P):
+    """Elfmeterschießen mit Anlauf, Spannungsmoment und Zeitlupe beim entscheidenden Schuss.
+    P: kicks (alle Schüsse in Reihenfolge), from/to (welche davon diese Szene zeigt), decisive (Index, optional)."""
     from episode_istanbul import goal_front
-    kicks = P.get("kicks", [])[:12]
-    seen = {}
-    times = []
-    for i, k in enumerate(kicks):
+    kicks = P.get("kicks", [])[:14]
+    i0, i1 = int(P.get("from", 0)), int(P.get("to", len(kicks)))
+    show = list(range(i0, min(i1, len(kicks))))
+    dec = P.get("decisive")
+    if dec is None and P.get("last_scene", i1 >= len(kicks)) and show:
+        dec = show[-1]
+    seen, times = {}, []
+    for j, i in enumerate(show):
+        k = kicks[i]
         key = k.get("name", "").split()[-1] if k.get("name") else ""
         seen[key] = seen.get(key, 0) + 1
-        times.append(wt(p, key, d * (0.2 + 0.7 * i / max(1, len(kicks))), seen[key]) + 0.25)
+        lead = 1.7 if i == dec else 1.0                       # Anlauf + Spannung nach dem Namen
+        tk = wt(p, key, 0.6 + j * d / max(1, len(show)), seen[key]) + lead
+        if times:
+            tk = max(tk, times[-1] + (3.4 if show[j - 1] == dec else 2.4))   # nie gehetzt
+        times.append(tk)
     cur = -1
-    for i, tk in enumerate(times):
-        if t >= tk - 0.9:
-            cur = i
-    n = sum(1 for tk in times if t > tk + 0.45)
-    out = defs_common(p) + goal_front(t)
+    for j, tk in enumerate(times):
+        if t >= tk - (2.2 if show[j] == dec else 1.5):
+            cur = j
+    done = i0 + sum(1 for j, tk in enumerate(times) if t > tk + (1.3 if show[j] == dec else 0.6))
+    out = defs_common(p)
+    scene = goal_front(t)
     if cur < 0:
-        out += keeper_front(540 + math.sin(t * 2.4) * 120, 700, 0, t, 26, p, KEEPER)
+        scene += keeper_front(540 + math.sin(t * 2.0) * 110, 700, 0, t, 22, p, KEEPER)
+        top = pop(540, 1250, 0.3, t, otxt(0, 0, "ELFMETERSCHIESSEN", 64, GOLD, sw=10))
+        zoom = 1.0
     else:
-        k = kicks[cur]
-        tk = times[cur]
+        i = show[cur]
+        k, tk = kicks[i], times[cur]
+        slow = i == dec
+        fl = 1.1 if slow else 0.5                                  # Flugzeit des Balls
         res = k.get("result", "goal")
-        dirn = -1 if cur % 3 == 0 else 1
-        tx, ty = {"goal": (540 + dirn * 230, 560 + (cur % 2) * 180), "saved": (540 + dirn * 180, 620),
+        dirn = -1 if i % 3 == 0 else 1
+        tx, ty = {"goal": (540 + dirn * 230, 560 + (i % 2) * 180), "saved": (540 + dirn * 180, 620),
                   "over": (600, 300), "post": (160 if dirn < 0 else 920, 600)}.get(res, (700, 600))
         kt = k.get("team", "A")
         kcol = KEEPER if kt == "B" else KEEPER2
-        dive = ease_out((t - tk - 0.12) / 0.35) if t > tk + 0.12 else 0
-        kx = 540 + (-dirn if res == "goal" else dirn) * 200 * dive
-        flip = -1 if (-dirn if res == "goal" else dirn) > 0 else 1
-        out += (f'<g transform="translate({kx:.0f} 700) scale({flip} 1) translate({-kx:.0f} -700)">'
-                + keeper_front(kx, 700, dive, t, 22, p, kcol) + '</g>')
-        u = clamp((t - tk) / 0.42)
-        if res == "saved" and t > tk + 0.42:
-            v = clamp((t - tk - 0.42) / 0.7)
+        # Spannung: Torwart wippt, Kamera fährt langsam ran
+        pre = clamp((t - (tk - (2.2 if slow else 1.5))) / (2.2 if slow else 1.5))
+        zoom = 1 + (0.14 if slow else 0.07) * ease_in_out(pre) - (0.14 if slow else 0.07) * ease_out((t - tk - fl - 0.4) / 0.6) * (t > tk + fl + 0.4)
+        dive = ease_out((t - tk - fl * 0.3) / (fl * 0.8)) if t > tk + fl * 0.3 else 0
+        side = (-dirn if res == "goal" else dirn)
+        kx = 540 + side * 200 * dive + (math.sin(t * 6) * 25 * (1 - dive) if pre > 0.3 else 0)
+        flip = -1 if side > 0 else 1
+        scene += (f'<g transform="translate({kx:.0f} 700) scale({flip} 1) translate({-kx:.0f} -700)">'
+                  + keeper_front(kx, 700, dive, t, 16 + 14 * pre, p, kcol) + '</g>')
+        u = clamp((t - tk) / fl)
+        if res == "saved" and t > tk + fl:
+            v = clamp((t - tk - fl) / 0.9)
             bx, by, br = tx - dirn * 300 * v, ty + 380 * v - 250 * math.sin(v * math.pi), 38 + 12 * v
-        elif res == "post" and t > tk + 0.42:
-            v = clamp((t - tk - 0.42) / 0.7)
-            bx, by, br = tx + (-dirn if tx < 540 else 1) * 0 - (1 if tx > 540 else -1) * 200 * v, ty + 500 * v, 34 + 10 * v
+        elif res == "post" and t > tk + fl:
+            v = clamp((t - tk - fl) / 0.9)
+            bx, by, br = tx - (1 if tx > 540 else -1) * 200 * v, ty + 500 * v, 34 + 10 * v
         else:
             bx, by, br = lerp(540, tx, ease_out(u)), lerp(1180, ty, ease_out(u)), lerp(60, 34, u)
-        tm = team(kt)
-        nm = k.get("name", "").split()[-1].upper() if k.get("name") else ""
-        out += (f'<g opacity="{1 - smooth((t - tk) / 0.4) * 0.6:.2f}"><circle cx="540" cy="1330" r="70" fill="{tm["color"]}" stroke="#fff" stroke-width="8"/>'
-                + txt(540, 1352, str(k.get("num", "")), 66, tm["text"]) + '</g>' + otxt(540, 1465, nm[:14], 50, "#fff", sw=9))
-        out += ball(bx, by, br, t * 700 * (u > 0), f"{p}k{cur}")
-        if t > tk + 0.42:
+        scene += ball(bx, by, br, t * (250 if slow else 700) * (u > 0), f"{p}k{i}")
+        if t > tk + fl:
             lab, c = {"goal": ("TOR", "#2ecc71"), "saved": ("GEHALTEN!", GOLD), "over": ("DRÜBER!", "#e74c3c"),
                       "post": ("PFOSTEN!", "#e74c3c")}.get(res, ("VERSCHOSSEN", "#e74c3c"))
-            out += pop(540, 1010, tk + 0.42, t, f'<rect x="-240" y="-60" width="480" height="120" rx="34" fill="{c}" stroke="{NAVY}" stroke-width="8"/>'
-                       + txt(0, 24, lab, 58, NAVY), 0.35, rot=-4)
-    # Anzeige
+            scene += pop(540, 1010, tk + fl, t, f'<rect x="-250" y="-62" width="500" height="124" rx="34" fill="{c}" stroke="{NAVY}" stroke-width="8"/>'
+                         + txt(0, 24, lab, 60, NAVY), 0.45, rot=-4)
+        tm = team(kt)
+        nm = k.get("name", "").split()[-1].upper() if k.get("name") else ""
+        walk = ease_in_out((t - (tk - (2.2 if slow else 1.5))) / (1.8 if slow else 1.2))   # Schütze läuft an
+        sy = 1360 - 90 * walk
+        top = (f'<g opacity="{1 - smooth((t - tk) / 0.5) * 0.6:.2f}"><circle cx="540" cy="{sy:.0f}" r="70" fill="{tm["color"]}" stroke="#fff" stroke-width="8"/>'
+               + txt(540, sy + 22, str(k.get("num", "")), 66, tm["text"]) + '</g>' + otxt(540, sy + 118, nm[:14], 46, "#fff", sw=9))
+        if slow and tk - 2.2 < t < tk + fl:
+            top += pop(540, 260 + 120, tk - 2.0, t, f'<rect x="-230" y="-40" width="460" height="80" rx="40" fill="#e74c3c"/>'
+                       + txt(0, 16, "ENTSCHEIDUNG", 44, "#fff"), 0.4)
+            top += txt(980, 330, "ZEITLUPE", 30, "#fff", 800, anchor="end", extra='opacity="0.8"') if t > tk else ""
+        if slow and pre > 0:   # dunkler Rand = Spannung
+            top += f'<rect width="{W}" height="{H}" fill="url(#{p}vig)" opacity="{0.8*pre*(1-clamp((t-tk-fl)/0.5)):.2f}"/>'
+    out += (f'<g transform="translate(540 700) scale({zoom:.3f}) translate(-540 -700)">{scene}</g>' + top)
     out += (f'<rect x="100" y="40" width="880" height="170" rx="30" fill="{NAVY}" filter="url(#{p}sh)"/>'
             + txt(190, 108, team("A")["short"], 34, "#fff", 800) + txt(190, 172, team("B")["short"], 34, "#fff", 800))
     ia = ib = sa = sb = 0
-    for k in kicks[:n]:
+    for k in kicks[:done]:
         ok = k.get("result") == "goal"
         if k.get("team", "A") == "A":
             x, y = 290 + ia * 84, 96; ia += 1; sa += ok
@@ -393,5 +421,8 @@ def _mk(fn, P):
 
 
 SCENES = [_mk(TYPES.get(s["scene"].get("type"), s_facts), s["scene"]) for s in PLAN["segments"]]
+# Extra-Zeit nach dem Satz, damit Elfmeter nicht gehetzt wirken
+EXTRA = {i: (2.8 if s["scene"].get("to", len(s["scene"].get("kicks", []))) >= len(s["scene"].get("kicks", [])) else 1.6)
+         for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "shootout"}
 CHEERS = tuple(i for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") in ("goal_replay", "trophy"))
 WIPES = ["circle", "slide", "ball", "slide", "circle", "slide", "ball", "circle", "slide", "ball", "circle", "slide", "circle"]

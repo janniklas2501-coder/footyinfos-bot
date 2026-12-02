@@ -56,7 +56,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: |
           MODE="${{ github.event.inputs.mode }}"
-          if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | tr -d '[:space:]'); fi
+          if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | awk '{print $1}'); fi
           python darts/darts_plan.py out/plan.json --mode "$MODE" --topic "${{ github.event.inputs.topic }}"
       - name: Video rendern
         if: steps.plan.outputs.skip != '1'

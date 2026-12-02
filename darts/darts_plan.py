@@ -218,7 +218,7 @@ def check(plan, src):
                 errs.append("board ohne gültige Darts")
     words_n = set(_E[2:]) | set(_Z[2:]) | {"hundert", "tausend"}
     for sg in segs:
-        hit = [w for w in re.findall(r"[a-zäöüß]+", sg.get("text", "").lower()) if w in words_n or w.endswith(("zehn", "zig", "ßig"))]
+        hit = [w for w in re.findall(r"[a-zäöüß]+", sg.get("text", "").lower()) if w in words_n or re.fullmatch(r"(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)", w)]
         if hit:
             errs.append(f"Zahlen im Feld text als Ziffern schreiben: {hit}")
     bad = numbers_ok(plan, src)

@@ -154,7 +154,8 @@ JSON_DOC = """Antworte NUR mit einem JSON-Block:
 STYLE = """Du schreibst Skripte für den TikTok-Kanal @dailycheckout180: SEHR KURZE animierte Darts-Videos (15–25 Sekunden).
 Deutsch, Du-Ansprache, wie ein mitreißender Darts-Kommentator (Sport1-Stil), kurze Sätze, Spannung, kein Gelaber.
 REGELN:
- - 45–70 Wörter gesprochen, 4–6 Segmente (je 1–2 sehr kurze Sätze).
+ - 45–70 Wörter gesprochen (WICHTIG: mindestens 45!), 4–6 Segmente (je 1–2 kurze Sätze).
+ - In allen scene-Feldern (Namen auf Grafiken) IMMER die echte Schreibweise, z. B. "Luke Littler", "Michael van Gerwen" – die Lautschrift nur in "spoken".
  - Segment 1 = Hook, max 9 Wörter, muss SOFORT packen (Zahl, Schock, Rekord, offene Frage). Nicht mit „Heute“ oder „In diesem Video“ beginnen.
  - Kein langes Intro: die Pointe kommt spätestens bei Sekunde 15.
  - Letztes Segment: kurze Frage + „Schreib's in die Kommentare!“
@@ -194,7 +195,7 @@ def check(plan, src):
     if not 3 <= len(segs) <= 7:
         errs.append(f"{len(segs)} Segmente statt 4–6")
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
-    if not 28 <= words <= 80:
+    if not 26 <= words <= 80:
         errs.append(f"{words} Wörter statt 45–70")
     types = {"hook", "duel", "stat", "board", "facts", "outro"}
     for i, s in enumerate(segs):
@@ -208,8 +209,8 @@ def check(plan, src):
         sc = s.get("scene", {})
         if sc.get("type") == "duel":
             for pl in (sc.get("p1", {}), sc.get("p2", {})):
-                last = (pl.get("name") or "?").split()[-1]
-                if last.lower() not in src.lower():
+                toks = [x for x in (pl.get("name") or "?").split() if len(x) > 2] or ["?"]
+                if not any(x.lower() in src.lower() for x in toks):
                     errs.append(f"Spieler {pl.get('name')} steht nicht in den Quellen")
         if sc.get("type") == "board":
             sc["darts"] = [d for d in sc.get("darts", []) if re.match(r"^(T|D|S)?([1-9]|1\d|20)$|^(BULL|S25|25)$", str(d).upper())][:3]

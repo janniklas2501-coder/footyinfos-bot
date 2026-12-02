@@ -18,6 +18,9 @@ on:
       topic:
         description: "Thema erzwingen (leer = nächstes aus der Liste)"
         default: ""
+      slot:
+        description: "Termin erzwingen: leer = nächster (12/19 Uhr), 'now' = sofort nachholen, oder 'JJJJ-MM-TT HH:MM'"
+        default: ""
       replace:
         description: "Schon geplantes Video für den nächsten Termin ersetzen"
         type: boolean
@@ -25,6 +28,8 @@ on:
 permissions:
   contents: write
 concurrency: daily
+env:
+  SLOT: ${{ github.event.inputs.slot }}
 jobs:
   video:
     runs-on: ubuntu-latest

@@ -35,6 +35,14 @@ def hashtags(plan):
 
 def next_slot(now=None):
     now = now or dt.datetime.now(TZ)
+    forced = os.environ.get("SLOT", "").strip()
+    if forced == "now":           # Nachholen: in ~15 Minuten posten (Zeit beim ersten Aufruf merken)
+        f = "/tmp/footy_slot"
+        if not os.path.exists(f):
+            open(f, "w").write((now + dt.timedelta(minutes=25)).replace(second=0, microsecond=0).isoformat())
+        return dt.datetime.fromisoformat(open(f).read())
+    if forced:
+        return dt.datetime.strptime(forced, "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
     for h in SLOTS:
         s = now.replace(hour=h, minute=0, second=0, microsecond=0)
         if s - now > dt.timedelta(minutes=15):

@@ -103,6 +103,9 @@ def main():
     plan = json.load(open(f"{out}/plan.json", encoding="utf-8"))
     slot = next_slot()
     key = slot.strftime("%Y-%m-%d_%H%M")
+    if os.environ.get("POST_NOW") == "1":   # Sofort-Test: in ~10 Minuten posten, keinen Termin belegen
+        slot = dt.datetime.now(TZ) + dt.timedelta(minutes=10)
+        key = "now_" + slot.strftime("%Y-%m-%d_%H%M")
     posted = json.load(open(f"{STATE}/posted.json"))
     if key in posted:
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return

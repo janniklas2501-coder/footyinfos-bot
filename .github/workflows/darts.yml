@@ -6,9 +6,15 @@ on:
     - cron: "5 8 * * *"     # 09:05 -> Post 11:00
     - cron: "35 8 * * *"
     - cron: "20 9 * * *"
+    - cron: "5 12 * * *"    # 13:05 -> Post 15:00 (News, nur wenn es welche gibt)
+    - cron: "35 12 * * *"
+    - cron: "20 13 * * *"
     - cron: "5 15 * * *"    # 16:05 -> Post 18:00
     - cron: "35 15 * * *"
     - cron: "20 16 * * *"
+  push:
+    # Sofort-Testfolge: darts/now.txt ändern (1. Zeile = Modus: preview / news / drama)
+    paths: ["darts/now.txt"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -16,7 +22,7 @@ on:
         type: boolean
         default: true
       mode:
-        description: "preview / drama (leer = automatisch nach Uhrzeit)"
+        description: "preview / news / drama (leer = automatisch nach Uhrzeit)"
         default: ""
       topic:
         description: "Vorschau-Thema erzwingen (Zeile aus darts/topics.txt)"
@@ -26,7 +32,8 @@ permissions:
 concurrency: darts
 env:
   STATE_DIR: ${{ github.workspace }}/darts/state
-  SLOTS: "11,18"
+  SLOTS: "11,15,18"
+  POST_NOW: ${{ github.event_name == 'push' && '1' || '0' }}
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"
   BASE_TAGS: "#darts #dartswm #dailycheckout180 #180 #fyp"
@@ -47,7 +54,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
-        run: python darts/darts_plan.py out/plan.json --mode "${{ github.event.inputs.mode }}" --topic "${{ github.event.inputs.topic }}"
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | tr -d '[:space:]'); fi
+          python darts/darts_plan.py out/plan.json --mode "$MODE" --topic "${{ github.event.inputs.topic }}"
       - name: Video rendern
         if: steps.plan.outputs.skip != '1'
         env:

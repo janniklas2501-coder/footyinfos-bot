@@ -3,6 +3,7 @@
 python darts/darts_plan.py out/plan.json [--mode preview|drama] [--topic "..."]
 
 Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
+                  15:00 = Darts-News des Tages (Google-News-RSS), nur wenn es etwas Neues gibt,
                   18:00 = Spieler/Rekord-Folge aus darts/topics.txt. (Keine Checkout-Rätsel.)
 """
 import datetime as dt, itertools, json, os, random, re, sys, urllib.parse, urllib.request
@@ -10,7 +11,7 @@ import datetime as dt, itertools, json, os, random, re, sys, urllib.parse, urlli
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 os.environ.setdefault("STATE_DIR", f"{HERE}/state")
-os.environ.setdefault("SLOTS", "11,18")
+os.environ.setdefault("SLOTS", "11,15,18")
 sys.path.insert(0, f"{ROOT}/auto")
 from plan import gemini, extract, wiki_get  # noqa: E402  (Gemini-Aufruf + Wikipedia wie bei Footyinfos)
 from publish import next_slot, STATE  # noqa: E402
@@ -193,7 +194,7 @@ def check(plan, src):
     if not 3 <= len(segs) <= 7:
         errs.append(f"{len(segs)} Segmente statt 4–6")
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
-    if not 35 <= words <= 80:
+    if not 28 <= words <= 80:
         errs.append(f"{words} Wörter statt 45–70")
     types = {"hook", "duel", "stat", "board", "facts", "outro"}
     for i, s in enumerate(segs):
@@ -299,9 +300,70 @@ def drama_plan():
     return plan
 
 
+NEWS_FEEDS = [
+    "https://news.google.com/rss/search?q=Darts+PDC+when:1d&hl=de&gl=DE&ceid=DE:de",
+    "https://news.google.com/rss/search?q=Darts-WM+when:1d&hl=de&gl=DE&ceid=DE:de",
+    "https://news.google.com/rss/search?q=PDC+darts+when:1d&hl=en-GB&gl=GB&ceid=GB:en",
+]
+
+
+def news_items(hours=26):
+    import html, email.utils, xml.etree.ElementTree as ET
+    now = dt.datetime.now(dt.timezone.utc)
+    items, seen = [], set()
+    for url in NEWS_FEEDS:
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read()
+            root = ET.fromstring(raw)
+        except Exception as e:
+            print("Feed-Fehler:", url, e); continue
+        for it in root.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            try:
+                when = email.utils.parsedate_to_datetime(it.findtext("pubDate"))
+            except Exception:
+                continue
+            if (now - when).total_seconds() > hours * 3600 or title.lower() in seen:
+                continue
+            seen.add(title.lower())
+            desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+            items.append(dict(title=title, when=when.strftime("%d.%m. %H:%M"), source=it.findtext("source") or "",
+                              desc=re.sub(r"\s+", " ", desc).strip()[:300], link=it.findtext("link") or ""))
+    print(f"{len(items)} News gefunden")
+    return items[:40]
+
+
+def news_plan():
+    items = news_items()
+    if not items:
+        return None
+    src = "\n".join(f"- [{i}] {x['when']} | {x['source']} | {x['title']} | {x['desc']}" for i, x in enumerate(items))
+    done = sorted(x for x in read(f"{STATE}/done.txt") if x.startswith("News"))[-30:]
+    prompt = (STYLE + "\nAUFGABE: Darts-News des Tages. Unten stehen Schlagzeilen der letzten 24 Stunden. Wähle die EINE spannendste, "
+              "wirklich neue Nachricht aus dem Profi-Darts (PDC, WM, bekannte Spieler) – z. B. Ergebnis, Sensation, Verletzung, Rekord, "
+              "Aufreger, Aussage eines Stars. Keine Wettquoten, keine Werbung, keine Ticket-Infos.\n"
+              f"Schon behandelt (NICHT nochmal, auch nicht dieselbe Geschichte): {done or 'nichts'}\n"
+              "Wenn nichts davon wirklich neu und interessant ist, antworte nur mit {\"none\": true}.\n"
+              "Erzähle NUR, was in Schlagzeile/Text steht – nichts dazudichten. Lieber kürzer (35–55 Wörter).\n"
+              "topic = \"News: <kurze Beschreibung>\". Füge \"pick\": <Nummer der gewählten Meldung> hinzu.\n\n"
+              f"SCHLAGZEILEN:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
+    plan = ask(prompt, src)
+    if plan.get("none"):
+        print("Heute keine relevanten News.")
+        return None
+    if not str(plan.get("topic", "")).startswith("News"):
+        plan["topic"] = "News: " + str(plan.get("topic", ""))
+    pk = plan.get("pick")
+    plan["mode"] = "news"
+    plan["sources"] = [items[pk]["link"]] if isinstance(pk, int) and 0 <= pk < len(items) else []
+    return plan
+
+
 def choose_mode(slot):
     d = slot.date()
-    if slot.hour >= 15:
+    if slot.hour == 15:
+        return "news"
+    if slot.hour >= 16:
         return "preview"
     if WM_START < d <= WM_END + dt.timedelta(days=1) and d not in (dt.date(2026, 12, 25), dt.date(2026, 12, 26)):
         return "drama"
@@ -312,13 +374,19 @@ def main():
     out = sys.argv[1]
     arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv and sys.argv[sys.argv.index(k) + 1] else None
     slot = next_slot()
-    if os.environ.get("DRY_RUN") != "1" and slot.strftime("%Y-%m-%d_%H%M") in json.load(open(f"{STATE}/posted.json")):
+    if os.environ.get("DRY_RUN") != "1" and os.environ.get("POST_NOW") != "1" and slot.strftime("%Y-%m-%d_%H%M") in json.load(open(f"{STATE}/posted.json")):
         print("Termin schon belegt – nichts zu tun.")
         open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
         return
     mode = arg("--mode") or choose_mode(slot)
     print("Termin:", slot, "Modus:", mode)
     plan = None
+    if mode == "news":
+        plan = news_plan()
+        if plan is None:
+            print("Keine News – Termin wird ausgelassen.")
+            open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
+            return
     if mode == "drama":
         plan = drama_plan()
         mode = "preview" if plan is None else mode

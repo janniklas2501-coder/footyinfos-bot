@@ -49,15 +49,23 @@ def gql(query, variables=None):
     return data["data"]
 
 
-def tiktok_channel():
+CHANNEL = os.environ.get("BUFFER_CHANNEL", "footyinfos")
+
+
+def tiktok_channel(name=None):
+    """TikTok-Kanal in Buffer, dessen Name `name` enthält (mehrere TikTok-Kanäle möglich)."""
+    name = (name or CHANNEL).lower()
+    found = []
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
     for o in orgs:
         chans = gql('query { channels(input: {organizationId: %s}) { id name service isQueuePaused } }'
                     % json.dumps(o["id"]))["channels"]
         for c in chans:
             if c["service"].lower() == "tiktok":
-                return c
-    raise RuntimeError("Kein TikTok-Kanal in Buffer gefunden")
+                found.append(c)
+                if name in c["name"].lower().replace(" ", ""):
+                    return c
+    raise RuntimeError(f"Kein TikTok-Kanal mit '{name}' in Buffer gefunden: {[c['name'] for c in found]}")
 
 
 def upload_video(src, name):

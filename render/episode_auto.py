@@ -279,7 +279,18 @@ def replay_spec(P):
     for x in tok:
         if not x.get("label"):
             x.pop("label", None)
-    return dict(goal_u=gu, sync=(P.get("goal_word") or sn, gu if gu <= 1 else 0.62), score_before=P.get("score_before", ""),
+        if x["color"] in (KEEPER, KEEPER2) and x["num"] == 1:
+            x["keeper"] = True
+    # Zielecke aus den Quellen (links/rechts aus Sicht des Schützen, oben/unten)
+    tg = (P.get("target") or "").lower()
+    if gu <= 1 and tg:
+        gx = 470 if "left" in tg or "links" in tg else 610 if "right" in tg or "rechts" in tg else 540
+        hh = 0.62 if "top" in tg or "oben" in tg else 0.05
+        bl = [q if q[0] < gu - 1e-6 else (q[0], gx, q[2], hh if abs(q[0] - gu) < 1e-6 else 0.0) for q in bl]
+        for x in tok:
+            if x.get("keeper"):
+                x["path"] = [(q[0], q[1] if q[0] < gu - 0.1 else lerp(540, gx, 0.55), q[2]) for q in x["path"]]
+    return dict(finish=True, att_color=A, goal_u=gu, sync=(P.get("goal_word") or sn, gu if gu <= 1 else 0.62), score_before=P.get("score_before", ""),
                 score_after=P.get("score_after", ""), minute=P.get("minute", ""), tokens=tok, ball=bl, events=ev,
                 goal_text=P.get("goal_text", "TOR!"))
 

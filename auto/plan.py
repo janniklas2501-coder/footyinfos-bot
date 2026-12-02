@@ -34,12 +34,13 @@ THEMA: {topic}
    - goals_list: score_from ("0:0"), goals: [{{minute:"23'", scorer:"Voller Name", team:"A"|"B"}}] (max 4; Nachname muss im Segmenttext vorkommen)
    - fans: team, mood ("sing"|"sad"|"cheer"), banner (max 16 Zeichen), cue_word
    - goal_replay: pattern ({patterns}), team (Team des Schützen), side ("left"|"right"), scorer {{name, num}}, assist {{name, num}} oder null,
-     keeper (Name des gegnerischen Torwarts), minute ("54'"), score_before ("0 : 3", Reihenfolge A : B), score_after, goal_word (Wort im Segment, bei dem der Ball reingeht), goal_text ("TOR!")
+     keeper (Name des gegnerischen Torwarts), target (wohin der Ball ins Tor ging, aus Sicht des Schützen: "top_left"|"bottom_left"|"top_right"|"bottom_right"|"center"; nur wenn aus den Quellen bekannt, sonst null), minute ("54'"), score_before ("0 : 3", Reihenfolge A : B), score_after, goal_word (Wort im Segment, bei dem der Ball reingeht), goal_text ("TOR!")
      -> Für jedes wichtige Tor eine eigene goal_replay-Szene, Muster passend zum echten Tor wählen:
         rebound = Schuss pariert, Nachschuss drin; penalty / penalty_rebound NUR bei echtem Elfmeter;
         header_cross = Kopfball nach Flanke; tap_in = Abstauber/Querpass am Fünfer (auch Volley nach Ecke);
         long_shot = Distanzschuss; solo_run = Dribbling; counter = Konter mit Pass; chip = Lupfer; free_kick = direkter Freistoß;
         save = große Parade ohne Tor.
+        side = Seite, von der der Angriff/die Flanke kommt (aus Sicht des Angreifers). Möglichst detailgetreu zur echten Szene.
    - big_stat: team, big (max 10 Zeichen, z. B. "3 TORE"), small (max 22 Zeichen)
    - facts: title (max 16 Zeichen), items: [{{big (max 16), sub (max 32), cue (Wort aus dem Segment)}}] (max 3)
    - shootout: kicks: [{{name, num, team:"A"|"B", result:"goal"|"saved"|"over"|"post"}}] = ALLE Schüsse in echter Reihenfolge (in jeder shootout-Szene dieselbe Liste),

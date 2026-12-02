@@ -188,6 +188,28 @@ def replay(t, d, p, spec, off=0.0):
     u = clamp((t - a0) / (a1 - a0))
     gu = spec["goal_u"]
     t_goal = a0 + gu * (a1 - a0)
+    fin = None
+    if spec.get("finish"):
+        import persp
+        ev = persp.events(spec)
+        g_ref = gu if gu <= 1 else spec["sync"][1]
+        before = [e for e in ev if e[0] < g_ref - 0.01] or ev
+        if before:
+            shot = before[-1]
+            prev = before[-2] if len(before) > 1 else None
+            fu = max(prev[0] - 0.03, shot[0] - 0.25) if prev and shot[0] - prev[0] < 0.25 else shot[0] - 0.1
+            fu = clamp(fu, 0.05, g_ref - 0.04)
+            t_ref = a0 + g_ref * (a1 - a0)
+            FD = min(2.8, max(1.6, (g_ref - fu) * (a1 - a0) * 2.2))
+            t_f = max(a0 + 0.9, t_ref - FD)
+            FD = t_ref - t_f
+            if t <= t_f:
+                u = fu * clamp((t - a0) / max(0.1, t_f - a0))
+            else:
+                u = clamp(fu + (g_ref - fu) * (t - t_f) / FD)
+            t_goal = t_ref if gu <= 1 else 1e9
+            sx, sy = kf(spec["tokens"][shot[1]]["path"], shot[0])
+            fin = dict(t_f=t_f, cam=(540 + (sx - 540) * 0.6, clamp(sy + 330, GOAL_Y + 380, 1350)))
     zoom = 1.32 + 0.12 * ease_in_out(u / min(gu, 1)) - 0.06 * ease_out((u - gu) / 0.3) * (u > gu)
     cx, cy = 540, GOAL_Y + 250
     out = pitch_top(p)
@@ -220,7 +242,16 @@ def replay(t, d, p, spec, off=0.0):
         if kind == "save" and te <= t < te + 1.3:
             out += pop(ev[3], ev[4], te, t, f'<rect x="-190" y="-55" width="380" height="110" rx="30" fill="{GOLD}" stroke="{NAVY}" stroke-width="6"/>'
                        + txt(0, 20, ev[2], 52, NAVY), 0.4, rot=-6)
-    out = (f'<g transform="translate(540 340) scale({zoom:.3f}) translate(-540 {-(GOAL_Y - 40)})">{out}</g>'
+    out = f'<g transform="translate(540 340) scale({zoom:.3f}) translate(-540 {-(GOAL_Y - 40)})">{out}</g>'
+    if fin and t >= fin["t_f"]:
+        import persp
+        out = persp.finish_view(spec, u, t, p, ripple, fin["cam"])
+        cut = clamp(1 - (t - fin["t_f"]) / 0.18)
+        if cut > 0:
+            out += f'<rect width="{W}" height="{H}" fill="#fff" opacity="{cut*0.8:.2f}"/>'
+        if t < t_goal:
+            out += txt(1000, 330, "NAHAUFNAHME", 28, "#fff", 800, anchor="end", extra='opacity="0.75"')
+    out = (out +
            f'<defs><linearGradient id="{p}fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06140c" stop-opacity="0"/>'
            f'<stop offset="1" stop-color="#06140c" stop-opacity="0.95"/></linearGradient></defs>'
            f'<rect y="1380" width="{W}" height="540" fill="url(#{p}fb)"/>')

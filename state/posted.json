@@ -17,5 +17,14 @@
   "buffer_id": "6b0fedd171e0130981818efc",
   "length": 74.8,
   "dry_run": false
+ },
+ "2026-12-03_1200": {
+  "topic": "WM-Finale 2022: Argentinien – Frankreich 3:3, Sieg im Elfmeterschießen",
+  "title": "Das wildeste WM-Finale aller Zeiten! 🇦🇷🇫🇷 #wm2022",
+  "slot": "2026-12-03T12:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-03_1200.mp4",
+  "buffer_id": "6b10826947f2388f26442ba1",
+  "length": 60.2,
+  "dry_run": false
  }
 }

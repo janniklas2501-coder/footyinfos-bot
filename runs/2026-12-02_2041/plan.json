@@ -1,0 +1,243 @@
+{
+ "title": "Das wildeste WM-Finale aller Zeiten! 🇦🇷🇫🇷 #wm2022",
+ "caption": "Hättest du gedacht, dass dieses Finale so eskaliert? 🤯\nFrankreich holte nach 0:2 noch ein 3:3 auf.\nWer ist für dich der GOAT?\n\nSchreib's in die Kommentare!",
+ "hashtags": "#argentinien #frankreich #messi #mbappe #wm2022 #fussball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2026"
+ ],
+ "teams": {
+  "A": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#75AADB",
+   "color2": null
+  },
+  "B": {
+   "short": "FRA",
+   "name": "Frankreich",
+   "color": "#002395",
+   "color2": null
+  }
+ },
+ "segments": [
+  {
+   "text": "Das WM-Finale 2022 war ein absoluter Wahnsinn!",
+   "spoken": "Das W-M-Finale zweitausendzweiundzwanzig war ein absoluter Wahnsinn!",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE 2022",
+    "big": "3 : 3",
+    "line": "Das wildeste Finale!",
+    "reveal_word": "Wahnsinn",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Argentinien dominierte zunächst im Lusail Stadium.",
+   "spoken": "Argentinien dominierte zunächst im Lusail Stadium.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-FINALE",
+    "headline": "LUSAIL STADIUM",
+    "place": "Lusail"
+   }
+  },
+  {
+   "text": "In der 23. Minute traf Lionel Messi per Elfmeter zum 1:0.",
+   "spoken": "In der dreiundzwanzigsten Minute traf Lionel Messi per Elfmeter zum eins zu null.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_left",
+    "minute": "23'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nur kurz darauf erhöhte Ángel Di María in der 36. Minute auf 2:0.",
+   "spoken": "Nur kurz darauf erhöhte Ángel Di María in der sechsunddreißigsten Minute auf zwei zu null.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Ángel Di María",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_right",
+    "minute": "36'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "2:0",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Frankreich schien komplett geschlagen und ohne Torschuss.",
+   "spoken": "Frankreich schien komplett geschlagen und ohne Torschuss.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0",
+    "small": "Torschüsse lange Zeit"
+   }
+  },
+  {
+   "text": "Doch dann schlug Kylian Mbappé unfassbar schnell zu.",
+   "spoken": "Doch dann schlug Kylian Mbappé unfassbar schnell zu.",
+   "scene": {
+    "type": "matchup",
+    "competition": "AUFHOLJAGD",
+    "headline": "DIE WENDE",
+    "place": "Lusail"
+   }
+  },
+  {
+   "text": "Erst traf er in der 80. Minute per Elfmeter.",
+   "spoken": "Erst traf er in der achtzigsten Minute per Elfmeter.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_left",
+    "minute": "80'",
+    "score_before": "2 : 0",
+    "score_after": "2 : 1",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nur 97 Sekunden später glich er in der 81. Minute zum 2:2 aus.",
+   "spoken": "Nur siebenundneunzig Sekunden später glich er in der einundachtzigsten Minute zum zwei zu zwei aus.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "top_right",
+    "minute": "81'",
+    "score_before": "2 : 1",
+    "score_after": "2 : 2",
+    "goal_word": "2:2",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "In der Verlängerung traf Messi in der 108. Minute erneut zur 3:2-Führung.",
+   "spoken": "In der Verlängerung traf Messi in der hundertachten Minute erneut zur drei zu zwei Führung.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "top_left",
+    "minute": "108'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "3:2-Führung",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Doch Mbappé traf per Handelfmeter zum 3:3 und machte seinen Hattrick perfekt.",
+   "spoken": "Doch Mbappé traf per Handelfmeter zum drei zu drei und machte seinen Hattrick perfekt.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": null,
+    "target": "bottom_right",
+    "minute": "118'",
+    "score_before": "3 : 2",
+    "score_after": "3 : 3",
+    "goal_word": "3:3",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Die Entscheidung musste im Elfmeterschießen fallen, wo Argentinien mit 4:2 triumphierte.",
+   "spoken": "Die Entscheidung musste im Elfmeterschießen fallen, wo Argentinien mit vier zu zwei triumphierte.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Kylian Mbappé",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Lionel Messi",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 2
+   }
+  },
+  {
+   "text": "Argentinien holte den dritten WM-Titel der Geschichte!",
+   "spoken": "Argentinien holte den dritten W-M-Titel der Geschichte!",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Dritter Titel für Argentinien"
+   }
+  },
+  {
+   "text": "War das das beste Finale aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": "War das das beste Finale aller Zeiten? Schreibs in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "WELTMEISTER",
+    "line2": "ARGENTINIEN",
+    "question": "Beste Finale ever?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 2022: Argentinien – Frankreich 3:3, Sieg im Elfmeterschießen"
+}

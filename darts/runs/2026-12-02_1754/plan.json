@@ -1,0 +1,52 @@
+{
+ "topic": "Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+ "title": "Kann diesen Mann bei der Darts-WM noch irgendwer stoppen? 🎯",
+ "caption": "Der Nuke will den Hattrick! 🚨\nBereits vierzehn Major-Titel im Trophäenschrank.\nWer schlägt den Weltmeister? 🎯",
+ "hashtags": "#lukelittler #darts #wm #allypally #dartsnews",
+ "segments": [
+  {
+   "text": "WM-Hattrick im Anmarsch?",
+   "spoken": "W-M-Hattrick im Anmarsch?",
+   "scene": {
+    "type": "hook",
+    "top": "ALEXANDRA PALACE",
+    "big": "HAT-TRICK",
+    "line": "im Anmarsch?",
+    "reveal_word": "Anmarsch"
+   }
+  },
+  {
+   "text": "Luke Littler jagt seinen dritten Titel in Serie!",
+   "spoken": "Luk Litler jagt seinen dritten Titel in Serie!",
+   "scene": {
+    "type": "stat",
+    "top": "WELTRANGLISTE",
+    "big": "1",
+    "small": "Nummer 1 der Welt"
+   }
+  },
+  {
+   "text": "Vierzehn Major-Titel hat das Ausnahmetalent bereits gesammelt.",
+   "spoken": "Vierzehn Major-Titel hat das Ausnahmetalent bereits gesammelt.",
+   "scene": {
+    "type": "stat",
+    "top": "KARRIERE-REKORD",
+    "big": "14",
+    "small": "Major-Titel"
+   }
+  },
+  {
+   "text": "Kann diesen Weltmeister überhaupt noch jemand stoppen? Schreib's in die Kommentare!",
+   "spoken": "Kann diesen Weltmeister überhaupt noch jemand stoppen? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Wer stoppt den Nuke?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+ ]
+}

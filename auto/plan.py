@@ -99,7 +99,7 @@ def extract(txt):
     return json.loads(raw)
 
 
-def check(plan):
+def check(plan, topic=""):
     errs = []
     segs = plan.get("segments", [])
     if not 9 <= len(segs) <= 14:
@@ -121,7 +121,14 @@ def check(plan):
         errs.append("Szene 1 muss hook sein")
     if segs and segs[-1].get("scene", {}).get("type") != "outro":
         errs.append("letzte Szene muss outro sein")
+    if "elfmeterschießen" in topic.lower():
+        so = [s for s in segs if s.get("scene", {}).get("type") == "shootout"]
+        if len(so) < 2:
+            errs.append("Elfmeterschießen muss auf mind. 2 shootout-Segmente verteilt sein (Spannung, entscheidender Schuss eigenes Segment)")
     return errs, words
+
+
+FATAL = ("Szenentyp", "color", "Segmente", "Wörter", "Elfmeterschießen", "JSON")
 
 
 def wiki_get(lang, title):
@@ -175,6 +182,10 @@ def wiki_sources(topic, limit=16000):
             print("Wikipedia-Fehler:", title, e); continue
         if not ext or (lang, real) in seen:
             continue
+        years = re.findall(r"(?:19|20)\d\d", topic)
+        if years and not any(y in real or "/" + y[2:] in real for y in years):   # z. B. kein WM-2026-Artikel für ein Spiel von 2022
+            print("Quelle verworfen (falsches Jahr):", real)
+            continue
         seen.add((lang, real))
         texts.append(f"### {real} ({lang})\n{ext[:7000]}")
         urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(real.replace(" ", "_")))
@@ -199,8 +210,28 @@ def slot_taken():
     return next_slot().strftime("%Y-%m-%d_%H%M") in posted
 
 
+def replace_slot():
+    """Schon geplantes Video für den nächsten Termin in Buffer löschen und Thema neu bauen."""
+    sys.path.insert(0, os.path.dirname(__file__))
+    from publish import next_slot, gql
+    key = next_slot().strftime("%Y-%m-%d_%H%M")
+    posted = json.load(open(f"{ROOT}/state/posted.json"))
+    rec = posted.get(key)
+    if not rec:
+        return None
+    r = gql('mutation { deletePost(input: { id: %s }) { __typename ... on MutationError { message } } }' % json.dumps(rec["buffer_id"]))
+    print("Alter Post gelöscht:", r)
+    del posted[key]
+    json.dump(posted, open(f"{ROOT}/state/posted.json", "w"), ensure_ascii=False, indent=1)
+    done = [x for x in open(f"{ROOT}/state/done.txt", encoding="utf-8") if x.strip() != rec["topic"]]
+    open(f"{ROOT}/state/done.txt", "w", encoding="utf-8").writelines(done)
+    return rec["topic"]
+
+
 def main():
     out = sys.argv[1]
+    if os.environ.get("REPLACE") == "1":
+        print("Ersetze:", replace_slot())
     if os.environ.get("DRY_RUN") != "1" and slot_taken():
         print("Termin schon belegt – nichts zu tun.")
         open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
@@ -210,20 +241,28 @@ def main():
     key = os.environ["GEMINI_API_KEY"]
     src_txt, src_urls = wiki_sources(topic)
     prompt = PROMPT.format(topic=topic, patterns=", ".join(sorted(PATTERNS)), sources=src_txt or "(keine gefunden)")
-    plan, errs = None, ["noch nicht erzeugt"]
-    for attempt in range(3):
+    plan, errs, last = None, ["noch nicht erzeugt"], None
+    for attempt in range(5):
+        if last is None:
+            ask = prompt
+        else:
+            ask = (prompt + "\n\nDeine letzte Antwort war:\n```json\n" + json.dumps(last, ensure_ascii=False)[:12000] + "\n```\n"
+                   "Sie hat diese Fehler: " + "; ".join(errs) + ".\nKorrigiere sie. Wenn zu wenige Wörter: erzähle jedes Segment "
+                   "lebendiger und ausführlicher (mehr Atmosphäre, Spannung, Details aus den Quellen), bis der gesprochene Text "
+                   "190–205 Wörter hat. Gib wieder das komplette JSON aus.")
         try:
-            txt = gemini(prompt if attempt == 0 else prompt + "\n\nKORRIGIERE diese Fehler der letzten Antwort: " + "; ".join(errs), key)
-            plan = extract(txt)
+            cand = extract(gemini(ask, key))
         except Exception as e:
             errs = [f"kein gültiges JSON: {e}"]
             print(errs)
             continue
-        errs, words = check(plan)
+        errs, words = check(cand, topic)
         print(f"Versuch {attempt+1}: {words} Wörter, Fehler: {errs}")
-        if not errs:
+        last = cand
+        if not any(e.startswith(f) or f in e for e in errs for f in FATAL):
+            plan = cand
             break
-    if plan is None or any("Szenentyp" in e or "color" in e or "Segmente" in e for e in errs):
+    if plan is None:
         raise SystemExit(f"Plan unbrauchbar: {errs}")
     plan["topic"] = topic
     plan["sources"] = list(dict.fromkeys(src_urls + [u for u in plan.get("sources", []) if isinstance(u, str) and u.startswith("http")]))[:6]

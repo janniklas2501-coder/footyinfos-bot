@@ -101,6 +101,8 @@ def main():
     out = sys.argv[1]
     meta = json.load(open(f"{out}/meta.json", encoding="utf-8"))
     plan = json.load(open(f"{out}/plan.json", encoding="utf-8"))
+    if meta["length"] < 63:
+        raise SystemExit(f"Video nur {meta['length']:.0f} s lang – unter 63 s wird nicht gepostet (TikTok zahlt erst ab 1 Minute).")
     slot = next_slot()
     key = slot.strftime("%Y-%m-%d_%H%M")
     if os.environ.get("POST_NOW") == "1":   # Sofort-Test: in ~10 Minuten posten, keinen Termin belegen

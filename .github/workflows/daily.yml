@@ -18,6 +18,10 @@ on:
       topic:
         description: "Thema erzwingen (leer = nächstes aus der Liste)"
         default: ""
+      replace:
+        description: "Schon geplantes Video für den nächsten Termin ersetzen"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: daily
@@ -41,6 +45,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+          REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |
           if [ -n "${{ github.event.inputs.topic }}" ]; then python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; else python auto/plan.py out/plan.json; fi
       - name: Video rendern

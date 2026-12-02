@@ -5,7 +5,8 @@ python auto/plan.py out/plan.json [--topic "..."]
 import json, os, re, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIGS = [("gemini-3.8-flash", True), ("gemini-3-flash-preview", True), ("gemini-3.8-flash", False), ("gemini-3-flash-preview", False)]
+# Die Google-Suche ist im Gratis-Kontingent gesperrt (429) – Fakten kommen aus Wikipedia.
+CONFIGS = [("gemini-3.8-flash", False), ("gemini-3-flash-preview", False)]
 TYPES = {"hook", "matchup", "goals_list", "fans", "goal_replay", "big_stat", "facts", "shootout", "trophy", "outro"}
 PATTERNS = {"rebound", "header_cross", "tap_in", "free_kick", "solo_run", "counter", "chip", "penalty", "penalty_rebound", "long_shot", "save"}
 
@@ -18,8 +19,9 @@ THEMA: {topic}
 <<<
 {sources}
 >>>
-   Nutze für Fakten NUR, was in diesen Quellen steht (oder was du per Google-Suche sicher bestätigst). Jede Zahl, jeder
-   Torschütze, jede Minute, jede Rückennummer, jede Torentstehung muss stimmen. Bei Unsicherheit: weglassen. Keine erfundenen Zitate.
+   Nutze für Fakten NUR, was in diesen Quellen steht. Jede Zahl, jeder
+   Torschütze, jede Minute, jede Rückennummer, jede Torentstehung muss stimmen. Bei Unsicherheit: weglassen. Keine erfundenen Zitate,
+   keine ausgeschmückten Anekdoten, die nicht in den Quellen stehen.
 2. Schreibe das Skript: 180–210 Wörter gesprochener Text, 10–13 Segmente (je 1–3 kurze Sätze).
    - Segment 1 = Hook, max. 12 Wörter, muss in 2 Sekunden packen.
    - In der Mitte ein Spannungsmoment („Doch dann…“).
@@ -64,11 +66,14 @@ Antworte NUR mit einem JSON-Block:
 ```"""
 
 
-def gemini(prompt, key):
+def gemini(prompt, key, search=None):
     last = None
-    for model, search in CONFIGS:
+    for model, srch in CONFIGS:
+        if search is not None and srch != search:
+            continue
+        search_ = srch
         body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.6}}
-        if search:
+        if search_:
             body["tools"] = [{"google_search": {}}]
         for attempt in range(2):
             try:
@@ -77,7 +82,7 @@ def gemini(prompt, key):
                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
                 data = json.load(urllib.request.urlopen(req, timeout=300))
                 parts = data["candidates"][0]["content"]["parts"]
-                print("Skript-Modell:", model, "mit Google-Suche" if search else "OHNE Google-Suche")
+                print("Modell:", model, "mit Google-Suche" if search_ else "ohne Google-Suche")
                 return "".join(p.get("text", "") for p in parts)
             except urllib.error.HTTPError as e:
                 last = f"{model}/{search}: {e.code} {e.read()[:600]}"
@@ -119,27 +124,60 @@ def check(plan):
     return errs, words
 
 
-def wiki_sources(topic, limit=14000):
-    """Wikipedia-Artikel (de + en) zum Thema holen – kostenlose, belegbare Faktenbasis."""
+def wiki_get(lang, title):
     import urllib.parse
-    q = re.sub(r"[()]", " ", topic)
-    texts, urls = [], []
-    for lang, query in (("de", q), ("en", q)):
+    u = (f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles="
+         + urllib.parse.quote(title.split("#")[0]))
+    pages = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
+    pg = next(iter(pages["query"]["pages"].values()))
+    ext = pg.get("extract", "")
+    sec = title.split("#")[1] if "#" in title else None
+    if sec and sec in ext:          # bei Abschnitt nur diesen Teil (mit etwas Kontext)
+        i = ext.index(sec)
+        ext = ext[max(0, i - 200): i + 9000]
+    return pg.get("title", title), ext
+
+
+def wiki_search(lang, query, n=2):
+    import urllib.parse
+    u = (f"https://{lang}.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit={n}&srsearch="
+         + urllib.parse.quote(query))
+    hits = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
+    return [h["title"] for h in hits["query"]["search"]]
+
+
+def wiki_sources(topic, limit=16000):
+    """Passende Wikipedia-Artikel zum Spiel holen (Titel von Gemini vorgeschlagen, per Suche abgesichert)."""
+    import urllib.parse
+    titles = []
+    try:
+        txt = gemini("Nenne die exakten Titel der Wikipedia-Artikel, die genau dieses Fußballspiel am ausführlichsten beschreiben "
+                     "(eigener Spielartikel, sonst das Turnier-/Saisonartikel mit Abschnitt zum Spiel). Antworte nur mit JSON: "
+                     '{"de": ["Titel", ...], "en": ["Title", ...]} (je max. 2).\nSpiel: ' + topic, os.environ["GEMINI_API_KEY"], search=False)
+        js = json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+        titles = [("de", x) for x in js.get("de", [])[:2]] + [("en", x) for x in js.get("en", [])[:2]]
+    except Exception as e:
+        print("Titelvorschlag fehlgeschlagen:", e)
+    q = topic
+    for a_, b_ in (("CL-", "UEFA Champions League "), ("WM-", "Fußball-Weltmeisterschaft "), ("WM ", "Fußball-Weltmeisterschaft "),
+                   ("EM-", "Fußball-Europameisterschaft "), ("EM ", "Fußball-Europameisterschaft ")):
+        q = q.replace(a_, b_)
+    q = re.sub(r"[()]", " ", q)
+    try:
+        titles += [("de", x) for x in wiki_search("de", q, 1)]
+    except Exception as e:
+        print("Wikipedia-Suche:", e)
+    texts, urls, seen = [], [], set()
+    for lang, title in titles:
         try:
-            u = (f"https://{lang}.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=2&srsearch="
-                 + urllib.parse.quote(query))
-            hits = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
-            for h in hits["query"]["search"][:2]:
-                title = h["title"]
-                u2 = (f"https://{lang}.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles="
-                      + urllib.parse.quote(title))
-                pages = json.load(urllib.request.urlopen(urllib.request.Request(u2, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=30))
-                ext = next(iter(pages["query"]["pages"].values())).get("extract", "")
-                if ext:
-                    texts.append(f"### {title} ({lang})\n{ext[:6000]}")
-                    urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_")))
+            real, ext = wiki_get(lang, title)
         except Exception as e:
-            print("Wikipedia-Fehler:", e)
+            print("Wikipedia-Fehler:", title, e); continue
+        if not ext or (lang, real) in seen:
+            continue
+        seen.add((lang, real))
+        texts.append(f"### {real} ({lang})\n{ext[:7000]}")
+        urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(real.replace(" ", "_")))
     print("Quellen:", urls)
     return "\n\n".join(texts)[:limit], urls
 

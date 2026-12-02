@@ -216,6 +216,11 @@ def check(plan, src):
             sc["darts"] = [d for d in sc.get("darts", []) if re.match(r"^(T|D|S)?([1-9]|1\d|20)$|^(BULL|S25|25)$", str(d).upper())][:3]
             if not sc["darts"]:
                 errs.append("board ohne gültige Darts")
+    words_n = set(_E[2:]) | set(_Z[2:]) | {"hundert", "tausend"}
+    for sg in segs:
+        hit = [w for w in re.findall(r"[a-zäöüß]+", sg.get("text", "").lower()) if w in words_n or w.endswith(("zehn", "zig", "ßig"))]
+        if hit:
+            errs.append(f"Zahlen im Feld text als Ziffern schreiben: {hit}")
     bad = numbers_ok(plan, src)
     if bad:
         errs.append(f"Zahlen nicht in den Quellen: {bad}")

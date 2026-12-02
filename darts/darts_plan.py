@@ -1,9 +1,9 @@
 """Daily Checkout 180: Thema für den nächsten Termin wählen und plan.json schreiben.
 
-python darts/darts_plan.py out/plan.json [--mode riddle|preview|drama] [--topic "..."] [--score 121]
+python darts/darts_plan.py out/plan.json [--mode preview|drama] [--topic "..."]
 
-Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM) bzw. Vorschau/Legenden-Fakten,
-                  18:00 = Checkout-Rätsel (komplett berechnet, keine KI-Fakten nötig).
+Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
+                  18:00 = Spieler/Rekord-Folge aus darts/topics.txt. (Keine Checkout-Rätsel.)
 """
 import datetime as dt, itertools, json, os, random, re, sys, urllib.parse, urllib.request
 
@@ -302,7 +302,7 @@ def drama_plan():
 def choose_mode(slot):
     d = slot.date()
     if slot.hour >= 15:
-        return "riddle"
+        return "preview"
     if WM_START < d <= WM_END + dt.timedelta(days=1) and d not in (dt.date(2026, 12, 25), dt.date(2026, 12, 26)):
         return "drama"
     return "preview"
@@ -328,9 +328,13 @@ def main():
         except SystemExit as e:
             print("Vorschau fehlgeschlagen:", e)
             plan = None
-    if plan is None:
+    if plan is None and mode == "riddle":
         sc = arg("--score")
         plan = riddle_plan(int(sc) if sc else None)
+    if plan is None:
+        print("Kein brauchbares Thema – dieser Termin wird ausgelassen.")
+        open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
+        return
     for sg in plan["segments"]:
         sg.setdefault("spoken", None)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)

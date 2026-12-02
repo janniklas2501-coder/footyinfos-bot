@@ -16,7 +16,7 @@ on:
         type: boolean
         default: true
       mode:
-        description: "riddle / preview / drama (leer = automatisch nach Uhrzeit)"
+        description: "preview / drama (leer = automatisch nach Uhrzeit)"
         default: ""
       topic:
         description: "Vorschau-Thema erzwingen (Zeile aus darts/topics.txt)"

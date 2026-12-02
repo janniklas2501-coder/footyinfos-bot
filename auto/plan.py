@@ -6,7 +6,7 @@ import json, os, re, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Die Google-Suche ist im Gratis-Kontingent gesperrt (429) – Fakten kommen aus Wikipedia.
-CONFIGS = [("gemini-3.8-flash", False), ("gemini-3-flash-preview", False)]
+CONFIGS = [("gemini-3.8-flash", False), ("gemini-3-flash-preview", False), ("gemini-2.5-flash", False)]
 TYPES = {"hook", "matchup", "goals_list", "fans", "goal_replay", "big_stat", "facts", "shootout", "trophy", "outro"}
 PATTERNS = {"rebound", "header_cross", "tap_in", "free_kick", "solo_run", "counter", "chip", "penalty", "penalty_rebound", "long_shot", "save"}
 

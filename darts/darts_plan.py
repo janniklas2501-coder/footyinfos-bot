@@ -224,13 +224,16 @@ def check(plan, src):
 def ask(prompt, src):
     key = os.environ["GEMINI_API_KEY"]
     plan, errs = None, ["noch nicht erzeugt"]
-    for attempt in range(3):
+    import time
+    for attempt in range(4):
         try:
             txt = gemini(prompt if attempt == 0 else prompt + "\n\nKORRIGIERE diese Fehler der letzten Antwort: " + "; ".join(errs), key)
             plan = extract(txt)
         except Exception as e:
-            errs = [f"kein gültiges JSON: {e}"]
+            errs = [f"kein gültiges JSON: {str(e)[:200]}"]
             print(errs)
+            if "503" in str(e) or "429" in str(e):
+                time.sleep(90)   # Gemini überlastet – kurz warten
             continue
         if plan.get("none"):
             return plan

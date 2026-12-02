@@ -153,8 +153,19 @@ def next_topic():
     raise SystemExit("Keine offenen Themen mehr!")
 
 
+def slot_taken():
+    sys.path.insert(0, os.path.dirname(__file__))
+    from publish import next_slot
+    posted = json.load(open(f"{ROOT}/state/posted.json"))
+    return next_slot().strftime("%Y-%m-%d_%H%M") in posted
+
+
 def main():
     out = sys.argv[1]
+    if os.environ.get("DRY_RUN") != "1" and slot_taken():
+        print("Termin schon belegt – nichts zu tun.")
+        open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
+        return
     topic = sys.argv[sys.argv.index("--topic") + 1] if "--topic" in sys.argv else next_topic()
     print("Thema:", topic)
     key = os.environ["GEMINI_API_KEY"]

@@ -1,8 +1,14 @@
 name: Tägliches Video
 on:
   schedule:
-    - cron: "10 9 * * *"    # ~10:10 Uhr (Winter) -> Post 12:00
-    - cron: "10 16 * * *"   # ~17:10 Uhr (Winter) -> Post 19:00
+    # Mehrere Startzeiten, weil GitHub geplante Läufe oft verspätet oder gar nicht startet.
+    # Doppelte Posts verhindert state/posted.json (Termin schon belegt -> Lauf beendet sich).
+    - cron: "5 9 * * *"     # 10:05 Uhr (Winter) -> Post 12:00
+    - cron: "35 9 * * *"
+    - cron: "5 10 * * *"
+    - cron: "5 16 * * *"    # 17:05 Uhr (Winter) -> Post 19:00
+    - cron: "35 16 * * *"
+    - cron: "5 17 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -30,18 +36,22 @@ jobs:
           mkdir -p render/voices && B=https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/thorsten/high
           curl -sfL -o render/voices/de_DE-thorsten-high.onnx $B/de_DE-thorsten-high.onnx || true
           curl -sfL -o render/voices/de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json || true
-      - name: Skript schreiben (Gemini + Google-Suche)
+      - name: Skript schreiben (Gemini + Wikipedia)
+        id: plan
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: |
           if [ -n "${{ github.event.inputs.topic }}" ]; then python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; else python auto/plan.py out/plan.json; fi
       - name: Video rendern
+        if: steps.plan.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Orus' }}
           PLAN: ${{ github.workspace }}/out/plan.json
         run: cd render && python build.py episode_auto ../out --tts gemini --model voices/de_DE-thorsten-high.onnx
       - name: Veröffentlichen (Buffer)
+        if: steps.plan.outputs.skip != '1'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}

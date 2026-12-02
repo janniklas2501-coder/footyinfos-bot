@@ -1,0 +1,204 @@
+{
+ "title": "Das grausamste Finale aller Zeiten: Man United vs. Bayern 1999! 😱🏆",
+ "caption": "Drei Minuten Nachspielzeit veränderten den Fußball für immer 🤯\nBayern traf zweimal Aluminium, ehe Uniteds Joker zuschlugen.\nWar das das dramatischste Champions-League-Finale der Geschichte?",
+ "hashtags": "#cl1999 #mufc #fcbayern #solskjaer #championsleague #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Manchester_United",
+  "https://de.wikipedia.org/wiki/Thomas_M%C3%BCller",
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_1999"
+ ],
+ "teams": {
+  "A": {
+   "short": "MUN",
+   "name": "Manchester United",
+   "color": "#DA020E",
+   "color2": null
+  },
+  "B": {
+   "short": "FCB",
+   "name": "Bayern München",
+   "color": "#BEC2C8",
+   "color2": "#182B53"
+  }
+ },
+ "segments": [
+  {
+   "text": "Drei Minuten Nachspielzeit brachen einer ganzen Generation das Herz.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "CL-FINALE 1999",
+    "big": "2 : 1",
+    "line": "DREI MINUTEN NACHSPIELZEIT",
+    "reveal_word": "Herz",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Champions-League-Finale 1999 in Barcelona: Manchester United trifft auf Bayern München.",
+   "spoken": "Tschämpions-Liig-Finale 1999 in Barcelona: Mantschester Junaited trifft auf Bayern München.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Barcelona 1999",
+    "place": "Camp Nou"
+   }
+  },
+  {
+   "text": "Schon in der 6. Minute zirkelt Mario Basler einen Freistoß frech ins Torwarteck. Eins zu null!",
+   "spoken": "Schon in der sechsten Minute zirkelt Mario Basler einen Freistoß frech ins Torwarteck. Eins zu null!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Basler",
+     "num": 14
+    },
+    "assist": null,
+    "keeper": "Schmeichel",
+    "target": "bottom_right",
+    "minute": "6'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Torwarteck",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Bayern dominiert die Partie. Scholl lupft an den Pfosten, Jancker trifft per Fallrückzieher die Latte.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "2x ALU",
+    "small": "Pfosten und Latte"
+   }
+  },
+  {
+   "text": "In München bereiten die Fans längst die Meisterfeier vor, die Trophäe ist bereits rot-weiß geschmückt.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sing",
+    "banner": "BAYERN SIEGT!",
+    "cue_word": "Meisterfeier"
+   }
+  },
+  {
+   "text": "Die reguläre Spielzeit ist abgelaufen. Drei Minuten Nachspielzeit werden angezeigt. Doch dann nimmt das Schicksal seinen Lauf.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "NACHSPIELZEIT",
+    "items": [
+     {
+      "big": "90. MIN",
+      "sub": "Bayern führt 1:0",
+      "cue": "reguläre"
+     },
+     {
+      "big": "+3 MIN",
+      "sub": "Nachspielzeit",
+      "cue": "Drei"
+     }
+    ]
+   }
+  },
+  {
+   "text": "91. Minute: Ecke Beckham, Schmeichel stürmt mit nach vorn. Giggs verzieht, aber Joker Sheringham staubt ab!",
+   "spoken": "Einundneunzigste Minute: Ecke Beckham, Schmeichel stürmt mit nach vorn. Giggs verzieht, aber Joker Scherringhäm staubt ab!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Sheringham",
+     "num": 10
+    },
+    "assist": {
+     "name": "Giggs",
+     "num": 11
+    },
+    "keeper": "Kahn",
+    "target": "bottom_right",
+    "minute": "90+1'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "staubt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Bayern steht unter Schock, alle rechnen mit Verlängerung. Doch United bekommt noch eine Ecke.",
+   "spoken": "Bayern steht unter Schock, alle rechnen mit Verlängerung. Doch Junaited bekommt noch eine Ecke.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "UNITED!",
+    "cue_word": "United"
+   }
+  },
+  {
+   "text": "93. Minute: Wieder flankt Beckham, Sheringham verlängert per Kopf und Ole Gunnar Solskjær stochert den Ball unter die Latte!",
+   "spoken": "Dreiundneunzigste Minute: Wieder flankt Beckham, Scherringhäm verlängert per Kopf und Ule Gunnar Sulschär stochert den Ball unter die Latte!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Solskjær",
+     "num": 20
+    },
+    "assist": {
+     "name": "Sheringham",
+     "num": 10
+    },
+    "keeper": "Kahn",
+    "target": "top_left",
+    "minute": "90+3'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "Latte",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Ungläubige Ekstase in Rot, bittere Tränen bei den Bayern. Sammy Kuffour schlägt weinend auf den Rasen ein.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sad",
+    "banner": "FASSUNGSLOS",
+    "cue_word": "Tränen"
+   }
+  },
+  {
+   "text": "Manchester United holt sensationell das historische Triple und krönt eine unvergessliche Nacht.",
+   "spoken": "Mantschester Junaited holt sensationell das historische Trippel und krönt eine unvergessliche Nacht.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "TRIPLE-SIEGER",
+    "sub": "Manchester United 1999"
+   }
+  },
+  {
+   "text": "Hast du dieses Spiel damals live gesehen? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "FINALE 1999",
+    "line2": "DIE DRAMATIK",
+    "question": "Hast du es live gesehen?"
+   }
+  }
+ ],
+ "topic": "CL-Finale 1999: Manchester United – FC Bayern 2:1 (zwei Tore in der Nachspielzeit)"
+}

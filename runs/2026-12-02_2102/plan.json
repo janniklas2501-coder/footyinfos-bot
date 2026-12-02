@@ -1,0 +1,255 @@
+{
+ "title": "Das größte WM-Finale aller Zeiten! Argentinien vs. Frankreich 🇦🇷🇫🇷",
+ "caption": "Ein Finale für die Geschichtsbücher! 🤯\nFrankreich holte einen Rückstand von zwei Toren auf, aber Messi und Argentinien schlugen im Elfmeterschießen zu.\nHättet ihr gedacht, dass dieses Spiel so ausgeht?",
+ "hashtags": "#wm2022 #argentinien #frankreich #messi #mbappe #fussball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+ ],
+ "teams": {
+  "A": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#75AADB",
+   "color2": null
+  },
+  "B": {
+   "short": "FRA",
+   "name": "Frankreich",
+   "color": "#002395",
+   "color2": null
+  }
+ },
+ "segments": [
+  {
+   "text": "Das absolut wildeste WM-Finale der gesamten Fußballgeschichte im Lusail Stadium!",
+   "spoken": "Das absolut wildeste Weltmeisterschaftsfinale der gesamten Fußballgeschichte im Lusail Stadium!",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE 2022",
+    "big": "3:3",
+    "line": "Ein Spiel für die Ewigkeit",
+    "reveal_word": "WM-Finale",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Vor fast neunzigtausend Zuschauern stehen sich Argentinien und Titelverteidiger Frankreich gegenüber.",
+   "spoken": "Vor fast neunzigtausend Zuschauern stehen sich Argentinien und Titelverteidiger Frankreich gegenüber.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-FINALE 2022",
+    "headline": "Katar 2022",
+    "place": "Lusail Stadium"
+   }
+  },
+  {
+   "text": "In der 23. Minute bringt Superstar Lionel Messi die Albiceleste per Elfmeter mit 1 zu 0 in Führung.",
+   "spoken": "In der dreiundzwanzigsten Minute bringt Superstar Lionel Messi die Albiceleste per Elfmeter mit eins zu null in Führung.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Hugo Lloris",
+    "target": "bottom_left",
+    "minute": "23'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nur kurz darauf, in der 36. Minute, erhöht Ángel Di María nach einem blitzsauberen Konter auf 2 zu 0 für Argentinien!",
+   "spoken": "Nur kurz darauf, in der sechsunddreißigsten Minute, erhöht Angel Di Maria nach einem blitzsauberen Konter auf zwei zu null für Argentinien!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Ángel Di María",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Hugo Lloris",
+    "target": "bottom_right",
+    "minute": "36'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "Konter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Frankreich bringt fast das gesamte Spiel über keinen einzigen Schuss aufs Tor – bis zur dramatischen Schlussphase.",
+   "spoken": "Frankreich bringt fast das gesamte Spiel über keinen einzigen Schuss aufs Tor, bis zur dramatischen Schlussphase.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "81 MIN",
+    "small": "Kein Torschuss lange Zeit"
+   }
+  },
+  {
+   "text": "Doch dann schlägt Kylian Mbappé eiskalt zu: Erst verwandelt er einen Elfmeter in der 80. Minute.",
+   "spoken": "Doch dann schlägt Kylian Mbappe eiskalt zu: Erst verwandelt er einen Elfmeter in der achtzigsten Minute.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Emiliano Martínez",
+    "target": "bottom_right",
+    "minute": "80'",
+    "score_before": "2 : 0",
+    "score_after": "2 : 1",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Und nur 97 Sekunden später gleicht Mbappé mit einem absoluten Traumtor zum 2 zu 2 aus!",
+   "spoken": "Und nur siebenundneunzig Sekunden später gleicht Mbappe mit einem absoluten Traumtor zum zwei zu zwei aus!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Emiliano Martínez",
+    "target": "top_right",
+    "minute": "81'",
+    "score_before": "2 : 1",
+    "score_after": "2 : 2",
+    "goal_word": "Traumtor",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Es geht in die Verlängerung, wo Lionel Messi in der 108. Minute zum vermeintlichen 3 zu 2 abstaubt.",
+   "spoken": "Es geht in die Verlängerung, wo Lionel Messi in der hundertachten Minute zum vermeintlichen drei zu zwei abstaubt.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Hugo Lloris",
+    "target": "center",
+    "minute": "108'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "abstaubt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Aber das unendliche Drama ist noch nicht vorbei, denn in der 118. Minute trifft Mbappé per Elfmeter zum 3 zu 3.",
+   "spoken": "Aber das unendliche Drama ist noch nicht vorbei, denn in der hundertachtzehnten Minute trifft Mbappe per Elfmeter zum drei zu drei.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kylian Mbappé",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Emiliano Martínez",
+    "target": "bottom_left",
+    "minute": "118'",
+    "score_before": "3 : 2",
+    "score_after": "3 : 3",
+    "goal_word": "Elfmeter",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Das Elfmeterschießen beginnt und die Nerven im Stadion sind zum Zerreißen gespannt.",
+   "spoken": "Das Elfmeterschießen beginnt und die Nerven im Stadion sind zum Zerreißen gespannt.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Kylian Mbappé",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Lionel Messi",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 2
+   }
+  },
+  {
+   "text": "Die Anspannung steigt ins Unermessliche, während die nächsten Schützen antreten.",
+   "spoken": "Die Anspannung steigt ins Unermessliche, während die nächsten Schützen antreten.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Kylian Mbappé",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Lionel Messi",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 2
+   }
+  },
+  {
+   "text": "Argentinien behält die Kontrolle, verwandelt souverän und holt sich den verdienten Weltmeistertitel.",
+   "spoken": "Argentinien behält die Kontrolle, verwandelt souverän und holt sich den verdienten Weltmeistertitel.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Argentinien 2022"
+   }
+  },
+  {
+   "text": "War das das beste Fußballspiel aller Zeiten? Schreibs jetzt in die Kommentare!",
+   "spoken": "War das das beste Fußballspiel aller Zeiten? Schreibs jetzt in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "WELTMEISTER",
+    "line2": "ARGENTINIEN",
+    "question": "Beste Finale ever?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 2022: Argentinien – Frankreich 3:3, Sieg im Elfmeterschießen"
+}

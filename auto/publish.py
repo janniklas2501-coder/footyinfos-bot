@@ -7,19 +7,21 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Europe/Berlin")
-SLOTS = [12, 19]
+SLOTS = [int(x) for x in os.environ.get("SLOTS", "12,19").split(",")]
+STATE = os.environ.get("STATE_DIR", f"{ROOT}/state")
+SUFFIX = os.environ.get("VIDEO_SUFFIX", "")
 USER = os.environ.get("GITHUB_USER", "janniklas2501-coder")
 VREPO = f"{USER}/footyinfos-videos"
 
 
-BASE_TAGS = ["#fußball", "#footyinfos", "#fußballgeschichte", "#legendärespiele"]
+BASE_TAGS = os.environ.get("BASE_TAGS", "#fußball #footyinfos #fußballgeschichte #legendärespiele").split()
 
 
 def hashtags(plan):
     """Passende Hashtags: von Gemini (Teams, Wettbewerb, Spieler) + feste Kanal-Tags, ohne Doppelte, max. 9."""
     import re
     tags = re.findall(r"#[\wäöüÄÖÜß]+", plan.get("hashtags", ""))
-    for tm in plan.get("teams", {}).values():
+    for tm in (plan.get("teams") or {}).values():
         name = re.sub(r"[^\wäöüÄÖÜß]", "", tm.get("name", "").replace("FC", "").replace(" ", ""))
         if name:
             tags.append("#" + name.lower())
@@ -101,7 +103,7 @@ def main():
     plan = json.load(open(f"{out}/plan.json", encoding="utf-8"))
     slot = next_slot()
     key = slot.strftime("%Y-%m-%d_%H%M")
-    posted = json.load(open(f"{ROOT}/state/posted.json"))
+    posted = json.load(open(f"{STATE}/posted.json"))
     if key in posted:
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return
     caption = f"{plan.get('caption') or plan['title']}\n\n{hashtags(plan)}".strip()[:2150]
@@ -111,7 +113,7 @@ def main():
         dry = True
     url, post_id = None, None
     if not dry:
-        url = upload_video(f"{out}/video.mp4", f"{key}.mp4")
+        url = upload_video(f"{out}/video.mp4", f"{key}{SUFFIX}.mp4")
         ch = tiktok_channel()
         due = max(slot, dt.datetime.now(TZ) + dt.timedelta(minutes=10)).astimezone(dt.timezone.utc)
         q = ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: customScheduled, "
@@ -127,8 +129,8 @@ def main():
     print(json.dumps(rec, ensure_ascii=False, indent=1))
     if not dry:
         posted[key] = rec
-        json.dump(posted, open(f"{ROOT}/state/posted.json", "w"), ensure_ascii=False, indent=1)
-        with open(f"{ROOT}/state/done.txt", "a", encoding="utf-8") as f:
+        json.dump(posted, open(f"{STATE}/posted.json", "w"), ensure_ascii=False, indent=1)
+        with open(f"{STATE}/done.txt", "a", encoding="utf-8") as f:
             f.write(plan["topic"] + "\n")
     summ = os.environ.get("GITHUB_STEP_SUMMARY")
     if summ:

@@ -33,7 +33,7 @@ def tts_piper(text, path, model):
 
 GEMINI_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 GEMINI_VOICE = os.environ.get("GEMINI_VOICE", "Orus")
-STYLE = ("Read the following German text aloud as a native German football documentary narrator: "
+STYLE = os.environ.get("TTS_STYLE") or ("Read the following German text aloud as a native German football documentary narrator: "
          "energetic, gripping, fast-paced but clear, perfect German pronunciation of player names. "
          "Do not read this instruction.\n\n")
 
@@ -232,6 +232,9 @@ def frame_svg(fi):
             body = (f'<g transform="translate({-u*W:.0f} 0)">{body}</g>'
                     f'<g transform="translate({(1-u)*W:.0f} 0)">{nxt}</g>'
                     f'<rect x="{(1-u)*W - 14:.0f}" y="0" width="28" height="{H}" fill="{GOLD}"/>')
+        elif kind == "flash":
+            body = nxt if u > 0.5 else body
+            body += f'<rect width="{W}" height="{H}" fill="#fff" opacity="{max(0.0, 1 - abs(u - 0.5) * 2.2):.2f}"/>'
         else:  # ball rollt durchs Bild (Logo-Übergang)
             x = -200 + u * (W + 400)
             body += (f'<clipPath id="wp"><rect x="0" y="0" width="{max(0, x):.0f}" height="{H}"/></clipPath>'

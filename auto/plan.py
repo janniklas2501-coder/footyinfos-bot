@@ -194,7 +194,8 @@ def next_topic():
 def slot_taken():
     sys.path.insert(0, os.path.dirname(__file__))
     from publish import next_slot
-    posted = json.load(open(f"{ROOT}/state/posted.json"))
+    from publish import STATE
+    posted = json.load(open(f"{STATE}/posted.json"))
     return next_slot().strftime("%Y-%m-%d_%H%M") in posted
 
 

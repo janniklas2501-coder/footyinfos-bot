@@ -1,0 +1,76 @@
+{
+ "topic": "Der Neun-Darter: das perfekte Leg",
+ "title": "The 9-Dart Finish: Pure Darts Perfection! 🎯",
+ "caption": "501 points in just 9 throws is the ultimate dream! 🎯\nFrom Phil Taylor to Luke Littler, these are the legends of the perfect leg.\nWho threw your favorite nine-darter?",
+ "hashtags": "darts ninedarter philtaylor lukelittler pdc",
+ "segments": [
+  {
+   "text": "9 darts. 501 points. Pure perfection!",
+   "spoken": "Nine darts. Five hundred and one points. Pure perfection!",
+   "scene": {
+    "type": "hook",
+    "top": "THE PERFECT LEG",
+    "big": "9",
+    "line": "Pure perfection!",
+    "reveal_word": "perfection"
+   }
+  },
+  {
+   "text": "There have been 114 perfect legs in televised history.",
+   "spoken": "There have been one hundred and fourteen perfect legs in televised history.",
+   "scene": {
+    "type": "stat",
+    "top": "TELEVISED TOTAL",
+    "big": "114",
+    "small": "Perfect legs thrown"
+   }
+  },
+  {
+   "text": "John Lowe hit the first in 1984.",
+   "spoken": "John Lowe hit the first in nineteen eighty-four.",
+   "scene": {
+    "type": "facts",
+    "title": "THE PIONEER",
+    "items": [
+     {
+      "big": "John Lowe",
+      "sub": "First in 1984",
+      "cue": "Lowe"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Phil Taylor dominates the record books with 11!",
+   "spoken": "Phil Taylor dominates the record books with eleven!",
+   "scene": {
+    "type": "stat",
+    "top": "THE RECORD",
+    "big": "11",
+    "small": "Phil Taylor"
+   }
+  },
+  {
+   "text": "Luke Littler hit one just before his 17th birthday.",
+   "spoken": "Luke Littler hit one just before his seventeenth birthday.",
+   "scene": {
+    "type": "stat",
+    "top": "YOUNGEST EVER",
+    "big": "17th",
+    "small": "Luke Littler"
+   }
+  },
+  {
+   "text": "Who hit the greatest 9-darter ever? Drop it in the comments!",
+   "spoken": "Who hit the greatest nine-darter ever? Drop it in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Greatest 9-darter?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nine-dart_finish"
+ ]
+}

@@ -192,7 +192,7 @@ def mir(path, m):
 
 # ----- Originalgetreue Tore: Gemini beschreibt den echten Spielzug in Metern -----
 MX, MY = 14.4, 19.0            # Einheiten pro Meter (quer / Richtung Tor), passend zu den Linien der Taktiktafel
-SPEED = {"pass": 22, "cross": 20, "long_ball": 24, "shot": 30, "volley": 30, "header": 14, "dribble": 6.5, "run": 6.5,
+SPEED = {"pass": 22, "cross": 20, "long_ball": 24, "shot": 30, "volley": 30, "header": 20, "dribble": 6.5, "run": 6.5,
          "rebound": 12, "save": 12, "tap_in": 18, "chip": 14, "free_kick": 24, "penalty": 28}
 
 
@@ -297,7 +297,12 @@ def play_spec(P):
         c = KEEPER2 if (a.get("role") == "keeper" and a.get("team") == "def") else KEEPER if a.get("role") == "keeper" else col.get(a.get("team"), col["att"])
         nm = (a.get("name") or "").split()[-1].upper() if a.get("name") else None
         lab = nm if a.get("role") in ("scorer", "assist", "keeper") else None
-        x = dict(color=c, num=a.get("num", 1 if a.get("role") == "keeper" else ""), path=path)
+        tm_ = team(att if a.get("team") == "att" else dfn)
+        look = dict(skin=a.get("skin"), hair=a.get("hair"), foot=a.get("foot"),
+                    shorts=tm_.get("shorts"), socks=tm_.get("socks"))
+        if a.get("role") == "keeper" and tm_.get("keeper"):
+            c = tm_["keeper"]
+        x = dict(color=c, num=a.get("num", 1 if a.get("role") == "keeper" else ""), path=path, look=look)
         if a.get("role") == "keeper":
             x["keeper"] = True
         if lab:
@@ -313,7 +318,7 @@ def play_spec(P):
         evs.append((gu, "save", "PFOSTEN!", 560, 640))
     elif res == "miss":
         evs.append((gu, "save", "DANEBEN!", 560, 640))
-    return dict(finish=True, att_color=col["att"], goal_u=gu_eff, sync=(P.get("goal_word") or "", gu), touch_events=ev,
+    return dict(finish=bool(P.get("key")), att_color=col["att"], goal_u=gu_eff, sync=(P.get("goal_word") or "", gu), touch_events=ev,
                 score_before=P.get("score_before", ""), score_after=P.get("score_after", ""), minute=P.get("minute", ""),
                 tokens=tok, ball=bl, events=evs, goal_text="TOR!")
 
@@ -426,7 +431,7 @@ def replay_spec(P):
         for x in tok:
             if x.get("keeper"):
                 x["path"] = [(q[0], q[1] if q[0] < gu - 0.1 else lerp(540, gx, 0.55), q[2]) for q in x["path"]]
-    return dict(finish=True, att_color=A, goal_u=gu, sync=(P.get("goal_word") or sn, gu if gu <= 1 else 0.62), score_before=P.get("score_before", ""),
+    return dict(finish=bool(P.get("key")), att_color=A, goal_u=gu, sync=(P.get("goal_word") or sn, gu if gu <= 1 else 0.62), score_before=P.get("score_before", ""),
                 score_after=P.get("score_after", ""), minute=P.get("minute", ""), tokens=tok, ball=bl, events=ev,
                 goal_text=P.get("goal_text", "TOR!"))
 

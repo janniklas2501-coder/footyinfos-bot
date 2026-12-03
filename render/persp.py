@@ -87,38 +87,97 @@ def goal_front(cam):
             f'fill="none" stroke="#fff" stroke-width="{w:.1f}" stroke-linejoin="round"/>')
 
 
-def player(px, py, s, color, num, pose, phase, label=None):
-    """Spieler von hinten. Füße bei (px,py), s = Pixel pro Welt-Einheit."""
+SKIN = {"light": "#f2cba8", "medium": "#d9a27a", "tan": "#b47a52", "dark": "#7a4a2e"}
+HAIR = {"black": "#1b1410", "brown": "#4a3222", "blond": "#d8b35e", "red": "#b0522a", "grey": "#9b9b9b", "bald": None}
+
+
+def _leg(hx, hy, thigh_a, shin_a, sock, skin, boot, L=24):
+    """Bein aus Oberschenkel + Unterschenkel (Winkel in Grad, 0 = senkrecht nach unten)."""
+    kx = hx + L * math.sin(math.radians(thigh_a)); ky = hy + L * math.cos(math.radians(thigh_a))
+    fx = kx + L * math.sin(math.radians(shin_a)); fy = ky + L * math.cos(math.radians(shin_a))
+    return (f'<line x1="{hx:.1f}" y1="{hy:.1f}" x2="{kx:.1f}" y2="{ky:.1f}" stroke="{skin}" stroke-width="11" stroke-linecap="round"/>'
+            f'<line x1="{kx:.1f}" y1="{ky:.1f}" x2="{fx:.1f}" y2="{fy:.1f}" stroke="{sock}" stroke-width="10" stroke-linecap="round"/>'
+            f'<ellipse cx="{fx:.1f}" cy="{fy + 2:.1f}" rx="7" ry="4.5" fill="{boot}"/>'), (fx, fy)
+
+
+def player(px, py, s, color, num, pose, phase, label=None, look=None, kp=None):
+    """Spieler von hinten. Füße bei (px,py), s = Pixel pro Welt-Einheit.
+    look: skin, hair, foot ('right'|'left'), shorts, socks. kp: Fortschritt der Ballberührung (-1 Ausholen .. 0 Treffen .. 1 Durchschwingen)."""
+    look = look or {}
     k = PLAYER * s / 100.0
-    leg = math.sin(phase) * 28
-    arm = -math.sin(phase) * 30
-    lift = 0
-    rl, ll = leg, -leg
-    if pose == "kick":
-        rl, ll, arm = -55, 10, 40
-    elif pose == "head":
-        lift, rl, ll, arm = 26, 35, -20, -150
-    elif pose == "cheer":
-        lift, rl, ll, arm = 10 + 8 * abs(math.sin(phase)), 15, -15, -165
-    shorts = "#1b1b1b" if lum(color) > 0.6 else "#ffffff"
+    skin = SKIN.get(look.get("skin"), look.get("skin") if str(look.get("skin", "")).startswith("#") else SKIN["medium"])
+    hair = HAIR.get(look.get("hair"), "#2b1d14") if look.get("hair") != "bald" else None
+    shorts = look.get("shorts") or ("#1b1b1b" if lum(color) > 0.6 else "#ffffff")
+    socks = look.get("socks") or color
+    boot = "#111" if lum(color) > 0.3 else "#e8e8e8"
     numc = "#111" if lum(color) > 0.6 else "#fff"
-    g = (f'<g transform="translate({px:.1f} {py:.1f}) scale({k:.3f})">'
-         f'<ellipse cx="0" cy="0" rx="20" ry="5" fill="#000" opacity="0.3"/>'
-         f'<g transform="translate(0 {-lift})">'
-         f'<rect x="-13" y="-44" width="11" height="44" rx="5" fill="#f1c39b" transform="rotate({ll:.0f} -7 -44)"/>'
-         f'<rect x="2" y="-44" width="11" height="44" rx="5" fill="#f1c39b" transform="rotate({rl:.0f} 7 -44)"/>'
-         f'<rect x="-15" y="-52" width="30" height="16" rx="5" fill="{shorts}"/>'
-         f'<rect x="-28" y="-80" width="9" height="34" rx="4.5" fill="{color}" transform="rotate({arm:.0f} -23 -78)"/>'
-         f'<rect x="19" y="-80" width="9" height="34" rx="4.5" fill="{color}" transform="rotate({-arm:.0f} 23 -78)"/>'
-         f'<rect x="-19" y="-84" width="38" height="38" rx="12" fill="{color}" stroke="#000" stroke-opacity="0.15" stroke-width="2"/>'
-         f'<text x="0" y="-56" font-family="Montserrat" font-weight="900" font-size="20" fill="{numc}" text-anchor="middle">{num}</text>'
-         f'<circle cx="0" cy="-95" r="12" fill="#f1c39b"/><path d="M-12 -95 A12 12 0 0 1 12 -95 L12 -90 Q0 -86 -12 -90Z" fill="#3b2a20"/>'
-         f'</g></g>')
+    right = look.get("foot", "right") != "left"
+    lift, lean, arm_l, arm_r = 0.0, 0.0, 0.0, 0.0
+    # Standard: Laufen
+    sw = math.sin(phase)
+    L = dict(th=sw * 22, sh=sw * 22 + 30 * max(0, -sw))
+    R = dict(th=-sw * 22, sh=-sw * 22 + 30 * max(0, sw))
+    arm_l, arm_r = -sw * 35, sw * 35
+    if pose == "stand":
+        L = dict(th=-4, sh=-4); R = dict(th=4, sh=4); arm_l = arm_r = 8
+    if pose == "kick" and kp is not None:
+        # Von hinten: Ausholen = Unterschenkel klappt hoch, Treffen = Bein gestreckt, Durchschwingen = Fuß steigt nach vorn
+        if kp < 0:
+            th, sh = 10 * (-kp), 10 + 120 * (-kp)
+            lift_foot = 0
+        else:
+            th, sh = -10 * kp, -10 * kp
+            lift_foot = 22 * min(1, kp)
+        kick = dict(th=th, sh=sh, up=lift_foot)
+        plant = dict(th=6 if right else -6, sh=6 if right else -6)
+        if right:
+            R, L = kick, plant
+        else:
+            L, R = kick, plant
+        arm_l, arm_r = (-60, 30) if right else (-30, 60)
+        lean = (-6 if right else 6) * (1 - abs(kp))
+    elif pose == "head":
+        lift = 26 * math.sin(math.pi * clamp((kp if kp is not None else 0) * 0.5 + 0.5))
+        L = dict(th=-25, sh=40); R = dict(th=25, sh=-40)
+        arm_l, arm_r = -70, 70
+    elif pose == "cheer":
+        lift = 10 + 8 * abs(math.sin(phase))
+        arm_l, arm_r = -160, 160
+        L = dict(th=-10, sh=20); R = dict(th=10, sh=-20)
+    g = [f'<g transform="translate({px:.1f} {py:.1f}) scale({k:.3f})">',
+         f'<ellipse cx="0" cy="2" rx="22" ry="5" fill="#000" opacity="0.3"/>',
+         f'<g transform="translate(0 {-lift:.1f}) rotate({lean:.1f} 0 -50)">']
+    for side, leg in ((-1, L), (1, R)):
+        hx, hy = side * 7, -50 - leg.get("up", 0)
+        # Kniebeuge von hinten: Unterschenkel wird kürzer/höher gezeichnet
+        bend = clamp(abs(leg["sh"] - leg["th"]) / 130)
+        hx2 = hx
+        ky = hy + 24
+        fy = ky + 24 * (1 - 1.6 * bend) - leg.get("up", 0) * 0.6
+        g.append(f'<line x1="{hx:.1f}" y1="{hy:.1f}" x2="{hx2:.1f}" y2="{ky:.1f}" stroke="{skin}" stroke-width="11" stroke-linecap="round"/>'
+                 f'<line x1="{hx2:.1f}" y1="{ky:.1f}" x2="{hx2 + side*2:.1f}" y2="{fy:.1f}" stroke="{socks}" stroke-width="10" stroke-linecap="round"/>'
+                 + (f'<ellipse cx="{hx2 + side*2:.1f}" cy="{fy + 2:.1f}" rx="6" ry="{4.5 + 5*bend:.1f}" fill="{boot}"/>'))
+    g.append(f'<rect x="-16" y="-58" width="32" height="18" rx="6" fill="{shorts}"/>')
+    g.append(f'<line x1="-22" y1="-78" x2="{-22 + 26*math.sin(math.radians(arm_l)):.1f}" y2="{-78 + 26*math.cos(math.radians(arm_l)):.1f}" '
+             f'stroke="{color}" stroke-width="9" stroke-linecap="round"/>'
+             f'<line x1="22" y1="-78" x2="{22 + 26*math.sin(math.radians(arm_r)):.1f}" y2="{-78 + 26*math.cos(math.radians(arm_r)):.1f}" '
+             f'stroke="{color}" stroke-width="9" stroke-linecap="round"/>'
+             f'<circle cx="{-22 + 30*math.sin(math.radians(arm_l)):.1f}" cy="{-78 + 30*math.cos(math.radians(arm_l)):.1f}" r="4.5" fill="{skin}"/>'
+             f'<circle cx="{22 + 30*math.sin(math.radians(arm_r)):.1f}" cy="{-78 + 30*math.cos(math.radians(arm_r)):.1f}" r="4.5" fill="{skin}"/>')
+    g.append(f'<rect x="-20" y="-88" width="40" height="34" rx="11" fill="{color}" stroke="#000" stroke-opacity="0.15" stroke-width="2"/>'
+             f'<text x="0" y="-62" font-family="Montserrat" font-weight="900" font-size="22" fill="{numc}" text-anchor="middle">{num}</text>'
+             f'<rect x="-5" y="-94" width="10" height="8" fill="{skin}"/>'
+             f'<circle cx="0" cy="-102" r="12" fill="{skin}"/>'
+             f'<ellipse cx="-12" cy="-101" rx="2.5" ry="4" fill="{skin}"/><ellipse cx="12" cy="-101" rx="2.5" ry="4" fill="{skin}"/>')
+    if hair:
+        g.append(f'<path d="M-12.5 -103 A12.5 12.5 0 0 1 12.5 -103 L12 -97 Q0 -92 -12 -97Z" fill="{hair}"/>')
+    g.append('</g></g>')
+    out = "".join(g)
     if label:
-        g += (f'<g transform="translate({px:.1f} {py - (PLAYER + 14) * s - lift*k:.1f})">'
-              f'<rect x="{-len(label)*11-16}" y="-22" width="{len(label)*22+32}" height="40" rx="20" fill="{NAVY}" stroke="{GOLD}" stroke-width="3"/>'
-              + txt(0, 6, label, 24, "#fff", 800) + '</g>')
-    return g
+        out += (f'<g transform="translate({px:.1f} {py - (PLAYER + 16) * s - lift*k:.1f})">'
+                f'<rect x="{-len(label)*11-16}" y="-22" width="{len(label)*22+32}" height="40" rx="20" fill="{NAVY}" stroke="{GOLD}" stroke-width="3"/>'
+                + txt(0, 6, label, 24, "#fff", 800) + '</g>')
+    return out
 
 
 def events(spec):
@@ -187,17 +246,20 @@ def finish_view(spec, u, t, p, ripple, cam_xy):
                 dive = spec["keeper_dive"](u)
             side = 1 if tx > x else -1
             k = PLAYER * s / 285.0
+            lk = tk.get("look") or {}
             out += (f'<g transform="translate({px:.1f} {py:.1f}) scale({k * (-side):.3f} {k:.3f})">'
-                    + keeper_front(0, -130, dive, t, 8, p, tk["color"]) + '</g>')
+                    + keeper_front(0, -130, dive, t, 8, p, tk["color"], SKIN.get(lk.get("skin"), "#f1c39b"),
+                                   HAIR.get(lk.get("hair"), "#6b4a2a") if lk.get("hair") != "bald" else None, tk.get("num", 1)) + '</g>')
             continue
-        pose, ph = "run", (t * 11 + j) if moving else 0
+        pose, ph, kp = ("run", t * 11 + j, None) if moving else ("stand", 0, None)
         for eu, ej, kindk in ev:
-            if ej == j and eu - 0.035 <= u <= eu + 0.03:
+            if ej == j and eu - 0.045 <= u <= eu + 0.035:
                 pose = kindk
+                kp = (u - eu) / (0.045 if u < eu else 0.035)
         if gu <= 1 and u > gu + 0.04 and tk["color"] == spec.get("att_color"):
             pose, ph = "cheer", t * 9 + j
         lab = tk.get("label") if tk.get("label") and tk["label_u"][0] <= u <= tk["label_u"][1] else None
-        out += player(px, py, s, tk["color"], tk["num"], pose, ph, lab)
+        out += player(px, py, s, tk["color"], tk["num"], pose, ph, lab, tk.get("look"), kp)
     return out
 
 

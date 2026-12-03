@@ -47,12 +47,16 @@ THEMA: {topic}
         (Positionen dürfen geschätzt sein, müssen aber zum beschriebenen Tor passen: wer flankt/passt von wo, wo steht der Schütze,
         Schussart, Ecke). Koordinaten aus Sicht des angreifenden Teams: x = -34 (linke Seitenlinie) .. 0 (Mitte) .. +34 (rechts),
         y = Abstand zur Torlinie (Elfmeterpunkt = 11, Strafraumgrenze = 16.5, Fünfer = 5.5).
-        "play": {{"actors": [{{"id": "kurz", "team": "att"|"def", "name": "Voller Name" oder null, "num": Rückennummer,
-                              "role": "scorer"|"assist"|"keeper"|null, "start": [x, y], "moves": [[x, y, sekunde], ...] (optional)}}],
+        "play": {{"actors": [{{"id": "kurz", "team": "att"|"def", "name": "Voller Name" oder null, "num": Rückennummer in diesem Spiel,
+                              "role": "scorer"|"assist"|"keeper"|null, "start": [x, y], "moves": [[x, y, sekunde], ...] (optional),
+                              "foot": "right"|"left" (Fuß, mit dem er hier schießt/passt), "skin": "light"|"medium"|"tan"|"dark",
+                              "hair": "black"|"brown"|"blond"|"red"|"grey"|"bald" (Aussehen damals, für eine Comicfigur)}}],
                  "touches": [{{"by": "id", "at": [x, y], "kind": "pass"|"cross"|"long_ball"|"dribble"|"shot"|"volley"|"header"|"chip"|"free_kick"|"penalty"|"save"|"rebound", "height": "low"|"high"}}],
                  "goal": {{"x": -3.66..3.66 (Einschlag quer, aus Schützensicht), "h": 0..2.44 (Höhe)}},
                  "result": "goal"|"saved"|"post"|"miss", "banner": "ELFMETER!"|"FREISTOSS!"|null}}
         Für große Chancen ohne Tor (Pfosten, vergeben, gehalten) ebenfalls goal_replay mit passendem result und score_after = score_before.
+        "key": true NUR für die wirklich entscheidenden Momente (Siegtor, später Ausgleich, entscheidende Parade/Elfmeter) – max. 2–3
+        pro Video. Diese bekommen eine animierte Nahaufnahme mit Spielerfiguren; alle anderen Tore/Chancen bleiben auf der Taktiktafel.
         "team" der Szene = das Team, das in dieser Szene angreift (auch bei vergebenen Chancen); actors mit team "att" gehören zu diesem
         Team, "def" zum verteidigenden Team (dessen Torwart hat role "keeper").
         Regeln: 3–7 Spieler (Torwart mit role "keeper" immer dabei, Schütze, Vorlagengeber, 1–3 Verteidiger nah am Geschehen).
@@ -68,7 +72,8 @@ THEMA: {topic}
    - trophy: team, title (max 12 Zeichen), sub (max 24 Zeichen)
    - outro: line1 (max 14), line2 (max 14), question (max 24)
    Szene 1 ist immer hook, die letzte immer outro. Nutze möglichst viele goal_replay-Szenen für die entscheidenden Tore.
-4. Teams: A = erstes Team im Thema. short = 3 Buchstaben, color = Haupt-Trikotfarbe IN DIESEM SPIEL als Hex, color2 = Streifenfarbe oder null.
+4. Teams: A = erstes Team im Thema. short = 3 Buchstaben, color = Haupt-Trikotfarbe IN DIESEM SPIEL als Hex, color2 = Streifenfarbe oder null,
+   shorts / socks = Hosen- und Stutzenfarbe in diesem Spiel (Hex), keeper = Trikotfarbe des Torwarts (Hex).
 
 Antworte NUR mit einem JSON-Block:
 ```json
@@ -76,7 +81,7 @@ Antworte NUR mit einem JSON-Block:
  "caption": "TikTok-Caption, 2–3 kurze Zeilen (zusammen max. 220 Zeichen), getrennt mit \\n: Zeile 1 = neugierig machender Satz mit 1 Emoji, der nicht das Ende verrät; Zeile 2 = ein überraschender Fakt aus dem Spiel; Zeile 3 = Frage an die Zuschauer, die zu Kommentaren einlädt",
  "hashtags": "5–6 passende Hashtags: Teams, Wettbewerb+Jahr (z. B. #wm2014), wichtigste Spieler; klein geschrieben",
  "sources": ["URL", "URL"],
- "teams": {{"A": {{"short": "...", "name": "...", "color": "#......", "color2": null}}, "B": {{...}}}},
+ "teams": {{"A": {{"short": "...", "name": "...", "color": "#......", "color2": null, "shorts": "#......", "socks": "#......", "keeper": "#......"}}, "B": {{...}}}},
  "segments": [{{"text": "...", "spoken": null, "scene": {{"type": "...", ...}}}}]}}
 ```"""
 
@@ -136,6 +141,11 @@ def check(plan, topic=""):
         errs.append("Szene 1 muss hook sein")
     if segs and segs[-1].get("scene", {}).get("type") != "outro":
         errs.append("letzte Szene muss outro sein")
+    keys = [x for x in segs if x.get("scene", {}).get("key")]
+    if not keys and any(x.get("scene", {}).get("type") == "goal_replay" for x in segs):
+        errs.append("kein Moment mit key: true markiert (entscheidendes Tor/Parade bekommt Nahaufnahme)")
+    if len(keys) > 3:
+        errs.append(f"{len(keys)} key-Momente – höchstens 3")
     if "elfmeterschießen" in topic.lower():
         so = [s for s in segs if s.get("scene", {}).get("type") == "shootout"]
         if len(so) < 2:
@@ -284,6 +294,10 @@ def main():
     for sg in plan["segments"]:
         if sg["scene"].get("type") == "goal_replay":
             sg["scene"]["goal_text"] = "TOR!"
+    goals = [sg["scene"] for sg in plan["segments"] if sg["scene"].get("type") == "goal_replay"
+             and (sg["scene"].get("play") or {}).get("result", "goal") == "goal"]
+    if goals and not any(sg["scene"].get("key") for sg in plan["segments"]):
+        goals[-1]["key"] = True          # mindestens das letzte Tor als Nahaufnahme
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     json.dump(plan, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

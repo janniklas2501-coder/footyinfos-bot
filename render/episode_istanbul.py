@@ -346,7 +346,7 @@ def s_dudek(t, d, p):
     return sub
 
 
-def keeper_front(x, y, dive, t, wob_amp, p, shirt=LIV_K):
+def keeper_front(x, y, dive, t, wob_amp, p, shirt=LIV_K, skin="#f1c39b", hair="#6b4a2a", num=1):
     wob = math.sin(t * 13) * wob_amp * (1 - dive)
     return (f'<g transform="translate({x:.0f} {y}) rotate({-75*dive + wob*0.25:.1f})">'
             f'<rect x="-28" y="40" width="22" height="90" rx="11" fill="#1b1b1b" transform="rotate({wob:.1f} -16 40)"/>'
@@ -356,8 +356,9 @@ def keeper_front(x, y, dive, t, wob_amp, p, shirt=LIV_K):
             f'<rect x="40" y="-60" width="80" height="26" rx="13" fill="{shirt}" transform="rotate({35 - wob*1.5:.1f} 45 -48)"/>'
             f'<circle cx="-122" cy="{-47}" r="20" fill="#f4f4f4" transform="rotate({-35 + wob*1.5:.1f} -45 -48)"/>'
             f'<circle cx="122" cy="{-47}" r="20" fill="#f4f4f4" transform="rotate({35 - wob*1.5:.1f} 45 -48)"/>'
-            + txt(0, 15, "1", 54, "#1b1b1b")
-            + f'<circle cx="0" cy="-108" r="46" fill="#f1c39b"/><path d="M-46 -116 Q0 -170 46 -116 Q20 -136 0 -134 Q-20 -136 -46 -116Z" fill="#6b4a2a"/>'
+            + txt(0, 15, str(num), 54, "#1b1b1b")
+            + f'<circle cx="0" cy="-108" r="46" fill="{skin}"/>'
+            + (f'<path d="M-46 -116 Q0 -170 46 -116 Q20 -136 0 -134 Q-20 -136 -46 -116Z" fill="{hair}"/>' if hair else "")
             + face(0, -104, 46, 1.0 if dive >= 1 else 0.2) + '</g>')
 
 

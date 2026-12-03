@@ -1,0 +1,99 @@
+{
+ "topic": "Die WM zieht um: Great Hall im Ally Pally und 128 Spieler",
+ "title": "Die Darts-WM zieht um! 🎯 128 Spieler & Millionen-Jackpot",
+ "caption": "Der Ally Pally wird 2027 noch größer! 🏟️\n128 Spieler kämpfen in der Great Hall um 5 Millionen Pfund.\nBist du bereit für den neuen Wahnsinn?",
+ "hashtags": "#dartswm #allypally #lukelittler #pdc #dartsdeutschland",
+ "segments": [
+  {
+   "text": "128 Spieler! Die Darts-WM sprengt alle Grenzen.",
+   "spoken": "einhundertachtundzwanzig Spieler! Die Darts-We-Em sprengt alle Grenzen.",
+   "scene": {
+    "type": "hook",
+    "top": "DARTS-WM 2027",
+    "big": "128",
+    "line": "Spieler sprengen Grenzen",
+    "reveal_word": "Spieler"
+   }
+  },
+  {
+   "text": "Nach 19 Jahren zieht die Party 2027 in die riesige Great Hall um.",
+   "spoken": "Nach neunzehn Jahren zieht die Party zweitausendsiebenundzwanzig in die riesige Greit Holl um.",
+   "scene": {
+    "type": "facts",
+    "title": "DER UMZUG",
+    "items": [
+     {
+      "big": "Great Hall",
+      "sub": "Erstmals seit 19 Jahren",
+      "cue": "Hall"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Das bedeutet Platz für 180.000 Fans im Ally Pally.",
+   "spoken": "Das bedeutet Platz für einhundertachtzigtausend Fans im Alli Palli.",
+   "scene": {
+    "type": "stat",
+    "top": "KAPAZITÄT",
+    "big": "180.000",
+    "small": "Tickets verfügbar"
+   }
+  },
+  {
+   "text": "Es geht um 5.000.000 Pfund Preisgeld. Der Sieger kriegt 1.000.000!",
+   "spoken": "Es geht um fünf Millionen Pfund Preisgeld. Der Sieger kriegt eine Million!",
+   "scene": {
+    "type": "facts",
+    "title": "REKORD-BONUS",
+    "items": [
+     {
+      "big": "5 Mio. £",
+      "sub": "Gesamt-Preisgeld",
+      "cue": "Preisgeld"
+     },
+     {
+      "big": "1 Mio. £",
+      "sub": "Für den Weltmeister",
+      "cue": "kriegt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Luke Littler kommt als Champion zurück. Er fegte Gian van Veen 7:1 weg.",
+   "spoken": "Luk Litler kommt als Tschempien zurück. Er fegte Chian fan Feen sieben zu eins weg.",
+   "scene": {
+    "type": "duel",
+    "label": "FINALE 2026",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Gian van Veen",
+     "country": "NED",
+     "avg": null
+    },
+    "score": "7:1",
+    "winner": "1",
+    "decider": false,
+    "result_word": "weg"
+   }
+  },
+  {
+   "text": "Ist die Great Hall besser? Schreib's in die Kommentare!",
+   "spoken": "Ist die Greit Holl besser? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Great Hall besser?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://en.wikipedia.org/wiki/Alexandra_Palace"
+ ]
+}

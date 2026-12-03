@@ -67,7 +67,12 @@ def kf_lin(path, u):
     return path[-1][1:]
 
 
+def esc(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
 def txt(x, y, s, size, fill="#fff", weight=900, anchor="middle", extra=""):
+    s = esc(s)
     return (f'<text x="{x:.1f}" y="{y:.1f}" font-family="{FONT}" font-weight="{weight}" '
             f'font-size="{size}" fill="{fill}" text-anchor="{anchor}" {extra}>{s}</text>')
 
@@ -248,7 +253,7 @@ def subtitle(words, t):
             out = ""
             y0 = 1660 - (len(lines) - 1) * 42
             for li, ln in enumerate(lines):
-                spans = " ".join(f'<tspan fill="{GOLD if w[0] <= t else "#fff"}">{w[2]}</tspan>' for w in ln)
+                spans = " ".join(f'<tspan fill="{GOLD if w[0] <= t else "#fff"}">{esc(w[2])}</tspan>' for w in ln)
                 out += (f'<text x="540" y="{y0 + li*84}" font-family="{FONT}" font-weight="900" font-size="64" '
                         f'text-anchor="middle" xml:space="preserve" stroke="#000" stroke-width="13" '
                         f'paint-order="stroke" stroke-linejoin="round">{spans}</text>')

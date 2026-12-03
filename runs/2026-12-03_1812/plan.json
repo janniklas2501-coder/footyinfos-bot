@@ -1,0 +1,207 @@
+{
+ "title": "Das Wunder von Bern 1954 🇩🇪🏆",
+ "caption": "Das größte Fußball-Wunder aller Zeiten! 🇩🇪🏆\nUngarn war seit 31 Spielen ungeschlagen, doch dann kam dieser Regen in Bern.\nWar das der wichtigste Sieg der deutschen Geschichte?",
+ "hashtags": "#deutschland #ungarn #wm1954 #wundervonbern #fussballgeschichte #helmutrahn",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1954",
+  "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+  "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": "#000000"
+  },
+  "B": {
+   "short": "HUN",
+   "name": "Ungarn",
+   "color": "#C8102E",
+   "color2": null
+  }
+ },
+ "segments": [
+  {
+   "text": "8:3 in der Vorrunde – dieses Finale war eigentlich schon vor Anpfiff entschieden.",
+   "spoken": "Acht zu drei in der Vorrunde – dieses Finale war eigentlich schon vor Anpfiff entschieden.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE",
+    "big": "3:2",
+    "line": "Das Wunder von Bern",
+    "reveal_word": "Finale",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "4. Juli 1954, Wankdorfstadion in Bern. Die „Mächtigen Magyaren“ treffen auf den krassen Außenseiter Deutschland.",
+   "spoken": "Vierter Juli neunzehnhundertvierundfünfzig, Wankdorfstadion in Bern. Die Mächtigen Mag-jah-ren treffen auf den krassen Außenseiter Deutschland.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-Finale 1954",
+    "headline": "Bern 1954",
+    "place": "Wankdorfstadion"
+   }
+  },
+  {
+   "text": "Die Ungarn sind seit 31 Spielen ungeschlagen. Sie haben England zu Hause gedemütigt und gelten als unbesiegbar.",
+   "spoken": "Die Ungarn sind seit einunddreißig Spielen ungeschlagen. Sie haben England zu Hause gedemütigt und gelten als absolut unbesiegbar.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "31 SPIELE",
+    "small": "Ohne Niederlage"
+   }
+  },
+  {
+   "text": "Und sie legen los wie die Feuerwehr: Schon nach acht Minuten steht es 2:0 durch Puskás und Czibor.",
+   "spoken": "Und sie legen los wie die Feuerwehr: Schon nach acht Minuten steht es zwei zu null durch Fe-renz Pusch-kasch und Sol-tan Zih-bor.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "6'",
+      "scorer": "Ferenc Puskás",
+      "team": "B"
+     },
+     {
+      "minute": "8'",
+      "scorer": "Zoltán Czibor",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ganz Deutschland rechnet mit einer weiteren Packung. Doch dann passiert in diesem Regen von Bern etwas Unglaubliches.",
+   "spoken": "Ganz Deutschland rechnet mit einer weiteren Packung. Doch dann passiert in diesem Regen von Bern etwas absolut Unglaubliches.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "WIR GLAUBEN DRAN",
+    "cue_word": "Unglaubliches"
+   }
+  },
+  {
+   "text": "In der 10. Minute grätscht Max Morlock den Ball mit letztem Einsatz zum 1:2-Anschluss in die Maschen.",
+   "spoken": "In der zehnten Minute grätscht Max Morlock den Ball mit letztem Einsatz zum eins zu zwei Anschluss in die Maschen.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Morlock",
+     "num": 13
+    },
+    "assist": null,
+    "keeper": "Gro-schitsch",
+    "target": "bottom_right",
+    "minute": "10'",
+    "score_before": "0 : 2",
+    "score_after": "1 : 2",
+    "goal_word": "Maschen",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Nur acht Minuten später herrscht Chaos nach einer Ecke. Helmut Rahn steht goldrichtig und erzielt den Ausgleich!",
+   "spoken": "Nur acht Minuten später herrscht Chaos nach einer Ecke. Helmut Rahn steht goldrichtig und erzielt den sensationellen Ausgleich!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Rahn",
+     "num": 12
+    },
+    "assist": null,
+    "keeper": "Gro-schitsch",
+    "target": "center",
+    "minute": "18'",
+    "score_before": "1 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "Ausgleich",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Ungarn drückt wütend, trifft Pfosten und Latte, aber die deutsche Abwehr um Werner Liebrich hält mit Glück stand.",
+   "spoken": "Ungarn drückt wütend, trifft Pfosten und Latte, aber die deutsche Abwehr um Werner Lie-brich hält mit viel Glück stand.",
+   "scene": {
+    "type": "facts",
+    "title": "DRAMA PUR",
+    "items": [
+     {
+      "big": "ALUMINIUM",
+      "sub": "Pfosten und Latte",
+      "cue": "Pfosten"
+     },
+     {
+      "big": "ABWEHRSCHLACHT",
+      "sub": "Liebrich kämpft",
+      "cue": "Liebrich"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dann bricht die 84. Minute an. Aus dem Hintergrund müsste Rahn schießen... Rahn schießt!",
+   "spoken": "Dann bricht die vierundachtzigste Minute an. Aus dem Hintergrund müsste Rahn schießen... Rahn schießt!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "TOR FÜR UNS!",
+    "cue_word": "schießt"
+   }
+  },
+  {
+   "text": "Der Ball schlägt flach im Eck ein! Unfassbar, Deutschland führt mit 3:2 gegen die beste Mannschaft der Welt.",
+   "spoken": "Der Ball schlägt flach im Eck ein! Unfassbar, Deutschland führt mit drei zu zwei gegen die beste Mannschaft der Welt.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Rahn",
+     "num": 12
+    },
+    "assist": null,
+    "keeper": "Gro-schitsch",
+    "target": "bottom_left",
+    "minute": "84'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "führt",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Abpfiff! Das Wunder von Bern ist perfekt. Dieser Sieg war für Deutschland das Zeichen des Aufbruchs.",
+   "spoken": "Abpfiff! Das Wunder von Bern ist perfekt. Dieser Sieg war für Deutschland das Zeichen des Aufbruchs.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Das Wunder von Bern"
+   }
+  },
+  {
+   "text": "War das der wichtigste Sieg der deutschen Geschichte? Schreib es in die Kommentare!",
+   "spoken": "War das der wichtigste Sieg der deutschen Geschichte? Schreib es in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DER GRÖSSTE",
+    "line2": "SIEG ALLER ZEITEN?",
+    "question": "Was denkst du?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 1954: Deutschland – Ungarn 3:2 (Das Wunder von Bern)"
+}

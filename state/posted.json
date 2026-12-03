@@ -44,5 +44,14 @@
   "buffer_id": "6b1163262cb063da83e47ea3",
   "length": 71.1,
   "dry_run": false
+ },
+ "2026-12-04_1200": {
+  "topic": "WM-Finale 1954: Deutschland – Ungarn 3:2 (Das Wunder von Bern)",
+  "title": "Das Wunder von Bern 1954 🇩🇪🏆",
+  "slot": "2026-12-04T12:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-04_1200.mp4",
+  "buffer_id": "6b11b107b350f86725651681",
+  "length": 79.8,
+  "dry_run": false
  }
 }

@@ -35,5 +35,14 @@
   "buffer_id": "6b108c94801c4f3cc413b761",
   "length": 74.3,
   "dry_run": false
+ },
+ "2026-12-03_1900": {
+  "topic": "CL-Halbfinale 2019: FC Liverpool – FC Barcelona 4:0 nach 0:3 im Hinspiel",
+  "title": "Liverpools Wunder von Anfield 🔴🔥",
+  "slot": "2026-12-03T19:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-03_1900.mp4",
+  "buffer_id": "6b1163262cb063da83e47ea3",
+  "length": 71.1,
+  "dry_run": false
  }
 }

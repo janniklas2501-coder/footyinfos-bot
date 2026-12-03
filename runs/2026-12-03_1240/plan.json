@@ -1,0 +1,214 @@
+{
+ "title": "Liverpools Wunder von Anfield 🔴🔥",
+ "caption": "0:3 im Hinspiel verloren? Kein Problem für Klopp! 😱\nDivock Origi und Gini Wijnaldum schreiben Geschichte gegen Messi und Co.\nWar das die größte CL-Aufholjagd aller Zeiten? Schreib's uns! 👇",
+ "hashtags": "#liverpool #barcelona #championsleague #cl2019 #klopp #anfield",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2018/19"
+ ],
+ "teams": {
+  "A": {
+   "short": "LFC",
+   "name": "FC Liverpool",
+   "color": "#C8102E",
+   "color2": null
+  },
+  "B": {
+   "short": "FCB",
+   "name": "FC Barcelona",
+   "color": "#DDFD2E",
+   "color2": null
+  }
+ },
+ "segments": [
+  {
+   "text": "0:3 gegen Messi? Liverpool sagt: Halt mein Bier!",
+   "spoken": "Null zu drei gegen Messi? Liverpool sagt: Halt mein Bier!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-HALBFINALE",
+    "big": "4 : 0",
+    "line": "DAS WUNDER VON ANFIELD",
+    "reveal_word": "Bier",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Champions League Halbfinale 2019. Anfield Road. Liverpool gegen Barcelona.",
+   "spoken": "Champions League Halbfinale zweitausendneunzehn. Anfield Road. Liverpool gegen Barcelona.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "ANFIELD 2019",
+    "place": "Anfield Road"
+   }
+  },
+  {
+   "text": "In der 7. Minute geht es los. Henderson scheitert erst an Ter Stegen, aber Divock Origi staubt ab!",
+   "spoken": "In der siebten Minute geht es los. Henderson scheitert erst an Ter Schteegen, aber Die-vock O-rii-gi staubt ab!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Origi",
+     "num": 27
+    },
+    "assist": {
+     "name": "Henderson",
+     "num": 14
+    },
+    "keeper": "Ter Stegen",
+    "target": "bottom_right",
+    "minute": "7'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "ab",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Das ganze Stadion kocht, doch Barcelona wirkt noch sicher. Immerhin fehlen den Reds noch drei Tore.",
+   "spoken": "Das ganze Stadion kocht, doch Barcelona wirkt noch sicher. Immerhin fehlen den Reds noch drei Tore gegen den großen Favoriten.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "BELIEVE",
+    "cue_word": "kocht"
+   }
+  },
+  {
+   "text": "Zur Pause steht es 1:0. Jürgen Klopp bringt Georginio Wijnaldum. Ein Wechsel, der alles verändern sollte.",
+   "spoken": "Zur Pause steht es eins zu null. Jürgen Klopp bringt Dschordschinio Wei-nal-dum. Ein Wechsel, der alles verändern sollte.",
+   "scene": {
+    "type": "facts",
+    "title": "DER WECHSEL",
+    "items": [
+     {
+      "big": "HALBZEIT",
+      "sub": "Wijnaldum kommt ins Spiel",
+      "cue": "Wechsel"
+     }
+    ]
+   }
+  },
+  {
+   "text": "54. Minute. Eine scharfe Flanke von rechts, Wijnaldum rauscht heran und drückt ihn rein!",
+   "spoken": "Vierundfünfzigste Minute. Eine scharfe Flanke von rechts, Wei-nal-dum rauscht heran und drückt ihn rein!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Wijnaldum",
+     "num": 5
+    },
+    "assist": {
+     "name": "Alexander-Arnold",
+     "num": 66
+    },
+    "keeper": "Ter Stegen",
+    "target": "center",
+    "minute": "54'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "rein",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Und dann der Doppelschlag! Nur zwei Minuten später flankt Shaqiri und Wijnaldum köpft das Ding rein!",
+   "spoken": "Und dann der Doppelschlag! Nur zwei Minuten später flankt Schat-schierie und Wei-nal-dum köpft das Ding rein!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Wijnaldum",
+     "num": 5
+    },
+    "assist": {
+     "name": "Shaqiri",
+     "num": 23
+    },
+    "keeper": "Ter Stegen",
+    "target": "top_left",
+    "minute": "56'",
+    "score_before": "2 : 0",
+    "score_after": "3 : 0",
+    "goal_word": "rein",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "3:0! Der Vorsprung ist weg. Messi schaut fassungslos zu, wie Anfield komplett ausrastet.",
+   "spoken": "Drei zu null! Der Vorsprung aus dem Hinspiel ist weg. Messi schaut fassungslos zu, wie Anfield komplett ausrastet.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "SCHOCK",
+    "small": "0:3 Vorsprung verspielt"
+   }
+  },
+  {
+   "text": "79. Minute. Ecke für Liverpool. Alle sortieren sich noch, die Barca-Abwehr schläft tief und fest.",
+   "spoken": "Neunundsiebzigste Minute. Ecke für Liverpool. Alle sortieren sich noch, die Barsa-Abwehr schläft tief und fest.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sad",
+    "banner": "WHAT IS HAPPENING",
+    "cue_word": "schläft"
+   }
+  },
+  {
+   "text": "Alexander-Arnold schaltet blitzschnell. Pass auf Origi, der völlig frei steht – TOR! Das Wunder ist perfekt!",
+   "spoken": "Alexander-Arnold schaltet blitzschnell. Pass auf O-rii-gi, der völlig frei steht – TOR! Das Wunder ist perfekt!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Origi",
+     "num": 27
+    },
+    "assist": {
+     "name": "Alexander-Arnold",
+     "num": 66
+    },
+    "keeper": "Ter Stegen",
+    "target": "top_right",
+    "minute": "79'",
+    "score_before": "3 : 0",
+    "score_after": "4 : 0",
+    "goal_word": "TOR",
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Liverpool gewinnt 4:0 und zieht ins Finale ein. Später holen sie sich gegen Tottenham sogar den Titel.",
+   "spoken": "Liverpool gewinnt vier zu null und zieht ins Finale ein. Später holen sie sich gegen Tottenham sogar den Titel.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "CHAMPION",
+    "sub": "Sieger 2019"
+   }
+  },
+  {
+   "text": "War das das krasseste Comeback aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "LIVERPOOL",
+    "line2": "WUNDER",
+    "question": "Größtes Comeback?"
+   }
+  }
+ ],
+ "topic": "CL-Halbfinale 2019: FC Liverpool – FC Barcelona 4:0 nach 0:3 im Hinspiel"
+}

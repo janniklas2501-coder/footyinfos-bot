@@ -1,0 +1,94 @@
+{
+ "topic": "News: Littler hadert mit WM-Los",
+ "pick": 12,
+ "title": "Luke Littler fassungslos! 😱 Schock-Los bei der WM-Auslosung",
+ "caption": "Luke Littler unter Schock! 🎯\nDer Superstar trifft direkt auf einen Ex-Weltmeister.\nWas sagst du zu diesem Hammer-Los? 👇",
+ "hashtags": "#dartswm #lukelittler #christiankist #allypally #dartsnews",
+ "segments": [
+  {
+   "text": "Luke Littler unter Schock!",
+   "spoken": "Luk Litler unter Schock!",
+   "scene": {
+    "type": "hook",
+    "top": "DARTS-WM",
+    "big": "2027",
+    "line": "Luke Littler fassungslos",
+    "reveal_word": "Schock"
+   }
+  },
+  {
+   "text": "Die Auslosung zur WM 2027 ist da und sie ist knallhart.",
+   "spoken": "Die Auslosung zur Weltmeisterschaft zweitausendsiebenundzwanzig ist da und sie ist knallhart.",
+   "scene": {
+    "type": "facts",
+    "title": "WM-AUSLOSUNG",
+    "items": [
+     {
+      "big": "Hammer-Los",
+      "sub": "Littler gegen Kist",
+      "cue": "knallhart"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Der Wunderknabe trifft direkt in der ersten Runde auf Christian Kist.",
+   "spoken": "Der Wunderknabe trifft direkt in der ersten Runde auf Kristian Kist.",
+   "scene": {
+    "type": "duel",
+    "label": "WM · 1. RUNDE",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Christian Kist",
+     "country": "NED",
+     "avg": null
+    },
+    "score": "0:0",
+    "winner": null,
+    "decider": false,
+    "result_word": "Kist"
+   }
+  },
+  {
+   "text": "Littler hadert öffentlich mit diesem Hammer-Los gegen den Niederländer.",
+   "spoken": "Litler hadert öffentlich mit diesem Hammer Los gegen den Niederländer.",
+   "scene": {
+    "type": "stat",
+    "top": "LITTLER-FRUST",
+    "big": "HAMMER",
+    "small": "Hadert mit dem Los"
+   }
+  },
+  {
+   "text": "Denn Kist ist ein ehemaliger Weltmeister und verdammt gefährlich!",
+   "spoken": "Denn Kist ist ein ehemaliger Weltmeister und verdammt gefährlich!",
+   "scene": {
+    "type": "facts",
+    "title": "GEGNER-CHECK",
+    "items": [
+     {
+      "big": "Ex-Champ",
+      "sub": "Christian Kist",
+      "cue": "Weltmeister"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Kann die Nummer 1 diesen Brocken direkt wegräumen? Schreib's in die Kommentare!",
+   "spoken": "Kann die Nummer eins diesen Brocken direkt wegräumen? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Packt Littler das?"
+   }
+  }
+ ],
+ "mode": "news",
+ "sources": [
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2tjcmFMeEl6SmNHaGRSNFJ0QTVaVDRsS3lrLTBfeXQ1d3c1a3dVd3ZWS0hFa2dKSFpZT1ZVczhwSEs0cUFDRXlUcTcwNFVIWnFTRkFwYnU2eHBqWlBZYWZTYWYzNGRYR3pzcXRaTHVUd1FGclg2Q3pVai1GZEFNNEJLRXU?oc=5"
+ ]
+}

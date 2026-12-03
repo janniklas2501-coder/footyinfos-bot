@@ -161,17 +161,42 @@ def make_voice(segs, out, mode, model):
             nn = ((hi if hi is not None else len(times)) - (lo if lo is not None else -1))
             x = t0 + (t1 - t0) * nl / nn
             times[i] = (x, x + 0.2)
+    # Schnittpunkte zwischen den Sätzen: leiseste Stelle zwischen Wortende und nächstem Wortanfang
+    # (Whisper setzt Wortanfänge oft zu spät -> sonst wird die erste Silbe abgeschnitten)
+    env = np.convolve(np.abs(audio), np.ones(int(SR * 0.02)) / int(SR * 0.02), mode="same")
+
+    def cut_between(a_end, b_start):
+        lo, hi = int(max(0.0, a_end - 0.05) * SR), int(max(a_end, b_start - 0.02) * SR)
+        if hi - lo < int(SR * 0.04):
+            return max(0.0, min(a_end, b_start - 0.25))
+        seg = env[lo:hi]
+        quiet = np.where(seg <= seg.min() + 0.002)[0]
+        want = (b_start - 0.28) * SR - lo           # möglichst kurz vor dem nächsten Wort, aber in der Stille
+        return (lo + int(quiet[np.argmin(np.abs(quiet - want))])) / SR
+
+    first = [min(i for i, (s_, _) in enumerate(script) if s_ == si) for si in range(len(segs))]
+    last = [max(i for i, (s_, _) in enumerate(script) if s_ == si) for si in range(len(segs))]
+    loud = np.where(env > 0.008)[0]
+    onset = max(0.0, loud[0] / SR - 0.12) if len(loud) else 0.0
+    bounds = [min(onset, times[first[0]][0] - 0.3) if times[first[0]][0] > 0.3 else 0.0]
+    bounds[0] = max(0.0, min(bounds[0], onset))
+    for si in range(1, len(segs)):
+        bounds.append(cut_between(times[last[si - 1]][1], times[first[si]][0]))
+    bounds.append(len(audio) / SR)
+    for si in range(1, len(bounds)):
+        bounds[si] = max(bounds[si], bounds[si - 1] + 0.3)
     clips, wts = [], []
     for si in range(len(segs)):
+        st, en = bounds[si], min(bounds[si + 1], len(audio) / SR)
+        c = audio[int(st * SR):int(en * SR)].copy()
+        f = min(len(c), int(SR * 0.006))          # Mini-Ein-/Ausblenden gegen Knackser, ohne Silben zu fressen
+        if f > 1:
+            c[:f] *= np.linspace(0, 1, f); c[-f:] *= np.linspace(1, 0, f)
+        if si == 0:                                # Puffer am Videoanfang (AAC-Vorlauf, TikTok-Autoplay)
+            c = np.concatenate([np.zeros(int(SR * 0.35)), c])
+            st -= 0.35
+        clips.append(c)
         idx = [i for i, (s_, _) in enumerate(script) if s_ == si]
-        st = max(0.0, times[idx[0]][0] - 0.08)
-        en = times[idx[-1]][1] + 0.12
-        if si + 1 < len(segs):
-            nxt = times[idx[-1] + 1][0] - 0.05
-            en = min(max(en, st + 0.3), nxt) if nxt > st else en
-        else:
-            en = len(audio) / SR
-        clips.append(audio[int(st * SR):int(en * SR)])
         wts.append([(times[i][0] - st, times[i][1] - st) for i in idx])
     return clips, wts
 

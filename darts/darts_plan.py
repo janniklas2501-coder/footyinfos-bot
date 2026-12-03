@@ -216,7 +216,7 @@ def check(plan, src):
             sc["darts"] = [d for d in sc.get("darts", []) if re.match(r"^(T|D|S)?([1-9]|1\d|20)$|^(BULL|S25|25)$", str(d).upper())][:3]
             if not sc["darts"]:
                 errs.append("board ohne gültige Darts")
-    words_n = set(_E[2:]) | set(_Z[2:]) | {"hundert", "tausend"}
+    words_n = set(_E[13:]) | set(_Z[2:]) | {"hundert", "tausend"}   # kleine Zahlwörter (z. B. „Neun-Darter“) sind ok
     for sg in segs:
         hit = [w for w in re.findall(r"[a-zäöüß]+", sg.get("text", "").lower()) if w in words_n or re.fullmatch(r"(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)", w)]
         if hit:

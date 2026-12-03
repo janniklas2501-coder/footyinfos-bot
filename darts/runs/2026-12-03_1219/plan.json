@@ -1,0 +1,72 @@
+{
+ "topic": "Die WM zieht um: Great Hall im Ally Pally und 128 Spieler",
+ "title": "Darts-WM 2027: Alles wird GRÖSSER! 🎯",
+ "caption": "Der Ally Pally wird zur Mega-Arena! 🏟️\n128 Spieler kämpfen um 5 Millionen Pfund Preisgeld.\nWer wird der erste König der Great Hall? 🤔",
+ "hashtags": "dartswm, allypally, lukelittler, pdc, darts",
+ "segments": [
+  {
+   "text": "180.000 Tickets für die neue Darts-WM!",
+   "spoken": "Einhundertachtzigtausend Tickets für die neue Darts-We-Em!",
+   "scene": {
+    "type": "hook",
+    "top": "REKORD-WM",
+    "big": "180.000",
+    "line": "Tickets im Ally Pally",
+    "reveal_word": "Tickets"
+   }
+  },
+  {
+   "text": "Der Ally Pally bebt wie nie zuvor. Die PDC zieht 2027 endlich in die riesige Great Hall um.",
+   "spoken": "Der Elli Pelli bebt wie nie zuvor. Die Pe-De-Ze zieht zweitausendsiebenundzwanzig endlich in die riesige Greit Hohl um.",
+   "scene": {
+    "type": "stat",
+    "top": "NEUE LOCATION",
+    "big": "2027",
+    "small": "Umzug in die Great Hall"
+   }
+  },
+  {
+   "text": "Das Teilnehmerfeld explodiert auf 128 Profis. Es geht um satte 5 Millionen Pfund Preisgeld.",
+   "spoken": "Das Teilnehmerfeld explodiert auf einhundertachtundzwanzig Profis. Es geht um satte fünf Millionen Pfund Preisgeld.",
+   "scene": {
+    "type": "facts",
+    "title": "WM-UPGRADE",
+    "items": [
+     {
+      "big": "128",
+      "sub": "Spieler am Start",
+      "cue": "Profis"
+     },
+     {
+      "big": "£5 Mio.",
+      "sub": "Gesamtpreisgeld",
+      "cue": "Preisgeld"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Eine Million Pfund bekommt allein der neue Weltmeister. Luke Littler reist als Titelverteidiger nach London.",
+   "spoken": "Eine Million Pfund bekommt allein der neue Weltmeister. Luk Litler reist als Titelverteidiger nach London.",
+   "scene": {
+    "type": "stat",
+    "top": "DER SIEGER-CHECK",
+    "big": "£1 Mio.",
+    "small": "für den Weltmeister"
+   }
+  },
+  {
+   "text": "Wer wird in der Great Hall Weltmeister? Schreib's in die Kommentare!",
+   "spoken": "Wer wird in der Greit Hohl Weltmeister? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Wer holt den Titel?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://en.wikipedia.org/wiki/Alexandra_Palace"
+ ]
+}

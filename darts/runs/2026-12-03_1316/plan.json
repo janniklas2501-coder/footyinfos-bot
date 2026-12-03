@@ -1,0 +1,83 @@
+{
+ "topic": "Phil Taylor: Der Rekordweltmeister",
+ "title": "Phil Taylor: Der unerreichte Rekordweltmeister! 🏆",
+ "caption": "16 WM-Titel und pure Dominanz! 🎯\nWie Phil Taylor als 125:1 Außenseiter die Darts-Welt schockte.\nIst er der GOAT des Darts? 👇",
+ "hashtags": "philtaylor thepower dartswm dartslegende 180",
+ "segments": [
+  {
+   "text": "16 WM-Titel! Das ist purer Wahnsinn!",
+   "spoken": "Sechzehn We-Em-Titel! Das ist purer Wahnsinn!",
+   "scene": {
+    "type": "hook",
+    "top": "PHIL TAYLOR",
+    "big": "16x",
+    "line": "WELTMEISTER",
+    "reveal_word": "Wahnsinn"
+   }
+  },
+  {
+   "text": "1990 startete er als 125:1 Außenseiter. Im Finale besiegte er Eric Bristow mit 6:1.",
+   "spoken": "Neunzehnhundertneunzig startete er als einhundertfünfundzwanzig zu eins Außenseiter. Im Finale besiegte er E-rik Bristou mit sechs zu eins.",
+   "scene": {
+    "type": "duel",
+    "label": "WM 1990 · Finale",
+    "p1": {
+     "name": "Eric Bristow",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Phil Taylor",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "1:6",
+    "winner": "2",
+    "decider": false,
+    "result_word": "eins"
+   }
+  },
+  {
+   "text": "„The Power“ dominierte 3 Jahrzehnte lang. Er holte 214 Turniersiege und 87 Major-Titel.",
+   "spoken": "Se Pauer dominierte drei Jahrzehnte lang. Er holte zweihundertvierzehn Turniersiege und siebenundachtzig Major-Titel.",
+   "scene": {
+    "type": "facts",
+    "title": "REKORD-KARRIERE",
+    "items": [
+     {
+      "big": "214",
+      "sub": "Turniersiege",
+      "cue": "Turniersiege"
+     },
+     {
+      "big": "87",
+      "sub": "Major-Titel",
+      "cue": "Titel"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Taylor warf 11 TV-9-Darter. Eine absolute Legende des Sports.",
+   "spoken": "Täiler warf elf Te-Vau-Neun-Darter. Eine absolute Legende des Sports.",
+   "scene": {
+    "type": "stat",
+    "top": "PERFEKTION",
+    "big": "11",
+    "small": "TV-9-Darter"
+   }
+  },
+  {
+   "text": "Ist er der Größte aller Zeiten? Schreib’s in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Größter aller Zeiten?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phil_Taylor_%28darts_player%29"
+ ]
+}

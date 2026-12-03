@@ -1,0 +1,22 @@
+name: Darts Stimmproben
+on:
+  push:
+    paths: ["darts/stimmen/auswahl.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Proben erzeugen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_STYLE: "Read the following German text aloud as an energetic German darts TV commentator at the Ally Pally: punchy, excited, fast-paced but clear, short dramatic pauses before big moments, perfect German. Do not read this instruction.\n\n"
+        run: python darts/voice_samples.py $(head -1 darts/stimmen/auswahl.txt)
+      - name: Sichern
+        run: |
+          git config user.name "dailycheckout180-bot" && git config user.email "bot@users.noreply.github.com"
+          git add darts/stimmen && git commit -m "Stimmproben [skip ci]" && git pull --rebase && git push || true

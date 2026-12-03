@@ -94,7 +94,7 @@ def s_riddle(t, d, p, P):
     secs = int(P.get("seconds", 3))
     t0 = wt(p, P.get("cue_word", ""), 0.6)
     out = stage_bg(p, t, "#0f2433")
-    out += scoreboard(540, 300, score, "REST", -9, t)
+    out += scoreboard(540, 300, score, "LEFT", -9, t)
     out += board(540, 900, 330, rot=0)
     if t >= t0:
         el = t - t0
@@ -109,7 +109,7 @@ def s_riddle(t, d, p, P):
                     f'<g transform="translate(540 900) scale({1 + 0.25*(1-ease_out(frac/0.3)):.3f})">'
                     + txt(0, 70, str(n), 200, "#fff", 900) + '</g>')
         else:
-            out += pop(540, 900, t0 + secs, t, pill(0, 0, "LÖSUNG", GOLD, INK, 64), 0.4)
+            out += pop(540, 900, t0 + secs, t, pill(0, 0, "SOLUTION", GOLD, INK, 64), 0.4)
     return defs_common(p) + out + vignette(p)
 
 
@@ -139,9 +139,9 @@ def s_board(t, d, p, P):
     out += f'<g transform="translate(540 930) scale({zoom:.3f}) translate(-540 -930)">{body}</g>'
     pts = sum(parse(darts[i])[2] for i in landed)
     if start is not None:
-        out += scoreboard(540, 270, max(0, int(start) - pts), "REST", last, t)
+        out += scoreboard(540, 270, max(0, int(start) - pts), "LEFT", last, t)
     else:
-        out += scoreboard(540, 270, pts, "PUNKTE", last, t)
+        out += scoreboard(540, 270, pts, "POINTS", last, t)
     # Chips mit geworfenen Feldern
     n = len(darts)
     for i, sg in enumerate(darts):
@@ -182,18 +182,18 @@ def s_duel(t, d, p, P):
              f'<rect x="60" y="-125" width="960" height="250" rx="40" fill="#0b0f19" stroke="{border}" stroke-width="{10 if won else 4}"/>'
              + txt(110, -20, nm, 64 if len(nm) <= 14 else 50, "#fff", 900, anchor="start")
              + (flag_chip(170, 60, pl.get("country", "")) if pl.get("country") else "")
-             + (txt(250, 72, f'Ø {esc(pl.get("avg"))}', 38, "#c9cfda", 700, anchor="start") if pl.get("avg") else "")
+             + (txt(250, 72, f'AVG {esc(pl.get("avg"))}', 38, "#c9cfda", 700, anchor="start") if pl.get("avg") else "")
              + f'<rect x="790" y="-95" width="190" height="190" rx="30" fill="{NEON if won else "#1d2433"}"/>'
              + txt(885, 50, str(sc), 140, INK if won else "#ffd23f", 900) + '</g>')
         if won:
-            g += pop(860, y - 150, tb + 0.2, t, pill(0, 0, "SIEG", GOLD, INK, 40), 0.4)
+            g += pop(860, y - 150, tb + 0.2, t, pill(0, 0, "WIN", GOLD, INK, 40), 0.4)
         return g
     out += card(620, p1, c1, "1", True, 0.0)
     out += card(1160, p2, c2, "2", False, 0.15)
     out += pop(540, 890, 0.3, t, f'<circle r="78" fill="{RED}"/>' + txt(0, 22, "VS", 64, "#fff", 900), 0.4)
     if P.get("decider") and ta < t < tb + 1.2:
         k = 0.5 + 0.5 * math.sin(t * 12)
-        out += f'<g opacity="{0.6 + 0.4*k:.2f}">' + pill(540, 1400, "ENTSCHEIDUNGSSATZ", RED, "#fff", 44) + '</g>'
+        out += f'<g opacity="{0.6 + 0.4*k:.2f}">' + pill(540, 1400, "DECIDING SET", RED, "#fff", 44) + '</g>'
     return defs_common(p) + out + vignette(p)
 
 
@@ -210,7 +210,7 @@ def s_stat(t, d, p, P):
     u = ease_out((t - 0.15) / 0.9)
     if v is not None:
         dec = len(big.replace(",", ".").split(".")[1]) if "." in big.replace(",", ".") else 0
-        shown = f"{v*u:.{dec}f}".replace(".", ",") if dec else str(int(round(v * u)))
+        shown = f"{v*u:.{dec}f}"if dec else str(int(round(v * u)))
     else:
         shown = esc(big)
     out = stage_bg(p, t, "#2a1036")
@@ -226,7 +226,7 @@ def s_stat(t, d, p, P):
 def s_facts(t, d, p, P):
     items = P.get("items", [])[:3]
     out = stage_bg(p, t, "#12243d")
-    out += pop(540, 330, 0.0, t, pill(0, 0, fit(P.get("title", "FAKTEN").upper(), 20), NEON, INK, 44), 0.4)
+    out += pop(540, 330, 0.0, t, pill(0, 0, fit(P.get("title", "FACTS").upper(), 20), NEON, INK, 44), 0.4)
     n = max(1, len(items))
     for i, it in enumerate(items):
         t0 = wt(p, it.get("cue", ""), 0.3 + i * d * 0.75 / n) - 0.1
@@ -239,13 +239,13 @@ def s_facts(t, d, p, P):
 
 
 def s_outro(t, d, p, P):
-    q = fit(P.get("question", "Dein Weg?"), 28)
+    q = fit(P.get("question", "Your pick?"), 28)
     out = stage_bg(p, t, "#3a0d22")
     out += f'<g opacity="0.35">{board(540, 760, 300, rot=t * 40, numbers=False)}</g>'
     out += pop(540, 760, 0.05, t, f'<circle r="120" fill="{NEON}"/>' + txt(0, 34, "180", 92, INK, 900), 0.5)
     out += pop(540, 1150, 0.25, t, f'<rect x="-470" y="-80" width="940" height="160" rx="80" fill="#fff"/>'
                + txt(0, 20, q + " 👇", 54 if len(q) <= 20 else 42, INK, 900), 0.45)
-    out += pop(540, 1360, 0.5, t, txt(0, 0, HANDLE, 62, NEON, 800) + txt(0, 70, "Jeden Tag ein Checkout 🎯", 42, "#fff", 700), 0.45)
+    out += pop(540, 1360, 0.5, t, txt(0, 0, HANDLE, 62, NEON, 800) + txt(0, 70, "A daily dose of darts 🎯", 42, "#fff", 700), 0.45)
     return defs_common(p) + out + vignette(p)
 
 

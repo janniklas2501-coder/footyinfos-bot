@@ -37,7 +37,8 @@ env:
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"
   MIN_SECONDS: "8"
-  BASE_TAGS: "#darts #dartswm #dailycheckout180 #180 #fyp"
+  BASE_TAGS: "#darts #pdc #dailycheckout180 #180 #fyp"
+  WHISPER_LANG: "en"
 jobs:
   video:
     runs-on: ubuntu-latest
@@ -66,7 +67,7 @@ jobs:
           GEMINI_VOICE: ${{ vars.DARTS_VOICE || 'Alnilam' }}
           PLAN: ${{ github.workspace }}/out/plan.json
           VOICE_MAX: "24"
-          TTS_STYLE: "Read the following German text aloud as an energetic German darts TV commentator at the Ally Pally: punchy, excited, fast-paced but clear, short dramatic pauses before big moments, perfect German, English and Dutch player names pronounced naturally. Do not read this instruction.\n\n"
+          TTS_STYLE: "Read the following English text aloud as an energetic British darts TV commentator at the Ally Pally (Sky Sports style): punchy, excited, fast-paced but clear, short dramatic pauses before big moments, natural British English, English, Dutch and German player names pronounced naturally. Do not read this instruction.\n\n"
         run: cd render && python build.py episode_darts ../out --tts gemini
       - name: Veröffentlichen (Buffer)
         if: steps.plan.outputs.skip != '1'

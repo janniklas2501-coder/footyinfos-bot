@@ -2,7 +2,7 @@
 
 python darts/darts_plan.py out/plan.json [--mode preview|drama] [--topic "..."]
 
-Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
+Sprache: Englisch (internationales Publikum). Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
                   15:00 = Darts-News des Tages (Google-News-RSS), nur wenn es etwas Neues gibt,
                   18:00 = Spieler/Rekord-Folge aus darts/topics.txt. (Keine Checkout-Rätsel.)
 """
@@ -18,7 +18,7 @@ from publish import next_slot, STATE  # noqa: E402
 
 WM_START, WM_END = dt.date(2026, 12, 11), dt.date(2027, 1, 3)
 WM_ARTICLES = [("en", "2027 PDC World Darts Championship"), ("de", "PDC World Darts Championship 2027")]
-TAGS = "#darts #dartswm #checkout #allypally #pdc"
+TAGS = "#darts #pdc #worlddarts #checkout #allypally"
 
 # ---------------- Zahlen als Wörter (für die Stimme) ----------------
 _E = ["null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf",
@@ -131,37 +131,39 @@ def riddle_plan(score=None):
 
 
 # ---------------- Gemini-Folgen (Vorschau / WM-Drama) ----------------
-SCENE_DOC = """Szenentypen (je Segment genau eine):
- - hook: top (max 20 Zeichen, z. B. "DARTS-WM"), big (max 7 Zeichen: Zahl/Ergebnis, z. B. "4:3", "112,5", "16x"), line (max 24 Zeichen), reveal_word (Wort aus dem Segment, ab dem line erscheint)
- - duel: label (max 22, z. B. "WM · 2. Runde"), p1 {name, country (3 Buchstaben, z. B. ENG, NED, GER), avg (Average als "98,4" oder null)}, p2 {...},
-         score ("Sätze p1:p2"), winner ("1"|"2"), decider (true wenn der letzte mögliche Satz entschieden hat), result_word (Wort, bei dem das Ergebnis fällt)
- - stat: top (max 20), big (max 7, z. B. "16", "112,5"), small (max 24)
- - board: darts (Liste aus "T20", "D16", "BULL", "S5" … max 3; NUR wenn die Würfe in den Quellen genau so stehen ODER bei 180 = ["T20","T20","T20"]),
-          score_from (Restpunktzahl vor den Darts oder null), cues (je Dart ein Wort aus dem Segmenttext, bei dem er einschlägt), end_text ("180!", "CHECK!" oder null)
- - facts: title (max 18), items [{big (max 14), sub (max 32), cue (Wort aus dem Segment)}] (max 3)
- - outro: question (max 24 Zeichen, z. B. "Wer holt den Titel?")
-Segment 1 ist IMMER hook, das letzte IMMER outro."""
+SCENE_DOC = """Scene types (exactly one per segment):
+ - hook: top (max 20 chars, e.g. "WORLD CHAMPIONSHIP"), big (max 7 chars: number/result, e.g. "4-3", "112.5", "16x"), line (max 24 chars), reveal_word (word from the segment at which line appears)
+ - duel: label (max 22, e.g. "Worlds · Round 2"), p1 {name, country (3 letters, e.g. ENG, NED, GER), avg (average as "98.4" or null)}, p2 {...},
+         score ("sets p1:p2"), winner ("1"|"2"), decider (true if the last possible set decided it), result_word (word at which the result lands)
+ - stat: top (max 20), big (max 7, e.g. "16", "112.5"), small (max 24)
+ - board: darts (list of "T20", "D16", "BULL", "S5" … max 3; ONLY if the throws appear exactly like that in the sources OR for a 180 = ["T20","T20","T20"]),
+          score_from (score left before the darts, or null), cues (one word per dart from the segment text, at which it lands), end_text ("180!", "CHECK!" or null)
+ - facts: title (max 18), items [{big (max 14), sub (max 32), cue (word from the segment)}] (max 3)
+ - outro: question (max 24 chars, e.g. "Who wins it all?")
+Segment 1 is ALWAYS hook, the last one ALWAYS outro.
+All on-screen text in ENGLISH, decimals with a dot (112.5)."""
 
-JSON_DOC = """Antworte NUR mit einem JSON-Block:
+JSON_DOC = """Reply ONLY with one JSON block:
 ```json
-{"topic": "kurzer eindeutiger Schlüssel",
- "title": "TikTok-Titel mit 1 Emoji, max 80 Zeichen",
- "caption": "2–3 kurze Zeilen (max 200 Zeichen) mit \\n getrennt: neugierig machender Satz mit 1 Emoji; überraschender Fakt; Frage, die zu Kommentaren einlädt",
- "hashtags": "4–5 passende Hashtags (Spielernamen, Turnier), klein geschrieben",
+{"topic": "short unique key",
+ "title": "TikTok title in English with 1 emoji, max 80 chars",
+ "caption": "2–3 short English lines (max 200 chars) separated by \\n: curiosity hook with 1 emoji; surprising fact; question that invites comments",
+ "hashtags": "4–5 fitting English hashtags (player names, tournament), lowercase",
  "segments": [{"text": "...", "spoken": null, "scene": {"type": "...", ...}}]}
 ```"""
 
-STYLE = """Du schreibst Skripte für den TikTok-Kanal @dailycheckout180: SEHR KURZE animierte Darts-Videos (15–25 Sekunden).
-Deutsch, Du-Ansprache, wie ein mitreißender Darts-Kommentator (Sport1-Stil), kurze Sätze, Spannung, kein Gelaber.
-REGELN:
- - 45–70 Wörter gesprochen (WICHTIG: mindestens 45!), 4–6 Segmente (je 1–2 kurze Sätze).
- - In allen scene-Feldern (Namen auf Grafiken) IMMER die echte Schreibweise, z. B. "Luke Littler", "Michael van Gerwen" – die Lautschrift nur in "spoken".
- - Segment 1 = Hook, max 9 Wörter, muss SOFORT packen (Zahl, Schock, Rekord, offene Frage). Nicht mit „Heute“ oder „In diesem Video“ beginnen.
- - Kein langes Intro: die Pointe kommt spätestens bei Sekunde 15.
- - Letztes Segment: kurze Frage + „Schreib's in die Kommentare!“
- - Fakten NUR aus den Quellen unten. Jede Zahl muss genau so in den Quellen stehen. Unsicher -> weglassen. Keine erfundenen Zitate.
- - "text" mit Ziffern (z. B. „112,5 Average“, „4:3“); "spoken" alles ausgeschrieben, wie gesprochen („hundertzwölf Komma fünf“, „vier zu drei“),
-   englische/niederländische Namen so geschrieben, dass eine deutsche Stimme sie richtig ausspricht (z. B. „Litler“ bleibt, „van Gerwen“ -> „fan Cherwen“); sonst "spoken": null.
+STYLE = """You write scripts for the TikTok channel @dailycheckout180: VERY SHORT animated darts videos (15–25 seconds) for an international, English-speaking audience.
+Write in ENGLISH (British/international darts English), talk to the viewer directly ("you"), like an electric Sky Sports darts commentator: short sentences, tension, no waffle.
+Even if the topic or sources are in German, the whole script, title, caption and hashtags must be in English.
+RULES:
+ - 45–70 spoken words (IMPORTANT: at least 45!), 4–6 segments (1–2 short sentences each).
+ - In all scene fields (names on graphics) ALWAYS the real spelling, e.g. "Luke Littler", "Michael van Gerwen".
+ - Segment 1 = hook, max 9 words, must grab INSTANTLY (number, shock, record, open question). Do not start with "Today" or "In this video".
+ - No long intro: the payoff lands by second 15 at the latest.
+ - Last segment: short question + "Drop it in the comments!"
+ - Facts ONLY from the sources below. Every number must appear exactly like that in the sources. Unsure -> leave it out. No invented quotes.
+ - "text" uses digits (e.g. "112.5 average", "7-4"); "spoken" writes everything out as it is said ("one hundred and twelve point five", "seven sets to four"),
+   otherwise "spoken": null.
 """
 
 
@@ -193,37 +195,39 @@ def check(plan, src):
     errs = []
     segs = plan.get("segments", [])
     if not 3 <= len(segs) <= 7:
-        errs.append(f"{len(segs)} Segmente statt 4–6")
+        errs.append(f"{len(segs)} segments instead of 4–6")
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
     if not 26 <= words <= 80:
-        errs.append(f"{words} Wörter statt 45–70")
+        errs.append(f"{words} words instead of 45–70")
     types = {"hook", "duel", "stat", "board", "facts", "outro"}
     for i, s in enumerate(segs):
         if s.get("scene", {}).get("type") not in types:
-            errs.append(f"Segment {i+1}: unbekannter Szenentyp")
+            errs.append(f"segment {i+1}: unknown scene type")
     if segs and segs[0].get("scene", {}).get("type") != "hook":
-        errs.append("Szene 1 muss hook sein")
+        errs.append("scene 1 must be hook")
     if segs and segs[-1].get("scene", {}).get("type") != "outro":
-        errs.append("letzte Szene muss outro sein")
+        errs.append("last scene must be outro")
     for s in segs:
         sc = s.get("scene", {})
         if sc.get("type") == "duel":
             for pl in (sc.get("p1", {}), sc.get("p2", {})):
                 toks = [x for x in (pl.get("name") or "?").split() if len(x) > 2] or ["?"]
                 if not any(x.lower() in src.lower() for x in toks):
-                    errs.append(f"Spieler {pl.get('name')} steht nicht in den Quellen")
+                    errs.append(f"player {pl.get('name')} is not in the sources")
         if sc.get("type") == "board":
             sc["darts"] = [d for d in sc.get("darts", []) if re.match(r"^(T|D|S)?([1-9]|1\d|20)$|^(BULL|S25|25)$", str(d).upper())][:3]
             if not sc["darts"]:
-                errs.append("board ohne gültige Darts")
-    words_n = set(_E[13:]) | set(_Z[2:]) | {"hundert", "tausend"}   # kleine Zahlwörter (z. B. „Neun-Darter“) sind ok
+                errs.append("board without valid darts")
+    # große Zahlwörter gehören als Ziffern in "text" (kleine wie „nine-darter“ sind ok)
+    words_n = {"thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty",
+               "fifty", "sixty", "seventy", "eighty", "ninety", "hundred", "thousand"}
     for sg in segs:
-        hit = [w for w in re.findall(r"[a-zäöüß]+", sg.get("text", "").lower()) if w in words_n or re.fullmatch(r"(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)und(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)", w)]
+        hit = [w for w in re.findall(r"[a-z]+", sg.get("text", "").lower()) if w in words_n]
         if hit:
-            errs.append(f"Zahlen im Feld text als Ziffern schreiben: {hit}")
+            errs.append(f"write numbers in the text field as digits: {hit}")
     bad = numbers_ok(plan, src)
     if bad:
-        errs.append(f"Zahlen nicht in den Quellen: {bad}")
+        errs.append(f"numbers not in the sources: {bad}")
     return errs, words
 
 
@@ -233,7 +237,7 @@ def ask(prompt, src):
     import time
     for attempt in range(4):
         try:
-            txt = gemini(prompt if attempt == 0 else prompt + "\n\nKORRIGIERE diese Fehler der letzten Antwort: " + "; ".join(errs), key)
+            txt = gemini(prompt if attempt == 0 else prompt + "\n\nFIX these errors from your last answer: " + "; ".join(errs), key)
             plan = extract(txt)
         except Exception as e:
             errs = [f"kein gültiges JSON: {str(e)[:200]}"]
@@ -272,7 +276,7 @@ def preview_plan(topic=None):
     src = "\n\n".join(texts)[:15000]
     if not src:
         raise SystemExit("Keine Quellen gefunden")
-    prompt = (STYLE + f"\nTHEMA: {name}\n\nQUELLEN:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\nNutze möglichst hook, stat/facts, duel nur bei echten Duellen.\n\n" + JSON_DOC)
+    prompt = (STYLE + f"\nTOPIC (German working title, write in English): {name}\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\nPrefer hook, stat/facts; duel only for real head-to-heads.\n\n" + JSON_DOC)
     plan = ask(prompt, src)
     plan["topic"], plan["mode"], plan["sources"] = name, "preview", urls
     return plan
@@ -292,13 +296,13 @@ def drama_plan():
     if not src:
         return None
     done = sorted(x for x in read(f"{STATE}/done.txt") if x.startswith("Match"))
-    prompt = (STYLE + "\nAUFGABE: Wähle aus den Ergebnissen der laufenden Darts-WM 2026/27 (Wikitext unten) das SPANNENDSTE bereits gespielte Match, "
-              "das noch nicht behandelt wurde – bevorzugt aus der neuesten gespielten Runde: Sensation (Außenseiter schlägt Favorit), "
-              "Entscheidungssatz, Rekord-Average, Neun-Darter, Comeback. Erzähle es als Drama-Kurzvideo (hook -> duel -> stat/board -> outro).\n"
-              f"Schon behandelt (NICHT nochmal): {done or 'nichts'}\n"
-              "Wenn noch KEIN Match mit Ergebnis im Text steht, antworte nur mit {\"none\": true}.\n"
-              "topic = \"Match: Spieler1 – Spieler2 (Runde)\".\n\n"
-              f"QUELLEN:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
+    prompt = (STYLE + "\nTASK: From the results of the ongoing 2026/27 PDC World Darts Championship (wikitext below), pick the MOST DRAMATIC match already played "
+              "that has not been covered yet – preferably from the latest round played: upset (underdog beats favourite), "
+              "deciding set, record average, nine-darter, comeback. Tell it as a short drama video (hook -> duel -> stat/board -> outro).\n"
+              f"Already covered (do NOT repeat): {done or 'nothing'}\n"
+              "If the text contains NO match with a result yet, reply only with {\"none\": true}.\n"
+              "topic = \"Match: Player1 – Player2 (round)\".\n\n"
+              f"SOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
     plan = ask(prompt, src)
     if plan.get("none"):
         print("Noch keine WM-Ergebnisse.")
@@ -310,9 +314,9 @@ def drama_plan():
 
 
 NEWS_FEEDS = [
-    "https://news.google.com/rss/search?q=Darts+PDC+when:1d&hl=de&gl=DE&ceid=DE:de",
-    "https://news.google.com/rss/search?q=Darts-WM+when:1d&hl=de&gl=DE&ceid=DE:de",
     "https://news.google.com/rss/search?q=PDC+darts+when:1d&hl=en-GB&gl=GB&ceid=GB:en",
+    "https://news.google.com/rss/search?q=World+Darts+Championship+when:1d&hl=en-GB&gl=GB&ceid=GB:en",
+    "https://news.google.com/rss/search?q=darts+Littler+OR+Humphries+OR+%22van+Gerwen%22+when:1d&hl=en-US&gl=US&ceid=US:en",
 ]
 
 
@@ -348,14 +352,14 @@ def news_plan():
         return None
     src = "\n".join(f"- [{i}] {x['when']} | {x['source']} | {x['title']} | {x['desc']}" for i, x in enumerate(items))
     done = sorted(x for x in read(f"{STATE}/done.txt") if x.startswith("News"))[-30:]
-    prompt = (STYLE + "\nAUFGABE: Darts-News des Tages. Unten stehen Schlagzeilen der letzten 24 Stunden. Wähle die EINE spannendste, "
-              "wirklich neue Nachricht aus dem Profi-Darts (PDC, WM, bekannte Spieler) – z. B. Ergebnis, Sensation, Verletzung, Rekord, "
-              "Aufreger, Aussage eines Stars. Keine Wettquoten, keine Werbung, keine Ticket-Infos.\n"
-              f"Schon behandelt (NICHT nochmal, auch nicht dieselbe Geschichte): {done or 'nichts'}\n"
-              "Wenn nichts davon wirklich neu und interessant ist, antworte nur mit {\"none\": true}.\n"
-              "Erzähle NUR, was in Schlagzeile/Text steht – nichts dazudichten. Lieber kürzer (35–55 Wörter).\n"
-              "topic = \"News: <kurze Beschreibung>\". Füge \"pick\": <Nummer der gewählten Meldung> hinzu.\n\n"
-              f"SCHLAGZEILEN:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
+    prompt = (STYLE + "\nTASK: Darts news of the day. Below are headlines from the last 24 hours. Pick the ONE most exciting, "
+              "genuinely new story from professional darts (PDC, World Championship, well-known players) – e.g. result, upset, injury, record, "
+              "controversy, a star's statement. No betting odds, no ads, no ticket info.\n"
+              f"Already covered (do NOT repeat, not even the same story): {done or 'nothing'}\n"
+              "If nothing is genuinely new and interesting, reply only with {\"none\": true}.\n"
+              "Tell ONLY what is in the headline/text – invent nothing. Keep it shorter (35–55 words).\n"
+              "topic = \"News: <short description>\". Add \"pick\": <number of the chosen item>.\n\n"
+              f"HEADLINES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
     plan = ask(prompt, src)
     if plan.get("none"):
         print("Heute keine relevanten News.")

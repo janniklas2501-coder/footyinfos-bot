@@ -77,7 +77,7 @@ def whisper_words(path):
     m = WhisperModel("small", device="cpu", compute_type="int8")
     x = read_wav(path, trim=False)
     x16 = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)
-    segs, _ = m.transcribe(x16, language="de", word_timestamps=True)
+    segs, _ = m.transcribe(x16, language=os.environ.get("WHISPER_LANG", "de"), word_timestamps=True)
     return [(w.start, w.end, w.word.strip()) for s in segs for w in s.words]
 
 

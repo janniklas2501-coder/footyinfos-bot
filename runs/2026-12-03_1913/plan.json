@@ -1,0 +1,280 @@
+{
+ "title": "Das Wunder von Wembley 1996 🇩🇪",
+ "caption": "Oliver Bierhoff schreibt Geschichte! ⚽️\nDas erste Golden Goal der EM-Historie macht Deutschland zum Champion.\nWelcher Joker-Einsatz war für dich noch legendärer? Schreib's uns!",
+ "hashtags": "#dfbteam #euro1996 #bierhoff #fussball #deutschland #wembley",
+ "sources": [
+  "https://en.wikipedia.org/wiki/UEFA_Euro_1996_final"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#319220"
+  },
+  "B": {
+   "short": "CZE",
+   "name": "Tschechien",
+   "color": "#D71920",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#11457E",
+   "keeper": "#FFF200"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das erste Golden Goal der Geschichte entscheidet ein dramatisches EM-Finale!",
+   "spoken": "Das erste Gohl-den Gohl der Geschichte entscheidet ein dramatisches E-M-Finale!",
+   "scene": {
+    "type": "hook",
+    "label": "EM-FINALE",
+    "big": "2 : 1",
+    "line": "Das erste Golden Goal",
+    "reveal_word": "Golden",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "30. Juni 1996, Wembley Stadion. 73.611 Zuschauer warten auf den neuen Europameister.",
+   "spoken": "Dreißigste Juni neunzehnhundertsechsundneunzig, Wembley Stadion. Dreiundsiebzigtausendsechshundertelf Zuschauer warten auf den neuen Europameister.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Euro 1996 Final",
+    "headline": "London 1996",
+    "place": "Wembley Stadium"
+   }
+  },
+  {
+   "text": "Deutschland trifft auf Tschechien. In der Vorrunde gab es noch einen lockeren 2:0-Sieg für das DFB-Team.",
+   "spoken": "Deutschland trifft auf Tschechien. In der Vorrunde gab es noch einen lockeren zwei zu null Sieg für das D-F-B-Team.",
+   "scene": {
+    "type": "facts",
+    "title": "Vorrunde 1996",
+    "items": [
+     {
+      "big": "2:0 Sieg",
+      "sub": "Ziege & Möller trafen",
+      "cue": "Vorrunde"
+     },
+     {
+      "big": "10 Gelbe",
+      "sub": "im ersten Duell",
+      "cue": "Sieg"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch heute ist alles anders. Die Tschechen haben Stars wie Poborsky und Nedved ausgeschaltet.",
+   "spoken": "Doch heute ist alles anders. Die Tschechen haben Stars wie Po-bor-ski und Ned-wed ausgeschaltet.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "DEUTSCHLAND",
+    "cue_word": "heute"
+   }
+  },
+  {
+   "text": "Nach 90 Minuten steht es 1:1. Tschechien führte, doch Deutschland kam zurück.",
+   "spoken": "Nach neunzig Minuten steht es eins zu eins. Tschechien führte, doch Deutschland kam zurück.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "1 : 1",
+    "small": "Nach 90 Minuten"
+   }
+  },
+  {
+   "text": "Berti Vogts beweist ein goldenes Händchen und bringt Oliver Bierhoff von der Bank.",
+   "spoken": "Berti Vogts beweist ein goldenes Händchen und bringt Oliver Bierhoff von der Bank.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "JOKER",
+    "small": "Oliver Bierhoff"
+   }
+  },
+  {
+   "text": "Bierhoff hatte schon den Ausgleich erzielt. Jetzt folgt die erste Verlängerung mit Golden Goal Regel.",
+   "spoken": "Bierhoff hatte schon den Ausgleich erzielt. Jetzt folgt die erste Verlängerung mit Gohl-den Gohl Regel.",
+   "scene": {
+    "type": "facts",
+    "title": "Die Regel",
+    "items": [
+     {
+      "big": "Golden Goal",
+      "sub": "Wer trifft, gewinnt",
+      "cue": "Regel"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Wer in der Extra-Zeit das erste Tor schießt, beendet das Spiel sofort als Sieger.",
+   "spoken": "Wer in der Extra-Zeit das erste Tor schießt, beendet das Spiel sofort als Sieger.",
+   "scene": {
+    "type": "facts",
+    "title": "DFB-Historie",
+    "items": [
+     {
+      "big": "5. Finale",
+      "sub": "in 7 Turnieren",
+      "cue": "Extra-Zeit"
+     },
+     {
+      "big": "Kohler",
+      "sub": "Verletzung im 1. Spiel",
+      "cue": "Sieger"
+     }
+    ]
+   }
+  },
+  {
+   "text": "95. Minute. Der Ball kommt zu Bierhoff. Er behauptet sich mit dem Rücken zum Tor.",
+   "spoken": "fünfundneunzigste Minute. Der Ball kommt zu Bierhoff. Er behauptet sich mit dem Rücken zum Tor.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "DFB-ELF",
+    "cue_word": "Bierhoff"
+   }
+  },
+  {
+   "text": "Er dreht sich, zieht mit links ab – und der Ball schlägt ein! Tor! Das erste Golden Goal der Geschichte!",
+   "spoken": "Er dreht sich, zieht mit links ab – und der Ball schlägt ein! Tor! Das erste Gohl-den Gohl der Geschichte!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Oliver Bierhoff",
+     "num": 20
+    },
+    "assist": null,
+    "keeper": "Petr Kouba",
+    "target": "bottom_left",
+    "minute": "95'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "Tor",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "bierhoff",
+       "team": "att",
+       "name": "Oliver Bierhoff",
+       "num": 20,
+       "role": "scorer",
+       "start": [
+        8,
+        20
+       ],
+       "moves": [
+        [
+         5,
+         15,
+         1
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "kouba",
+       "team": "def",
+       "name": "Petr Kouba",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "kadlec",
+       "team": "def",
+       "name": "Miroslav Kadlec",
+       "num": 3,
+       "role": null,
+       "start": [
+        3,
+        13
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "bierhoff",
+       "at": [
+        8,
+        20
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "bierhoff",
+       "at": [
+        5,
+        15
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.5,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": "GOLDEN GOAL!"
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Wahnsinn! Das Spiel ist aus! Deutschland gewinnt 2:1 und ist zum dritten Mal Europameister.",
+   "spoken": "Wahnsinn! Das Spiel ist aus! Deutschland gewinnt zwei zu eins und ist zum dritten Mal Europameister.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "EURO 1996",
+    "sub": "DEUTSCHLAND IST SIEGER"
+   }
+  },
+  {
+   "text": "Oliver Bierhoff wird über Nacht zur Legende und zum Helden einer ganzen Fußball-Nation.",
+   "spoken": "Oliver Bierhoff wird über Nacht zur Legende und zum Helden einer ganzen Fußball-Nation.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "2 TORE",
+    "small": "Oliver Bierhoff"
+   }
+  },
+  {
+   "text": "War das der wichtigste Wechsel der deutschen Länderspiel-Geschichte? Schreib’s in die Kommentare!",
+   "spoken": "War das der wichtigste Wechsel der deutschen Länder-spiel-ge-schichte? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "Bierhoffs Stern",
+    "line2": "sticht zu!",
+    "question": "Bester Joker-Wechsel?"
+   }
+  }
+ ],
+ "topic": "EM-Finale 1996: Deutschland – Tschechien 2:1 (Bierhoffs Golden Goal)"
+}

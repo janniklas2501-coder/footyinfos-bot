@@ -1,0 +1,236 @@
+{
+ "title": "Das erste Golden Goal der Geschichte! 🇩🇪🏆 EM 1996 Finale",
+ "caption": "Oliver Bierhoff wird zum unsterblichen Helden! ⚽️\nDeutschland gewinnt das EM-Finale 1996 gegen Tschechien durch ein historisches Tor.\nWar das der dramatischste EM-Sieg aller Zeiten? 👇",
+ "hashtags": "#fussball #em1996 #deutschland #bierhoff #euro96 #goldengoal",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1996",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_1996_final",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_1996"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#00FF00"
+  },
+  "B": {
+   "short": "CZE",
+   "name": "Tschechien",
+   "color": "#FF0000",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#0000FF",
+   "keeper": "#FFFF00"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein Moment für die Ewigkeit. Das erste Golden Goal der Geschichte!",
+   "spoken": "Ein Moment für die Ewigkeit. Das erste Golden Goal der Geschichte!",
+   "scene": {
+    "type": "hook",
+    "label": "EM-FINALE",
+    "big": "2 : 1",
+    "line": "BIERHOFFS GOLDEN GOAL",
+    "reveal_word": "Golden",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Wembley 1996. Deutschland steht im EM-Finale gegen die Überraschungsmannschaft aus Tschechien. 73.611 Zuschauer sorgen für Gänsehaut.",
+   "spoken": "Wembley neunzehnhundert-sechsundneunzig. Deutschland steht im E-M-Finale gegen die Überraschungsmannschaft aus Tschechien. Dreiundsiebzigtausend-sechshundertelf Zuschauer sorgen für Gänsehaut.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM-Finale 1996",
+    "headline": "London 1996",
+    "place": "Wembley Stadium"
+   }
+  },
+  {
+   "text": "In der Vorrunde gab es noch ein lockeres 2:0 durch Ziege und Möller. Doch dieses Finale wird ein echter Krimi.",
+   "spoken": "In der Vorrunde gab es noch ein lockeres zwei zu null durch Tsee-ge und Möl-ler. Doch dieses Finale wird ein echter Krimi.",
+   "scene": {
+    "type": "facts",
+    "title": "Vorrunde",
+    "items": [
+     {
+      "big": "2 : 0",
+      "sub": "Sieg Deutschland",
+      "cue": "Vorrunde"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Schon nach 14 Minuten der Schock: Kapitän Jürgen Kohler muss verletzt raus. Jürgen Klinsmann übernimmt die Binde – jetzt erst recht!",
+   "spoken": "Schon nach vierzehn Minuten der Schock: Kapitän Jürgen Kohler muss verletzt raus. Jürgen Klinsmann übernimmt die Binde – jetzt erst recht!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "KOHLER RAUS",
+    "cue_word": "Schock"
+   }
+  },
+  {
+   "text": "Tschechien geht in Führung und schockt die deutsche Elf. Plötzlich wackelt der sicher geglaubte Titel gewaltig.",
+   "spoken": "Tschechien geht in Führung und schockt die deutsche Elf. Plötzlich wackelt der sicher geglaubte Titel gewaltig.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0 : 1",
+    "small": "Tschechien führt"
+   }
+  },
+  {
+   "text": "Doch Oliver Bierhoff hat andere Pläne. Er ackert an vorderster Front und erzwingt schließlich den wichtigen Ausgleich für Deutschland.",
+   "spoken": "Doch Oliver Bierhoff hat andere Pläne. Er ackert an vorderster Front und erzwingt schließlich den wichtigen Ausgleich für Deutschland.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "AUF GEHT'S!",
+    "cue_word": "Ausgleich"
+   }
+  },
+  {
+   "text": "Nach 90 Minuten steht es 1:1. Es kommt zur Premiere einer ganz neuen Regel: der Verlängerung mit Golden Goal.",
+   "spoken": "Nach neunzig Minuten steht es eins zu eins. Es kommt zur Premiere einer ganz neuen Regel: der Verlängerung mit Golden Goal.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "??'",
+      "scorer": "Bierhoff",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Jetzt gilt Sudden Death. Wer das nächste Tor schießt, gewinnt das Spiel sofort. Ein einziger Moment entscheidet jetzt alles.",
+   "spoken": "Jetzt gilt Sudden Death. Wer das nächste Tor schießt, gewinnt das Spiel sofort. Ein einziger Moment entscheidet jetzt alles.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "SUDDEN DEATH",
+    "small": "Nächstes Tor siegt"
+   }
+  },
+  {
+   "text": "95. Minute: Der Ball kommt im Strafraum zu Bierhoff. Er fackelt nicht lange, dreht sich und zieht sofort ab.",
+   "spoken": "Fünfundneunzigste Minute: Der Ball kommt im Strafraum zu Bierhoff. Er fackelt nicht lange, dreht sich und zieht sofort ab.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Bierhoff",
+     "num": 20
+    },
+    "assist": null,
+    "keeper": "Kouba",
+    "target": "bottom_left",
+    "minute": "95'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "ab",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "bierhoff",
+       "team": "att",
+       "name": "Oliver Bierhoff",
+       "num": 20,
+       "role": "scorer",
+       "start": [
+        2,
+        14
+       ],
+       "moves": [
+        [
+         0,
+         12,
+         1
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "kouba",
+       "team": "def",
+       "name": "Petr Kouba",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "bierhoff",
+       "at": [
+        0,
+        12
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.5,
+      "h": 0.5
+     },
+     "result": "goal",
+     "banner": "GOLDEN GOAL!"
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Der Ball schlägt im Tor von Petr Kouba ein! Das Spiel ist augenblicklich aus. Golden Goal für Deutschland!",
+   "spoken": "Der Ball schlägt im Tor von Petr Koh-ba ein! Das Spiel ist augenblicklich aus. Golden Goal für Deutschland!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "EUROPAMEISTER!",
+    "cue_word": "aus"
+   }
+  },
+  {
+   "text": "Deutschland ist zum dritten Mal Europameister – und zum ersten Mal als vereinte Nation. Ein historischer Triumph in London.",
+   "spoken": "Deutschland ist zum dritten Mal Europameister – und zum ersten Mal als vereinte Nation. Ein historischer Triumph in London.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "EUROPAMEISTER",
+    "sub": "Deutschland 1996"
+   }
+  },
+  {
+   "text": "War dieses Golden Goal das dramatischste Ende eines Finales, das du je gesehen hast? Schreib’s uns in die Kommentare!",
+   "spoken": "War dieses Golden Goal das dramatischste Ende eines Finales, das du je gesehen hast? Schreib’s uns in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "GOLDEN GOAL",
+    "line2": "HELD BIERHOFF",
+    "question": "Dein EM-Moment?"
+   }
+  }
+ ],
+ "topic": "EM-Finale 1996: Deutschland – Tschechien 2:1 (Bierhoffs Golden Goal)"
+}

@@ -1,0 +1,93 @@
+{
+ "topic": "News: Littler hadert mit WM-Los gegen Kist",
+ "title": "WM-Schock für Luke Littler! 😱",
+ "caption": "Luke Littler ist fassungslos! 😱\nSein Gegner Christian Kist ist ein echter WM-Kracher. 🎯\nKann der Niederländer den Favoriten stürzen? Schreib’s uns!",
+ "hashtags": "lukelittler #dartswm #christiankist #pdc #dartsnews",
+ "segments": [
+  {
+   "text": "Luke Littler zittert vor diesem WM-Los!",
+   "spoken": "Luhk Litler zittert vor diesem We-Em-Los!",
+   "scene": {
+    "type": "hook",
+    "top": "WM-SCHOCK",
+    "big": "LITTLER",
+    "line": "Zittert vor diesem Los!",
+    "reveal_word": "zittert"
+   }
+  },
+  {
+   "text": "Der Wunderknabe ist fassungslos. Sein Gegner in Runde 1 der Weltmeisterschaft steht fest!",
+   "spoken": "Der Wunderknabe ist fassungslos. Sein Gegner in Runde eins der Weltmeisterschaft steht fest!",
+   "scene": {
+    "type": "facts",
+    "title": "DIE AUSLOSUNG",
+    "items": [
+     {
+      "big": "Runde 1",
+      "sub": "Gegner steht fest",
+      "cue": "fest"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Es geht gegen den gefährlichen Niederländer Christian Kist. Ein absolutes Hammer-Los für den Superstar!",
+   "spoken": "Es geht gegen den gefährlichen Nieder-länder Kristian Kist. Ein absolutes Hammer-Los für den Superstar!",
+   "scene": {
+    "type": "duel",
+    "label": "WM · 1. Runde",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Christian Kist",
+     "country": "NED",
+     "avg": null
+    },
+    "score": "0:0",
+    "winner": null,
+    "result_word": "Kist"
+   }
+  },
+  {
+   "text": "Littler übt scharfe Kritik. Er findet den Spielplan und seinen Gegner extrem undankbar.",
+   "spoken": "Litler übt scharfe Kritik. Er findet den Spielplan und seinen Gegner extrem undankbar.",
+   "scene": {
+    "type": "facts",
+    "title": "LITTLERS KRITIK",
+    "items": [
+     {
+      "big": "Undankbar",
+      "sub": "Harter Spielplan",
+      "cue": "undankbar"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Kann der Niederländer den großen Favoriten direkt rauswerfen?",
+   "spoken": "Kann der Nieder-länder den großen Favoriten direkt rauswerfen?",
+   "scene": {
+    "type": "stat",
+    "top": "SENSATION?",
+    "big": "OUT?",
+    "small": "Kist brandgefährlich"
+   }
+  },
+  {
+   "text": "Was sagst du zum Los? Schreib's in die Kommentare!",
+   "spoken": "Was sagst du zum Los? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Fliegt Littler raus?"
+   }
+  }
+ ],
+ "pick": 12,
+ "mode": "news",
+ "sources": [
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2tjcmFMeEl6SmNHaGRSNFJ0QTVaVDRsS3lrLTBfeXQ1d3c1a3dVd3ZWS0hFa2dKSFpZT1ZVczhwSEs0cUFDRXlUcTcwNFVIWnFTRkFwYnU2eHBqWlBZYWZTYWYzNGRYR3pzcXRaTHVUd1FGclg2Q3pVai1GZEFNNEJLRXU?oc=5"
+ ]
+}

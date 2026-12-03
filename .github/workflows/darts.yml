@@ -36,6 +36,7 @@ env:
   POST_NOW: ${{ github.event_name == 'push' && '1' || '0' }}
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"
+  MIN_SECONDS: "8"
   BASE_TAGS: "#darts #dartswm #dailycheckout180 #180 #fyp"
 jobs:
   video:

@@ -210,9 +210,21 @@ def play_spec(P):
     att, dfn = P.get("team", "A"), ("B" if P.get("team", "A") == "A" else "A")
     col = {"att": team(att)["color"], "def": team(dfn)["color"]}
     goal = pl.get("goal", {})
-    gx = clamp(float(goal.get("x", 0)) / 3.66, -1, 1)          # -1 linker Pfosten .. +1 rechter Pfosten
-    gh = clamp(float(goal.get("h", 0.3)) / 2.44, 0, 1)
-    saved = pl.get("result") == "saved"
+    res = pl.get("result", "goal")
+    gx = clamp(float(goal.get("x", 0)) / 3.66, -1.8, 1.8)       # -1 linker Pfosten .. +1 rechter Pfosten
+    if res == "goal":
+        gx = clamp(gx, -0.95, 0.95)
+    elif res == "post":
+        gx = -1.0 if gx < 0 else 1.0
+    elif res == "miss" and abs(gx) < 1.15:
+        gx = 1.3 if gx >= 0 else -1.3
+    gh = clamp(float(goal.get("h", 0.3)) / 2.44, 0, 1.3)
+    saved = res == "saved"
+    for a in actors.values():                    # Rollen erzwingen: Schütze greift an, Torwart verteidigt
+        if a.get("role") == "scorer":
+            a["team"] = "att"
+        if a.get("role") == "keeper":
+            a["team"] = "def"
     # Zeiten aus Laufwegen/Ballwegen
     pts, t_acc = [], 0.0
     prev = None
@@ -247,6 +259,14 @@ def play_spec(P):
     if saved:
         kx, ky = 540 + gx * 70, GOAL_Y + 45
         bl += [(gu, kx, ky, gh * 0.62), (min(1, gu + 0.1), kx + (1 if gx < 0 else -1) * 60, ky + 120, 0.3), (1, kx + (1 if gx < 0 else -1) * 90, ky + 200, 0)]
+        gu_eff = 2.0
+    elif res == "post":
+        px = 540 + gx * 85
+        bl += [(gu, px, GOAL_Y, gh * 0.62), (min(1, gu + 0.1), px - gx * 70, GOAL_Y + 110, 0.4), (1, px - gx * 120, GOAL_Y + 190, 0)]
+        gu_eff = 2.0
+    elif res == "miss":
+        mx_ = 540 + gx * 85
+        bl += [(gu, mx_, GOAL_Y - 4, gh * 0.62), (1, mx_ + gx * 40, GOAL_Y - 90, gh * 0.4)]
         gu_eff = 2.0
     else:
         bl += [(gu, tgx, tgy, gh * 0.62), (min(1, gu + 0.05), tgx, GOAL_Y - 30, gh * 0.4), (1, tgx, GOAL_Y - 32, 0)]
@@ -289,6 +309,10 @@ def play_spec(P):
         evs.append((0.05, "banner", str(pl["banner"])[:12]))
     if saved:
         evs.append((gu, "save", "GEHALTEN!", 560, 640))
+    elif res == "post":
+        evs.append((gu, "save", "PFOSTEN!", 560, 640))
+    elif res == "miss":
+        evs.append((gu, "save", "DANEBEN!", 560, 640))
     return dict(finish=True, att_color=col["att"], goal_u=gu_eff, sync=(P.get("goal_word") or "", gu), touch_events=ev,
                 score_before=P.get("score_before", ""), score_after=P.get("score_after", ""), minute=P.get("minute", ""),
                 tokens=tok, ball=bl, events=evs, goal_text="TOR!")

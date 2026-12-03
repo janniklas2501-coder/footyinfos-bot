@@ -51,7 +51,10 @@ THEMA: {topic}
                               "role": "scorer"|"assist"|"keeper"|null, "start": [x, y], "moves": [[x, y, sekunde], ...] (optional)}}],
                  "touches": [{{"by": "id", "at": [x, y], "kind": "pass"|"cross"|"long_ball"|"dribble"|"shot"|"volley"|"header"|"chip"|"free_kick"|"penalty"|"save"|"rebound", "height": "low"|"high"}}],
                  "goal": {{"x": -3.66..3.66 (Einschlag quer, aus Schützensicht), "h": 0..2.44 (Höhe)}},
-                 "result": "goal"|"saved", "banner": "ELFMETER!"|"FREISTOSS!"|null}}
+                 "result": "goal"|"saved"|"post"|"miss", "banner": "ELFMETER!"|"FREISTOSS!"|null}}
+        Für große Chancen ohne Tor (Pfosten, vergeben, gehalten) ebenfalls goal_replay mit passendem result und score_after = score_before.
+        "team" der Szene = das Team, das in dieser Szene angreift (auch bei vergebenen Chancen); actors mit team "att" gehören zu diesem
+        Team, "def" zum verteidigenden Team (dessen Torwart hat role "keeper").
         Regeln: 3–7 Spieler (Torwart mit role "keeper" immer dabei, Schütze, Vorlagengeber, 1–3 Verteidiger nah am Geschehen).
         touches in zeitlicher Reihenfolge, die letzte ist der Torschuss des Schützen. Beispiel Kopfball nach Flanke von links:
         "touches": [{{"by":"riise","at":[-26,28],"kind":"cross","height":"high"}},{{"by":"gerrard","at":[1.5,11],"kind":"header"}}], "goal": {{"x":2.8,"h":1.9}}

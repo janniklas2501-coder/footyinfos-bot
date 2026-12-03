@@ -209,7 +209,7 @@ def replay(t, d, p, spec, off=0.0):
                 u = clamp(fu + (g_ref - fu) * (t - t_f) / FD)
             t_goal = t_ref if gu <= 1 else 1e9
             sx, sy = kf(spec["tokens"][shot[1]]["path"], shot[0])
-            fin = dict(t_f=t_f, cam=(540 + (sx - 540) * 0.6, clamp(sy + 330, GOAL_Y + 380, 1350)))
+            fin = dict(t_f=t_f, t_ref=t_ref, cam=(540 + (sx - 540) * 0.6, clamp(sy + 330, GOAL_Y + 380, 1350)))
     zoom = 1.32 + 0.12 * ease_in_out(u / min(gu, 1)) - 0.06 * ease_out((u - gu) / 0.3) * (u > gu)
     cx, cy = 540, GOAL_Y + 250
     out = pitch_top(p)
@@ -251,6 +251,11 @@ def replay(t, d, p, spec, off=0.0):
             out += f'<rect width="{W}" height="{H}" fill="#fff" opacity="{cut*0.8:.2f}"/>'
         if t < t_goal:
             out += txt(1000, 330, "NAHAUFNAHME", 28, "#fff", 800, anchor="end", extra='opacity="0.75"')
+        if spec["goal_u"] > 1:   # keine Tor-Szene: Ergebnis (gehalten/Pfosten/daneben) groß einblenden
+            labs = [ev for ev in spec.get("events", []) if ev[1] == "save"]
+            if labs and u >= spec["sync"][1]:
+                out += pop(540, 1080, fin["t_ref"], t, f'<rect x="-280" y="-80" width="560" height="160" rx="44" fill="{GOLD}" stroke="{NAVY}" stroke-width="10"/>'
+                           + txt(0, 30, labs[-1][2], 76, NAVY), 0.5, rot=-5)
     out = (out +
            f'<defs><linearGradient id="{p}fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06140c" stop-opacity="0"/>'
            f'<stop offset="1" stop-color="#06140c" stop-opacity="0.95"/></linearGradient></defs>'

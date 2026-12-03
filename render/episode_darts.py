@@ -270,3 +270,4 @@ for i, s in enumerate(PLAN["segments"]):
 # Jubel direkt nach Checkout/180 und bei Sieg
 CHEERS = tuple(i + 1 for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "board" and i + 1 < len(PLAN["segments"]))
 WIPES = ["slide", "circle"]
+CROWD = 0.0   # kein Hintergrund-Rauschen, nur die Stimme

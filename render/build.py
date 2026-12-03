@@ -305,7 +305,8 @@ def make_audio(clips, total, out, cheers):
     venv = np.convolve(np.abs(voice), np.ones(2400) / 2400, mode="same")
     duck = np.where(venv > 0.01, 0.056, 0.16)
     duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
-    mix = voice + sfx / max(1e-6, np.abs(sfx).max()) * duck
+    crowd_lvl = float(getattr(EP, "CROWD", 1.0))   # 0 = kein Publikums-Rauschen (Darts)
+    mix = voice + sfx / max(1e-6, np.abs(sfx).max()) * duck * crowd_lvl
     mix = np.clip(mix, -1, 1)[: int(total * SR)]
     with wave.open(f"{out}/mix.wav", "wb") as wf:
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)

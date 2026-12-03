@@ -1,0 +1,412 @@
+{
+ "title": "WM-Finale 2014: Götze erlöst Deutschland! 🇩🇪🏆",
+ "caption": "Das dramatischste WM-Finale der Neuzeit! 🏆\nWusstest du, dass Deutschland als erstes europäisches Team in Amerika Weltmeister wurde? \nWar Götzes Tor der emotionalste Moment aller Zeiten?",
+ "hashtags": "#deutschland #argentinien #wm2014 #götze #messi #fussball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": "#000000"
+  },
+  "B": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#75AADB",
+   "color2": "#FFFFFF"
+  }
+ },
+ "segments": [
+  {
+   "text": "Maracanã, 2014. Das Finale, das eine ganze Nation für immer veränderte.",
+   "spoken": "Ma-ra-ka-nja, zweitausendvierzehn. Das Finale, das eine ganze Nation für immer veränderte.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE",
+    "big": "1 : 0",
+    "line": "Deutschland ist Weltmeister!",
+    "reveal_word": "Nation",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Deutschland gegen Argentinien. Die ultimative Revanche für 1986 und 1990 im Hexenkessel von Rio.",
+   "spoken": "Deutschland gegen Argentinien. Die ultimative Revanche für neunzehnhundertsechsundachtzig und neunzehnhundertneunzig im Hexenkessel von Rio.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "RIO 2014",
+    "place": "Maracanã Stadium"
+   }
+  },
+  {
+   "text": "Riesenglück für die DFB-Elf! Gonzalo Higuaín taucht nach einem Fehler völlig frei vor Manuel Neuer auf.",
+   "spoken": "Riesenglück für die De-Ef-Be-Elf! Gonzalo I-gua-ihn taucht nach einem Fehler völlig frei vor Manuel Neuer auf.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "cheer",
+    "banner": "CHANCE!",
+    "cue_word": "Higuaín"
+   }
+  },
+  {
+   "text": "Doch er verballert kläglich! Die argentinischen Fans auf den Rängen können es absolut nicht fassen.",
+   "spoken": "Doch er verballert kläglich! Die argentinischen Fans auf den Rängen können es absolut nicht fassen.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "save",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Higuaín",
+     "num": 9
+    },
+    "keeper": "Neuer",
+    "minute": "21'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "verballert",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "hig",
+       "team": "def",
+       "name": "Gonzalo Higuaín",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        5,
+        25
+       ]
+      },
+      {
+       "id": "neu",
+       "team": "att",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "hig",
+       "at": [
+        8,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -5.0,
+      "h": 0
+     },
+     "result": "saved"
+    }
+   }
+  },
+  {
+   "text": "Dann brennt es auf der anderen Seite. Benedikt Höwedes wuchtet den Ball nach einer Ecke an den Pfosten!",
+   "spoken": "Dann brennt es auf der anderen Seite. Benedikt Hö-ve-des wuchtet den Ball nach einer Ecke an den Pfosten!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Höwedes",
+     "num": 4
+    },
+    "keeper": "Romero",
+    "minute": "45'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "Pfosten",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "hoe",
+       "team": "att",
+       "name": "Benedikt Höwedes",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        2,
+        8
+       ]
+      },
+      {
+       "id": "rom",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "hoe",
+       "at": [
+        2,
+        8
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -3.66,
+      "h": 1.5
+     },
+     "result": "saved"
+    }
+   }
+  },
+  {
+   "text": "Nach der Pause hat Lionel Messi die Führung auf dem Fuß, verzieht aber hauchzart am langen Pfosten.",
+   "spoken": "Nach der Pause hat Lionel Messi die Führung auf dem Fuß, verzieht aber hauchzart am langen Pfosten.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Messi",
+     "num": 10
+    },
+    "keeper": "Neuer",
+    "minute": "47'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "verzieht",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "mes",
+       "team": "def",
+       "name": "Lionel Messi",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -10,
+        20
+       ]
+      },
+      {
+       "id": "neu",
+       "team": "att",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "mes",
+       "at": [
+        -6,
+        12
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 4.5,
+      "h": 0
+     },
+     "result": "saved"
+    }
+   }
+  },
+  {
+   "text": "Die reguläre Spielzeit endet torlos. Es geht in die nervenaufreibende Verlängerung vor über 74.000 Zuschauern.",
+   "spoken": "Die reguläre Spielzeit endet torlos. Es geht in die nervenaufreibende Verlängerung vor über vierundsiebzigtausendsiebenhundertachtunddreißig Zuschauern.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "0 : 0",
+    "small": "Nach 90 Minuten"
+   }
+  },
+  {
+   "text": "113. Minute. André Schürrle tankt sich über links durch und schlägt die Flanke seines Lebens in den Strafraum.",
+   "spoken": "Einhundertdreizehnte Minute. André Schür-le tankt sich über links durch und schlägt die Flanke seines Lebens in den Strafraum.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "JETZT ODER NIE",
+    "cue_word": "Schürrle"
+   }
+  },
+  {
+   "text": "Mario Götze nimmt das Ding perfekt mit der Brust an. Linksschuss. Volley. Tor!",
+   "spoken": "Mario Göt-ze nimmt das Ding perfekt mit der Brust an. Linksschuss. Volley. Tor!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Götze",
+     "num": 19
+    },
+    "assist": {
+     "name": "Schürrle",
+     "num": 9
+    },
+    "keeper": "Romero",
+    "target": "bottom_right",
+    "minute": "113'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Tor",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "sch",
+       "team": "att",
+       "name": "André Schürrle",
+       "num": 9,
+       "role": "assist",
+       "start": [
+        -28,
+        30
+       ]
+      },
+      {
+       "id": "goe",
+       "team": "att",
+       "name": "Mario Götze",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        -4,
+        7
+       ]
+      },
+      {
+       "id": "rom",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "sch",
+       "at": [
+        -25,
+        25
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "goe",
+       "at": [
+        -4,
+        7
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.8,
+      "h": 0.8
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Deutschland gewinnt 1:0! Der vierte WM-Titel ist perfekt und der erste Erfolg seit der deutschen Wiedervereinigung.",
+   "spoken": "Deutschland gewinnt eins zu null! Der vierte We-Em-Titel ist perfekt und der erste Erfolg seit der deutschen Wiedervereinigung.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Deutschland 2014"
+   }
+  },
+  {
+   "text": "Ein historischer Moment: Zum ersten Mal triumphiert eine europäische Mannschaft bei einer Weltmeisterschaft auf amerikanischem Boden.",
+   "spoken": "Ein historischer Moment: Zum ersten Mal triumphiert eine europäische Mannschaft bei einer Weltmeisterschaft auf amerikanischem Boden.",
+   "scene": {
+    "type": "facts",
+    "title": "HISTORIE",
+    "items": [
+     {
+      "big": "4. Titel",
+      "sub": "Erster seit 1990",
+      "cue": "Moment"
+     },
+     {
+      "big": "Premiere",
+      "sub": "Sieg in Amerika",
+      "cue": "Boden"
+     },
+     {
+      "big": "Götze",
+      "sub": "Man of the Match",
+      "cue": "Mannschaft"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mario Götze wird zum Helden von Rio und Lionel Messi bleibt trotz Goldenem Ball nur der bittere zweite Platz.",
+   "spoken": "Mario Göt-ze wird zum Helden von Rio und Lionel Messi bleibt trotz Goldenem Ball nur der bittere zweite Platz.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
+     {
+      "minute": "113'",
+      "scorer": "Mario Götze",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "War dieser Sieg der verdienteste WM-Titel der deutschen Geschichte? Schreib es uns jetzt in die Kommentare!",
+   "spoken": "War dieser Sieg der verdienteste We-Em-Titel der deutschen Geschichte? Schreib es uns jetzt in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "Legenden",
+    "line2": "2014",
+    "question": "Gänsehaut pur?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 2014: Deutschland – Argentinien 1:0 n.V. (Götze)"
+}

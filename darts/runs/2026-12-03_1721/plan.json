@@ -1,0 +1,83 @@
+{
+ "topic": "Phil Taylor: Der Rekordweltmeister",
+ "title": "Phil Taylor: Die Legende mit 16 WM-Titeln 🎯",
+ "caption": "Die unglaubliche Karriere von Phil „The Power“ Taylor! ⚡️\n16-facher Weltmeister und 214 Titel.\nIst er für dich der Größte aller Zeiten? 👇",
+ "hashtags": "#philtaylor #thepower #darts #wm #legende",
+ "segments": [
+  {
+   "text": "16 WM-Titel! Der größte Darter aller Zeiten!",
+   "spoken": "Sechzehn We-Em-Titel! Der größte Darter aller Zeiten!",
+   "scene": {
+    "type": "hook",
+    "top": "DARTS-WM",
+    "big": "16x",
+    "line": "Größter aller Zeiten",
+    "reveal_word": "Größte"
+   }
+  },
+  {
+   "text": "Phil Taylor dominierte den Sport über 3 Jahrzehnte. Er holte unglaubliche 214 Turniersiege.",
+   "spoken": "Fil Täiler dominierte den Sport über drei Jahrzehnte. Er holte unglaubliche zweihundertvierzehn Turniersiege.",
+   "scene": {
+    "type": "facts",
+    "title": "THE POWER",
+    "items": [
+     {
+      "big": "3",
+      "sub": "Jahrzehnte Dominanz",
+      "cue": "Jahrzehnte"
+     },
+     {
+      "big": "214",
+      "sub": "Turniersiege",
+      "cue": "Turniersiege"
+     }
+    ]
+   }
+  },
+  {
+   "text": "1990 die Sensation: Phil Taylor schlägt Eric Bristow 6:1.",
+   "spoken": "Neunzehnhundertneunzig die Sensation: Fil Täiler schlägt Errik Bristou sechs zu eins.",
+   "scene": {
+    "type": "duel",
+    "label": "WM FINALE 1990",
+    "p1": {
+     "name": "Phil Taylor",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Eric Bristow",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "6:1",
+    "winner": "1",
+    "decider": false,
+    "result_word": "eins"
+   }
+  },
+  {
+   "text": "Er warf 11 TV-9-Darter und stand in 21 WM-Finals. Ein Rekord!",
+   "spoken": "Er warf elf Ti-Wi Neun-Darter und stand in einundzwanzig We-Em-Finals. Ein Rekord!",
+   "scene": {
+    "type": "stat",
+    "top": "WM-FINALS",
+    "big": "21",
+    "small": "Ein Rekord für immer"
+   }
+  },
+  {
+   "text": "Ist Taylor der GOAT oder Michael van Gerwen? Schreib's in die Kommentare!",
+   "spoken": "Ist Täiler der Goht oder Maikel fan Cherwen? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "question": "Taylor oder MvG?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phil_Taylor_%28darts_player%29"
+ ]
+}

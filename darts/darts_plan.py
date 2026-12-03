@@ -409,9 +409,8 @@ def main():
         sc = arg("--score")
         plan = riddle_plan(int(sc) if sc else None)
     if plan is None:
-        print("Kein brauchbares Thema – dieser Termin wird ausgelassen.")
-        open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
-        return
+        # als Fehler melden, damit die geplante Aufgabe den Lauf einmal neu startet
+        raise SystemExit("Kein brauchbares Skript (Gemini überlastet oder Faktencheck nicht bestanden) – Lauf fehlgeschlagen.")
     for sg in plan["segments"]:
         sg.setdefault("spoken", None)
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)

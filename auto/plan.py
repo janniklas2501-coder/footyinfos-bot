@@ -100,7 +100,7 @@ def gemini(prompt, key, search=None):
                 req = urllib.request.Request(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
-                data = json.load(urllib.request.urlopen(req, timeout=300))
+                data = json.load(urllib.request.urlopen(req, timeout=150))
                 parts = data["candidates"][0]["content"]["parts"]
                 print("Modell:", model, "mit Google-Suche" if search_ else "ohne Google-Suche")
                 return "".join(p.get("text", "") for p in parts)
@@ -110,6 +110,9 @@ def gemini(prompt, key, search=None):
                 if e.code in (400, 403, 404):
                     break
                 time.sleep(25)
+            except (TimeoutError, OSError) as e:
+                last = f"{model}: Zeitüberschreitung/Netz {e}"
+                print("Gemini-Fehler", last, flush=True)
     raise RuntimeError(last)
 
 

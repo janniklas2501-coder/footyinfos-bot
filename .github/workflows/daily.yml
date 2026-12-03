@@ -30,6 +30,7 @@ permissions:
 concurrency: daily
 env:
   SLOT: ${{ github.event.inputs.slot }}
+  PYTHONUNBUFFERED: "1"
 jobs:
   video:
     runs-on: ubuntu-latest
@@ -47,6 +48,7 @@ jobs:
           curl -sfL -o render/voices/de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json || true
       - name: Skript schreiben (Gemini + Wikipedia)
         id: plan
+        timeout-minutes: 20
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}

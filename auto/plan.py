@@ -43,6 +43,18 @@ THEMA: {topic}
         long_shot = Distanzschuss; solo_run = Dribbling; counter = Konter mit Pass; chip = Lupfer; free_kick = direkter Freistoß;
         save = große Parade ohne Tor.
         side = Seite, von der der Angriff/die Flanke kommt (aus Sicht des Angreifers). Möglichst detailgetreu zur echten Szene.
+     -> ZUSÄTZLICH "play": der echte Spielzug als Skizze in METERN, so originalgetreu wie die Quellen es hergeben
+        (Positionen dürfen geschätzt sein, müssen aber zum beschriebenen Tor passen: wer flankt/passt von wo, wo steht der Schütze,
+        Schussart, Ecke). Koordinaten aus Sicht des angreifenden Teams: x = -34 (linke Seitenlinie) .. 0 (Mitte) .. +34 (rechts),
+        y = Abstand zur Torlinie (Elfmeterpunkt = 11, Strafraumgrenze = 16.5, Fünfer = 5.5).
+        "play": {{"actors": [{{"id": "kurz", "team": "att"|"def", "name": "Voller Name" oder null, "num": Rückennummer,
+                              "role": "scorer"|"assist"|"keeper"|null, "start": [x, y], "moves": [[x, y, sekunde], ...] (optional)}}],
+                 "touches": [{{"by": "id", "at": [x, y], "kind": "pass"|"cross"|"long_ball"|"dribble"|"shot"|"volley"|"header"|"chip"|"free_kick"|"penalty"|"save"|"rebound", "height": "low"|"high"}}],
+                 "goal": {{"x": -3.66..3.66 (Einschlag quer, aus Schützensicht), "h": 0..2.44 (Höhe)}},
+                 "result": "goal"|"saved", "banner": "ELFMETER!"|"FREISTOSS!"|null}}
+        Regeln: 3–7 Spieler (Torwart mit role "keeper" immer dabei, Schütze, Vorlagengeber, 1–3 Verteidiger nah am Geschehen).
+        touches in zeitlicher Reihenfolge, die letzte ist der Torschuss des Schützen. Beispiel Kopfball nach Flanke von links:
+        "touches": [{{"by":"riise","at":[-26,28],"kind":"cross","height":"high"}},{{"by":"gerrard","at":[1.5,11],"kind":"header"}}], "goal": {{"x":2.8,"h":1.9}}
    - big_stat: team, big (max 10 Zeichen, z. B. "3 TORE"), small (max 22 Zeichen)
    - facts: title (max 16 Zeichen), items: [{{big (max 16), sub (max 32), cue (Wort aus dem Segment)}}] (max 3)
    - shootout: kicks: [{{name, num, team:"A"|"B", result:"goal"|"saved"|"over"|"post"}}] = ALLE Schüsse in echter Reihenfolge (in jeder shootout-Szene dieselbe Liste),

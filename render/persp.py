@@ -123,6 +123,8 @@ def player(px, py, s, color, num, pose, phase, label=None):
 
 def events(spec):
     """Ballkontakte aus den Keyframes ableiten: (u, Token-Index, 'kick'|'head')."""
+    if spec.get("touch_events"):
+        return spec["touch_events"]
     bp = spec["ball"]
     ev = []
     for i in range(1, len(bp) - 1):
@@ -177,9 +179,10 @@ def finish_view(spec, u, t, p, ripple, cam_xy):
         if tk.get("keeper"):
             from episode_istanbul import keeper_front
             # Parade Richtung Ball, sobald der Schuss unterwegs ist
-            shot = max([e[0] for e in ev if e[0] < gu] or [0])
-            tx = kf_lin(spec["ball"], min(1.0, gu))[0]
-            dive = ease_out((u - shot - 0.02) / max(0.05, (gu - shot) * 0.8)) if u > shot + 0.02 and gu <= 1 else 0
+            g_ref = gu if gu <= 1 else spec.get("sync", (None, 0.62))[1]
+            shot = max([e[0] for e in ev if e[0] < g_ref and not spec["tokens"][e[1]].get("keeper")] or [0])
+            tx = kf_lin(spec["ball"], min(1.0, g_ref))[0]
+            dive = ease_out((u - shot - 0.02) / max(0.05, (g_ref - shot) * 0.8)) if u > shot + 0.02 else 0
             if spec.get("keeper_dive") is not None:
                 dive = spec["keeper_dive"](u)
             side = 1 if tx > x else -1

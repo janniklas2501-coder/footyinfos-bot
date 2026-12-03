@@ -189,7 +189,119 @@ def mir(path, m):
     return [(q[0], 1080 - q[1], *q[2:]) for q in path] if m else path
 
 
+
+# ----- Originalgetreue Tore: Gemini beschreibt den echten Spielzug in Metern -----
+MX, MY = 14.4, 19.0            # Einheiten pro Meter (quer / Richtung Tor), passend zu den Linien der Taktiktafel
+SPEED = {"pass": 22, "cross": 20, "long_ball": 24, "shot": 30, "volley": 30, "header": 14, "dribble": 6.5, "run": 6.5,
+         "rebound": 12, "save": 12, "tap_in": 18, "chip": 14, "free_kick": 24, "penalty": 28}
+
+
+def m2p(x, y):
+    """Meter (x: -34 links .. +34 rechts aus Sicht des Angreifers, y: Abstand zur Torlinie) -> Taktiktafel."""
+    return 540 + float(x) * MX, GOAL_Y + float(y) * MY
+
+
+def play_spec(P):
+    pl = P.get("play") or {}
+    actors = {a["id"]: a for a in pl.get("actors", []) if "id" in a and "start" in a}
+    touches = [t for t in pl.get("touches", []) if t.get("by") in actors and "at" in t]
+    if len(touches) < 1 or not actors:
+        return None
+    att, dfn = P.get("team", "A"), ("B" if P.get("team", "A") == "A" else "A")
+    col = {"att": team(att)["color"], "def": team(dfn)["color"]}
+    goal = pl.get("goal", {})
+    gx = clamp(float(goal.get("x", 0)) / 3.66, -1, 1)          # -1 linker Pfosten .. +1 rechter Pfosten
+    gh = clamp(float(goal.get("h", 0.3)) / 2.44, 0, 1)
+    saved = pl.get("result") == "saved"
+    # Zeiten aus Laufwegen/Ballwegen
+    pts, t_acc = [], 0.0
+    prev = None
+    for tc in touches:
+        x, y = m2p(*tc["at"])
+        if prev:
+            dist = math.hypot((x - prev[0]) / MX, (y - prev[1]) / MY)
+            t_acc += max(0.35, dist / SPEED.get(prev[2], 15))
+        pts.append((t_acc, x, y, tc))
+        prev = (x, y, tc.get("kind", "pass"))
+    last = touches[-1]
+    lx, ly = m2p(*last["at"])
+    tgx, tgy = 540 + gx * 80, GOAL_Y - 4
+    t_goal = t_acc + max(0.35, math.hypot((tgx - lx) / MX, (tgy - ly) / MY) / SPEED.get(last.get("kind", "shot"), 25))
+    gu = 0.78
+    sc = (gu - 0.06) / max(0.1, t_goal)
+    U = lambda tt: 0.06 + tt * sc
+    # Ball
+    bl = [(0.0, pts[0][1], pts[0][2] + 30 if len(pts) == 1 else pts[0][2], 0.0)]
+    for i, (tt, x, y, tc) in enumerate(pts):
+        h = 0.45 if tc.get("kind") in ("header",) else 0.25 if tc.get("kind") in ("volley",) else 0.0
+        if i > 0:
+            pk = pts[i - 1][3].get("kind", "pass")
+            ph = pts[i - 1][3].get("height", "low")
+            if pk in ("cross", "long_ball", "chip") or ph == "high":
+                mt = (pts[i - 1][0] + tt) / 2
+                bl.append((U(mt), (pts[i - 1][1] + x) / 2, (pts[i - 1][2] + y) / 2, 1.0))
+        bl.append((U(tt), x, y, h))
+    lk = last.get("kind", "shot")
+    if lk == "chip":
+        bl.append((U((pts[-1][0] + t_goal) / 2), (lx + tgx) / 2, (ly + tgy) / 2, 1.1))
+    if saved:
+        kx, ky = 540 + gx * 70, GOAL_Y + 45
+        bl += [(gu, kx, ky, gh * 0.62), (min(1, gu + 0.1), kx + (1 if gx < 0 else -1) * 60, ky + 120, 0.3), (1, kx + (1 if gx < 0 else -1) * 90, ky + 200, 0)]
+        gu_eff = 2.0
+    else:
+        bl += [(gu, tgx, tgy, gh * 0.62), (min(1, gu + 0.05), tgx, GOAL_Y - 30, gh * 0.4), (1, tgx, GOAL_Y - 32, 0)]
+        gu_eff = gu
+    # Spieler: an jeder Ballberührung genau am Ball
+    tok = []
+    for aid, a in actors.items():
+        sx, sy = m2p(*a["start"])
+        path = [(0.0, sx, sy)]
+        for tt, x, y, tc in pts:
+            if tc["by"] == aid:
+                path.append((U(tt) - 0.004, x, y + (6 if tc.get("kind") != "header" else 0)))
+        for wp in a.get("moves", []):            # optionale Laufwege [x, y, sekunde]
+            if len(wp) == 3:
+                x, y = m2p(wp[0], wp[1]); path.append((U(float(wp[2])), x, y))
+        path.sort(key=lambda q: q[0])
+        if a.get("team") == "def" and len(path) == 1:   # Verteidiger rücken zum Ball
+            bx, by = pts[min(len(pts) - 1, 1)][1:3]
+            path.append((gu, sx + (bx - sx) * 0.3, sy + (by - sy) * 0.3))
+        if a.get("role") == "keeper":
+            path = [(0.0, 540 + float(a["start"][0]) * MX * 0.6, GOAL_Y + 45)]
+            path.append((U(pts[-1][0]), 540 + clamp(lx - 540, -60, 60) * 0.5, GOAL_Y + 45))
+            path.append((gu, 540 + gx * (70 if saved else 45), GOAL_Y + 45))
+            for tt, x, y, tc in pts:
+                if tc["by"] == aid:
+                    path.append((U(tt) - 0.004, x, max(GOAL_Y + 20, y)))
+            path.sort(key=lambda q: q[0])
+        c = KEEPER2 if (a.get("role") == "keeper" and a.get("team") == "def") else KEEPER if a.get("role") == "keeper" else col.get(a.get("team"), col["att"])
+        nm = (a.get("name") or "").split()[-1].upper() if a.get("name") else None
+        lab = nm if a.get("role") in ("scorer", "assist", "keeper") else None
+        x = dict(color=c, num=a.get("num", 1 if a.get("role") == "keeper" else ""), path=path)
+        if a.get("role") == "keeper":
+            x["keeper"] = True
+        if lab:
+            x["label"], x["label_u"] = lab, ((0.05, 1) if a.get("role") == "scorer" else (0.0, 0.55) if a.get("role") == "assist" else (gu - 0.15, gu + 0.15))
+        tok.append(x)
+    ev = [(U(tt), [i for i, k in enumerate(actors) if k == tc["by"]][0], "head" if tc.get("kind") == "header" else "kick") for tt, x, y, tc in pts]
+    evs = []
+    if pl.get("banner"):
+        evs.append((0.05, "banner", str(pl["banner"])[:12]))
+    if saved:
+        evs.append((gu, "save", "GEHALTEN!", 560, 640))
+    return dict(finish=True, att_color=col["att"], goal_u=gu_eff, sync=(P.get("goal_word") or "", gu), touch_events=ev,
+                score_before=P.get("score_before", ""), score_after=P.get("score_after", ""), minute=P.get("minute", ""),
+                tokens=tok, ball=bl, events=evs, goal_text="TOR!")
+
+
 def replay_spec(P):
+    try:
+        ps = play_spec(P)
+        if ps:
+            return ps
+    except Exception as ex:
+        print('Spielzug unbrauchbar, nehme Vorlage:', ex)
+
     att, dfn = P.get("team", "A"), ("B" if P.get("team", "A") == "A" else "A")
     A, D = team(att)["color"], team(dfn)["color"]
     sc = P.get("scorer", {}); asn = P.get("assist") or {}

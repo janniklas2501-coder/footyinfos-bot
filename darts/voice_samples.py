@@ -3,8 +3,8 @@ import base64, json, os, subprocess, sys, time, urllib.request, urllib.error, wa
 
 MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 STYLE = os.environ["TTS_STYLE"]
-TEXT = ("Hundertsiebzig Rest – der Big Fish! Triple zwanzig … Triple zwanzig … und das Bull! "
-        "Unglaublich! Der Ally Pally steht Kopf! Und du? Hättest du das gedacht? Schreib's in die Kommentare!")
+TEXT = ("One hundred and seventy to win – the Big Fish! Treble twenty … treble twenty … and the bullseye! "
+        "Unbelievable! The Ally Pally is on its feet! What about you? Did you see that coming? Tell us in the comments!")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stimmen")
 
 

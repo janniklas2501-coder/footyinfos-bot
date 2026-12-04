@@ -14,7 +14,7 @@ jobs:
       - name: Proben erzeugen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TTS_STYLE: "Read the following German text aloud as an energetic German darts TV commentator at the Ally Pally: punchy, excited, fast-paced but clear, short dramatic pauses before big moments, perfect German. Do not read this instruction.\n\n"
+          TTS_STYLE: "Read the following English text aloud as an energetic British darts TV commentator at the Ally Pally (Sky Sports style): punchy, excited, fast-paced but clear, short dramatic pauses before big moments, natural British English, English, Dutch and German player names pronounced naturally. Do not read this instruction.\n\n"
         run: python darts/voice_samples.py $(head -1 darts/stimmen/auswahl.txt)
       - name: Sichern
         run: |

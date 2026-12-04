@@ -112,6 +112,8 @@ def main():
     min_len = float(os.environ.get("MIN_SECONDS", "63"))   # Footyinfos: ab 1 Minute; Darts: bewusst kurz
     if meta["length"] < min_len:
         raise SystemExit(f"Video nur {meta['length']:.0f} s lang – unter {min_len:.0f} s wird nicht gepostet.")
+    from validate_video import check_duration
+    check_duration(f"{out}/video.mp4")
     slot = next_slot()
     key = slot.strftime("%Y-%m-%d_%H%M")
     if os.environ.get("POST_NOW") == "1":   # Sofort-Test: in ~10 Minuten posten, keinen Termin belegen

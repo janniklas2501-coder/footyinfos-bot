@@ -52,5 +52,14 @@
   "buffer_id": "6b12b0b404d377759a79d67e",
   "length": 15.8,
   "dry_run": false
+ },
+ "2026-12-04_1800": {
+  "topic": "Michael van Gerwen: Mighty Mike",
+  "title": "Michael van Gerwen's insane 123.4 world record! 🎯",
+  "slot": "2026-12-04T18:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-04_1800_darts.mp4",
+  "buffer_id": "6b12dbd1cfe5fd69f977f445",
+  "length": 28.7,
+  "dry_run": false
  }
 }

@@ -1,0 +1,76 @@
+{
+ "topic": "Michael van Gerwen: Mighty Mike",
+ "title": "Michael van Gerwen's insane 123.4 world record! 🎯",
+ "caption": "Michael van Gerwen's 123.4 average is still the highest in TV history 🤯\nFrom 7 years as world number 1 to 48 major trophies.\nIs Mighty Mike the greatest of all time?",
+ "hashtags": "#mvg #michaelvangerwen #darts #pdc #premierleaguedarts",
+ "segments": [
+  {
+   "text": "Can anyone ever beat a 123.4 average?",
+   "spoken": "Can anyone ever beat a one hundred and twenty-three point four average?",
+   "scene": {
+    "type": "hook",
+    "top": "ALL-TIME RECORD",
+    "big": "123.4",
+    "line": "Televised world record",
+    "reveal_word": "average"
+   }
+  },
+  {
+   "text": "Michael van Gerwen smashed that insane record against Michael Smith in 2016.",
+   "spoken": "Michael van Gerwen smashed that insane record against Michael Smith in twenty sixteen.",
+   "scene": {
+    "type": "stat",
+    "top": "PREMIER LEAGUE 2016",
+    "big": "123.4",
+    "small": "Record match average"
+   }
+  },
+  {
+   "text": "Mighty Mike ruled the world as number 1 for 7 straight years.",
+   "spoken": "Mighty Mike ruled the world as number one for seven straight years.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD NUMBER 1",
+    "big": "7 YEARS",
+    "small": "Ranked #1 2014 to 2021"
+   }
+  },
+  {
+   "text": "He bagged 3 World Championships, 48 majors, and 160 PDC titles.",
+   "spoken": "He bagged three World Championships, forty-eight majors, and one hundred and sixty PDC titles.",
+   "scene": {
+    "type": "facts",
+    "title": "MIGHTY MIKE",
+    "items": [
+     {
+      "big": "3x",
+      "sub": "World Champion",
+      "cue": "World"
+     },
+     {
+      "big": "48",
+      "sub": "PDC Major Titles",
+      "cue": "majors"
+     },
+     {
+      "big": "160",
+      "sub": "Total PDC Titles",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Is MVG the greatest player of all time? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Is MVG the GOAT?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

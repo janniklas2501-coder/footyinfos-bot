@@ -1,0 +1,80 @@
+{
+ "topic": "Der Neun-Darter: das perfekte Leg",
+ "title": "The Magic of the Nine-Darter 🎯",
+ "caption": "501 points in just 9 darts is the ultimate feat! 🎯\nFrom John Lowe to Luke Littler, these are the legends of perfection.\nWho is your favorite player to watch?",
+ "hashtags": "darts ninedarter lukelittler philtaylor pdc",
+ "segments": [
+  {
+   "text": "9 darts. 501 points. Absolute perfection!",
+   "spoken": "Nine darts. Five hundred and one points. Absolute perfection!",
+   "scene": {
+    "type": "hook",
+    "top": "PERFECT LEG",
+    "big": "9",
+    "line": "Absolute perfection!",
+    "reveal_word": "perfection"
+   }
+  },
+  {
+   "text": "John Lowe hit the first in 1984. Phil Taylor followed with 11 televised perfect legs!",
+   "spoken": "John Lowe hit the first in nineteen eighty-four. Phil Taylor followed with eleven televised perfect legs!",
+   "scene": {
+    "type": "facts",
+    "title": "THE LEGENDS",
+    "items": [
+     {
+      "big": "John Lowe",
+      "sub": "First televised 1984",
+      "cue": "1984"
+     },
+     {
+      "big": "Phil Taylor",
+      "sub": "11 televised 9-darters",
+      "cue": "11"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Luke Littler made history as the youngest ever, just before his 17th birthday!",
+   "spoken": "Luke Littler made history as the youngest ever, just before his seventeenth birthday!",
+   "scene": {
+    "type": "stat",
+    "top": "YOUNGEST EVER",
+    "big": "17th",
+    "small": "Luke Littler in 2024"
+   }
+  },
+  {
+   "text": "3,944 ways to do it, but you only need 1 result. Pure magic!",
+   "spoken": "Three thousand nine hundred and forty-four ways to do it, but you only need one result. Pure magic!",
+   "scene": {
+    "type": "board",
+    "darts": [
+     "T20",
+     "T19",
+     "D12"
+    ],
+    "score_from": 141,
+    "cues": [
+     "result",
+     "Pure",
+     "magic"
+    ],
+    "end_text": "CHECK!"
+   }
+  },
+  {
+   "text": "Who hits the next televised nine-darter? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who hits the next one?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nine-dart_finish"
+ ]
+}

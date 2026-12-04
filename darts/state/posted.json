@@ -34,5 +34,14 @@
   "buffer_id": "6b11a5022be846653bb90b83",
   "length": 29.2,
   "dry_run": false
+ },
+ "2026-12-04_1100": {
+  "topic": "Der Neun-Darter: das perfekte Leg",
+  "title": "The Magic of the Nine-Darter 🎯",
+  "slot": "2026-12-04T11:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-04_1100_darts.mp4",
+  "buffer_id": "6b1264ef573513550134b083",
+  "length": 32.9,
+  "dry_run": false
  }
 }

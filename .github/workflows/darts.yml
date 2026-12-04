@@ -64,7 +64,7 @@ jobs:
         if: steps.plan.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_VOICE: ${{ vars.DARTS_VOICE || 'Alnilam' }}
+          GEMINI_VOICE: Sadaltager
           PLAN: ${{ github.workspace }}/out/plan.json
           VOICE_MAX: "24"
           TTS_STYLE: "Read the following English text aloud as an energetic British darts TV commentator at the Ally Pally (Sky Sports style): punchy, excited, fast-paced but clear, short dramatic pauses before big moments, natural British English, English, Dutch and German player names pronounced naturally. Do not read this instruction.\n\n"

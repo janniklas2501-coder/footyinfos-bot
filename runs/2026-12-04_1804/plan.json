@@ -1,0 +1,384 @@
+{
+ "title": "Wahnsinn in der 94. Minute! 😱 Agüero rettet Man City die Meisterschaft 2012!",
+ "caption": "Das dramatischste Saisonfinale aller Zeiten! 🏆\nCity lag bis zur 92. Minute hinten und brauchte ein Wunder.\nHast du das Agüero-Tor damals live gesehen?",
+ "hashtags": "#mancity #qpr #premierleague #aguero #fussball #drama",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Premier_League_2011/12"
+ ],
+ "teams": {
+  "A": {
+   "short": "MCI",
+   "name": "Manchester City",
+   "color": "#6CADDF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#6CADDF",
+   "keeper": "#00FF00"
+  },
+  "B": {
+   "short": "QPR",
+   "name": "Queens Park Rangers",
+   "color": "#0054A6",
+   "color2": "#FFFFFF",
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#FF8C00"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das verrückteste Finale der Fußballgeschichte! Manchester City braucht heute unbedingt diesen Sieg.",
+   "spoken": "Das verrückteste Finale der Fußball-Geschichte! Män-tsches-ter Sit-tie braucht heute unbedingt diesen Sieg.",
+   "scene": {
+    "type": "hook",
+    "label": "PREMIER LEAGUE",
+    "big": "3 : 2",
+    "line": "AGÜEROOOOO!",
+    "reveal_word": "Sieg",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "13. Mai 2012. Das Etihad Stadium bebt vor Anspannung. City gegen den Aufsteiger QPR.",
+   "spoken": "Dreizehnter Mai zweitausendzwölf. Das Eh-ti-had Steh-di-um bebt vor Anspannung. Sit-tie gegen den Aufsteiger Kuh-Pe-Er.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Premier League",
+    "headline": "Manchester 2012",
+    "place": "Etihad Stadium"
+   }
+  },
+  {
+   "text": "Die Ausgangslage ist klar: Gewinnt City, sind sie zum ersten Mal Premier League Champion.",
+   "spoken": "Die Ausgangslage ist klar: Gewinnt Sit-tie, sind sie zum ersten Mal Präm-ier Lieg Tschäm-pien.",
+   "scene": {
+    "type": "facts",
+    "title": "DIE MISSION",
+    "items": [
+     {
+      "big": "SIEG",
+      "sub": "für den Titel",
+      "cue": "klar"
+     },
+     {
+      "big": "1. TITEL",
+      "sub": "in der Premier League",
+      "cue": "Mal"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch plötzlich wird es totenstill im Stadion. Es steht 1:2 gegen City.",
+   "spoken": "Doch plötzlich wird es totenstill im Stadion. Es steht eins zu zwei gegen Sit-tie.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:2",
+    "goals": [
+     {
+      "minute": "90'",
+      "scorer": "City",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die reguläre Spielzeit ist abgelaufen. Stadtrivale Manchester United hat sein Spiel gewonnen und feiert schon.",
+   "spoken": "Die reguläre Spielzeit ist abgelaufen. Stadtrivale Män-tsches-ter Ju-neit-ted hat sein Spiel gewonnen und feiert schon.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "UNITED FEIERT",
+    "cue_word": "feiert"
+   }
+  },
+  {
+   "text": "Wir sind bereits in der 92. Minute. Die Fans auf den Rängen weinen, alles scheint verloren.",
+   "spoken": "Wir sind bereits in der zweiundneunzigsten Minute. Die Fans auf den Rängen weinen, alles scheint verloren.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "92. MIN",
+    "small": "DIE ZEIT LÄUFT AB"
+   }
+  },
+  {
+   "text": "Doch dann die Ecke! City erzielt den Ausgleich zum 2:2. Geht da noch was?",
+   "spoken": "Doch dann die Ecke! Sit-tie erzielt den Ausgleich zum zwei zu zwei. Geht da noch was?",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "City",
+     "num": 10
+    },
+    "assist": {
+     "name": "City",
+     "num": 21
+    },
+    "keeper": "Kenny",
+    "target": "top_right",
+    "minute": "92'",
+    "score_before": "1 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "Ausgleich",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "crosser",
+       "team": "att",
+       "num": 21,
+       "role": "assist",
+       "start": [
+        34,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "scorer",
+       "team": "att",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        2,
+        10
+       ],
+       "moves": [
+        [
+         1,
+         6,
+         1
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "crosser",
+       "at": [
+        34,
+        0
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "scorer",
+       "at": [
+        1,
+        6
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.2,
+      "h": 2.1
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Ein Unentschieden reicht nicht für den Titel. City braucht noch ein Tor. Es bleiben nur Sekunden!",
+   "spoken": "Ein Unentschieden reicht nicht für den Titel. Sit-tie braucht noch ein Tor. Es bleiben nur Sekunden!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "GLAUBEN!",
+    "cue_word": "Sekunden"
+   }
+  },
+  {
+   "text": "94. Minute. Sergio Agüero bekommt den Ball im Strafraum, ein kurzer Haken, er zieht ab...",
+   "spoken": "Vierundneunzigste Minute. Ser-chio Ah-gu-eh-ro bekommt den Ball im Strafraum, ein kurzer Haken, er zieht ab...",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Agüero",
+     "num": 16
+    },
+    "assist": {
+     "name": "City",
+     "num": 45
+    },
+    "keeper": "Kenny",
+    "target": "bottom_right",
+    "minute": "94'",
+    "score_before": "2 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "ab",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "aguero",
+       "team": "att",
+       "name": "Sergio Agüero",
+       "num": 16,
+       "role": "scorer",
+       "start": [
+        15,
+        15
+       ],
+       "moves": [
+        [
+         8,
+         10,
+         1
+        ],
+        [
+         4,
+         7,
+         2
+        ]
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "assist",
+       "team": "att",
+       "num": 45,
+       "role": "assist",
+       "start": [
+        6,
+        20
+       ],
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "num": 3,
+       "start": [
+        3,
+        9
+       ],
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "assist",
+       "at": [
+        8,
+        18
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "aguero",
+       "at": [
+        8,
+        10
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "aguero",
+       "at": [
+        4,
+        7
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.4,
+      "h": 0.2
+     },
+     "result": "goal",
+     "key": true
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Tor! 3:2! Sergio Agüero schießt City in den absoluten Wahnsinn und reißt das Stadion ab!",
+   "spoken": "Tor! Drei zu zwei! Ser-chio Ah-gu-eh-ro schießt Sit-tie in den absoluten Wahnsinn und reißt das Stadion ab!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "AGÜEROOOOO!",
+    "cue_word": "Wahnsinn"
+   }
+  },
+  {
+   "text": "Innerhalb von nur drei Minuten drehen sie dieses Spiel und krönen sich zum Meister vor United.",
+   "spoken": "Innerhalb von nur drei Minuten drehen sie dieses Spiel und krönen sich zum Meister vor Ju-neit-ted.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "2 TORE",
+    "small": "IN 3 MINUTEN"
+   }
+  },
+  {
+   "text": "Manchester City ist englischer Meister 2012. Ein Moment, den kein Fußballfan jemals vergessen wird.",
+   "spoken": "Män-tsches-ter Sit-tie ist englischer Meister zweitausendzwölf. Ein Moment, den kein Fußballfan jemals vergessen wird.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "MAN CITY",
+    "sub": "MEISTER 2012"
+   }
+  },
+  {
+   "text": "Wo hast du dieses legendäre Agüero-Tor damals live miterlebt? Schreib’s in die Kommentare!",
+   "spoken": "Wo hast du dieses legendäre Ah-gu-eh-ro-Tor damals live miterlebt? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "AGÜERO 94'",
+    "line2": "CITY WAHNSINN",
+    "question": "Wo hast du es gesehen?"
+   }
+  }
+ ],
+ "topic": "Premier League 2012: Manchester City – QPR 3:2 (Agüero in der 94. Minute)"
+}

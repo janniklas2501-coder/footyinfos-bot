@@ -22,7 +22,7 @@ THEMA: {topic}
    Nutze für Fakten NUR, was in diesen Quellen steht. Jede Zahl, jeder
    Torschütze, jede Minute, jede Rückennummer, jede Torentstehung muss stimmen. Bei Unsicherheit: weglassen. Keine erfundenen Zitate,
    keine ausgeschmückten Anekdoten, die nicht in den Quellen stehen.
-2. Schreibe das Skript: 180–210 Wörter gesprochener Text, 10–13 Segmente (je 1–3 kurze Sätze).
+2. Schreibe das Skript: 145–175 Wörter gesprochener Text, 10–13 Segmente (je 1–3 kurze Sätze).
    - Segment 1 = Hook, max. 12 Wörter, muss in 2 Sekunden packen.
    - In der Mitte ein Spannungsmoment („Doch dann…“).
    - Letztes Segment: Frage an die Zuschauer + „Schreib's in die Kommentare!“
@@ -128,8 +128,8 @@ def check(plan, topic=""):
     if not 9 <= len(segs) <= 14:
         errs.append(f"{len(segs)} Segmente statt 10–13")
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
-    if not 165 <= words <= 230:
-        errs.append(f"{words} Wörter statt 180–210")
+    if not 135 <= words <= 185:
+        errs.append(f"{words} Wörter statt 145–175")
     for k in ("A", "B"):
         tm = plan.get("teams", {}).get(k, {})
         if not re.match(r"^#[0-9a-fA-F]{6}$", tm.get("color", "")):
@@ -153,10 +153,12 @@ def check(plan, topic=""):
         so = [s for s in segs if s.get("scene", {}).get("type") == "shootout"]
         if len(so) < 2:
             errs.append("Elfmeterschießen muss auf mind. 2 shootout-Segmente verteilt sein (Spannung, entscheidender Schuss eigenes Segment)")
+    from validate_scores import validate_scores
+    errs.extend('Logik: ' + e for e in validate_scores(plan))
     return errs, words
 
 
-FATAL = ("Szenentyp", "color", "Segmente", "Wörter", "Elfmeterschießen", "JSON")
+FATAL = ("Logik:", "Szenentyp", "color", "Segmente", "Wörter", "Elfmeterschießen", "JSON")
 
 
 def wiki_get(lang, title):
@@ -277,7 +279,7 @@ def main():
             ask = (prompt + "\n\nDeine letzte Antwort war:\n```json\n" + json.dumps(last, ensure_ascii=False)[:12000] + "\n```\n"
                    "Sie hat diese Fehler: " + "; ".join(errs) + ".\nKorrigiere sie. Wenn zu wenige Wörter: erzähle jedes Segment "
                    "lebendiger und ausführlicher (mehr Atmosphäre, Spannung, Details aus den Quellen), bis der gesprochene Text "
-                   "190–205 Wörter hat. Gib wieder das komplette JSON aus.")
+                   "150–170 Wörter hat. Gib wieder das komplette JSON aus.")
         try:
             cand = extract(gemini(ask, key))
         except Exception as e:

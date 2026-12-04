@@ -1,0 +1,56 @@
+{
+ "topic": "Gian van Veen: Der Finalist von 2026",
+ "title": "Gian van Veen's rise to the 2026 World Championship final! 🎯",
+ "caption": "From World Youth champion to world number two! 🚀\nHow far can Gian van Veen go?\nDrop it in the comments!",
+ "hashtags": "#gianvanveen #lukelittler #pdc #darts #worldchampionship",
+ "segments": [
+  {
+   "text": "World number two!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "WORLD NUMBER TWO",
+    "big": "2",
+    "line": "World number two!",
+    "reveal_word": "two!"
+   }
+  },
+  {
+   "text": "Gian van Veen conquered the youth circuit and grabbed his first PDC major title at the 2025 European Championship.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "Major Success",
+    "items": [
+     {
+      "big": "2025",
+      "sub": "European Championship",
+      "cue": "Championship."
+     }
+    ]
+   }
+  },
+  {
+   "text": "Then he reached the 2026 PDC World Championship final!",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "2026 FINAL",
+    "big": "2026",
+    "small": "World Championship finalist"
+   }
+  },
+  {
+   "text": "Can he win the world title next?",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Can he win it all?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gian_van_Veen"
+ ]
+}

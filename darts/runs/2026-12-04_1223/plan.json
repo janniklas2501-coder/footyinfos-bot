@@ -1,0 +1,59 @@
+{
+ "topic": "News: Beau Greaves calls James Wade draw a shocker",
+ "title": "Beau Greaves reacts to tough World Championship draw! 🎯",
+ "caption": "Beau Greaves admits her Ally Pally draw is a massive shocker 😲\nCan she pull off the upset against James Wade?\nDrop it in the comments!",
+ "hashtags": "#beaugreaves #jameswade #darts #worldchampionship",
+ "segments": [
+  {
+   "text": "A shocking Ally Pally draw!",
+   "spoken": "A shocking Ally Pally draw!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "SHOCK",
+    "line": "A shocking draw!",
+    "reveal_word": "draw"
+   }
+  },
+  {
+   "text": "Beau Greaves admits her first round match against James Wade is a shocker.",
+   "spoken": "Beau Greaves admits her first round match against James Wade is a shocker.",
+   "scene": {
+    "type": "facts",
+    "title": "FIRST ROUND",
+    "items": [
+     {
+      "big": "GREAVES",
+      "sub": "vs James Wade",
+      "cue": "Greaves"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Can she pull off the upset against the veteran?",
+   "spoken": "Can she pull off the upset against the veteran?",
+   "scene": {
+    "type": "facts",
+    "title": "ALLY PALLY",
+    "items": [
+     {
+      "big": "UPSET",
+      "sub": "Can she win?",
+      "cue": "upset"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Will she beat Wade? Drop it in the comments!",
+   "spoken": "Will she beat Wade? Drop it in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Beats Wade?"
+   }
+  }
+ ],
+ "mode": "news",
+ "sources": []
+}

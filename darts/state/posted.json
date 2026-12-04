@@ -43,5 +43,14 @@
   "buffer_id": "6b1264ef573513550134b083",
   "length": 32.9,
   "dry_run": false
+ },
+ "2026-12-04_1500": {
+  "topic": "News: Beau Greaves calls James Wade draw a shocker",
+  "title": "Beau Greaves reacts to tough World Championship draw! 🎯",
+  "slot": "2026-12-04T15:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-04_1500_darts.mp4",
+  "buffer_id": "6b12b0b404d377759a79d67e",
+  "length": 15.8,
+  "dry_run": false
  }
 }

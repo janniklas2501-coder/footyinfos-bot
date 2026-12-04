@@ -1,0 +1,549 @@
+{
+ "title": "Das Jahrhundertspiel: Italien gegen Deutschland 1970! 🤯⚽",
+ "caption": "Hättest du gedacht, dass in der Verlängerung 5 Tore fallen? \n5 Tore in nur 30 Minuten Verlängerung machten diesen WM-Krimi legendär.\nWas ist für dich das beste Fußballspiel aller Zeiten? 👇",
+ "hashtags": "#wm1970 #italien #deutschland #jahrhundertspiel #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1970/Italien",
+  "https://en.wikipedia.org/wiki/Italy_v_West_Germany_%281970_FIFA_World_Cup%29",
+  "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+  "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1970/Italien",
+  "https://en.wikipedia.org/wiki/Italy_v_West_Germany_(1970_FIFA_World_Cup)"
+ ],
+ "teams": {
+  "A": {
+   "short": "ITA",
+   "name": "Italien",
+   "color": "#0066CC",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#0066CC",
+   "keeper": "#000000"
+  },
+  "B": {
+   "name": "Deutschland",
+   "short": "GER",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#00AA55"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das WM-Halbjahr 1970: Italien gegen Deutschland!",
+   "spoken": "Das WM Halbfinale neunzehnhundertsechzig: Italien gegen Deutschland!",
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "4 : 3",
+    "line": "Das Jahrhundertspiel!",
+    "reveal_word": "Deutschland",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Im Aztekenstadion in Mexiko City beginnt dieses historische Duell.",
+   "spoken": "Im Aztekenstadion in Mexiko City beginnt dieses historische Duell.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-Halbfinale 1970",
+    "headline": "Mexiko City",
+    "place": "Estadio Azteca"
+   }
+  },
+  {
+   "text": "Italien erwischt einen Traumstart. Boninsegna trifft schon in der 8. Minute zum 1:0!",
+   "spoken": "Italien erwischt einen Traumstart. Boninsegna trifft schon in der achten Minute zum eins zu null!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Roberto Boninsegna",
+     "num": 20
+    },
+    "assist": null,
+    "keeper": "Sepp Maier",
+    "target": "bottom_left",
+    "minute": "8'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "1:0",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "boninsegna",
+       "team": "att",
+       "name": "Roberto Boninsegna",
+       "num": 20,
+       "role": "scorer",
+       "start": [
+        5,
+        12
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "maier",
+       "team": "def",
+       "name": "Sepp Maier",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "boninsegna",
+       "at": [
+        2,
+        10
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.0,
+      "h": 0.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Deutschland rennt an. In der 70. Minute renzt sich Franz Beckenbauer sogar die Schulter aus.",
+   "spoken": "Deutschland rennt an. In der siebzigsten Minute renzt sich Franz Beckenbauer sogar die Schulter aus.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "SCHULTER",
+    "small": "Beckenbauer spielt weiter"
+   }
+  },
+  {
+   "text": "Er muss weiterspielen, weil Deutschland schon beide Wechsel verbraucht hat.",
+   "spoken": "Er muss weiterspielen, weil Deutschland schon beide Wechsel verbraucht hat.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "2 WECHSEL",
+    "small": "Keine Tauschmöglichkeit mehr"
+   }
+  },
+  {
+   "text": "Doch dann die 90. Minute! Ausgerechnet Schnellinger trifft zum 1:1-Ausgleich!",
+   "spoken": "Doch dann die neunzigste Minute! Ausgerechnet Schnellinger trifft zum eins zu eins Ausgleich!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Karl-Heinz Schnellinger",
+     "num": 3
+    },
+    "assist": null,
+    "keeper": "Enrico Albertosi",
+    "target": "top_right",
+    "minute": "90'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "1:1",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "schnellinger",
+       "team": "att",
+       "name": "Karl-Heinz Schnellinger",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        8,
+        14
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "albertosi",
+       "team": "def",
+       "name": "Enrico Albertosi",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "schnellinger",
+       "at": [
+        4,
+        11
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.5,
+      "h": 1.8
+     },
+     "result": "goal",
+     "banner": "SPÄTER AUSGLEICH!"
+    }
+   }
+  },
+  {
+   "text": "Es geht in die Verlängerung – und jetzt bricht das absolute Chaos aus!",
+   "spoken": "Es geht in die Verlängerung – und jetzt bricht das absolute Chaos aus!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "VERLÄNGERUNG",
+    "small": "5 Tore in 30 Minuten"
+   }
+  },
+  {
+   "text": "Gerd Müller bringt Deutschland in der 94. Minute nach einem Fehler mit 2:1 in Führung.",
+   "spoken": "Gerd Müller bringt Deutschland in der vierundneunzigsten Minute nach einem Fehler mit zwei zu eins in Führung.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Gerd Müller",
+     "num": 13
+    },
+    "assist": null,
+    "keeper": "Enrico Albertosi",
+    "target": "bottom_left",
+    "minute": "94'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 2",
+    "goal_word": "2:1",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "mueller",
+       "team": "att",
+       "name": "Gerd Müller",
+       "num": 13,
+       "role": "scorer",
+       "start": [
+        2,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "mueller",
+       "at": [
+        1,
+        5
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 0.5
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Aber Italien antwortet sofort: Burgnich gleicht in der 98. Minute zum 2:2 aus.",
+   "spoken": "Aber Italien antwortet sofort: Burgnich gleicht in der achtundneunzigsten Minute zum zwei zu zwei aus.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Tarcisio Burgnich",
+     "num": 2
+    },
+    "assist": null,
+    "keeper": "Sepp Maier",
+    "target": "top_left",
+    "minute": "98'",
+    "score_before": "1 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "2:2",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "burgnich",
+       "team": "att",
+       "name": "Tarcisio Burgnich",
+       "num": 2,
+       "role": "scorer",
+       "start": [
+        6,
+        12
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "burgnich",
+       "at": [
+        2,
+        10
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -2.0,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Und kurz vor der Halbzeitpause der Verlängerung trifft Gigi Riva zum 3:2 für Italien!",
+   "spoken": "Und kurz vor der Halbzeitpause der Verlängerung trifft Gigi Riva zum drei zu zwei für Italien!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Gigi Riva",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Sepp Maier",
+    "target": "top_right",
+    "minute": "104'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "3:2",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "riva",
+       "team": "att",
+       "name": "Gigi Riva",
+       "num": 11,
+       "role": "scorer",
+       "start": [
+        -5,
+        14
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "riva",
+       "at": [
+        1,
+        9
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 2.0
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Immer noch nicht vorbei! Gerd Müller köpft in der 110. Minute das 3:3!",
+   "spoken": "Immer noch nicht vorbei! Gerd Müller köpft in der hundertzehnten Minute das drei zu drei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Gerd Müller",
+     "num": 13
+    },
+    "assist": null,
+    "keeper": "Enrico Albertosi",
+    "target": "bottom_right",
+    "minute": "110'",
+    "score_before": "3 : 2",
+    "score_after": "3 : 3",
+    "goal_word": "3:3",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "mueller",
+       "team": "att",
+       "name": "Gerd Müller",
+       "num": 13,
+       "role": "scorer",
+       "start": [
+        0,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "mueller",
+       "at": [
+        0,
+        5
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.0,
+      "h": 1.2
+     },
+     "result": "goal",
+     "banner": "WAHNSINN!"
+    }
+   }
+  },
+  {
+   "text": "Aber fast im Gegenzug trifft Gianni Rivera in der 111. Minute zum 4:3-Endstand für Italien!",
+   "spoken": "Aber fast im Gegenzug trifft Gianni Rivera in der hunderteilfünfundzwanzigsten Minute zum vier zu drei Endstand für Italien!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Gianni Rivera",
+     "num": 14
+    },
+    "assist": {
+     "name": "Roberto Boninsegna",
+     "num": 20
+    },
+    "keeper": "Sepp Maier",
+    "target": "bottom_left",
+    "minute": "111'",
+    "score_before": "3 : 3",
+    "score_after": "4 : 3",
+    "goal_word": "4:3",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "rivera",
+       "team": "att",
+       "name": "Gianni Rivera",
+       "num": 14,
+       "role": "scorer",
+       "start": [
+        3,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "boninsegna",
+       "team": "att",
+       "name": "Roberto Boninsegna",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        25,
+        20
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "boninsegna",
+       "at": [
+        15,
+        18
+       ],
+       "kind": "cross",
+       "height": "low"
+      },
+      {
+       "by": "rivera",
+       "at": [
+        1,
+        8
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.2,
+      "h": 0.6
+     },
+     "result": "goal",
+     "banner": "SIEGTOR!"
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Was für ein legendäres Spiel! Wer hätte dieses Match gewonnen?",
+   "spoken": "Was für ein legendäres Spiel! Wer hätte dieses Match gewonnen?",
+   "scene": {
+    "type": "outro",
+    "line1": "Italien",
+    "line2": "im Finale!",
+    "question": "Dein Tipp für 1970?"
+   }
+  }
+ ],
+ "topic": "WM-Halbfinale 1970: Italien – Deutschland 4:3 n.V. (Jahrhundertspiel)"
+}

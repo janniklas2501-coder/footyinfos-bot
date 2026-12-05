@@ -1,0 +1,78 @@
+{
+ "topic": "Luke Humphries: Cool Hand Luke",
+ "title": "The Unstoppable Rise of Luke Humphries 🎯",
+ "caption": "Cool Hand Luke's rise to the top was pure dominance! 🥶\nFrom three majors in late 2023 to world champion in 2024.\nIs Humphries currently the most clinical player in darts?",
+ "hashtags": "#lukehumphries #darts #pdcdarts #worlddartschampionship #coolhandluke",
+ "segments": [
+  {
+   "text": "Could you conquer darts in four insane months?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "LUKE HUMPHRIES",
+    "big": "NO. 1",
+    "line": "Cool Hand's era",
+    "reveal_word": "four"
+   }
+  },
+  {
+   "text": "Luke Humphries went on a tear, snatching three major titles in late 2023.",
+   "spoken": "Luke Humphries went on a tear, snatching three major titles in late twenty twenty-three.",
+   "scene": {
+    "type": "facts",
+    "title": "MAJOR RUN",
+    "items": [
+     {
+      "big": "3 MAJORS",
+      "sub": "Won in late 2023",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Then at Ally Pally, he defeated Luke Littler 7-4 to claim the world crown!",
+   "spoken": "Then at Ally Pally, he defeated Luke Littler seven sets to four to claim the world crown!",
+   "scene": {
+    "type": "duel",
+    "label": "2024 World Final",
+    "p1": {
+     "name": "Luke Humphries",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Luke Littler",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "7-4",
+    "winner": "1",
+    "decider": false,
+    "result_word": "crown"
+   }
+  },
+  {
+   "text": "With nine major singles trophies and 31 PDC titles, Cool Hand reached world number one.",
+   "spoken": "With nine major singles trophies and thirty-one PDC titles, Cool Hand reached world number one.",
+   "scene": {
+    "type": "stat",
+    "top": "PDC RECORD",
+    "big": "31",
+    "small": "PDC Titles Won"
+   }
+  },
+  {
+   "text": "Is Luke Humphries the most clinical player in darts? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Most clinical star?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

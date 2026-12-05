@@ -1,0 +1,67 @@
+{
+ "topic": "News: Luke Littler hints at perfect nine-darter",
+ "pick": 9,
+ "title": "Luke Littler hints at unprecedented 9-darter! 🎯",
+ "caption": "Could Luke Littler attempt the unthinkable at Ally Pally? 🎯\nThe Nuke hints he might try a never-seen-before nine-darter!\nWill he actually pull it off?",
+ "hashtags": "#darts #lukelittler #allypally #worlddartschampionship #pdcdarts",
+ "segments": [
+  {
+   "text": "An unprecedented 9-darter at Ally Pally?",
+   "spoken": "An unprecedented nine-darter at Ally Pally?",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "9-DART",
+    "line": "Unprecedented leg?",
+    "reveal_word": "unprecedented"
+   }
+  },
+  {
+   "text": "Luke Littler has dropped a massive World Championship bombshell.",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "LITTLER",
+    "small": "Massive Ally Pally hint"
+   }
+  },
+  {
+   "text": "The teenager admitted he could be tempted into an unprecedented, never-seen-before 9-dart leg.",
+   "spoken": "The teenager admitted he could be tempted into an unprecedented, never-seen-before nine-dart leg.",
+   "scene": {
+    "type": "facts",
+    "title": "THE 9-DARTER",
+    "items": [
+     {
+      "big": "Unprecedented",
+      "sub": "Never seen before",
+      "cue": "unprecedented"
+     }
+    ]
+   }
+  },
+  {
+   "text": "When asked about attempting the unthinkable feat, Littler teased: Who knows?",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "LUKE LITTLER",
+    "big": "WHO?",
+    "small": "Who knows?"
+   }
+  },
+  {
+   "text": "Will he actually attempt it? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Will Littler try it?"
+   }
+  }
+ ],
+ "mode": "news",
+ "sources": [
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa0ZKV296MUgzc3NhVTR4ZVBYXzVEQ1dJcUdxZjNtcFZrcjBKQmFDMFFYbjA4UXpsU042V2dGb2hTSUlXRlFoNzFQdzFleFI4MlZhT0F4Qmc3Ukxwem81OEYwaUpuN3p3eDlrb0d6YTF6eGhwaE84LWtBU1ZtdjdNWUZmSnpxV1c3OVBPaGRrVnNUb1diTUE?oc=5"
+ ]
+}

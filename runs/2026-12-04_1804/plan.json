@@ -280,7 +280,11 @@
               ],
               "foot": "right",
               "skin": "tan",
-              "hair": "black"
+              "hair": "black",
+              "label_offset": [
+                80,
+                -10
+              ]
             },
             {
               "id": "assist",
@@ -293,7 +297,11 @@
               ],
               "skin": "dark",
               "hair": "black",
-              "name": "Mario Balotelli"
+              "name": "Mario Balotelli",
+              "label_offset": [
+                -180,
+                20
+              ]
             },
             {
               "id": "def1",

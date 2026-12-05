@@ -1,0 +1,267 @@
+{
+ "title": "Vier-Minuten-Meister 2001: Das brutalste Bundesliga-Finale aller Zeiten! 💔🏆",
+ "caption": "Schalke feiert schon die Meisterschaft, doch in Hamburg läuft noch die Nachspielzeit ... 🤯\nBayern reichten damals nur 63 Punkte für den Titel!\nWar das das dramatischste Saisonfinale aller Zeiten?",
+ "hashtags": "#bundesliga #schalke04 #fcbayern #meisterderherzen #andersson #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2000/01"
+ ],
+ "teams": {
+  "A": {
+   "short": "S04",
+   "name": "FC Schalke 04",
+   "color": "#004D9D",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#004D9D",
+   "keeper": "#222222"
+  },
+  "B": {
+   "short": "FCB",
+   "name": "FC Bayern München",
+   "color": "#DC052D",
+   "color2": null,
+   "shorts": "#DC052D",
+   "socks": "#DC052D",
+   "keeper": "#FEE100"
+  }
+ },
+ "segments": [
+  {
+   "text": "Vier Minuten lang war Schalke 04 im Jahr 2001 Deutscher Meister!",
+   "spoken": "Vier Minuten lang war Schalke null vier im Jahr zweitausendeins Deutscher Meister!",
+   "scene": {
+    "type": "hook",
+    "label": "BUNDESLIGA 2001",
+    "big": "4 MIN",
+    "line": "Meister der Herzen",
+    "reveal_word": "Meister",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Am letzten Spieltag brauchen die Bayern beim HSV mindestens einen Punkt, während Schalke unbedingt siegen muss.",
+   "spoken": null,
+   "scene": {
+    "type": "matchup",
+    "competition": "BUNDESLIGA",
+    "headline": "FINALE 2001",
+    "place": "Hamburg & Schalke"
+   }
+  },
+  {
+   "text": "Schalke liegt gegen Unterhaching 2:3 hinten, dreht das Spiel aber spektakulär zum 5:3-Sieg.",
+   "spoken": "Schalke liegt gegen Unterhaching zwei zu drei hinten, dreht das Spiel aber spektakulär zum fünf zu drei Sieg.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "5:3 GEDREHT!",
+    "cue_word": "spektakulär"
+   }
+  },
+  {
+   "text": "In Hamburg trifft Sergej Barbarez in der 90. Minute zum 1:0 für den HSV!",
+   "spoken": "In Hamburg trifft Sergej Barbarez in der neunzigsten Minute zum eins zu null für den HSV!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "90. MIN",
+    "small": "Barbarez köpft 1:0"
+   }
+  },
+  {
+   "text": "Auf Schalke ertönt der Schlusspfiff: Tausende Fans stürmen den Rasen und bejubeln die scheinbar sichere Meisterschaft.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "WIR SIND MEISTER",
+    "cue_word": "bejubeln"
+   }
+  },
+  {
+   "text": "Doch dann folgt das unfassbare Drama in Hamburg in der vierten Minute der Nachspielzeit.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "NACHSPIELZEIT",
+    "items": [
+     {
+      "big": "94. Minute",
+      "sub": "Drama in Hamburg",
+      "cue": "Nachspielzeit"
+     }
+    ]
+   }
+  },
+  {
+   "text": "HSV-Keeper Mathias Schober nimmt eine Rückgabe mit der Hand auf: Schiedsrichter Markus Merk entscheidet auf indirekten Freistoß!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "FREISTOSS",
+    "small": "Markus Merk pfeift"
+   }
+  },
+  {
+   "text": "Stefan Effenberg legt den Ball vor, und Patrik Andersson hämmert ihn zum 1:1 ins Tor!",
+   "spoken": "Stefan Effenberg legt den Ball vor, und Patrik Andersson hämmert ihn zum eins zu eins ins Tor!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Patrik Andersson",
+     "num": 4
+    },
+    "assist": {
+     "name": "Stefan Effenberg",
+     "num": 11
+    },
+    "keeper": "Mathias Schober",
+    "target": "bottom_right",
+    "minute": "94'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "eins",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "gk",
+       "team": "def",
+       "name": "Mathias Schober",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "wall1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -1.5,
+        3.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "wall2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        0.5,
+        3.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "effenberg",
+       "team": "att",
+       "name": "Stefan Effenberg",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        -2,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "andersson",
+       "team": "att",
+       "name": "Patrik Andersson",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        -3,
+        12
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "effenberg",
+       "at": [
+        -2,
+        10
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "andersson",
+       "at": [
+        -2.5,
+        10
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
+   }
+  },
+  {
+   "text": "Es ist Anderssons einziges Tor für Bayern München – und Schalkes großer Meistertraum zerbricht in Sekunden.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "TRÄNEN AUF SCHALKE",
+    "cue_word": "zerbricht"
+   }
+  },
+  {
+   "text": "Mit nur 63 Punkten holt Bayern die Schale, Schalke bleibt der Meister der Herzen.",
+   "spoken": "Mit nur dreiundsechzig Punkten holt Bayern die Schale, Schalke bleibt der Meister der Herzen.",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "FC BAYERN",
+    "sub": "Meister mit 63 Punkten"
+   }
+  },
+  {
+   "text": "War das das dramatischste Bundesliga-Finale aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "VIER MINUTEN",
+    "line2": "MEISTER",
+    "question": "Dramatischstes Finale?"
+   }
+  }
+ ],
+ "topic": "Bundesliga 2001: Schalke 04 – Meister der Herzen (Patrik Anderssons Freistoß in Hamburg)"
+}

@@ -80,5 +80,14 @@
   "buffer_id": "6b144138a0f36ef161f7b5e0",
   "length": 73.3,
   "dry_run": false
+ },
+ "2026-12-06_1200": {
+  "topic": "Bundesliga 2001: Schalke 04 – Meister der Herzen (Patrik Anderssons Freistoß in Hamburg)",
+  "title": "Vier-Minuten-Meister 2001: Das brutalste Bundesliga-Finale aller Zeiten! 💔🏆",
+  "slot": "2026-12-06T12:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_1200.mp4",
+  "buffer_id": "6b14523fb4760ec00e00efb2",
+  "length": 67.6,
+  "dry_run": false
  }
 }

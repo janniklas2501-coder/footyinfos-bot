@@ -71,5 +71,14 @@
   "buffer_id": "6b1300beff336df634fa927d",
   "length": 80.2,
   "dry_run": false
+ },
+ "2026-12-05_1900": {
+  "topic": "CL-Halbfinale 2019: Ajax – Tottenham 2:3 (Lucas Moura Hattrick)",
+  "title": "Das Wunder von Amsterdam: Lucas Mouras Hattrick 2019! 😱",
+  "slot": "2026-12-05T19:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-05_1900.mp4",
+  "buffer_id": "6b144138a0f36ef161f7b5e0",
+  "length": 73.3,
+  "dry_run": false
  }
 }

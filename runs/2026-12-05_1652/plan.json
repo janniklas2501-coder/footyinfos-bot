@@ -1,0 +1,575 @@
+{
+ "title": "Das Wunder von Amsterdam: Lucas Mouras Hattrick 2019! 😱",
+ "caption": "Ajax war schon fast im Finale, doch dann kam Lucas Moura. 🎩\nTottenham dreht ein 0:3 in nur einer Halbzeit!\nWar das das krasseste Comeback der CL-Geschichte? 👇",
+ "hashtags": "#ajax #tottenham #championsleague #ucl2019 #lucasmoura #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2018/19"
+ ],
+ "teams": {
+  "A": {
+   "short": "AJX",
+   "name": "Ajax Amsterdam",
+   "color": "#FFFFFF",
+   "color2": "#D2122E",
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#FFD700"
+  },
+  "B": {
+   "short": "TOT",
+   "name": "Tottenham",
+   "color": "#001C58",
+   "color2": "#008080",
+   "shorts": "#001C58",
+   "socks": "#008080",
+   "keeper": "#FF69B4"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ajax steht mit einem Bein im Finale – dann kommt Lucas Moura!",
+   "spoken": "Ajaks steht mit einem Bein im Finale – dann kommt Lukas Moura!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-HALBFINALE",
+    "big": "2 : 3",
+    "line": "DAS WUNDER VON AMSTERDAM",
+    "reveal_word": "Moura",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Champions League Halbfinale 2019. In Amsterdam herrscht Gänsehaut-Stimmung, Ajax will den Traum wahr machen.",
+   "spoken": "Tschämpions Lieg Halbfinale zwei-tausend-neunzehn. In Amsterdam herrscht Gänsehaut-Stimmung, Ajaks will den Traum wahr machen.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "Amsterdam 2019",
+    "place": "Johan Cruyff Arena"
+   }
+  },
+  {
+   "text": "Nach dem 1:0-Hinspielsieg scheint für die Niederländer alles nach Plan zu laufen.",
+   "spoken": "Nach dem eins zu null Hin-spiel-Sieg scheint für die Niederländer alles nach Plan zu laufen.",
+   "scene": {
+    "type": "facts",
+    "title": "AUSGANGSLAGE",
+    "items": [
+     {
+      "big": "1:0",
+      "sub": "Hinspielsieg Ajax",
+      "cue": "Hinspielsieg"
+     }
+    ]
+   }
+  },
+  {
+   "text": "5. Minute: Matthijs de Ligt wuchtet den Ball nach einer Ecke per Kopf ins Netz!",
+   "spoken": "Fünfte Minute: Matteis de Licht wuchtet den Ball nach einer Ecke per Kopf ins Netz!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "De Ligt",
+     "num": 4
+    },
+    "assist": {
+     "name": "Schöne",
+     "num": 20
+    },
+    "keeper": "Lloris",
+    "target": "bottom_right",
+    "minute": "5'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Netz",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "schoene",
+       "team": "att",
+       "name": "Lasse Schöne",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        34,
+        0
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "deligt",
+       "team": "att",
+       "name": "Matthijs de Ligt",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        2,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "lloris",
+       "team": "def",
+       "name": "Hugo Lloris",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "schoene",
+       "at": [
+        34,
+        0
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "deligt",
+       "at": [
+        2,
+        8
+       ],
+       "kind": "header",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.2,
+      "h": 0.5
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "In der 35. Minute erhöht Hakim Ziyech mit einem traumhaften Schlenzer auf 2:0.",
+   "spoken": "In der fünfunddreißigsten Minute erhöht Hakim Sijesch mit einem traumhaften Schlenzer auf zwei zu null.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Ziyech",
+     "num": 22
+    },
+    "assist": {
+     "name": "Tadic",
+     "num": 10
+    },
+    "keeper": "Lloris",
+    "target": "top_right",
+    "minute": "35'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "null",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "tadic",
+       "team": "att",
+       "name": "Dusan Tadic",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        -25,
+        15
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "ziyech",
+       "team": "att",
+       "name": "Hakim Ziyech",
+       "num": 22,
+       "role": "scorer",
+       "start": [
+        -10,
+        14
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "lloris",
+       "team": "def",
+       "name": "Hugo Lloris",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "tadic",
+       "at": [
+        -25,
+        15
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "ziyech",
+       "at": [
+        -10,
+        14
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.4,
+      "h": 2.1
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Ajax führt insgesamt mit 3:0. Die Fans feiern, wer soll sie noch stoppen?",
+   "spoken": "Ajaks führt insgesamt mit drei zu null. Die Fans feiern, wer soll sie noch stoppen?",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "FINALE WIR KOMMEN",
+    "cue_word": "stoppen"
+   }
+  },
+  {
+   "text": "Doch dann passiert das Unmögliche. Lucas Moura hat plötzlich ganz andere Pläne.",
+   "spoken": "Doch dann passiert das Unmögliche. Lukas Moura hat plötzlich ganz andere Pläne.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "HAT-TRICK",
+    "small": "Lucas Moura"
+   }
+  },
+  {
+   "text": "55. Minute: Nach einem Konter schiebt Moura die Kugel eiskalt zum Anschluss ein.",
+   "spoken": "Fünfundfünfzigste Minute: Nach einem Konter schiebt Moura die Kugel eiskalt zum Anschluss ein.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Moura",
+     "num": 27
+    },
+    "assist": {
+     "name": "Alli",
+     "num": 20
+    },
+    "keeper": "Onana",
+    "target": "bottom_left",
+    "minute": "55'",
+    "score_before": "2 : 0",
+    "score_after": "2 : 1",
+    "goal_word": "ein",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "alli",
+       "team": "att",
+       "name": "Dele Alli",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        2,
+        25
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "moura",
+       "team": "att",
+       "name": "Lucas Moura",
+       "num": 27,
+       "role": "scorer",
+       "start": [
+        -4,
+        12
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "bald"
+      },
+      {
+       "id": "onana",
+       "team": "def",
+       "name": "Andre Onana",
+       "num": 24,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "alli",
+       "at": [
+        2,
+        25
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "moura",
+       "at": [
+        -4,
+        12
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.8,
+      "h": 0.2
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Nur vier Minuten später! Chaos im Strafraum, Moura behält die Übersicht: 2:2!",
+   "spoken": "Nur vier Minuten später! Chaos im Strafraum, Moura behält die Übersicht: zwei zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Moura",
+     "num": 27
+    },
+    "assist": null,
+    "keeper": "Onana",
+    "target": "bottom_right",
+    "minute": "59'",
+    "score_before": "2 : 1",
+    "score_after": "2 : 2",
+    "goal_word": "zwei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "moura",
+       "team": "att",
+       "name": "Lucas Moura",
+       "num": 27,
+       "role": "scorer",
+       "start": [
+        2,
+        7
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "bald"
+      },
+      {
+       "id": "onana",
+       "team": "def",
+       "name": "Andre Onana",
+       "num": 24,
+       "role": "keeper",
+       "start": [
+        -1,
+        1
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "moura",
+       "at": [
+        2,
+        7
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.0,
+      "h": 0.4
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Ajax zittert, Tottenham rennt an. Wir sind tief in der Nachspielzeit.",
+   "spoken": "Ajaks zittert, Totten-häm rennt an. Wir sind tief in der Nach-spiel-zeit.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sing",
+    "banner": "BELIEVE!",
+    "cue_word": "Nachspielzeit"
+   }
+  },
+  {
+   "text": "Der allerletzte Ball. Alli legt ab, Moura trifft flach ins Eck! Wahnsinn!",
+   "spoken": "Der allerletzte Ball. Älli legt ab, Moura trifft flach ins Eck! Wahnsinn!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Moura",
+     "num": 27
+    },
+    "assist": {
+     "name": "Alli",
+     "num": 20
+    },
+    "keeper": "Onana",
+    "target": "bottom_right",
+    "minute": "90+6'",
+    "score_before": "2 : 2",
+    "score_after": "2 : 3",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "alli",
+       "team": "att",
+       "name": "Dele Alli",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        0,
+        20
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "moura",
+       "team": "att",
+       "name": "Lucas Moura",
+       "num": 27,
+       "role": "scorer",
+       "start": [
+        -5,
+        14
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "bald"
+      },
+      {
+       "id": "onana",
+       "team": "def",
+       "name": "Andre Onana",
+       "num": 24,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "alli",
+       "at": [
+        0,
+        20
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "moura",
+       "at": [
+        -5,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.5,
+      "h": 0.1
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Tottenham dreht das Spiel in letzter Sekunde. Moura ist der Held von Amsterdam!",
+   "spoken": "Totten-häm dreht das Spiel in letzter Sekunde. Moura ist der Held von Amsterdam!",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "FINALE!",
+    "sub": "Tottenham Hotspur"
+   }
+  },
+  {
+   "text": "War das das krasseste Comeback der CL-Geschichte? Schreib’s in die Kommentare!",
+   "spoken": "War das das krasseste Comeback der Tschämpions-Lieg-Geschichte? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "LUCAS MOURA",
+    "line2": "DER HELD",
+    "question": "Bestes CL-Comeback?"
+   }
+  }
+ ],
+ "topic": "CL-Halbfinale 2019: Ajax – Tottenham 2:3 (Lucas Moura Hattrick)"
+}

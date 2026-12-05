@@ -154,7 +154,7 @@ def check(plan, topic=""):
         if len(so) < 2:
             errs.append("Elfmeterschießen muss auf mind. 2 shootout-Segmente verteilt sein (Spannung, entscheidender Schuss eigenes Segment)")
     from validate_scores import validate_scores
-    errs.extend('Logik: ' + e for e in validate_scores(plan))
+    errs.extend('Logik: ' + e for e in validate_scores(plan, trusted_topic=topic or None))
     return errs, words
 
 

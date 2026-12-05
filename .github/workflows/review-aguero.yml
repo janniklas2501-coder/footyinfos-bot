@@ -1,0 +1,60 @@
+name: Agüero render review (no publishing)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/review-aguero.yml]
+permissions:
+  contents: read
+concurrency:
+  group: aguero-render-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
+          mkdir -p ~/.local/share/fonts
+          cp fonts/*.ttf ~/.local/share/fonts/
+          fc-cache -f
+          pip install numpy scipy faster-whisper pillow
+      - name: Test actual pipeline entry and validation
+        run: python -m unittest discover -s tests -v
+      - name: Render only the corrected existing episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Orus' }}
+          VOICE_MAX: '68'
+          ALLOW_PIPER: '0'
+          PLAN: ${{ github.workspace }}/runs/2026-12-04_1804/plan.json
+          PYTHONUNBUFFERED: '1'
+        run: |
+          mkdir -p review/aguero
+          cp "$PLAN" review/aguero/plan.json
+          python render/build.py episode_auto review/aguero --tts gemini --workers 2
+          python -c "import sys; sys.path.insert(0, 'auto'); from validate_video import check_duration; print(check_duration('review/aguero/video.mp4'))"
+          ffprobe -v error -show_entries format=duration:stream=duration -of json review/aguero/video.mp4 > review/aguero/ffprobe.json
+          sha256sum review/aguero/video.mp4 > review/aguero/video.sha256
+      - name: Save private review files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aguero-review
+          path: |
+            review/aguero/video.mp4
+            review/aguero/plan.json
+            review/aguero/meta.json
+            review/aguero/timeline.json
+            review/aguero/validation.json
+            review/aguero/ffprobe.json
+            review/aguero/video.sha256
+            review/aguero/kontaktbogen.png
+          retention-days: 7

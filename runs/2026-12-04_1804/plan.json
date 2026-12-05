@@ -3,8 +3,13 @@
   "caption": "Zwei Tore in der Nachspielzeit. City dreht das Spiel gegen QPR und wird Meister. Hast du das Agüero-Tor live gesehen?",
   "hashtags": "#mancity #qpr #premierleague #aguero #fussball #drama",
   "sources": [
-    "https://de.wikipedia.org/wiki/Premier_League_2011/12",
-    "https://www.skysports.com/football/man-city-vs-qpr/238249"
+    "https://www.premierleague.com/en/match/360841/manchester-city-vs-queens-park-rangers/stats",
+    "https://www.mancity.com/citytv/city-plus/full-match-replays/archive/city-v-qpr-premier-league-full-match-archive",
+    "https://www.mancity.com/citytv/mens/premier-league-title-anniversary-2011-12-aguero-winner-slow-motion-63724955",
+    "https://www.mancity.com/news/first-team/match-report/2012/may/city-v-qpr-may-13-2012",
+    "https://www.premierleague.com/en/news/59706",
+    "https://www.manutd.com/en/mutv/videos/detail/sunderland-0-man-utd-1-extended-highlights-premier-league-2011-12",
+    "https://www.uefa.com/uefaeuropaleague/match/2007436--man-city-vs-porto/"
   ],
   "teams": {
     "A": {
@@ -40,8 +45,8 @@
       }
     },
     {
-      "text": "13. Mai 2012. Im Etihad Stadium trifft City auf Aufsteiger QPR.",
-      "spoken": "Dreizehnter Mai zweitausendzwölf. Im Etihad Stadion trifft City auf Aufsteiger Kuh Pe Er.",
+      "text": "13. Mai 2012. Im Etihad Stadium trifft City auf QPR.",
+      "spoken": "Dreizehnter Mai zweitausendzwölf. Im Etihad Stadion trifft City auf Kuh Pe Er.",
       "scene": {
         "type": "matchup",
         "competition": "Premier League",
@@ -66,7 +71,8 @@
             "sub": "für den Titel",
             "cue": "Sieg"
           }
-        ]
+        ],
+        "hold_after": 1
       }
     },
     {
@@ -160,7 +166,11 @@
               ],
               "skin": "light",
               "hair": "brown",
-              "name": "Edin Džeko"
+              "name": "Edin Džeko",
+              "label_offset": [
+                -180,
+                20
+              ]
             },
             {
               "id": "keeper",
@@ -172,7 +182,12 @@
                 1
               ],
               "skin": "light",
-              "hair": "brown"
+              "hair": "brown",
+              "name": "Paddy Kenny",
+              "label_offset": [
+                180,
+                -10
+              ]
             }
           ],
           "touches": [
@@ -200,7 +215,9 @@
             "h": 0.2
           },
           "result": "goal"
-        }
+        },
+        "schematic": true,
+        "hold_after": 1.2
       }
     },
     {
@@ -281,14 +298,12 @@
             {
               "id": "def1",
               "team": "def",
-              "num": 35,
               "start": [
                 5,
                 18
               ],
               "skin": "dark",
               "hair": "black",
-              "name": "Anton Ferdinand",
               "role": "defender"
             },
             {
@@ -301,7 +316,8 @@
                 1
               ],
               "skin": "light",
-              "hair": "brown"
+              "hair": "brown",
+              "name": "Paddy Kenny"
             }
           ],
           "touches": [
@@ -349,7 +365,10 @@
           "result": "goal",
           "key": true
         },
-        "key": true
+        "key": true,
+        "schematic": true,
+        "hold_after": 1.2,
+        "goal_clock": "93:20"
       }
     },
     {
@@ -394,5 +413,7 @@
       }
     }
   ],
-  "topic": "Premier League 2012: Manchester City – QPR 3:2 (Agüero in der 94. Minute)"
+  "topic": "Premier League 2012: Manchester City – QPR 3:2 (Agüero in der 94. Minute)",
+  "match_id": "manchester-city-qpr-2012-05-13",
+  "match_date": "2012-05-13"
 }

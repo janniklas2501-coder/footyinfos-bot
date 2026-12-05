@@ -188,7 +188,7 @@ def goal_top(ripple=0.0):
             f'<line x1="450" y1="{GOAL_Y}" x2="630" y2="{GOAL_Y}" stroke="#fff" stroke-width="12" stroke-linecap="round"/>')
 
 
-def token(x, y, color, num, p, label=None, label_t=1.0, numcol=None, ring=0.0):
+def token(x, y, color, num, p, label=None, label_t=1.0, numcol=None, ring=0.0, label_offset=None):
     numcol = numcol or ("#111" if lum(color) > 0.6 else "#fff")
     s = (f'<ellipse cx="{x:.1f}" cy="{y+30:.1f}" rx="30" ry="9" fill="#000" opacity="0.25"/>'
          f'<circle cx="{x:.1f}" cy="{y:.1f}" r="32" fill="{color}" stroke="#fff" stroke-width="5"/>'
@@ -199,7 +199,13 @@ def token(x, y, color, num, p, label=None, label_t=1.0, numcol=None, ring=0.0):
     if label and label_t > 0:
         a = ease_back(label_t)
         wl = len(label) * 21 + 34
-        s += (f'<g transform="translate({x:.1f} {y-62:.1f}) scale({a:.2f})">'
+        dx, dy = label_offset or (0, 0)
+        if dx or dy:
+            edge = x + dx + (wl / 2 if dx < 0 else -wl / 2)
+            s += (f'<line x1="{x + (-32 if dx < 0 else 32):.1f}" y1="{y:.1f}" '
+                  f'x2="{edge:.1f}" y2="{y-62+dy:.1f}" stroke="{GOLD}" stroke-width="2" '
+                  f'opacity="{clamp(label_t):.2f}"/>')
+        s += (f'<g transform="translate({x+dx:.1f} {y-62+dy:.1f}) scale({a:.2f})">'
               f'<rect x="{-wl/2:.0f}" y="-26" width="{wl:.0f}" height="44" rx="22" fill="{NAVY}" stroke="{GOLD}" stroke-width="3"/>'
               + txt(0, 6, label, 26, "#fff", 800) + '</g>')
     return s

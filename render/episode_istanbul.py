@@ -66,14 +66,11 @@ WT = {}  # wird von build.py gesetzt: Szene -> [(lokale Zeit, Wort)]
 def wt(p, key, default, nth=1):
     """Zeitpunkt (lokal) an dem ein Wort in der Szene gesprochen wird."""
     i = int(p[1:-1])
-    key = key.lower()
-    c = 0
-    for t0, w in WT.get(i, []):
-        if key in w.lower():
-            c += 1
-            if c == nth:
-                return t0
-    return default
+    key = key.lower().strip(".,!?:;…")
+    words = [(t0, w.lower().strip(".,!?:;…")) for t0, w in WT.get(i, [])]
+    exact = [t0 for t0, word in words if word == key]
+    matches = exact or [t0 for t0, word in words if key in word]
+    return matches[nth - 1] if 0 < nth <= len(matches) else default
 
 
 # ---------------- Szenen: f(t, d, p) ----------------
@@ -226,7 +223,8 @@ def replay(t, d, p, spec, off=0.0):
             l0, l1 = tk["label_u"]
             lt = clamp((u - l0) / 0.06) if l0 <= u <= l1 else 0
         ring = ((u * 8) % 1.0) if lab and lt > 0 else 0
-        out += token(x, y, tk["color"], tk["num"], p, lab, lt, ring=ring)
+        out += token(x, y, tk["color"], tk["num"], p, lab, lt, ring=ring,
+                     label_offset=tk.get("label_offset"))
     bp = spec["ball"]
     bx, by, bh = kf_lin(bp, u)
     trail = [kf_lin(bp, max(0, u - k * 0.012)) for k in range(6, 0, -1)]
@@ -268,8 +266,17 @@ def replay(t, d, p, spec, off=0.0):
         out += pop(540, 1180, t_goal + 0.15, t, f'<rect x="-300" y="-95" width="600" height="190" rx="50" fill="{GOLD}" stroke="{NAVY}" stroke-width="10"/>'
                    + txt(0, 38, spec.get("goal_text", "TOR!"), 110, NAVY), 0.5, rot=-5)
         out += confetti(t - t_goal, 30)
-    score = spec["score_after"] if t >= t_goal else spec["score_before"]
-    out += scorebug(score, spec["minute"], t_goal, t, p)
+    scored = t >= t_goal
+    if fin and gu <= 1 and t >= fin["t_f"]:
+        # Match the full projected ball crossing the goal plane in the finish view.
+        # draw_ball uses max(6 screen pixels, 1.6 * scale * 2.2).
+        cam = persp.Cam(*fin["cam"])
+        scale = cam.p(bx, by, 0)[2]
+        radius = max(6 / scale, 1.6 * 2.2)
+        scored = by + radius < GOAL_Y
+    score = spec["score_after"] if scored else spec["score_before"]
+    minute_label = (spec.get("goal_clock") or spec["minute"]) if scored else spec["minute"]
+    out += scorebug(score, minute_label, t_goal, t, p)
     return out + vignette(p)
 
 

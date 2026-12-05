@@ -321,7 +321,17 @@ def main():
     ap.add_argument("--frames", default=""); ap.add_argument("--segments", default=""); ap.add_argument("--workers", type=int, default=os.cpu_count())
     a = ap.parse_args()
     EP = importlib.import_module(a.episode)
+    validation = None
+    if hasattr(EP, "PLAN"):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "auto"))
+        from validate_history import validate_plan
+        validation = validate_plan(EP.PLAN)  # Reject before TTS, frames or any output.
+        print("Historical coverage:", validation["historical"]["status"],
+              validation["historical"]["reference"])
     os.makedirs(f"{a.out}/frames", exist_ok=True)
+    if validation is not None:
+        with open(f"{a.out}/validation.json", "w", encoding="utf-8") as f:
+            json.dump(validation, f, ensure_ascii=False, indent=2)
     global ORIG
     ORIG = [int(x) for x in a.segments.split(",")] if a.segments else list(range(len(EP.SEGMENTS)))
     EP.SEGMENTS = [EP.SEGMENTS[i] for i in ORIG]
@@ -341,6 +351,13 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{a.out}/frames/%05d.png",
                     "-i", f"{a.out}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", f"{a.out}/video.mp4"], check=True)
+    if validation is not None:
+        from validate_video import check_duration
+        measured = check_duration(f"{a.out}/video.mp4")
+        validation["video"] = dict(status="passed", duration_seconds=measured, maximum_seconds=80)
+        with open(f"{a.out}/validation.json", "w", encoding="utf-8") as f:
+            json.dump(validation, f, ensure_ascii=False, indent=2)
+    json.dump(TIMELINE, open(f"{a.out}/timeline.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     pick = [int(total * FPS * k / 12) + 15 for k in range(12)]
     try:
         from PIL import Image

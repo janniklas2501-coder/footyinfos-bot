@@ -1,0 +1,113 @@
+{
+  "id": "manchester-city-qpr-2012-05-13",
+  "date": "2012-05-13",
+  "teams": {
+    "A": [
+      "Manchester City",
+      "Man City"
+    ],
+    "B": [
+      "Queens Park Rangers",
+      "QPR"
+    ]
+  },
+  "final_score": [
+    3,
+    2
+  ],
+  "sources": [
+    {
+      "url": "https://www.premierleague.com/en/match/360841/manchester-city-vs-queens-park-rangers/stats",
+      "authority": "Premier League",
+      "supports": [
+        "goal order, minutes, teams, scorers, assists; match date and stadium"
+      ]
+    },
+    {
+      "url": "https://www.mancity.com/citytv/city-plus/full-match-replays/archive/city-v-qpr-premier-league-full-match-archive",
+      "authority": "Manchester City",
+      "supports": [
+        "five added minutes, Dzeko header, Aguero-Balotelli one-two and low finish"
+      ]
+    },
+    {
+      "url": "https://www.mancity.com/citytv/mens/premier-league-title-anniversary-2011-12-aguero-winner-slow-motion-63724955",
+      "authority": "Manchester City",
+      "supports": [
+        "winner at 93:20"
+      ]
+    },
+    {
+      "url": "https://www.uefa.com/uefaeuropaleague/match/2007436--man-city-vs-porto/",
+      "authority": "UEFA",
+      "supports": [
+        "2011/12 City squad numbers; corroborates numbers, is not the QPR match sheet"
+      ]
+    }
+  ],
+  "checked_fields": [
+    "ordered goal minutes, scorer names and teams",
+    "replay scorer/assist identity and squad number",
+    "Dzeko cross/header and Aguero pass/pass/dribble/shot sequence",
+    "winner clock 93:20",
+    "final-score preview and score transitions (structural validator)"
+  ],
+  "unchecked_fields": [
+    "free-text narration, captions and subtitles require source/visual review",
+    "exact coordinates, player appearance, kit geometry and unidentified defenders are schematic",
+    "same-season primary squad numbers are not a primary QPR match sheet",
+    "other matches need their own independently researched references"
+  ],
+  "goals": [
+    {
+      "minute": 39,
+      "team": "A",
+      "scorer": "Pablo Zabaleta"
+    },
+    {
+      "minute": 48,
+      "team": "B",
+      "scorer": "Djibril Cissé"
+    },
+    {
+      "minute": 66,
+      "team": "B",
+      "scorer": "Jamie Mackie"
+    },
+    {
+      "minute": 92,
+      "team": "A",
+      "scorer": {
+        "name": "Edin Džeko",
+        "num": 10
+      },
+      "assist": {
+        "name": "David Silva",
+        "num": 21
+      },
+      "touch_kinds": [
+        "cross",
+        "header"
+      ]
+    },
+    {
+      "minute": 94,
+      "team": "A",
+      "scorer": {
+        "name": "Sergio Agüero",
+        "num": 16
+      },
+      "assist": {
+        "name": "Mario Balotelli",
+        "num": 45
+      },
+      "clock": "93:20",
+      "touch_kinds": [
+        "pass",
+        "pass",
+        "dribble",
+        "shot"
+      ]
+    }
+  ]
+}

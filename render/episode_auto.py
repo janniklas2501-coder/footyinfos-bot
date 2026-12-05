@@ -30,13 +30,10 @@ def wt(p, key, default, nth=1):
     key = (key or "").lower().strip(".,!?:;…")
     if not key:
         return default
-    c = 0
-    for t0, w in WT.get(i, []):
-        if key in w.lower():
-            c += 1
-            if c == nth:
-                return t0
-    return default
+    words = [(t0, w.lower().strip(".,!?:;…")) for t0, w in WT.get(i, [])]
+    exact = [t0 for t0, word in words if word == key]
+    matches = exact or [t0 for t0, word in words if key in word]
+    return matches[nth - 1] if 0 < nth <= len(matches) else default
 
 
 def team(k):
@@ -94,8 +91,8 @@ def s_matchup(t, d, p, P):
              + pop(290, 860, 1.1, t, badge("A"))
              + pop(540, 875, 1.3, t, otxt(0, 0, "vs", 54))
              + pop(790, 860, 1.5, t, badge("B"))
-             + pop(290, 1000, 1.2, t, otxt(0, 0, team("A")["name"][:14], 40, "#fff", 800, sw=7))
-             + pop(790, 1000, 1.6, t, otxt(0, 0, team("B")["name"][:14], 40, "#fff", 800, sw=7)))
+             + pop(290, 1000, 1.2, t, otxt(0, 0, team("A")["name"], min(40, 640 / max(1, len(team("A")["name"]))), "#fff", 800, sw=7))
+             + pop(790, 1000, 1.6, t, otxt(0, 0, team("B")["name"], min(40, 640 / max(1, len(team("B")["name"]))), "#fff", 800, sw=7)))
     return sky + stadium(t, p) + title + vignette(p)
 
 
@@ -307,6 +304,8 @@ def play_spec(P):
             x["keeper"] = True
         if lab:
             x["label"], x["label_u"] = lab, ((0.05, 1) if a.get("role") == "scorer" else (0.0, 0.55) if a.get("role") == "assist" else (gu - 0.15, gu + 0.15))
+            if a.get("label_offset"):
+                x["label_offset"] = a["label_offset"]
         tok.append(x)
     ev = [(U(tt), [i for i, k in enumerate(actors) if k == tc["by"]][0], "head" if tc.get("kind") == "header" else "kick") for tt, x, y, tc in pts]
     evs = []
@@ -320,7 +319,7 @@ def play_spec(P):
         evs.append((gu, "save", "DANEBEN!", 560, 640))
     return dict(finish=bool(P.get("key")), att_color=col["att"], goal_u=gu_eff, sync=(P.get("goal_word") or "", gu), touch_events=ev,
                 score_before=P.get("score_before", ""), score_after=P.get("score_after", ""), minute=P.get("minute", ""),
-                tokens=tok, ball=bl, events=evs, goal_text="TOR!")
+                tokens=tok, ball=bl, events=evs, goal_text="TOR!", goal_clock=P.get("goal_clock"))
 
 
 def replay_spec(P):
@@ -441,7 +440,11 @@ def s_goal_replay(t, d, p, P):
     import episode_istanbul as ei
     ei.WT = WT
     spec = replay_spec(P)
-    return replay(t, d, p, spec)
+    out = replay(t, d, p, spec)
+    if P.get("schematic"):
+        out += txt(540, 1390, "SCHEMATISCHE REKONSTRUKTION", 23, "#fff", 700,
+                   extra='opacity="0.8"')
+    return out
 
 
 def s_shootout(t, d, p, P):
@@ -578,3 +581,7 @@ EXTRA = {i: (2.8 if s["scene"].get("to", len(s["scene"].get("kicks", []))) >= le
          for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "shootout"}
 CHEERS = tuple(i for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") in ("goal_replay", "trophy"))
 WIPES = ["circle", "slide", "ball", "slide", "circle", "slide", "ball", "circle", "slide", "ball", "circle", "slide", "circle"]
+
+# Optional holds keep the final score and facts visible before a transition.
+EXTRA.update({i: float(s["scene"].get("hold_after", 0)) for i, s in enumerate(PLAN["segments"])
+              if s["scene"].get("hold_after")})

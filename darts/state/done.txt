@@ -15,3 +15,4 @@ VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?
 WhatIf: VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?
 Guess: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick
 TrueFalse: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick
+Michael Smith: Der Neun-Darter im WM-Finale

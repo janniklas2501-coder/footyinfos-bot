@@ -1,0 +1,47 @@
+{
+ "topic": "Michael Smith: Der Neun-Darter im WM-Finale",
+ "title": "Michael Smith's incredible nine-darter! 🎯",
+ "caption": "The incredible nine-dart finish in the final! 🏆\nMichael Smith won the title in 2023.\nComment 1 for Smith or 2 for Van Gerwen 👇",
+ "hashtags": "#michaelsmith #mvg #darts #worldchampionship #9darter",
+ "segments": [
+  {
+   "text": "Michael Smith hit a nine-dart finish in 2023.",
+   "spoken": "Michael Smith hit a nine-dart finish in twenty twenty-three.",
+   "scene": {
+    "type": "hook",
+    "top": "2023",
+    "big": "9",
+    "line": "Nine-dart finish!",
+    "reveal_word": "finish"
+   }
+  },
+  {
+   "text": "He won the final 7-4 to claim his maiden title.",
+   "spoken": "He won the final seven to four to claim his maiden title.",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "7-4",
+    "title": "World Champion",
+    "sub": "Michael Smith"
+   }
+  },
+  {
+   "text": "Who's better: Smith or Van Gerwen? Comment 1 or 2!",
+   "spoken": "Who is better: Smith or Van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Smith",
+     "Van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_Smith_%28darts_player%29"
+ ]
+}

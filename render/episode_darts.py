@@ -1,6 +1,6 @@
 """Daily Checkout 180: liest plan.json und baut die Szenen.
 
-Szenentypen: hook, riddle, board, duel, stat, facts, versus, outro (outro optional mit Kommentar-Abstimmung)
+Szenentypen: hook, riddle, board, duel, stat, facts, versus, clue, reveal, tf, rank, outro (outro optional mit Kommentar-Abstimmung)
 """
 import json, math, os
 from gfx import W, H, GOLD, NAVY, clamp, smooth, ease_out, ease_back, ease_in_out, txt, otxt, pop, fade, defs_common, vignette
@@ -282,6 +282,111 @@ def s_versus(t, d, p, P):
     return defs_common(p) + out + vignette(p)
 
 
+def wrap(s, n):
+    words, lines, cur = str(s).split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > n:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return lines + ([cur] if cur else [])
+
+
+def timer(t, d, secs, cx=540, cy=1300, r=110):
+    """3-2-1-Ring in den letzten `secs` Sekunden der Szene."""
+    t0 = d - secs - 0.2
+    if t < t0:
+        return ""
+    el = t - t0
+    n = secs - int(el)
+    if n <= 0:
+        return ""
+    frac = el % 1
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r+30}" fill="{INK}" opacity="0.9"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#ffffff22" stroke-width="18"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{NEON}" stroke-width="18" stroke-linecap="round" '
+            f'stroke-dasharray="{2*math.pi*r*(1-frac):.0f} 2000" transform="rotate(-90 {cx} {cy})"/>'
+            f'<g transform="translate({cx} {cy}) scale({1 + 0.25*(1-ease_out(frac/0.3)):.3f})">' + txt(0, 52, str(n), 150, "#fff", 900) + '</g>')
+
+
+def card_text(y, s, t, t0, n=22, size=60, col="#fff"):
+    lines = wrap(s, n)[:4]
+    h = 110 + 78 * len(lines)
+    g = f'<rect x="70" y="{y - h/2:.0f}" width="940" height="{h}" rx="40" fill="#0b0f19" stroke="#ffffff33" stroke-width="3"/>'
+    for i, ln in enumerate(lines):
+        g += txt(540, y - (len(lines) - 1) * 39 + i * 78 + 20, esc(ln), size, col, 800)
+    return fade(t0, t, g, 0.4, 30)
+
+
+def s_clue(t, d, p, P):
+    n = int(P.get("n", 1) or 1)
+    out = stage_bg(p, t, "#14213a")
+    out += pop(540, 260, 0.0, t, pill(0, 0, f"CLUE {n}/3", NEON, INK, 46), 0.4)
+    # Silhouette mit Fragezeichen
+    k = 0.5 + 0.5 * math.sin(t * 3)
+    out += (f'<g opacity="{0.75 + 0.25*k:.2f}"><circle cx="540" cy="520" r="95" fill="#2b3550"/>'
+            f'<path d="M380 760 Q380 640 540 640 Q700 640 700 760 Z" fill="#2b3550"/></g>')
+    out += pop(540, 560, 0.15, t, otxt(0, 50, "?", 190, GOLD, sw=16), 0.4)
+    out += card_text(960, P.get("clue", ""), t, 0.25, 22, 58)
+    if P.get("countdown"):
+        out += timer(t, d, 3, 540, 1330)
+    return defs_common(p) + out + vignette(p)
+
+
+def s_reveal(t, d, p, P):
+    out = stage_bg(p, t, "#3a0d22")
+    out += f'<g opacity="0.25">{board(540, 820, 520, rot=t * 15, numbers=False)}</g>'
+    out += burst(540, 760, t, 0.1, NEON, 18)
+    nm = (P.get("name") or "").split()
+    first, last = esc(" ".join(nm[:-1])), esc(nm[-1] if nm else "")
+    out += pop(540, 640, 0.1, t, txt(0, 0, first, 64, "#fff", 800), 0.4)
+    out += pop(540, 790, 0.2, t, otxt(0, 50, last.upper(), 150 if len(last) <= 7 else 110, NEON, sw=18), 0.5, rot=-4)
+    if P.get("country"):
+        out += fade(0.5, t, flag_chip(540, 940, P["country"], 140))
+    if P.get("line"):
+        out += fade(0.7, t, otxt(540, 1110, fit(P["line"], 26), 58, "#fff", sw=12))
+    return defs_common(p) + out + vignette(p)
+
+
+def s_tf(t, d, p, P):
+    rev = bool(P.get("reveal"))
+    ans = str(P.get("answer")).lower() == "true"
+    out = stage_bg(p, t, "#12243d" if not rev else ("#0f3326" if ans else "#3a0d1a"))
+    out += pop(540, 260, 0.0, t, pill(0, 0, "TRUE OR FALSE?", GOLD, INK, 44), 0.4)
+    out += card_text(640, P.get("statement", ""), t, 0.1, 24, 54)
+    if not rev:
+        for i, (lab, col) in enumerate((("TRUE", NEON), ("FALSE", RED))):
+            x = 300 + i * 480
+            out += pop(x, 1020, 0.4 + i * 0.15, t, f'<rect x="-200" y="-75" width="400" height="150" rx="40" fill="{col}"/>'
+                       + txt(0, 25, lab, 72, INK if i == 0 else "#fff", 900), 0.4)
+        out += timer(t, d, 3, 540, 1330)
+    else:
+        lab, col = ("TRUE", NEON) if ans else ("FALSE", RED)
+        out += burst(540, 1030, t, 0.2, col)
+        out += pop(540, 1030, 0.15, t, f'<rect x="-280" y="-100" width="560" height="200" rx="30" fill="none" stroke="{col}" stroke-width="16"/>'
+                   + txt(0, 40, lab, 120, col, 900), 0.45, rot=-8)
+        if P.get("fact"):
+            out += fade(0.6, t, otxt(540, 1300, fit(P["fact"], 30), 50, "#fff", sw=12))
+    return defs_common(p) + out + vignette(p)
+
+
+def s_rank(t, d, p, P):
+    n = int(P.get("n", 1) or 1)
+    col = {1: GOLD, 2: "#d9dee8", 3: "#d08a4a"}.get(n, NEON)
+    out = stage_bg(p, t, "#2a1036")
+    out += f'<g opacity="0.15">{board(540, 900, 560, rot=t * 8, numbers=False)}</g>'
+    out += pop(540, 230, 0.0, t, pill(0, 0, "TOP 3", NEON, INK, 44), 0.4)
+    out += pop(540, 560, 0.05, t, f'<circle r="190" fill="{col}"/><circle r="160" fill="none" stroke="{INK}" stroke-width="6" opacity="0.4"/>'
+               + txt(0, 85, f"#{n}", 230, INK, 900), 0.5)
+    if P.get("big"):
+        out += pop(540, 930, 0.35, t, otxt(0, 45, fit(P["big"], 14), 130 if len(str(P["big"])) <= 6 else 90, col, sw=18), 0.45)
+    if P.get("title"):
+        out += fade(0.55, t, otxt(540, 1110, fit(P["title"], 26), 62, "#fff", sw=12))
+    if P.get("sub"):
+        out += fade(0.75, t, txt(540, 1200, fit(P["sub"], 34), 42, "#c9cfda", 700))
+    return defs_common(p) + out + vignette(p)
+
+
 def s_outro(t, d, p, P):
     q = fit(P.get("question", "Your pick?"), 28)
     opts = [str(o) for o in (P.get("options") or [])][:2]
@@ -310,7 +415,7 @@ def s_outro(t, d, p, P):
     return defs_common(p) + out + vignette(p)
 
 
-TYPES = dict(hook=s_hook, riddle=s_riddle, board=s_board, duel=s_duel, stat=s_stat, facts=s_facts, versus=s_versus, outro=s_outro)
+TYPES = dict(hook=s_hook, riddle=s_riddle, board=s_board, duel=s_duel, stat=s_stat, facts=s_facts, versus=s_versus, clue=s_clue, reveal=s_reveal, tf=s_tf, rank=s_rank, outro=s_outro)
 
 
 def _mk(fn, P):
@@ -330,9 +435,14 @@ for i, s in enumerate(PLAN["segments"]):
         EXTRA[i] = 0.6
     if sc.get("type") == "versus":
         EXTRA[i] = 0.8
+    if (sc.get("type") == "clue" and sc.get("countdown")) or (sc.get("type") == "tf" and not sc.get("reveal")):
+        EXTRA[i] = 3.2   # Ratezeit mit 3-2-1-Timer
+    if sc.get("type") in ("reveal", "rank") or (sc.get("type") == "tf" and sc.get("reveal")):
+        EXTRA[i] = 0.5
     if sc.get("type") == "outro" and sc.get("options"):
         EXTRA[i] = 1.2   # Abstimmung etwas länger stehen lassen
 # Jubel direkt nach Checkout/180 und bei Sieg
 CHEERS = tuple(i + 1 for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "board" and i + 1 < len(PLAN["segments"]))
+CHEERS += tuple(i for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "reveal")
 WIPES = ["slide", "circle"]
 CROWD = 0.0   # kein Hintergrund-Rauschen, nur die Stimme

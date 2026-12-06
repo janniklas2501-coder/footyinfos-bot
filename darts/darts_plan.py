@@ -144,6 +144,11 @@ SCENE_DOC = """Scene types (exactly one per segment):
  - versus: title (max 20, e.g. "HEAD TO HEAD"), p1 {name, country}, p2 {name, country},
            rows [{label (max 16, e.g. "World titles"), v1 (max 6, value of p1), v2 (max 6, value of p2), cue (word from the segment)}] (2–4 rows;
            every value must be in the sources; the bigger number is highlighted)
+ - clue: n (1–3), clue (max 40 chars, short version of the spoken clue), countdown (true ONLY on the last clue: 3-second guessing timer)
+ - reveal: name (real spelling), country (3 letters), line (max 24)
+ - tf: statement (max 60), answer (true|false), reveal (false = the quiz question with a guessing timer, true = the answer stamp),
+       fact (max 40, only with reveal: true – the real fact from the sources)
+ - rank: n (3, 2 or 1), big (max 14, e.g. "2025" or "7-4"), title (max 24), sub (max 32)
  - outro: question (max 24 chars, e.g. "Who wins it all?"), options [two short answers, max 16 chars each, e.g. ["Littler", "Humphries"]]
           -> shown as a COMMENT VOTE: "1 = Littler, 2 = Humphries"
 Segment 1 is ALWAYS hook, the last one ALWAYS outro.
@@ -187,7 +192,8 @@ A claim is "supported" only if the sources state it explicitly. Be especially st
  - who beat whom, scores, averages, years, rounds, tournament names, titles, nicknames
  - facts about player A told about player B, or about tournament X told about tournament Y
  - time words ("now", "currently", "just", "this year", "world number") – the sources may be outdated -> "unsupported"
-Opinions and the vote question ("Who's better?") are not claims – skip them.
+Opinions and the vote question ("Who's better?") are not claims – skip them. Clearly hypothetical sentences ("What if…", "imagine",
+"would", "could") are not claims either – but every real fact INSIDE them (numbers, titles, years) is.
 SCRIPT:
 <<<
 {script}
@@ -225,7 +231,8 @@ def quote_in(quote, src_tokens, src_index):
 def fact_check(plan, src):
     """Zweiter, unabhängiger Gemini-Durchgang: jede Aussage braucht ein wörtliches Beleg-Zitat aus den Quellen."""
     show = {k: plan.get(k) for k in ("title", "caption")}
-    show["segments"] = [dict(text=s.get("text"), scene=s.get("scene")) for s in plan.get("segments", [])]
+    show["segments"] = [dict(text="[deliberately FALSE quiz statement – skip it; check that the next reveal states the real fact]")
+                        if quiz_lie(s) else dict(text=s.get("text"), scene=s.get("scene")) for s in plan.get("segments", [])]
     prompt = FACTCHECK.format(today=dt.date.today().isoformat(), script=json.dumps(show, ensure_ascii=False, indent=1), src=src)
     res = None
     for attempt in range(3):
@@ -292,15 +299,21 @@ def numbers_ok(plan, src):
     return bad
 
 
-def check(plan, src):
+def quiz_lie(sg):
+    """Bewusst falsche Quiz-Aussage (True-or-false-Frage mit Antwort false)."""
+    sc = sg.get("scene", {})
+    return sc.get("type") == "tf" and not sc.get("reveal") and str(sc.get("answer")).lower() == "false"
+
+
+def check(plan, src, maxw=80, maxseg=7):
     errs = []
     segs = plan.get("segments", [])
-    if not 3 <= len(segs) <= 7:
-        errs.append(f"{len(segs)} segments instead of 4–6")
+    if not 3 <= len(segs) <= maxseg:
+        errs.append(f"{len(segs)} segments instead of 4–{maxseg - 1}")
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
-    if not 26 <= words <= 80:
-        errs.append(f"{words} words instead of 45–70")
-    types = {"hook", "duel", "stat", "board", "facts", "versus", "outro"}
+    if not 26 <= words <= maxw:
+        errs.append(f"{words} words instead of 45–{maxw - 10}")
+    types = {"hook", "duel", "stat", "board", "facts", "versus", "clue", "reveal", "tf", "rank", "outro"}
     for i, s in enumerate(segs):
         if s.get("scene", {}).get("type") not in types:
             errs.append(f"segment {i+1}: unknown scene type")
@@ -340,13 +353,18 @@ def check(plan, src):
         hit = [w for w in re.findall(r"[a-z]+", sg.get("text", "").lower()) if w in words_n]
         if hit:
             errs.append(f"write numbers in the text field as digits: {hit}")
-    bad = numbers_ok(plan, src)
+    for a_, b_ in zip(segs, segs[1:]):
+        sa, sb = a_.get("scene", {}), b_.get("scene", {})
+        if sa.get("type") == "tf" and not sa.get("reveal"):
+            if sb.get("type") != "tf" or not sb.get("reveal") or str(sa.get("answer")).lower() != str(sb.get("answer")).lower():
+                errs.append("every tf question needs a following tf reveal with the SAME answer")
+    bad = numbers_ok(dict(plan, segments=[x for x in segs if not quiz_lie(x)]), src)
     if bad:
         errs.append(f"numbers not in the sources: {bad}")
     return errs, words
 
 
-def ask(prompt, src):
+def ask(prompt, src, **lim):
     key = os.environ["GEMINI_API_KEY"]
     plan, errs = None, ["noch nicht erzeugt"]
     import time
@@ -364,7 +382,7 @@ def ask(prompt, src):
             continue
         if plan.get("none"):
             return plan
-        errs, words = check(plan, src)
+        errs, words = check(plan, src, **lim)
         print(f"Versuch {attempt+1}: {words} Wörter, Fehler: {errs}")
         if not errs:
             errs = fact_check(plan, src)
@@ -439,6 +457,73 @@ def drama_plan():
     if not str(plan.get("topic", "")).startswith("Match"):
         plan["topic"] = "Match: " + str(plan.get("topic", ""))
     plan["mode"], plan["sources"] = "drama", urls
+    return plan
+
+
+def wiki_texts(refs):
+    texts, urls = [], []
+    for r in refs:
+        lang, title = r.split(":", 1) if ":" in r else ("en", r)
+        try:
+            real, ext = wiki_get(lang, title)
+            if ext:
+                texts.append(f"### Wikipedia: {real} ({lang}, retrieved {dt.date.today()})\n{ext[:12000]}")
+                urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(real.replace(" ", "_")))
+        except Exception as e:
+            print("Wikipedia-Fehler:", r, e)
+    return "\n\n".join(texts)[:26000], urls
+
+
+# Neue Testformate: Schlüssel in done.txt = "<Präfix>: <Thema>", damit jedes Format jedes Thema einmal bekommt.
+FORMATS = {
+    "whatif": dict(prefix="WhatIf", pairs=True, maxw=85, maxseg=8, task="""TASK: "WHAT IF…?" video – a hypothetical showdown between these two players.
+Structure: hook (top "WHAT IF…?", line = the question, e.g. "Prime Taylor vs Van Gerwen?"), a versus scene with 2–4 REAL stats where both values
+are in the sources, 1–2 segments on what the numbers suggest – clearly hypothetical ("would", "could", "imagine") and never an invented result
+or score – then the vote: "Who wins? Comment 1 or 2!" with options = the two surnames.
+Real facts ONLY from the sources; the speculation must sound like speculation."""),
+    "guess": dict(prefix="Guess", pairs=False, maxw=85, maxseg=7, task="""TASK: "GUESS THE PLAYER" video.
+Structure: hook ("Guess the player in 3 clues!", top "GUESS WHO?", big "?"), then 3 clue segments (scene clue, n = 1, 2, 3) from HARD to EASY,
+each one fact from the sources – NEVER the player's name or nickname in a clue (not in text, not in the scene);
+the 3rd clue gets countdown: true and ends with "3, 2, 1…" NOT spoken – just the clue. Then reveal segment ("It's <name>!" + one more fact, scene reveal),
+then the vote: "Did you get it? Comment 1 if you got it, 2 if not!" with options ["Got it!", "No idea"]."""),
+    "truefalse": dict(prefix="TrueFalse", pairs=False, maxw=95, maxseg=8, task="""TASK: "TRUE OR FALSE?" quiz video about this player.
+Structure: hook (top "TRUE OR FALSE?", big "?" , line "Test your darts IQ"), then TWO rounds, each = 2 segments:
+  a) tf scene with reveal: false – the statement + "True or false?" (one of the two statements is FALSE: a plausible twist of a real fact,
+     e.g. a wrong year or wrong opponent; the other one is TRUE). Set answer accordingly.
+  b) tf scene with reveal: true, same statement + answer – "True!" / "False! In fact …" with the REAL fact from the sources in text and fact.
+Then the vote: "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!" with options ["2 out of 2", "Got fooled"]."""),
+    "top3": dict(prefix="Top3", pairs=False, maxw=90, maxseg=7, task="""TASK: "TOP 3" countdown – the three biggest moments of this player's career, ranked 3 -> 2 -> 1.
+Structure: hook (top "TOP 3", line e.g. "Littler's biggest moments"), rank scenes n = 3, then 2, then 1 (one segment each, year + what happened, from the sources),
+then the vote: "Which one was the biggest? Comment 1 or 2!" with options = two of the moments (very short, max 16 chars)."""),
+}
+
+
+def format_plan(fmt, topic=None):
+    F = FORMATS[fmt]
+    lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
+    done = read(f"{STATE}/done.txt")
+    if topic is None:
+        cands = [l for l in lines if l.startswith("VS:") == F["pairs"] and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
+        if not cands:
+            return None
+        topic = cands[0]
+    parts = [x.strip() for x in topic.split("|")]
+    name = parts[0]
+    src, urls = wiki_texts(parts[1:])
+    if not src:
+        raise SystemExit("Keine Quellen gefunden")
+    prompt = (STYLE + f"\nTOPIC (German working title, write in English): {name}\n" + F["task"]
+              + f"\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
+    plan = ask(prompt, src, maxw=F["maxw"], maxseg=F["maxseg"])
+    if fmt == "guess":   # Name darf in den Hinweisen nicht vorkommen
+        who = [w for w in re.sub(r"^VS:\s*", "", name).split(":")[0].split() if len(w) > 3]
+        for sg in plan["segments"][1:4]:
+            if any(w.lower() in json.dumps(sg, ensure_ascii=False).lower() for w in who):
+                print("Name im Hinweis – neu.")
+                plan = ask(prompt + "\n\nIMPORTANT: the name appeared in a clue last time. Never name the player before the reveal!",
+                           src, maxw=F["maxw"], maxseg=F["maxseg"])
+                break
+    plan["topic"], plan["mode"], plan["sources"] = f"{F['prefix']}: {name}", fmt, urls
     return plan
 
 
@@ -529,6 +614,13 @@ def main():
             print("Keine News – Termin wird ausgelassen.")
             open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
             return
+    if mode in FORMATS:
+        try:
+            plan = format_plan(mode)
+        except SystemExit as e:
+            print(f"Format {mode} fehlgeschlagen:", e)
+            plan = None
+        mode = mode if plan else "preview"
     if mode == "drama":
         plan = drama_plan()
         mode = "preview" if plan is None else mode

@@ -1,0 +1,105 @@
+{
+ "topic": "VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?",
+ "title": "Luke Littler vs Luke Humphries: Who is the better Luke? 🎯",
+ "caption": "Two darting superstars go head to head! 🎯\nLittler holds two world titles, while Humphries has thirty-one PDC titles.\nComment 1 for Littler or 2 for Humphries 👇",
+ "hashtags": "#darts #lukelittler #lukehumphries #pdcdarts #worlddarts",
+ "segments": [
+  {
+   "text": "Who is the ultimate Luke of world darts?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "THE ULTIMATE DEBATE",
+    "big": "VS",
+    "line": "Littler or Humphries?",
+    "reveal_word": "darts"
+   }
+  },
+  {
+   "text": "Littler leads with 2 world titles and 14 majors, but Humphries edges total PDC titles 31 to 30!",
+   "spoken": "Littler leads with two world titles and fourteen majors, but Humphries edges total PDC titles thirty-one to thirty!",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG"
+    },
+    "p2": {
+     "name": "Luke Humphries",
+     "country": "ENG"
+    },
+    "rows": [
+     {
+      "label": "World titles",
+      "v1": "2",
+      "v2": "1",
+      "cue": "leads"
+     },
+     {
+      "label": "Major titles",
+      "v1": "14",
+      "v2": "9",
+      "cue": "majors"
+     },
+     {
+      "label": "PDC titles",
+      "v1": "30",
+      "v2": "31",
+      "cue": "edges"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Humphries ruled the 2024 World Championship, defeating Littler 7-4 in an unforgettable final!",
+   "spoken": "Humphries ruled the 2024 World Championship, defeating Littler seven sets to four in an unforgettable final!",
+   "scene": {
+    "type": "duel",
+    "label": "2024 World Final",
+    "p1": {
+     "name": "Luke Humphries",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Luke Littler",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "7-4",
+    "winner": "1",
+    "decider": false,
+    "result_word": "final"
+   }
+  },
+  {
+   "text": "Yet Littler struck back, becoming the youngest world champion in history at age 17!",
+   "spoken": "Yet Littler struck back, becoming the youngest world champion in history at age seventeen!",
+   "scene": {
+    "type": "stat",
+    "top": "YOUNGEST EVER",
+    "big": "17",
+    "small": "Years old world champion"
+   }
+  },
+  {
+   "text": "Who is better: Littler or Humphries? Comment 1 or 2!",
+   "spoken": "Who is better: Littler or Humphries? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is better?",
+    "options": [
+     "Littler",
+     "Humphries"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "versus",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

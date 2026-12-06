@@ -106,5 +106,14 @@
   "buffer_id": "6b157ddc0d042fd288c53ed0",
   "length": 28.2,
   "dry_run": false
+ },
+ "2026-12-06_1830": {
+  "topic": "VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?",
+  "title": "Luke Littler vs Luke Humphries: Who is the better Luke? 🎯",
+  "slot": "2026-12-06T18:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_1830_darts.mp4",
+  "buffer_id": "6b158bffd2f760b73381efdc",
+  "length": 35.1,
+  "dry_run": false
  }
 }

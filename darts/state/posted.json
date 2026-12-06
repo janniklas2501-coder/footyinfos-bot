@@ -223,5 +223,14 @@
   "buffer_id": "6b15db1e47f487939524a132",
   "length": 30.8,
   "dry_run": false
+ },
+ "2026-12-07_0030": {
+  "topic": "Peter Wright: Snakebite und seine Frisuren",
+  "title": "Snakebite's incredible journey to the top! 🐍🎯",
+  "slot": "2026-12-07T00:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0030_darts.mp4",
+  "buffer_id": "6b15e03f5a62e4e01af74de7",
+  "length": 17.2,
+  "dry_run": false
  }
 }

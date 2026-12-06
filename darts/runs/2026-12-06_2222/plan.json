@@ -1,0 +1,56 @@
+{
+ "topic": "Peter Wright: Snakebite und seine Frisuren",
+ "title": "Snakebite's incredible journey to the top! 🐍🎯",
+ "caption": "Did you know Peter Wright stopped playing professional darts in the nineties? 😲\nHe won the World Championship in 2020!\nWho's better: Wright or van Gerwen? Comment 1 or 2!",
+ "hashtags": "#peterwright #snakebite #pdc #darts",
+ "segments": [
+  {
+   "text": "Stopped playing at 24!",
+   "spoken": "Stopped playing at twenty-four!",
+   "scene": {
+    "type": "hook",
+    "top": "CAREER START",
+    "big": "24",
+    "line": "Stopped playing at 24!",
+    "reveal_word": "24"
+   }
+  },
+  {
+   "text": "He worked as a builder and tyre fitter.",
+   "spoken": "He worked as a builder and tyre fitter.",
+   "scene": {
+    "type": "stat",
+    "top": "DAY JOB",
+    "big": "TYRE",
+    "small": "Builder and tyre fitter"
+   }
+  },
+  {
+   "text": "He won the 2020 World Championship.",
+   "spoken": "He won the twenty-twenty World Championship.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD CHAMPION",
+    "big": "2020",
+    "small": "First world title"
+   }
+  },
+  {
+   "text": "Who's better: Wright or van Gerwen? Comment 1 or 2!",
+   "spoken": "Who's better: Wright or van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Wright or van Gerwen?",
+    "options": [
+     "Wright",
+     "van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Peter_Wright_%28darts_player%29"
+ ]
+}

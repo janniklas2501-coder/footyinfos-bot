@@ -1,0 +1,77 @@
+{
+ "topic": "VS: Phil Taylor oder Michael van Gerwen – wer ist der Größte?",
+ "title": "Taylor or Van Gerwen? The ultimate darts GOAT debate! 🎯",
+ "caption": "Who takes the crown in darts history? 🏆\nPhil Taylor claimed a record 16 World Championships.\nComment 1 for Taylor or 2 for Van Gerwen 👇",
+ "hashtags": "#philtaylor #michaelvangerwen #darts #dartshistory #oche",
+ "segments": [
+  {
+   "text": "Who is the true darts GOAT?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GOAT DEBATE",
+    "big": "2",
+    "line": "Who is the true GOAT?",
+    "reveal_word": "GOAT"
+   }
+  },
+  {
+   "text": "Phil Taylor won 16 World Championships.",
+   "spoken": "Phil Taylor won sixteen World Championships.",
+   "scene": {
+    "type": "stat",
+    "top": "PHIL TAYLOR",
+    "big": "16",
+    "small": "World Championships"
+   }
+  },
+  {
+   "text": "Michael van Gerwen won 3 World Championships.",
+   "spoken": "Michael van Gerwen won three World Championships.",
+   "scene": {
+    "type": "stat",
+    "top": "MVD",
+    "big": "3",
+    "small": "World Championships"
+   }
+  },
+  {
+   "text": "Taylor claimed 87 major titles.",
+   "spoken": "Taylor claimed eighty seven major titles.",
+   "scene": {
+    "type": "stat",
+    "top": "THE POWER",
+    "big": "87",
+    "small": "major titles"
+   }
+  },
+  {
+   "text": "Van Gerwen won 48 major titles.",
+   "spoken": "Van Gerwen won forty eight major titles.",
+   "scene": {
+    "type": "stat",
+    "top": "MIGHTY MIKE",
+    "big": "48",
+    "small": "major titles"
+   }
+  },
+  {
+   "text": "Who is better: Taylor or Van Gerwen? Comment 1 or 2!",
+   "spoken": "Who is better: Taylor or Van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is the ultimate?",
+    "options": [
+     "Taylor",
+     "Van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "versus",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phil_Taylor_%28darts_player%29",
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

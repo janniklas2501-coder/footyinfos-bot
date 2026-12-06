@@ -396,7 +396,7 @@ def preview_plan(topic=None):
     lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
     done = read(f"{STATE}/done.txt")
     if topic is None:
-        topic = next((l for l in lines if l.split("|")[0].strip() not in done), None)
+        topic = next((l for l in lines if not l.startswith("WI:") and l.split("|")[0].strip() not in done), None)
         if topic is None:
             return None
     parts = [x.strip() for x in topic.split("|")]
@@ -476,23 +476,24 @@ def wiki_texts(refs):
 
 # Neue Testformate: Schlüssel in done.txt = "<Präfix>: <Thema>", damit jedes Format jedes Thema einmal bekommt.
 FORMATS = {
-    "whatif": dict(prefix="WhatIf", pairs=True, maxw=85, maxseg=8, task="""TASK: "WHAT IF…?" video – a hypothetical showdown between these two players.
+    "whatif": dict(prefix="WhatIf", kind="WI:", maxw=85, maxseg=8, task="""TASK: "WHAT IF…?" video – a hypothetical showdown between these two players.
+The TITLE must start with "What if" and must be different from a normal comparison video ("What if prime Taylor met Littler? 🤯").
 Structure: hook (top "WHAT IF…?", line = the question, e.g. "Prime Taylor vs Van Gerwen?"), a versus scene with 2–4 REAL stats where both values
 are in the sources, 1–2 segments on what the numbers suggest – clearly hypothetical ("would", "could", "imagine") and never an invented result
 or score – then the vote: "Who wins? Comment 1 or 2!" with options = the two surnames.
 Real facts ONLY from the sources; the speculation must sound like speculation."""),
-    "guess": dict(prefix="Guess", pairs=False, maxw=85, maxseg=7, task="""TASK: "GUESS THE PLAYER" video.
+    "guess": dict(kind="", prefix="Guess", maxw=85, maxseg=7, task="""TASK: "GUESS THE PLAYER" video.
 Structure: hook ("Guess the player in 3 clues!", top "GUESS WHO?", big "?"), then 3 clue segments (scene clue, n = 1, 2, 3) from HARD to EASY,
 each one fact from the sources – NEVER the player's name or nickname in a clue (not in text, not in the scene);
 the 3rd clue gets countdown: true and ends with "3, 2, 1…" NOT spoken – just the clue. Then reveal segment ("It's <name>!" + one more fact, scene reveal),
 then the vote: "Did you get it? Comment 1 if you got it, 2 if not!" with options ["Got it!", "No idea"]."""),
-    "truefalse": dict(prefix="TrueFalse", pairs=False, maxw=95, maxseg=8, task="""TASK: "TRUE OR FALSE?" quiz video about this player.
+    "truefalse": dict(kind="", prefix="TrueFalse", maxw=95, maxseg=8, task="""TASK: "TRUE OR FALSE?" quiz video about this player.
 Structure: hook (top "TRUE OR FALSE?", big "?" , line "Test your darts IQ"), then TWO rounds, each = 2 segments:
   a) tf scene with reveal: false – the statement + "True or false?" (one of the two statements is FALSE: a plausible twist of a real fact,
      e.g. a wrong year or wrong opponent; the other one is TRUE). Set answer accordingly.
   b) tf scene with reveal: true, same statement + answer – "True!" / "False! In fact …" with the REAL fact from the sources in text and fact.
 Then the vote: "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!" with options ["2 out of 2", "Got fooled"]."""),
-    "top3": dict(prefix="Top3", pairs=False, maxw=90, maxseg=7, task="""TASK: "TOP 3" countdown – the three biggest moments of this player's career, ranked 3 -> 2 -> 1.
+    "top3": dict(kind="", prefix="Top3", maxw=90, maxseg=7, task="""TASK: "TOP 3" countdown – the three biggest moments of this player's career, ranked 3 -> 2 -> 1.
 Structure: hook (top "TOP 3", line e.g. "Littler's biggest moments"), rank scenes n = 3, then 2, then 1 (one segment each, year + what happened, from the sources),
 then the vote: "Which one was the biggest? Comment 1 or 2!" with options = two of the moments (very short, max 16 chars)."""),
 }
@@ -503,7 +504,9 @@ def format_plan(fmt, topic=None):
     lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
     done = read(f"{STATE}/done.txt")
     if topic is None:
-        cands = [l for l in lines if l.startswith("VS:") == F["pairs"] and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
+        kind = lambda l: "WI:" if l.startswith("WI:") else ("VS:" if l.startswith("VS:") else "")
+        person = lambda l: not re.search(r"Championship|finish|Palace|Masters|Premier League", (l.split("|") + ["", ""])[1])
+        cands = [l for l in lines if kind(l) == F["kind"] and (F["kind"] or person(l)) and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
         if not cands:
             return None
         topic = cands[0]
@@ -516,7 +519,7 @@ def format_plan(fmt, topic=None):
               + f"\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
     plan = ask(prompt, src, maxw=F["maxw"], maxseg=F["maxseg"])
     if fmt == "guess":   # Name darf in den Hinweisen nicht vorkommen
-        who = [w for w in re.sub(r"^VS:\s*", "", name).split(":")[0].split() if len(w) > 3]
+        who = [w for w in re.sub(r"^(VS|WI):\s*", "", name).split(":")[0].split() if len(w) > 3]
         for sg in plan["segments"][1:4]:
             if any(w.lower() in json.dumps(sg, ensure_ascii=False).lower() for w in who):
                 print("Name im Hinweis – neu.")

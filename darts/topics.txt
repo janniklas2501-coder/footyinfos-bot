@@ -36,3 +36,9 @@ Sid Waddell: Die Stimme des Darts | en:Sid Waddell
 WM-Rekorde: Titel, Averages und Neun-Darter bei der PDC-WM | en:PDC World Darts Championship
 Warum 501 und Doppel-Aus? Die Regeln kurz erklärt | en:Darts
 Premier League Darts: Die Darts-Tour durch Europa | en:Premier League Darts
+# "WI: …" = What-if-Traumduelle (nur für das Format whatif, nicht für normale Folgen)
+WI: Was wäre, wenn Phil Taylor in Bestform auf Luke Littler träfe? | en:Phil Taylor (darts player) | en:Luke Littler
+WI: Was wäre, wenn Eric Bristow gegen Michael van Gerwen spielte? | en:Eric Bristow | en:Michael van Gerwen
+WI: Was wäre, wenn Raymond van Barneveld in Bestform auf Luke Humphries träfe? | en:Raymond van Barneveld | en:Luke Humphries
+WI: Was wäre, wenn Gary Anderson in Bestform auf Gerwyn Price träfe? | en:Gary Anderson (darts player) | en:Gerwyn Price
+WI: Was wäre, wenn Fallon Sherrock gegen Luke Littler spielte? | en:Fallon Sherrock | en:Luke Littler

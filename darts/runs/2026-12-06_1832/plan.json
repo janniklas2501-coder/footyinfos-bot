@@ -1,0 +1,93 @@
+{
+ "topic": "WhatIf: WI: Was wäre, wenn Eric Bristow gegen Michael van Gerwen spielte?",
+ "title": "What if Bristow faced Van Gerwen? 🎯",
+ "caption": "The Crafty Cockney vs The Green Machine! 🎯\nBristow won 5 world titles while MVG broke his youngest-ever record.\nComment 1 for Bristow or 2 for Van Gerwen 👇",
+ "hashtags": "#darts #ericbristow #mvg #michaelvangerwen #whatif",
+ "segments": [
+  {
+   "text": "BRISTOW VS VAN GERWEN?",
+   "spoken": "What if Bristow met Van Gerwen?",
+   "scene": {
+    "type": "hook",
+    "top": "WHAT IF...?",
+    "big": "VS",
+    "line": "Bristow vs Van Gerwen?",
+    "reveal_word": "Gerwen"
+   }
+  },
+  {
+   "text": "5 WORLD TITLES",
+   "spoken": "The Crafty Cockney ruled the eighties with five world titles while the Dutchman won three.",
+   "scene": {
+    "type": "versus",
+    "title": "LEGENDARY STATS",
+    "p1": {
+     "name": "Eric Bristow",
+     "country": "ENG"
+    },
+    "p2": {
+     "name": "Michael van Gerwen",
+     "country": "NED"
+    },
+    "rows": [
+     {
+      "label": "World Titles",
+      "v1": "5",
+      "v2": "3",
+      "cue": "titles"
+     },
+     {
+      "label": "World Masters",
+      "v1": "5",
+      "v2": "1",
+      "cue": "three"
+     }
+    ]
+   }
+  },
+  {
+   "text": "2006 RECORD",
+   "spoken": "In two thousand and six, seventeen year old Van Gerwen broke Bristow's record as the youngest ever World Masters champion.",
+   "scene": {
+    "type": "facts",
+    "title": "THE RECORD",
+    "items": [
+     {
+      "big": "17 years",
+      "sub": "Youngest Masters Winner",
+      "cue": "record"
+     }
+    ]
+   }
+  },
+  {
+   "text": "123.4 AVERAGE",
+   "spoken": "Imagine Bristow's clinical finishing against Van Gerwen's record one hundred and twenty-three point four average.",
+   "scene": {
+    "type": "stat",
+    "top": "TV RECORD",
+    "big": "123.4",
+    "small": "Highest Average Ever",
+    "cue": "average"
+   }
+  },
+  {
+   "text": "WHO WINS?",
+   "spoken": "Who's better: Bristow or Van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins the clash?",
+    "options": [
+     "Bristow",
+     "Van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "whatif",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eric_Bristow",
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

@@ -169,5 +169,14 @@
   "buffer_id": "6b15a70e53f3e69d92db9211",
   "length": 33.8,
   "dry_run": false
+ },
+ "2026-12-06_2130": {
+  "topic": "WhatIf: WI: Was wäre, wenn Eric Bristow gegen Michael van Gerwen spielte?",
+  "title": "What if Bristow faced Van Gerwen? 🎯",
+  "slot": "2026-12-06T21:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_2130_darts.mp4",
+  "buffer_id": "6b15aa4a0b3f568c37cca802",
+  "length": 30.1,
+  "dry_run": false
  }
 }

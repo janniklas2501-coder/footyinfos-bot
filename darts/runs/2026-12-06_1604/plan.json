@@ -1,0 +1,113 @@
+{
+ "topic": "VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?",
+ "title": "Littler vs Humphries: Who is the King of Darts? 🎯",
+ "caption": "The ultimate Luke vs Luke showdown! 🏆\nLittler has 2 world titles while Humphries has won 31 PDC titles.\nComment 1 for Littler or 2 for Humphries 👇",
+ "hashtags": "lukelittler lukehumphries darts pdc worldchampionship",
+ "segments": [
+  {
+   "text": "Two Lukes, one crown, who is really king?",
+   "spoken": "Two Lukes, one crown, who is really king?",
+   "scene": {
+    "type": "hook",
+    "top": "BATTLE OF THE LUKES",
+    "big": "L vs L",
+    "line": "Who is the better Luke?",
+    "reveal_word": "king"
+   }
+  },
+  {
+   "text": "Littler has 2 world titles, Humphries has 1. But Cool Hand leads with 31 total titles.",
+   "spoken": "Littler has two world titles, Humphries has one. But Cool Hand leads with thirty-one total titles.",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG"
+    },
+    "p2": {
+     "name": "Luke Humphries",
+     "country": "ENG"
+    },
+    "rows": [
+     {
+      "label": "World Titles",
+      "v1": "2",
+      "v2": "1",
+      "cue": "titles"
+     },
+     {
+      "label": "Major Titles",
+      "v1": "14",
+      "v2": "9",
+      "cue": "one"
+     },
+     {
+      "label": "Total Titles",
+      "v1": "30",
+      "v2": "31",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Nuke became the youngest world champion ever at 17. He is a double world champion.",
+   "spoken": "The Nuke became the youngest world champion ever at seventeen. He is a double world champion.",
+   "scene": {
+    "type": "facts",
+    "title": "LUKE LITTLER",
+    "items": [
+     {
+      "big": "17",
+      "sub": "Youngest Champion",
+      "cue": "seventeen"
+     },
+     {
+      "big": "2",
+      "sub": "World Titles",
+      "cue": "champion"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Humphries beat Littler to win the world title in 2024. He has 9 majors.",
+   "spoken": "Humphries beat Littler to win the world title in twenty twenty-four. He has nine majors.",
+   "scene": {
+    "type": "facts",
+    "title": "LUKE HUMPHRIES",
+    "items": [
+     {
+      "big": "2024",
+      "sub": "World Champion",
+      "cue": "four"
+     },
+     {
+      "big": "9",
+      "sub": "Major Titles",
+      "cue": "majors"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who is better: Littler or Humphries? Comment 1 or 2!",
+   "spoken": "Who is better: Littler or Humphries? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is the better Luke?",
+    "options": [
+     "Littler",
+     "Humphries"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "versus",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

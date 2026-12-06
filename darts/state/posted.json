@@ -151,5 +151,14 @@
   "buffer_id": "6b159feb0b3f568c37c60360",
   "length": 17.3,
   "dry_run": false
+ },
+ "2026-12-06_2030": {
+  "topic": "Top3: Phil Taylor: Der Rekordweltmeister",
+  "title": "Phil Taylor's Top 3 Career Moments! 🏆",
+  "slot": "2026-12-06T20:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_2030_darts.mp4",
+  "buffer_id": "6b15a25a53f3e69d92d7f3b6",
+  "length": 31.7,
+  "dry_run": false
  }
 }

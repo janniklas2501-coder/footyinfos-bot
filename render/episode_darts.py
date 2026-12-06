@@ -1,6 +1,6 @@
 """Daily Checkout 180: liest plan.json und baut die Szenen.
 
-Szenentypen: hook, riddle, board, duel, stat, facts, outro
+Szenentypen: hook, riddle, board, duel, stat, facts, versus, outro (outro optional mit Kommentar-Abstimmung)
 """
 import json, math, os
 from gfx import W, H, GOLD, NAVY, clamp, smooth, ease_out, ease_back, ease_in_out, txt, otxt, pop, fade, defs_common, vignette
@@ -238,8 +238,69 @@ def s_facts(t, d, p, P):
     return defs_common(p) + out + vignette(p)
 
 
+def s_versus(t, d, p, P):
+    """Zwei Spieler, 2–4 Werte nebeneinander; Balken wachsen von der Mitte, der größere Wert leuchtet."""
+    p1, p2 = P.get("p1", {}), P.get("p2", {})
+    rows = (P.get("rows") or [])[:4]
+    out = stage_bg(p, t, "#1c1238")
+    out += pop(540, 230, 0.0, t, pill(0, 0, fit(P.get("title", "HEAD TO HEAD").upper(), 22), NEON, INK, 40), 0.4)
+
+    def head(x, pl, from_left):
+        a = ease_out(t / 0.45)
+        dx = (1 - a) * (-700 if from_left else 700)
+        nm = (pl.get("name") or "").split()
+        last = fit(nm[-1] if nm else "", 12)
+        first = fit(" ".join(nm[:-1]), 18)
+        g = f'<g transform="translate({x + dx:.0f} 420)">'
+        g += txt(0, -40, first, 40, "#c9cfda", 700) + txt(0, 40, last, 72 if len(last) <= 7 else 54, "#fff", 900)
+        if pl.get("country"):
+            g += flag_chip(0, 110, pl.get("country"))
+        return g + '</g>'
+    out += head(250, p1, True) + head(830, p2, False)
+    out += pop(540, 440, 0.3, t, f'<circle r="70" fill="{RED}"/>' + txt(0, 20, "VS", 58, "#fff", 900), 0.4)
+    n = max(1, len(rows))
+    gap = min(250, 820 / n)
+    for i, r in enumerate(rows):
+        t0 = wt(p, r.get("cue", ""), 0.5 + i * d * 0.7 / n) - 0.1
+        if t < t0:
+            continue
+        y = 720 + i * gap
+        v1, v2 = _num(r.get("v1")), _num(r.get("v2"))
+        hi = max(v1 or 0, v2 or 0) or 1
+        u = ease_out((t - t0) / 0.7)
+        w1 = 320 * u * (v1 or 0) / hi if v1 is not None else 0
+        w2 = 320 * u * (v2 or 0) / hi if v2 is not None else 0
+        c1 = NEON if v1 is not None and v2 is not None and v1 > v2 else "#5b6478"
+        c2 = NEON if v1 is not None and v2 is not None and v2 > v1 else "#5b6478"
+        g = fade(t0, t, txt(540, y - 50, fit(str(r.get("label", "")).upper(), 18), 38, "#e6e9f0", 800), 0.3, 20)
+        g += f'<rect x="{530 - w1:.0f}" y="{y - 20}" width="{w1:.0f}" height="70" rx="16" fill="{c1}"/>'
+        g += f'<rect x="550" y="{y - 20}" width="{w2:.0f}" height="70" rx="16" fill="{c2}"/>'
+        if u > 0.6:
+            g += txt(200, y + 36, fit(str(r.get("v1", "")), 7), 56, "#fff", 900, anchor="end", extra='stroke="#000" stroke-width="10" paint-order="stroke" stroke-linejoin="round"')
+            g += txt(880, y + 36, fit(str(r.get("v2", "")), 7), 56, "#fff", 900, anchor="start", extra='stroke="#000" stroke-width="10" paint-order="stroke" stroke-linejoin="round"')
+        out += g
+    return defs_common(p) + out + vignette(p)
+
+
 def s_outro(t, d, p, P):
     q = fit(P.get("question", "Your pick?"), 28)
+    opts = [str(o) for o in (P.get("options") or [])][:2]
+    if len(opts) == 2:
+        out = stage_bg(p, t, "#3a0d22")
+        out += f'<g opacity="0.2">{board(540, 900, 520, rot=t * 20, numbers=False)}</g>'
+        out += pop(540, 400, 0.05, t, f'<rect x="-480" y="-90" width="960" height="180" rx="90" fill="#fff"/>'
+                   + txt(0, 22, q, 60 if len(q) <= 18 else 46, INK, 900), 0.45)
+        for i, o in enumerate(opts):
+            y = 680 + i * 270
+            pulse = 1 + 0.04 * math.sin(t * 6 + i * math.pi)
+            col = NEON if i == 0 else GOLD
+            out += pop(540, y, 0.35 + i * 0.25, t,
+                       f'<g transform="scale({pulse:.3f})"><rect x="-430" y="-110" width="860" height="220" rx="44" fill="{INK}" stroke="{col}" stroke-width="8"/>'
+                       f'<circle cx="-300" cy="0" r="80" fill="{col}"/>' + txt(-300, 38, str(i + 1), 110, INK, 900)
+                       + txt(70, 26, fit(o, 16), 76 if len(o) <= 10 else 56, "#fff", 900) + '</g>', 0.4)
+        out += pop(540, 1210, 0.9, t, pill(0, 0, "VOTE: COMMENT 1 OR 2", RED, "#fff", 42), 0.45)
+        out += fade(1.1, t, txt(540, 1330, HANDLE, 50, NEON, 800))
+        return defs_common(p) + out + vignette(p)
     out = stage_bg(p, t, "#3a0d22")
     out += f'<g opacity="0.35">{board(540, 760, 300, rot=t * 40, numbers=False)}</g>'
     out += pop(540, 760, 0.05, t, f'<circle r="120" fill="{NEON}"/>' + txt(0, 34, "180", 92, INK, 900), 0.5)
@@ -249,7 +310,7 @@ def s_outro(t, d, p, P):
     return defs_common(p) + out + vignette(p)
 
 
-TYPES = dict(hook=s_hook, riddle=s_riddle, board=s_board, duel=s_duel, stat=s_stat, facts=s_facts, outro=s_outro)
+TYPES = dict(hook=s_hook, riddle=s_riddle, board=s_board, duel=s_duel, stat=s_stat, facts=s_facts, versus=s_versus, outro=s_outro)
 
 
 def _mk(fn, P):
@@ -267,6 +328,10 @@ for i, s in enumerate(PLAN["segments"]):
         EXTRA[i] = 0.9
     if sc.get("type") == "duel":
         EXTRA[i] = 0.6
+    if sc.get("type") == "versus":
+        EXTRA[i] = 0.8
+    if sc.get("type") == "outro" and sc.get("options"):
+        EXTRA[i] = 1.2   # Abstimmung etwas länger stehen lassen
 # Jubel direkt nach Checkout/180 und bei Sieg
 CHEERS = tuple(i + 1 for i, s in enumerate(PLAN["segments"]) if s["scene"].get("type") == "board" and i + 1 < len(PLAN["segments"]))
 WIPES = ["slide", "circle"]

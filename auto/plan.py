@@ -86,13 +86,13 @@ Antworte NUR mit einem JSON-Block:
 ```"""
 
 
-def gemini(prompt, key, search=None):
+def gemini(prompt, key, search=None, temperature=0.6):
     last = None
     for model, srch in CONFIGS:
         if search is not None and srch != search:
             continue
         search_ = srch
-        body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.6}}
+        body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": temperature}}
         if search_:
             body["tools"] = [{"google_search": {}}]
         for attempt in range(2):

@@ -2,7 +2,9 @@
 
 python darts/darts_plan.py out/plan.json [--mode preview|drama] [--topic "..."]
 
-Sprache: Englisch (internationales Publikum). Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
+Sprache: Englisch (internationales Publikum). Jede Folge endet mit einer Kommentar-Abstimmung (1 oder 2).
+Jedes Skript läuft durch einen zweiten Gemini-Faktencheck (Beleg-Zitat aus den Quellen nötig).
+Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
                   15:00 = Darts-News des Tages (Google-News-RSS), nur wenn es etwas Neues gibt,
                   18:00 = Spieler/Rekord-Folge aus darts/topics.txt. (Keine Checkout-Rätsel.)
 """
@@ -139,7 +141,11 @@ SCENE_DOC = """Scene types (exactly one per segment):
  - board: darts (list of "T20", "D16", "BULL", "S5" … max 3; ONLY if the throws appear exactly like that in the sources OR for a 180 = ["T20","T20","T20"]),
           score_from (score left before the darts, or null), cues (one word per dart from the segment text, at which it lands), end_text ("180!", "CHECK!" or null)
  - facts: title (max 18), items [{big (max 14), sub (max 32), cue (word from the segment)}] (max 3)
- - outro: question (max 24 chars, e.g. "Who wins it all?")
+ - versus: title (max 20, e.g. "HEAD TO HEAD"), p1 {name, country}, p2 {name, country},
+           rows [{label (max 16, e.g. "World titles"), v1 (max 6, value of p1), v2 (max 6, value of p2), cue (word from the segment)}] (2–4 rows;
+           every value must be in the sources; the bigger number is highlighted)
+ - outro: question (max 24 chars, e.g. "Who wins it all?"), options [two short answers, max 16 chars each, e.g. ["Littler", "Humphries"]]
+          -> shown as a COMMENT VOTE: "1 = Littler, 2 = Humphries"
 Segment 1 is ALWAYS hook, the last one ALWAYS outro.
 All on-screen text in ENGLISH, decimals with a dot (112.5)."""
 
@@ -147,7 +153,7 @@ JSON_DOC = """Reply ONLY with one JSON block:
 ```json
 {"topic": "short unique key",
  "title": "TikTok title in English with 1 emoji, max 80 chars",
- "caption": "2–3 short English lines (max 200 chars) separated by \\n: curiosity hook with 1 emoji; surprising fact; question that invites comments",
+ "caption": "3 short English lines (max 220 chars) separated by \\n: curiosity hook with 1 emoji; one fact from the sources; the vote, e.g. \"Comment 1 for Littler or 2 for Humphries 👇\"",
  "hashtags": "4–5 fitting English hashtags (player names, tournament), lowercase",
  "segments": [{"text": "...", "spoken": null, "scene": {"type": "...", ...}}]}
 ```"""
@@ -160,11 +166,94 @@ RULES:
  - In all scene fields (names on graphics) ALWAYS the real spelling, e.g. "Luke Littler", "Michael van Gerwen".
  - Segment 1 = hook, max 9 words, must grab INSTANTLY (number, shock, record, open question). Do not start with "Today" or "In this video".
  - No long intro: the payoff lands by second 15 at the latest.
- - Last segment: short question + "Drop it in the comments!"
+ - Last segment = a VOTE with exactly two options: "Who's better: Littler or Humphries? Comment 1 or 2!" (the outro scene gets the same "options").
+   Make it a real debate (two players, two eras, two choices) – never a yes/no question and never a question with an obvious answer.
  - Facts ONLY from the sources below. Every number must appear exactly like that in the sources. Unsure -> leave it out. No invented quotes.
+ - Before you write a sentence, find the sentence in the sources that says it. If you cannot point to it, do not write it.
+ - Superlatives and firsts ("first", "only", "youngest", "record", "most", "ever") ONLY if the sources literally say exactly that.
+ - Never mix up players, tournaments, rounds or years. Who beat whom, with which score, in which tournament and year – exactly as in the sources.
+ - No "now", "currently", "world number …", "ranked …", "this year": the sources can be outdated. Tell facts with their year instead
+   ("in 2020 she …"). Opinions belong only in the vote question.
  - "text" uses digits (e.g. "112.5 average", "7-4"); "spoken" writes everything out as it is said ("one hundred and twelve point five", "seven sets to four"),
    otherwise "spoken": null.
 """
+
+
+FACTCHECK = """You are a strict, sceptical fact-checker for a darts TikTok channel. Today is {today}.
+Check EVERY factual claim in the script below – title, caption, every segment "text" and every name/number in the "scene" graphics –
+against the SOURCES ONLY (not against your own knowledge). Split sentences with several facts into several claims.
+A claim is "supported" only if the sources state it explicitly. Be especially strict with:
+ - superlatives and firsts ("first", "only", "youngest", "record", "most", "ever")
+ - who beat whom, scores, averages, years, rounds, tournament names, titles, nicknames
+ - facts about player A told about player B, or about tournament X told about tournament Y
+ - time words ("now", "currently", "just", "this year", "world number") – the sources may be outdated -> "unsupported"
+Opinions and the vote question ("Who's better?") are not claims – skip them.
+SCRIPT:
+<<<
+{script}
+>>>
+SOURCES:
+<<<
+{src}
+>>>
+Reply ONLY with JSON:
+{{"claims": [{{"claim": "...", "verdict": "supported" | "unsupported" | "wrong",
+  "quote": "exact quote from SOURCES (max 30 words, copied character by character) that proves it; empty if none",
+  "fix": "for unsupported/wrong: what the sources really say, or 'remove'"}}]}}"""
+
+
+def _norm(s):
+    s = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", s)   # [[Link|Text]] -> Text
+    s = s.replace("–", "-").replace("—", "-").replace(",", ".").lower()
+    return re.findall(r"[a-z0-9äöüßéèëï]+(?:\.[0-9]+)?", s)
+
+
+def quote_in(quote, src_tokens, src_index):
+    """Steht das Zitat (fast) wörtlich in den Quellen? Alle Wörter müssen in einem kurzen Fenster vorkommen."""
+    q = [w for w in _norm(quote) if len(w) > 1 or w.isdigit()]
+    if len(q) < 3:
+        return False
+    rare = min(q, key=lambda w: len(src_index.get(w, ())) or 10**9)
+    win = max(40, 3 * len(q))
+    for pos in src_index.get(rare, ()):
+        window = set(src_tokens[max(0, pos - win): pos + win])
+        if sum(w in window for w in q) >= 0.9 * len(q):
+            return True
+    return False
+
+
+def fact_check(plan, src):
+    """Zweiter, unabhängiger Gemini-Durchgang: jede Aussage braucht ein wörtliches Beleg-Zitat aus den Quellen."""
+    show = {k: plan.get(k) for k in ("title", "caption")}
+    show["segments"] = [dict(text=s.get("text"), scene=s.get("scene")) for s in plan.get("segments", [])]
+    prompt = FACTCHECK.format(today=dt.date.today().isoformat(), script=json.dumps(show, ensure_ascii=False, indent=1), src=src)
+    res = None
+    for attempt in range(3):
+        try:
+            res = extract(gemini(prompt, os.environ["GEMINI_API_KEY"], temperature=0.0))
+            break
+        except Exception as e:
+            print("Faktencheck-Fehler:", str(e)[:200])
+            if "503" in str(e) or "429" in str(e):
+                import time
+                time.sleep(60)
+    if res is None:
+        raise SystemExit("Faktencheck nicht möglich (Gemini nicht erreichbar) – nichts ungeprüft posten.")
+    toks = _norm(src)
+    idx = {}
+    for i, w in enumerate(toks):
+        idx.setdefault(w, []).append(i)
+    probs = []
+    for c in res.get("claims", []):
+        v, claim = c.get("verdict", ""), c.get("claim", "")
+        if v == "supported" and quote_in(c.get("quote", ""), toks, idx):
+            print("  ✔", claim)
+            continue
+        why = "no exact proof in the sources" if v == "supported" else v
+        print(f"  ✘ {claim} ({why}) -> {c.get('fix', '')}")
+        probs.append(f'"{claim}" is {why}' + (f" – sources: {c['fix']}" if c.get("fix") else " – remove it"))
+    print(f"Faktencheck: {len(res.get('claims', []))} Aussagen, {len(probs)} beanstandet")
+    return probs
 
 
 def read(path):
@@ -179,14 +268,26 @@ def raw_wiki(lang, title):
     return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "dailycheckout180-bot/1.0"}), timeout=40).read().decode()
 
 
+def _strings(x):
+    if isinstance(x, dict):
+        return [s for v in x.values() for s in _strings(v)]
+    if isinstance(x, list):
+        return [s for v in x for s in _strings(v)]
+    return [str(x)] if isinstance(x, (str, int, float)) and not isinstance(x, bool) else []
+
+
 def numbers_ok(plan, src):
-    """Jede Zahl (ab 2 Ziffern) im Skript muss in den Quellen vorkommen."""
+    """Jede Zahl (ab 2 Ziffern) in Text, Titel, Caption und Grafiken muss in den Quellen vorkommen."""
     s = src.replace(",", ".")
     bad = []
+    texts = [plan.get("title", ""), plan.get("caption", "")]
     for sg in plan.get("segments", []):
-        for n in re.findall(r"\d+(?:[.,]\d+)?", sg.get("text", "")):
+        sc = {k: v for k, v in sg.get("scene", {}).items() if k not in ("type", "cues", "darts", "cue", "reveal_word", "result_word")}
+        texts += [sg.get("text", "")] + _strings(sc)
+    for t in texts:
+        for n in re.findall(r"\d+(?:[.,]\d+)?", str(t)):
             k = n.replace(",", ".")
-            if len(k.replace(".", "")) >= 2 and k not in s and k not in {"180", "170", "501"}:
+            if len(k.replace(".", "")) >= 2 and k not in s and k not in {"180", "170", "501"} and n not in bad:
                 bad.append(n)
     return bad
 
@@ -199,7 +300,7 @@ def check(plan, src):
     words = sum(len((s.get("spoken") or s.get("text", "")).split()) for s in segs)
     if not 26 <= words <= 80:
         errs.append(f"{words} words instead of 45–70")
-    types = {"hook", "duel", "stat", "board", "facts", "outro"}
+    types = {"hook", "duel", "stat", "board", "facts", "versus", "outro"}
     for i, s in enumerate(segs):
         if s.get("scene", {}).get("type") not in types:
             errs.append(f"segment {i+1}: unknown scene type")
@@ -207,9 +308,23 @@ def check(plan, src):
         errs.append("scene 1 must be hook")
     if segs and segs[-1].get("scene", {}).get("type") != "outro":
         errs.append("last scene must be outro")
+    elif segs:
+        opts = segs[-1]["scene"].get("options")
+        if not (isinstance(opts, list) and len(opts) == 2 and all(str(o).strip() for o in opts)):
+            errs.append('outro needs "options": exactly two short vote answers')
+    allt = " ".join([plan.get("title", ""), plan.get("caption", "")] + [x.get("text", "") for x in segs]).lower()
+    when = re.findall(r"\b(currently|right now|at the moment|world (?:number|no\.?) ?\d*|ranked \w+|this (?:year|season))\b", allt)
+    if when:
+        errs.append(f"no time-relative claims (sources can be outdated), remove: {when}")
+    if not re.search(r"\b1\b.*\b2\b", plan.get("caption", ""), re.S):
+        errs.append('caption must end with the vote, e.g. "Comment 1 for X or 2 for Y 👇"')
     for s in segs:
         sc = s.get("scene", {})
-        if sc.get("type") == "duel":
+        if sc.get("type") == "versus":
+            rows = sc.get("rows") or []
+            if not 2 <= len(rows) <= 4:
+                errs.append("versus needs 2–4 rows")
+        if sc.get("type") in ("duel", "versus"):
             for pl in (sc.get("p1", {}), sc.get("p2", {})):
                 toks = [x for x in (pl.get("name") or "?").split() if len(x) > 2] or ["?"]
                 if not any(x.lower() in src.lower() for x in toks):
@@ -235,9 +350,11 @@ def ask(prompt, src):
     key = os.environ["GEMINI_API_KEY"]
     plan, errs = None, ["noch nicht erzeugt"]
     import time
-    for attempt in range(4):
+    for attempt in range(5):
         try:
-            txt = gemini(prompt if attempt == 0 else prompt + "\n\nFIX these errors from your last answer: " + "; ".join(errs), key)
+            fixme = ("\n\nYour last answer was REJECTED. Fix these problems (drop a fact rather than guess):\n- " + "\n- ".join(errs)
+                     + "\nYour last answer was:\n" + json.dumps(plan, ensure_ascii=False)) if attempt and plan else ""
+            txt = gemini(prompt + fixme, key)
             plan = extract(txt)
         except Exception as e:
             errs = [f"kein gültiges JSON: {str(e)[:200]}"]
@@ -250,6 +367,9 @@ def ask(prompt, src):
         errs, words = check(plan, src)
         print(f"Versuch {attempt+1}: {words} Wörter, Fehler: {errs}")
         if not errs:
+            errs = fact_check(plan, src)
+        if not errs:
+            plan["factcheck"] = "passed"
             return plan
     raise SystemExit(f"Plan unbrauchbar: {errs}")
 
@@ -269,16 +389,23 @@ def preview_plan(topic=None):
         try:
             real, ext = wiki_get(lang, title)
             if ext:
-                texts.append(f"### {real} ({lang})\n{ext[:6000]}")
+                texts.append(f"### Wikipedia: {real} ({lang}, retrieved {dt.date.today()})\n{ext[:12000]}")
                 urls.append(f"https://{lang}.wikipedia.org/wiki/" + urllib.parse.quote(real.replace(" ", "_")))
         except Exception as e:
             print("Wikipedia-Fehler:", r, e)
-    src = "\n\n".join(texts)[:15000]
+    src = "\n\n".join(texts)[:26000]
     if not src:
         raise SystemExit("Keine Quellen gefunden")
-    prompt = (STYLE + f"\nTOPIC (German working title, write in English): {name}\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\nPrefer hook, stat/facts; duel only for real head-to-heads.\n\n" + JSON_DOC)
+    if name.startswith("VS:"):
+        task = ("\nTASK: COMPARISON video – two darts players head to head (who is better?). Hook with the debate, then ONE versus scene "
+                "with 2–4 hard stats where BOTH values are in the sources (e.g. World Championship titles, major titles, nine-darters, "
+                "highest TV average), then 1–2 segments with a strong fact for each player, then the vote: options = the two surnames. "
+                "Never compare numbers from different kinds of tournaments. If a stat exists for only one player, leave it out.")
+    else:
+        task = "\nPrefer hook, stat/facts; duel only for real head-to-heads; versus only if you compare two players."
+    prompt = (STYLE + f"\nTOPIC (German working title, write in English): {name}\n{task}\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
     plan = ask(prompt, src)
-    plan["topic"], plan["mode"], plan["sources"] = name, "preview", urls
+    plan["topic"], plan["mode"], plan["sources"] = name, "versus" if name.startswith("VS:") else "preview", urls
     return plan
 
 
@@ -299,6 +426,8 @@ def drama_plan():
     prompt = (STYLE + "\nTASK: From the results of the ongoing 2026/27 PDC World Darts Championship (wikitext below), pick the MOST DRAMATIC match already played "
               "that has not been covered yet – preferably from the latest round played: upset (underdog beats favourite), "
               "deciding set, record average, nine-darter, comeback. Tell it as a short drama video (hook -> duel -> stat/board -> outro).\n"
+              "Vote at the end: e.g. who wins the winner's next match (both names), or 'upset or deserved?'. Take the score, round and averages "
+              "ONLY from the row of exactly this match.\n"
               f"Already covered (do NOT repeat): {done or 'nothing'}\n"
               "If the text contains NO match with a result yet, reply only with {\"none\": true}.\n"
               "topic = \"Match: Player1 – Player2 (round)\".\n\n"

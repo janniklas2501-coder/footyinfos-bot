@@ -1,0 +1,473 @@
+{
+ "title": "🇩🇪 Weltmeister! Mario Götzes Tor für die Ewigkeit 🏆",
+ "caption": "Das Maracanã bebt! 🏟️\nChristoph Kramer wusste nach seinem Zusammenprall nicht mal mehr, ob er im Finale steht.\nWar das der verdienteste WM-Titel aller Zeiten? Schreib's uns!",
+ "hashtags": "#deutschland #argentinien #wm2014 #götze #messi #fussball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+  "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2014"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#FFFF00"
+  },
+  "B": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#00356B",
+   "color2": null,
+   "shorts": "#00356B",
+   "socks": "#00356B",
+   "keeper": "#333333"
+  }
+ },
+ "segments": [
+  {
+   "text": "Götze macht ihn! Deutschland ist Weltmeister! Ein Tor für die Ewigkeit.",
+   "spoken": "Götze macht ihn! Deutschland ist Weltmeister! Ein Tor für die Ewigkeit.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE",
+    "big": "1 : 0",
+    "line": "DER VIERTE STERN",
+    "reveal_word": "Weltmeister",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Rio, 2014. Im Maracanã kämpfen Deutschland und Argentinien um den Thron des Weltfußballs.",
+   "spoken": "Rio, zwei-tausend-vierzehn. Im Marakana kämpfen Deutschland und Argentinien um den Thron des Weltfußballs.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-Finale 2014",
+    "headline": "Rio 2014",
+    "place": "Maracanã"
+   }
+  },
+  {
+   "text": "Schock vorab: Khedira fällt aus! Ersatzmann Kramer fragt nach einem Schlag benommen: „Ist das hier das Finale?“",
+   "spoken": "Schock vorab: Kedira fällt aus! Ersatzmann Kramer fragt nach einem Schlag benommen: Ist das hier das Finale?",
+   "scene": {
+    "type": "facts",
+    "title": "Personal-Drama",
+    "items": [
+     {
+      "big": "Sami Khedira",
+      "sub": "Ausfall beim Aufwärmen",
+      "cue": "Khedira"
+     },
+     {
+      "big": "Christoph Kramer",
+      "sub": "Gehirnerschütterung 17.",
+      "cue": "Kramer"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der 21. Minute stockt dir der Atem. Higuaín taucht völlig frei vor Neuer auf – und schiebt kläglich vorbei!",
+   "spoken": "In der ein-und-zwanzigsten Minute stockt dir der Atem. I-gu-a-in taucht völlig frei vor Neuer auf – und schiebt kläglich vorbei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Gonzalo Higuaín",
+     "num": 9
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": "bottom_left",
+    "minute": "21'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "higuain",
+       "team": "att",
+       "name": "Gonzalo Higuaín",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        5,
+        25
+       ],
+       "moves": [
+        [
+         2,
+         14,
+         2
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ]
+      },
+      {
+       "id": "kroos",
+       "team": "def",
+       "name": "Toni Kroos",
+       "num": 18,
+       "start": [
+        10,
+        35
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "kroos",
+       "at": [
+        10,
+        35
+       ],
+       "kind": "header",
+       "height": "high"
+      },
+      {
+       "by": "higuain",
+       "at": [
+        2,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -5.5,
+      "h": 0.1
+     },
+     "result": "miss"
+    }
+   }
+  },
+  {
+   "text": "Kurz vor der Pause die Antwort: Benedikt Höwedes wuchtet eine Ecke per Kopf gegen den Pfosten! Zentimeter fehlen.",
+   "spoken": "Kurz vor der Pause die Antwort: Benedikt Höwedes wuchtet eine Ecke per Kopf gegen den Pfosten! Zentimeter fehlen.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Benedikt Höwedes",
+     "num": 4
+    },
+    "assist": {
+     "name": "Toni Kroos",
+     "num": 18
+    },
+    "keeper": "Sergio Romero",
+    "target": "bottom_right",
+    "minute": "45'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "Pfosten",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "kroos",
+       "team": "att",
+       "name": "Toni Kroos",
+       "num": 18,
+       "role": "assist",
+       "start": [
+        34,
+        0
+       ]
+      },
+      {
+       "id": "hoewedes",
+       "team": "att",
+       "name": "Benedikt Höwedes",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        2,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "romero",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "kroos",
+       "at": [
+        34,
+        0
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "hoewedes",
+       "at": [
+        2,
+        8
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.7,
+      "h": 1.2
+     },
+     "result": "post"
+    }
+   }
+  },
+  {
+   "text": "Dann die Chance für Messi. Sein Schuss streicht haarscharf am Pfosten vorbei. Pures Glück für Deutschland!",
+   "spoken": "Dann die Chance für Messi. Sein Schuss streicht haarscharf am Pfosten vorbei. Pures Glück für Deutschland!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": "bottom_right",
+    "minute": "47'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "messi",
+       "team": "att",
+       "name": "Lionel Messi",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -12,
+        15
+       ],
+       "moves": [
+        [
+         -8,
+         11,
+         1
+        ]
+       ],
+       "foot": "left",
+       "skin": "medium",
+       "hair": "brown"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "messi",
+       "at": [
+        -8,
+        11
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 4.5,
+      "h": 0.1
+     },
+     "result": "miss"
+    }
+   }
+  },
+  {
+   "text": "Nervenschlacht in der Verlängerung. Schweinsteiger blutet im Gesicht, doch er kämpft weiter wie ein Gladiator.",
+   "spoken": "Nervenschlacht in der Verlängerung. Schweinsteiger blutet im Gesicht, doch er kämpft weiter wie ein Gladiator.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "GLADIATOR",
+    "small": "Schweinsteiger kämpft"
+   }
+  },
+  {
+   "text": "Doch dann die 113. Minute. Schürrle flankt von links auf den eingewechselten Mario Götze.",
+   "spoken": "Doch dann die ein-und-dreizehnte Minute. Schürrle flankt von links auf den eingewechselten Mario Götze.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "AUF GEHT'S!",
+    "cue_word": "Götze"
+   }
+  },
+  {
+   "text": "Götze nimmt ihn mit der Brust und versenkt ihn volley! Das Maracanã explodiert! Deutschland führt!",
+   "spoken": "Götze nimmt ihn mit der Brust und versenkt ihn wol-li! Das Marakana explodiert! Deutschland führt!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Mario Götze",
+     "num": 19
+    },
+    "assist": {
+     "name": "André Schürrle",
+     "num": 9
+    },
+    "keeper": "Sergio Romero",
+    "target": "bottom_right",
+    "minute": "113'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "volley",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "schuerrle",
+       "team": "att",
+       "name": "André Schürrle",
+       "num": 9,
+       "role": "assist",
+       "start": [
+        -28,
+        15
+       ]
+      },
+      {
+       "id": "goetze",
+       "team": "att",
+       "name": "Mario Götze",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        -4,
+        7
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "romero",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ]
+      },
+      {
+       "id": "demichelis",
+       "team": "def",
+       "name": "Martin Demichelis",
+       "num": 15,
+       "start": [
+        2,
+        6
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "schuerrle",
+       "at": [
+        -28,
+        15
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "goetze",
+       "at": [
+        -4,
+        7
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.2,
+      "h": 0.5
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Abpfiff! Deutschland holt den vierten Stern und gewinnt als erste europäische Mannschaft in Amerika.",
+   "spoken": "Abpfiff! Deutschland holt den vierten Stern und gewinnt als erste europäische Mannschaft in Amerika.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Deutschland 2014"
+   }
+  },
+  {
+   "text": "War das der verdienteste WM-Titel aller Zeiten? Schreib’s in die Kommentare!",
+   "spoken": "War das der verdienteste WM-Titel aller Zeiten? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DER VIERTE",
+    "line2": "STERN",
+    "question": "Verdienter Titel?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 2014: Deutschland – Argentinien 1:0 n.V. (Götze)"
+}

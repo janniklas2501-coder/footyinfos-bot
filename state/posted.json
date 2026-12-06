@@ -89,5 +89,14 @@
   "buffer_id": "6b14523fb4760ec00e00efb2",
   "length": 67.6,
   "dry_run": false
+ },
+ "2026-12-06_1900": {
+  "topic": "WM-Finale 2014: Deutschland – Argentinien 1:0 n.V. (Götze)",
+  "title": "🇩🇪 Weltmeister! Mario Götzes Tor für die Ewigkeit 🏆",
+  "slot": "2026-12-06T19:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_1900.mp4",
+  "buffer_id": "6b1591d10b3f568c37bd47c3",
+  "length": 75.3,
+  "dry_run": false
  }
 }

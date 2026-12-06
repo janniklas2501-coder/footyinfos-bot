@@ -1,0 +1,80 @@
+{
+ "topic": "TrueFalse: Michael Smith: Der Neun-Darter im WM-Finale",
+ "title": "Test your darts IQ: Michael Smith edition! 🎯",
+ "caption": "Test your darts knowledge! 🧠\nThink you know Bully Boy's career?\nComment 1 for 2 out of 2, 2 if you got fooled 👇",
+ "hashtags": "#michaelsmith #bullyboy #darts #pdc #quiz",
+ "segments": [
+  {
+   "text": "Test your darts IQ",
+   "spoken": "Test your darts IQ.",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "Michael Smith won his first PDC major title in 2022. True or false?",
+   "spoken": "Michael Smith won his first PDC major title in 2022. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Michael Smith won his first PDC major title in 2022",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He claimed the Grand Slam crown that year.",
+   "spoken": "True! He claimed the Grand Slam crown that year.",
+   "scene": {
+    "type": "tf",
+    "statement": "Michael Smith won his first PDC major title in 2022",
+    "answer": true,
+    "reveal": true,
+    "fact": "Won 2022 Grand Slam of Darts"
+   }
+  },
+  {
+   "text": "Smith hit a nine-dart finish at the 2023 World Championship against Michael van Gerwen. True or false?",
+   "spoken": "Smith hit a nine-dart finish at the 2023 World Championship against Michael van Gerwen. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Smith hit a nine-dart finish at the 2023 World Championship against Michael van Gerwen",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! It is widely considered the greatest leg in darts history.",
+   "spoken": "True! It is widely considered the greatest leg in darts history.",
+   "scene": {
+    "type": "tf",
+    "statement": "Smith hit a nine-dart finish at the 2023 World Championship against Michael van Gerwen",
+    "answer": true,
+    "reveal": true,
+    "fact": "Greatest leg in darts history"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_Smith_%28darts_player%29"
+ ]
+}

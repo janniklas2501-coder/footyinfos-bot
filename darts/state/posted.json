@@ -232,5 +232,14 @@
   "buffer_id": "6b15e03f5a62e4e01af74de7",
   "length": 17.2,
   "dry_run": false
+ },
+ "2026-12-07_0100": {
+  "topic": "TrueFalse: Michael Smith: Der Neun-Darter im WM-Finale",
+  "title": "Test your darts IQ: Michael Smith edition! 🎯",
+  "slot": "2026-12-07T01:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0100_darts.mp4",
+  "buffer_id": "6b15e7c316d4a81b5af800ef",
+  "length": 37.0,
+  "dry_run": false
  }
 }

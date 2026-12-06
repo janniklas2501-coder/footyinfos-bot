@@ -305,7 +305,7 @@ def quiz_lie(sg):
     return sc.get("type") == "tf" and not sc.get("reveal") and str(sc.get("answer")).lower() == "false"
 
 
-def check(plan, src, maxw=80, maxseg=7):
+def check(plan, src, maxw=80, maxseg=7, open_vote=False):
     errs = []
     segs = plan.get("segments", [])
     if not 3 <= len(segs) <= maxseg:
@@ -321,7 +321,7 @@ def check(plan, src, maxw=80, maxseg=7):
         errs.append("scene 1 must be hook")
     if segs and segs[-1].get("scene", {}).get("type") != "outro":
         errs.append("last scene must be outro")
-    elif segs:
+    elif segs and not open_vote:
         opts = segs[-1]["scene"].get("options")
         if not (isinstance(opts, list) and len(opts) == 2 and all(str(o).strip() for o in opts)):
             errs.append('outro needs "options": exactly two short vote answers')
@@ -329,7 +329,10 @@ def check(plan, src, maxw=80, maxseg=7):
     when = re.findall(r"\b(currently|right now|at the moment|world (?:number|no\.?) ?\d*|ranked \w+|this (?:year|season))\b", allt)
     if when:
         errs.append(f"no time-relative claims (sources can be outdated), remove: {when}")
-    if not re.search(r"\b1\b.*\b2\b", plan.get("caption", ""), re.S):
+    if open_vote:
+        if "comment" not in plan.get("caption", "").lower():
+            errs.append('caption must end with "Comment your guess 👇"')
+    elif not re.search(r"\b1\b.*\b2\b", plan.get("caption", ""), re.S):
         errs.append('caption must end with the vote, e.g. "Comment 1 for X or 2 for Y 👇"')
     for s in segs:
         sc = s.get("scene", {})
@@ -482,11 +485,13 @@ Structure: hook (top "WHAT IF…?", line = the question, e.g. "Prime Taylor vs V
 are in the sources, 1–2 segments on what the numbers suggest – clearly hypothetical ("would", "could", "imagine") and never an invented result
 or score – then the vote: "Who wins? Comment 1 or 2!" with options = the two surnames.
 Real facts ONLY from the sources; the speculation must sound like speculation."""),
-    "guess": dict(kind="", prefix="Guess", maxw=85, maxseg=7, task="""TASK: "GUESS THE PLAYER" video.
-Structure: hook ("Guess the player in 3 clues!", top "GUESS WHO?", big "?"), then 3 clue segments (scene clue, n = 1, 2, 3) from HARD to EASY,
-each one fact from the sources – NEVER the player's name or nickname in a clue (not in text, not in the scene);
-the 3rd clue gets countdown: true and ends with "3, 2, 1…" NOT spoken – just the clue. Then reveal segment ("It's <name>!" + one more fact, scene reveal),
-then the vote: "Did you get it? Comment 1 if you got it, 2 if not!" with options ["Got it!", "No idea"]."""),
+    "guess": dict(kind="", prefix="Guess", maxw=75, maxseg=6, open_vote=True, task="""TASK: "GUESS THE PLAYER" video – WITHOUT the answer.
+The viewers must guess in the comments, so the player's name, first name, surname or nickname must appear NOWHERE:
+not in title, caption, hashtags, segment text or scene fields (use "he"/"she"). No reveal scene.
+Structure: hook ("Can you guess this player in 3 clues?", top "GUESS WHO?", big "?"), then 3 clue segments (scene clue, n = 1, 2, 3)
+from HARD to EASY, each one fact from the sources; the 3rd clue gets countdown: true.
+Last segment (outro, NO options): "Who is it? Drop your guess in the comments!" with question "Who is it?".
+Title: e.g. "Only real darts fans get this one 🤔"; caption ends with "Comment your guess 👇"; hashtags only generic (#darts #guesstheplayer …)."""),
     "truefalse": dict(kind="", prefix="TrueFalse", maxw=95, maxseg=8, task="""TASK: "TRUE OR FALSE?" quiz video about this player.
 Structure: hook (top "TRUE OR FALSE?", big "?" , line "Test your darts IQ"), then TWO rounds, each = 2 segments:
   a) tf scene with reveal: false – the statement + "True or false?" (one of the two statements is FALSE: a plausible twist of a real fact,
@@ -522,15 +527,25 @@ def format_plan(fmt, topic=None):
         raise SystemExit("Keine Quellen gefunden")
     prompt = (STYLE + f"\nTOPIC (German working title, write in English): {name}\n" + F["task"]
               + f"\n\nSOURCES:\n<<<\n{src}\n>>>\n\n" + SCENE_DOC + "\n\n" + JSON_DOC)
-    plan = ask(prompt, src, maxw=F["maxw"], maxseg=F["maxseg"])
-    if fmt == "guess":   # Name darf in den Hinweisen nicht vorkommen
-        who = [w for w in re.sub(r"^(VS|WI):\s*", "", name).split(":")[0].split() if len(w) > 3]
-        for sg in plan["segments"][1:4]:
-            if any(w.lower() in json.dumps(sg, ensure_ascii=False).lower() for w in who):
-                print("Name im Hinweis – neu.")
-                plan = ask(prompt + "\n\nIMPORTANT: the name appeared in a clue last time. Never name the player before the reveal!",
-                           src, maxw=F["maxw"], maxseg=F["maxseg"])
+    lim = dict(maxw=F["maxw"], maxseg=F["maxseg"], open_vote=F.get("open_vote", False))
+    plan = ask(prompt, src, **lim)
+    if fmt == "guess":   # Name darf nirgends vorkommen (keine Auflösung)
+        who = set()
+        for r in parts[1:2]:
+            who |= {w.lower() for w in r.split(":", 1)[-1].split("(")[0].split() if len(w) > 2}
+        who |= {w.lower() for w in re.findall(r"[A-Z][a-z]{3,}", name.split(":")[-1]) if w.lower() in json.dumps(src).lower()[:3000]}
+        def leak(pl):
+            blob = json.dumps({k: pl.get(k) for k in ("title", "caption", "hashtags", "segments")}, ensure_ascii=False).lower()
+            return [w for w in who if re.search(r"\b" + re.escape(w) + r"\b", blob)]
+        for _ in range(2):
+            hit = leak(plan)
+            if not hit:
                 break
+            print("Name verraten:", hit, "– neu.")
+            plan = ask(prompt + f"\n\nIMPORTANT: your last answer gave the answer away ({hit}). These words must appear nowhere!", src, **lim)
+        if leak(plan):
+            raise SystemExit("Guess: Name wird verraten")
+        plan["segments"] = [sg for sg in plan["segments"] if sg.get("scene", {}).get("type") != "reveal"]
     plan["topic"], plan["mode"], plan["sources"] = f"{F['prefix']}: {name}", fmt, urls
     return plan
 

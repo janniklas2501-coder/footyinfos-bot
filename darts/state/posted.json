@@ -178,5 +178,14 @@
   "buffer_id": "6b15aa4a0b3f568c37cca802",
   "length": 30.1,
   "dry_run": false
+ },
+ "2026-12-06_2200": {
+  "topic": "Guess: Gian van Veen: Der Finalist von 2026",
+  "title": "Guess the darts player in 3 clues! 🎯",
+  "slot": "2026-12-06T22:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_2200_darts.mp4",
+  "buffer_id": "6b15ad580b3f568c37ce4751",
+  "length": 31.9,
+  "dry_run": false
  }
 }

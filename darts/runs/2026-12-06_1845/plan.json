@@ -1,0 +1,76 @@
+{
+ "topic": "Guess: Gian van Veen: Der Finalist von 2026",
+ "title": "Guess the darts player in 3 clues! 🎯",
+ "caption": "Can you guess this darts superstar? 🤔\nHe reached the 2026 World Championship final.\nComment 1 if you got it, 2 if not! 👇",
+ "hashtags": "#darts #gianvanveen #worlddartschampionship #pdcdarts #dartschallenge",
+ "segments": [
+  {
+   "text": "Guess the darts player in 3 clues!",
+   "spoken": "Guess the darts player in three clues!",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO?",
+    "big": "?",
+    "line": "3 CLUES",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue 1: He earned a degree in aviation in 2023.",
+   "spoken": "Clue one: He earned a degree in aviation in twenty twenty-three.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Degree in aviation in 2023",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He won the 2025 European Championship.",
+   "spoken": "Clue two: He won the twenty twenty-five European Championship.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "2025 European Champion",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He reached the 2026 World Championship final. 3, 2, 1…",
+   "spoken": "Clue three: He reached the twenty twenty-six World Championship final.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "2026 World Championship finalist",
+    "countdown": true
+   }
+  },
+  {
+   "text": "It's Gian van Veen! In 2026, he became Dutch number one.",
+   "spoken": "It's Gian van Veen! In twenty twenty-six, he became Dutch number one.",
+   "scene": {
+    "type": "reveal",
+    "name": "Gian van Veen",
+    "country": "NED",
+    "line": "Dutch Number 1"
+   }
+  },
+  {
+   "text": "Did you get it? Comment 1 if you got it, 2 if not!",
+   "spoken": "Did you get it? Comment one if you got it, two if not!",
+   "scene": {
+    "type": "outro",
+    "question": "Did you get it?",
+    "options": [
+     "Got it!",
+     "No idea"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gian_van_Veen"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "topic": "News: Joe Cullen beats Humphries and Littler",
+ "title": "Joe Cullen STUNS the Lukes! 🎸",
+ "caption": "Joe Cullen just averaged 112 to beat both Luke Humphries and Luke Littler! 😲\nThe Rockstar is peaking at the perfect time.\nCan he win the World Championship?",
+ "hashtags": "joecullen, lukelittler, lukehumphries, darts, worlddartschampionship",
+ "segments": [
+  {
+   "text": "A 112 average to stun the world!",
+   "spoken": "A one hundred and twelve average to stun the world!",
+   "scene": {
+    "type": "hook",
+    "top": "STUNNING AVERAGE",
+    "big": "112",
+    "line": "Cullen beats the Lukes",
+    "reveal_word": "world"
+   }
+  },
+  {
+   "text": "Joe Cullen has just sent a warning to the field in Portsmouth.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "PORTSMOUTH",
+    "items": [
+     {
+      "big": "Joe Cullen",
+      "sub": "Warm-up Champion",
+      "cue": "Cullen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "He's beaten both Luke Humphries and Luke Littler to win the title!",
+   "spoken": "He has beaten both Luke Humphries and Luke Littler to win the title!",
+   "scene": {
+    "type": "facts",
+    "title": "VICTIMS",
+    "items": [
+     {
+      "big": "Luke Humphries",
+      "sub": "Defeated",
+      "cue": "Humphries"
+     },
+     {
+      "big": "Luke Littler",
+      "sub": "Defeated",
+      "cue": "Littler"
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Rockstar is peaking at the perfect time with that average.",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "ELITE LEVEL",
+    "big": "112",
+    "small": "Tournament Average"
+   }
+  },
+  {
+   "text": "Is Cullen a real threat for the World Championship? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Cullen for the title?"
+   }
+  }
+ ],
+ "mode": "news",
+ "sources": []
+}

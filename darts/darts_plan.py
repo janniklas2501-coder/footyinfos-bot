@@ -509,7 +509,12 @@ def format_plan(fmt, topic=None):
         cands = [l for l in lines if kind(l) == F["kind"] and (F["kind"] or person(l)) and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
         if not cands:
             return None
-        topic = cands[0]
+        # Abwechslung: Spieler aus den letzten Folgen nach hinten stellen
+        recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-8:]).lower() if os.path.exists(f"{STATE}/done.txt") else ""
+        def seen(l):
+            names = [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
+            return sum(n in recent for n in names)
+        topic = min(cands, key=seen)
     parts = [x.strip() for x in topic.split("|")]
     name = parts[0]
     src, urls = wiki_texts(parts[1:])

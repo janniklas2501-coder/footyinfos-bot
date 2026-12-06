@@ -1,0 +1,79 @@
+{
+ "topic": "TrueFalse: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+ "title": "Can you score 2/2 on this Luke Littler quiz? 🎯",
+ "caption": "Think you know Luke Littler? 🎯\nThe Nuke became the youngest world champion at 17 years old.\nComment 1 for 2 out of 2, 2 if you got fooled! 👇",
+ "hashtags": "#darts #lukelittler #worlddartschampionship #allypally #pdc",
+ "segments": [
+  {
+   "text": "True or false: test your darts IQ!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "Round one: Littler beat Humphries for his first World title. True or false?",
+   "spoken": null,
+   "scene": {
+    "type": "tf",
+    "statement": "Littler beat Humphries for his first World title",
+    "answer": false,
+    "reveal": false
+   }
+  },
+  {
+   "text": "False! In 2025, he beat Michael van Gerwen 7-3.",
+   "spoken": "False! In 2025, he beat Michael van Gerwen seven three.",
+   "scene": {
+    "type": "tf",
+    "statement": "Littler beat Humphries for his first World title",
+    "answer": false,
+    "reveal": true,
+    "fact": "Beat Van Gerwen 7-3 in 2025"
+   }
+  },
+  {
+   "text": "Round two: Littler is the youngest world champion in history. True or false?",
+   "spoken": null,
+   "scene": {
+    "type": "tf",
+    "statement": "Littler is the youngest world champion in history",
+    "answer": true,
+    "reveal": false
+   }
+  },
+  {
+   "text": "True! At 17, he became darts' youngest world champion ever.",
+   "spoken": "True! At seventeen, he became darts' youngest world champion ever.",
+   "scene": {
+    "type": "tf",
+    "statement": "Littler is the youngest world champion in history",
+    "answer": true,
+    "reveal": true,
+    "fact": "Champion at 17 years, 347 days"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment one for two out of two, two if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+ ]
+}

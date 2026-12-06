@@ -1,0 +1,437 @@
+{
+ "title": "Götzes goldener Moment: Deutschland ist Weltmeister! 🇩🇪🏆",
+ "caption": "Der Moment, in dem Deutschland Kopf stand! 🇩🇪\nMario Götze erlöst eine ganze Nation im Maracanã.\nWusstest du, dass Deutschland als erstes europäisches Team eine WM in Amerika gewann? 🌎\nWer war dein Final-Held? 👇",
+ "hashtags": "#deutschland #argentinien #wm2014 #götze #messi #fussball #dfbteam",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Finalrunde",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014",
+  "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
+  "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#CCFF00"
+  },
+  "B": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#00356B",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#00356B",
+   "keeper": "#A6A6A6"
+  }
+ },
+ "segments": [
+  {
+   "text": "2014. Maracanã. Ein Moment für die Ewigkeit.",
+   "spoken": "Zwei-tausend-vierzehn. Mara-ka-nja. Ein Moment für die Ewigkeit.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE 2014",
+    "big": "1 : 0",
+    "line": "Götzes goldener Treffer",
+    "reveal_word": "Ewigkeit",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Das WM-Finale Deutschland gegen Argentinien. Europa gegen Südamerika.",
+   "spoken": "Das We-Emm-Finale Deutschland gegen Argentinien. Europa gegen Süd-amerika.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2014",
+    "headline": "RIO DE JANEIRO",
+    "place": "Maracanã Stadion"
+   }
+  },
+  {
+   "text": "In der 21. Minute stockt ganz Deutschland der Atem. Gonzalo Higuaín taucht plötzlich frei vor dem Tor auf.",
+   "spoken": "In der einundzwanzigsten Minute stockt ganz Deutschland der Atem. Gon-zah-lo I-gu-ah-ihn taucht plötzlich frei vor dem Tor auf.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "OH NEIN!",
+    "cue_word": "Atem"
+   }
+  },
+  {
+   "text": "Er steht allein vor Manuel Neuer, verzieht aber kläglich. Was für ein Riesenglück!",
+   "spoken": "Er steht allein vor Manuel Neuer, verzieht aber kläglich. Was für ein Riesenglück!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Gonzalo Higuaín",
+     "num": 9
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "21'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "kläglich",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "higuain",
+       "team": "att",
+       "name": "Gonzalo Higuaín",
+       "num": 9,
+       "start": [
+        10,
+        25
+       ],
+       "role": "scorer",
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "start": [
+        0,
+        2
+       ],
+       "role": "keeper",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "higuain",
+       "at": [
+        8,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 4.5,
+      "h": 0.2
+     },
+     "result": "miss"
+    }
+   }
+  },
+  {
+   "text": "Kurz vor der Pause fast die Führung. Benedikt Höwedes trifft mit seinem Abschluss nur den Pfosten.",
+   "spoken": "Kurz vor der Pause fast die Führung. Benedikt Höwedes trifft mit seinem Abschluss nur den Pfosten.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Benedikt Höwedes",
+     "num": 4
+    },
+    "assist": {
+     "name": "Toni Kroos",
+     "num": 18
+    },
+    "keeper": "Sergio Romero",
+    "target": null,
+    "minute": "45'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "Pfosten",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "kroos",
+       "team": "att",
+       "name": "Toni Kroos",
+       "num": 18,
+       "start": [
+        34,
+        1
+       ],
+       "role": "assist",
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "hoewedes",
+       "team": "att",
+       "name": "Benedikt Höwedes",
+       "num": 4,
+       "start": [
+        2,
+        9
+       ],
+       "role": "scorer",
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "romero",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "start": [
+        0,
+        1
+       ],
+       "role": "keeper",
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "kroos",
+       "at": [
+        34,
+        1
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "hoewedes",
+       "at": [
+        1,
+        8
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.66,
+      "h": 1.5
+     },
+     "result": "post"
+    }
+   }
+  },
+  {
+   "text": "Nach der Pause hat Lionel Messi die Chance, doch sein Schuss geht knapp am langen Eck vorbei.",
+   "spoken": "Nach der Pause hat Li-o-nell Messi die Chance, doch sein Schuss geht knapp am langen Eck vorbei.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "47'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "messi",
+       "team": "att",
+       "name": "Lionel Messi",
+       "num": 10,
+       "start": [
+        -12,
+        15
+       ],
+       "role": "scorer",
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "start": [
+        -2,
+        2
+       ],
+       "role": "keeper",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "messi",
+       "at": [
+        -12,
+        11
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 4.0,
+      "h": 0.3
+     },
+     "result": "miss"
+    }
+   }
+  },
+  {
+   "text": "90 Minuten sind rum. 0:0. Es geht in die Verlängerung. Die Nerven liegen blank.",
+   "spoken": "Neunzig Minuten sind rum. Null zu null. Es geht in die Verlängerung. Die Nerven liegen blank.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "0 : 0",
+    "small": "VERLÄNGERUNG!"
+   }
+  },
+  {
+   "text": "Dann die 113. Minute: André Schürrle flankt von links präzise in den Strafraum.",
+   "spoken": "Dann die einhundertdreizehnte Minute: An-dré Schürrle flankt von links präzise in den Strafraum.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "AUF GEHT'S!",
+    "cue_word": "Strafraum"
+   }
+  },
+  {
+   "text": "Mario Götze nimmt den Ball mit der Brust an und versenkt ihn volley! 1:0!",
+   "spoken": "Mario Götze nimmt den Ball mit der Brust an und versenkt ihn volley! Eins zu null!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Mario Götze",
+     "num": 19
+    },
+    "assist": {
+     "name": "André Schürrle",
+     "num": 9
+    },
+    "keeper": "Sergio Romero",
+    "target": "bottom_right",
+    "minute": "113'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "1:0",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "schuerrle",
+       "team": "att",
+       "name": "André Schürrle",
+       "num": 9,
+       "start": [
+        -28,
+        22
+       ],
+       "role": "assist",
+       "foot": "left",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "goetze",
+       "team": "att",
+       "name": "Mario Götze",
+       "num": 19,
+       "start": [
+        -6,
+        8
+       ],
+       "role": "scorer",
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "romero",
+       "team": "def",
+       "name": "Sergio Romero",
+       "num": 1,
+       "start": [
+        0,
+        1
+       ],
+       "role": "keeper",
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "schuerrle",
+       "at": [
+        -28,
+        20
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "goetze",
+       "at": [
+        -6,
+        7
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.5,
+      "h": 0.5
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Deutschland ist zum vierten Mal Weltmeister! Der erste europäische Sieg in Amerika.",
+   "spoken": "Deutschland ist zum vierten Mal Weltmeister! Der erste europäische Sieg in Amerika.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "4. Titel für das DFB-Team"
+   }
+  },
+  {
+   "text": "Wer war für dich der wahre Held dieses Finales? Schreib’s in die Kommentare!",
+   "spoken": "Wer war für dich der wahre Held dieses Finales? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DFB-HELDEN",
+    "line2": "WELTMEISTER",
+    "question": "Wer war dein Final-Held?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 2014: Deutschland – Argentinien 1:0 n.V. (Götze)"
+}

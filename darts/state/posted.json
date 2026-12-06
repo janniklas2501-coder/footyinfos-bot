@@ -124,5 +124,14 @@
   "buffer_id": "6b158e0e1c3199c0f2aeec5b",
   "length": 29.0,
   "dry_run": false
+ },
+ "2026-12-06_1930": {
+  "topic": "Guess: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+  "title": "Guess this darts superstar in 3 clues! 🎯",
+  "slot": "2026-12-06T19:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_1930_darts.mp4",
+  "buffer_id": "6b1593be1c3199c0f2b1aaa5",
+  "length": 31.9,
+  "dry_run": false
  }
 }

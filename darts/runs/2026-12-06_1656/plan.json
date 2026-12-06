@@ -1,0 +1,77 @@
+{
+ "topic": "Guess: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+ "title": "Guess this darts superstar in 3 clues! 🎯",
+ "caption": "Can you name this player? 🎯\nHe made history at the 2025 World Championship.\nComment 1 for Got it or 2 for No idea! 👇",
+ "hashtags": "lukelittler darts worldchampionship pdc guesswho",
+ "segments": [
+  {
+   "text": "Guess the player in 3 clues!",
+   "spoken": "Guess the player in three clues!",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO?",
+    "big": "?",
+    "line": "3 clues to win",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "He won the senior Irish Open in 2021 at 14.",
+   "spoken": "He won the senior Irish Open in twenty-twenty-one at fourteen.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Won senior Irish Open at 14",
+    "countdown": false
+   }
+  },
+  {
+   "text": "He was the PDC World Youth Champion in 2023.",
+   "spoken": "He was the P D C World Youth Champion in twenty-twenty-three.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "2023 PDC World Youth Champion",
+    "countdown": false
+   }
+  },
+  {
+   "text": "The youngest world champion in history. 3, 2, 1...",
+   "spoken": "The youngest world champion in darts history!",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Youngest world champion ever",
+    "countdown": true
+   }
+  },
+  {
+   "text": "It's Luke Littler! 7-3 in 2025.",
+   "spoken": "It is Luke Littler! He beat Van Gerwen seven three in twenty-twenty-five.",
+   "scene": {
+    "type": "reveal",
+    "name": "Luke Littler",
+    "country": "ENG",
+    "line": "2025 World Champion"
+   }
+  },
+  {
+   "text": "Did you get it? Comment 1 if you got it, 2 if not!",
+   "spoken": "Did you get it? Comment one if you got it, two if not!",
+   "scene": {
+    "type": "outro",
+    "question": "Did you get it?",
+    "options": [
+     "Got it!",
+     "No idea"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+ ]
+}

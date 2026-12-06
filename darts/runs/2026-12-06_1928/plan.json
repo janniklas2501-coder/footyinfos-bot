@@ -1,0 +1,69 @@
+{
+ "topic": "Top3: Luke Humphries: Cool Hand Luke",
+ "title": "Luke Humphries: Cool Hand's Top 3 Moments! 🎯",
+ "caption": "Cool Hand's greatest nights on the oche! 🎯\nIn 2024, Luke Humphries won the World Championship.\nComment 1 for World Title or 2 for Premier League 👇",
+ "hashtags": "lukehumphries darts worldchampionship premierleague pdc",
+ "segments": [
+  {
+   "text": "Can you rank Luke Humphries' top three career moments?",
+   "spoken": "Can you rank Luke Humphries' top three career moments?",
+   "scene": {
+    "type": "hook",
+    "top": "TOP 3",
+    "big": "3",
+    "line": "HUMPHRIES' BEST",
+    "reveal_word": "moments"
+   }
+  },
+  {
+   "text": "Number 3. In 2024, he beat Michael van Gerwen 18-15 to win the World Matchplay.",
+   "spoken": "Number three. In twenty twenty-four, he beat Michael van Gerwen eighteen fifteen to win the World Matchplay.",
+   "scene": {
+    "type": "rank",
+    "n": 3,
+    "big": "2024",
+    "title": "WORLD MATCHPLAY",
+    "sub": "Beats Van Gerwen 18-15"
+   }
+  },
+  {
+   "text": "Number 2. In 2025, he beat Luke Littler 11-8 to win the Premier League.",
+   "spoken": "Number two. In twenty twenty-five, he beat Luke Littler eleven eight to win the Premier League.",
+   "scene": {
+    "type": "rank",
+    "n": 2,
+    "big": "2025",
+    "title": "PREMIER LEAGUE",
+    "sub": "Beats Luke Littler 11-8"
+   }
+  },
+  {
+   "text": "Number 1. In 2024, he won the World Championship, beating Luke Littler 7-4 in the final.",
+   "spoken": "Number one. In twenty twenty-four, he won the World Championship, beating Luke Littler seven sets to four in the final.",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "2024",
+    "title": "WORLD CHAMPION",
+    "sub": "Beats Luke Littler 7-4"
+   }
+  },
+  {
+   "text": "Which one was the biggest? Comment 1 or 2!",
+   "spoken": "Which one was the biggest? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Which was bigger?",
+    "options": [
+     "World Title",
+     "Premier League"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "top3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

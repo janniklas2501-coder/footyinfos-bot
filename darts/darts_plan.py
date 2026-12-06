@@ -633,7 +633,10 @@ def main():
     plan = None
     if mode == "news":
         plan = news_plan()
-        if plan is None:
+        if plan is None and os.environ.get("NONSTOP") == "1":
+            print("Keine News – Nonstop: stattdessen normale Folge.")
+            mode = "preview"
+        elif plan is None:
             print("Keine News – Termin wird ausgelassen.")
             open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
             return
@@ -653,6 +656,14 @@ def main():
         except SystemExit as e:
             print("Vorschau fehlgeschlagen:", e)
             plan = None
+    if plan is None and os.environ.get("NONSTOP") == "1":
+        for fm in ("guess", "truefalse", "top3", "whatif"):   # Themenliste leer -> anderes Format
+            try:
+                plan = format_plan(fm)
+            except SystemExit as e:
+                print(f"Format {fm} fehlgeschlagen:", e)
+            if plan:
+                break
     if plan is None and mode == "riddle":
         sc = arg("--score")
         plan = riddle_plan(int(sc) if sc else None)

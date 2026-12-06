@@ -1,0 +1,4 @@
+{"until": "2026-12-08T00:00:00+01:00",
+ "ahead_min": 75,
+ "formats": ["guess", "preview", "truefalse", "top3", "whatif", "preview"],
+ "note": "Alle 30 Min ein Video bis 'until'. Löschen oder 'until' vorziehen = Nonstop aus."}

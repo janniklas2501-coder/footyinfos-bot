@@ -12,6 +12,8 @@ on:
     - cron: "5 15 * * *"    # 16:05 -> Post 18:00
     - cron: "35 15 * * *"
     - cron: "20 16 * * *"
+    # Herzschlag für den Nonstop-Modus (darts/state/nonstop.json); ohne Nonstop endet er nach Sekunden
+    - cron: "10,40 * * * *"
   push:
     # Sofort-Testfolge: darts/now.txt ändern (1. Zeile = Modus: preview / news / drama)
     paths: ["darts/now.txt"]
@@ -32,11 +34,11 @@ on:
         default: ""
 permissions:
   contents: write
+  actions: write
 concurrency: darts
 env:
   STATE_DIR: ${{ github.workspace }}/darts/state
   SLOTS: "11,15,18"
-  SLOT: ${{ github.event.inputs.slot }}
   POST_NOW: ${{ github.event_name == 'push' && '1' || '0' }}
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"
@@ -49,7 +51,16 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Termin wählen (Nonstop)
+        id: pick
+        env:
+          SLOT: ${{ github.event.inputs.slot }}
+          IN_MODE: ${{ github.event.inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+        run: python3 darts/nonstop.py pick
       - name: Pakete
+        if: steps.pick.outputs.skip != '1'
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
@@ -57,15 +68,18 @@ jobs:
           pip install -q numpy scipy faster-whisper pillow
       - name: Thema + Skript
         id: plan
+        if: steps.pick.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+          SLOT: ${{ env.NS_SLOT || github.event.inputs.slot }}
         run: |
           MODE="${{ github.event.inputs.mode }}"
+          [ -z "$MODE" ] && MODE="$NONSTOP_MODE"
           if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | awk '{print $1}'); fi
           python darts/darts_plan.py out/plan.json --mode "$MODE" --topic "${{ github.event.inputs.topic }}"
       - name: Video rendern
-        if: steps.plan.outputs.skip != '1'
+        if: steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_VOICE: Sadaltager
@@ -74,21 +88,27 @@ jobs:
           TTS_STYLE: "Read the following English text aloud as an energetic British darts TV commentator at the Ally Pally (Sky Sports style): punchy, excited, fast-paced but clear, short dramatic pauses before big moments, natural British English, English, Dutch and German player names pronounced naturally. Do not read this instruction.\n\n"
         run: cd render && python build.py episode_darts ../out --tts gemini
       - name: Veröffentlichen (Buffer)
-        if: steps.plan.outputs.skip != '1'
+        if: steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
         env:
+          SLOT: ${{ env.NS_SLOT || github.event.inputs.slot }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python auto/publish.py out
       - name: Ergebnis sichern
-        if: always()
+        if: always() && steps.pick.outputs.skip != '1'
         run: |
           D=darts/runs/$(date +%F_%H%M); mkdir -p $D && cp out/plan.json out/meta.json out/kontaktbogen.png $D/ 2>/dev/null || true
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 $D/ 2>/dev/null || true
           git config user.name "dailycheckout180-bot" && git config user.email "bot@users.noreply.github.com"
           git add darts/state darts/runs && git commit -m "Darts-Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
+      - name: Nächsten Lauf starten (Nonstop-Kette)
+        if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --rebase || true; python3 darts/nonstop.py next "${{ job.status }}"
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.pick.outputs.skip != '1'
         with:
           name: darts-video
           path: out/video.mp4

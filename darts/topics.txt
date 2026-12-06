@@ -36,9 +36,25 @@ Sid Waddell: Die Stimme des Darts | en:Sid Waddell
 WM-Rekorde: Titel, Averages und Neun-Darter bei der PDC-WM | en:PDC World Darts Championship
 Warum 501 und Doppel-Aus? Die Regeln kurz erklärt | en:Darts
 Premier League Darts: Die Darts-Tour durch Europa | en:Premier League Darts
+James Wade: The Machine | en:James Wade (darts player)
+Dave Chisnall: Chizzy | en:Dave Chisnall
+Simon Whitlock: The Wizard | en:Simon Whitlock
+Mervyn King: The King | en:Mervyn King (darts player)
+Beau Greaves: Das Wunderkind | en:Beau Greaves
+Jocky Wilson: Schottlands Kultstar | en:Jocky Wilson
+Dennis Priestley: The Menace | en:Dennis Priestley
+John Lowe: Old Stoneface | en:John Lowe (darts player)
+Keith Deller: Der Außenseiter-Weltmeister | en:Keith Deller
+VS: Luke Littler oder Michael van Gerwen – wer war als Teenager besser? | en:Luke Littler | en:Michael van Gerwen
 # "WI: …" = What-if-Traumduelle (nur für das Format whatif, nicht für normale Folgen)
 WI: Was wäre, wenn Phil Taylor in Bestform auf Luke Littler träfe? | en:Phil Taylor (darts player) | en:Luke Littler
 WI: Was wäre, wenn Eric Bristow gegen Michael van Gerwen spielte? | en:Eric Bristow | en:Michael van Gerwen
 WI: Was wäre, wenn Raymond van Barneveld in Bestform auf Luke Humphries träfe? | en:Raymond van Barneveld | en:Luke Humphries
 WI: Was wäre, wenn Gary Anderson in Bestform auf Gerwyn Price träfe? | en:Gary Anderson (darts player) | en:Gerwyn Price
 WI: Was wäre, wenn Fallon Sherrock gegen Luke Littler spielte? | en:Fallon Sherrock | en:Luke Littler
+WI: Was wäre, wenn Jocky Wilson gegen Peter Wright spielte? | en:Jocky Wilson | en:Peter Wright (darts player)
+WI: Was wäre, wenn John Part gegen Rob Cross spielte? | en:John Part | en:Rob Cross (darts player)
+WI: Was wäre, wenn Dennis Priestley gegen Luke Humphries spielte? | en:Dennis Priestley | en:Luke Humphries
+WI: Was wäre, wenn Beau Greaves gegen Fallon Sherrock spielte? | en:Beau Greaves | en:Fallon Sherrock
+WI: Was wäre, wenn Adrian Lewis gegen Michael Smith spielte? | en:Adrian Lewis (darts player) | en:Michael Smith (darts player)
+WI: Was wäre, wenn Max Hopp gegen Martin Schindler spielte? | en:Max Hopp | en:Martin Schindler

@@ -214,5 +214,14 @@
   "buffer_id": "6b15b8f1d2f760b7339c2f67",
   "length": 30.3,
   "dry_run": false
+ },
+ "2026-12-07_0000": {
+  "topic": "Guess: Fallon Sherrock: Die Frau, die Ally Pally verzauberte",
+  "title": "Only real darts fans get this one 🤔",
+  "slot": "2026-12-07T00:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0000_darts.mp4",
+  "buffer_id": "6b15db1e47f487939524a132",
+  "length": 30.8,
+  "dry_run": false
  }
 }

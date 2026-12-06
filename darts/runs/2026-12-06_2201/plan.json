@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Fallon Sherrock: Die Frau, die Ally Pally verzauberte",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this iconic arrow master? 🎯\nShe made history at the Alexandra Palace!\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #alexandrapalace #pdc",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": "Can you guess this player in three clues?",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess this player",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue 1: She won the inaugural Women's World Matchplay in 2022.",
+   "spoken": "Clue one: She won the inaugural Women's World Matchplay in twenty twenty-two.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Won Women's World Matchplay 2022",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: She earned the nickname Queen of the Palace.",
+   "spoken": "Clue two: She earned the nickname Queen of the Palace.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Nickname: Queen of the Palace",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: She was the first woman to beat a man at the PDC World Championship in 2019.",
+   "spoken": "Clue three: She was the first woman to beat a man at the PDC World Championship in twenty nineteen.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "First woman to beat a man at Worlds",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in",
+     "comments"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fallon_Sherrock"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "topic": "Fallon Sherrock: Die Frau, die Ally Pally verzauberte",
+ "title": "The Queen of the Palace makes history! 👑",
+ "caption": "Fallon Sherrock stunned the world at Ally Pally! 🎯\nShe became the first woman to beat a man at the World Championship.\nIs she the GOAT of women's darts?",
+ "hashtags": "fallonsherrock darts allypally worldchampionship pdc",
+ "segments": [
+  {
+   "text": "History was made at the Ally Pally!",
+   "spoken": "History was made at the Ally Pally!",
+   "scene": {
+    "type": "hook",
+    "top": "ALLY PALLY",
+    "big": "2020",
+    "line": "History was made here!",
+    "reveal_word": "made"
+   }
+  },
+  {
+   "text": "Fallon Sherrock shocks Ted Evetts in a 3-2 thriller.",
+   "spoken": "Fallon Sherrock shocks Ted Evetts in a three to two thriller.",
+   "scene": {
+    "type": "duel",
+    "label": "World Champ · R1",
+    "p1": {
+     "name": "Fallon Sherrock",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Ted Evetts",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "thriller"
+   }
+  },
+  {
+   "text": "She then stunned world number 11 Mensur Suljović 3-1.",
+   "spoken": "She then stunned world number eleven Mensur Suljović three one.",
+   "scene": {
+    "type": "duel",
+    "label": "World Champ · R2",
+    "p1": {
+     "name": "Fallon Sherrock",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Mensur Suljović",
+     "country": "AUT",
+     "avg": null
+    },
+    "score": "3:1",
+    "winner": "1",
+    "decider": false,
+    "result_word": "one"
+   }
+  },
+  {
+   "text": "The Queen became the first woman to reach a PDC televised final.",
+   "spoken": "The Queen became the first woman to reach a PDC televised final.",
+   "scene": {
+    "type": "stat",
+    "top": "TV FINALIST",
+    "big": "1st",
+    "small": "Nordic Darts Masters"
+   }
+  },
+  {
+   "text": "She even made the Grand Slam quarter-finals in a historic run.",
+   "spoken": "She even made the Grand Slam quarter finals in a historic run.",
+   "scene": {
+    "type": "facts",
+    "title": "RECORD BREAKER",
+    "items": [
+     {
+      "big": "Quarter-Final",
+      "sub": "Grand Slam of Darts",
+      "cue": "Slam"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Is Fallon the greatest female player ever? Drop it in the comments!",
+   "spoken": "Is Fallon the greatest female player ever? Drop it in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Greatest woman ever?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fallon_Sherrock"
+ ]
+}

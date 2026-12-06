@@ -17,3 +17,4 @@ Guess: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick
 TrueFalse: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick
 Michael Smith: Der Neun-Darter im WM-Finale
 Top3: Phil Taylor: Der Rekordweltmeister
+Gabriel Clemens: Der German Giant

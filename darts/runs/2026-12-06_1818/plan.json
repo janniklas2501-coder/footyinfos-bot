@@ -1,0 +1,97 @@
+{
+ "topic": "Gabriel Clemens: Der German Giant",
+ "title": "Gabriel Clemens makes German darts history! 🇩🇪",
+ "caption": "A massive 5-1 win against Gerwyn Price! 🎯\nGabriel Clemens became the first German to reach a World Championship semi-final.\nComment 1 for Clemens or 2 for Schindler 👇",
+ "hashtags": "#darts #clemens #germany #worlddartschampionship #pdc",
+ "segments": [
+  {
+   "text": "5-1 to beat Gerwyn Price in 2023!",
+   "spoken": "Five one to beat Gerwyn Price in twenty twenty-three!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "5-1",
+    "line": "German history made",
+    "reveal_word": "Price"
+   }
+  },
+  {
+   "text": "In 2023, Clemens became the first German to reach a World Championship semi-final.",
+   "spoken": "In twenty twenty-three, Clemens became the first German to reach a World Championship semi-final.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds 2023 · QF",
+    "p1": {
+     "name": "Gabriel Clemens",
+     "country": "GER",
+     "avg": null
+    },
+    "p2": {
+     "name": "Gerwyn Price",
+     "country": "WAL",
+     "avg": null
+    },
+    "score": "5-1",
+    "winner": "1",
+    "decider": false,
+    "result_word": "semi-final"
+   }
+  },
+  {
+   "text": "In July 2026, he won his first PDC ranking title at Players Championship 24.",
+   "spoken": "In July twenty twenty-six, he won his first PDC ranking title at Players Championship twenty-four.",
+   "scene": {
+    "type": "facts",
+    "title": "FIRST PDC TITLE",
+    "items": [
+     {
+      "big": "JULY 2026",
+      "sub": "Players Championship 24",
+      "cue": "ranking"
+     },
+     {
+      "big": "8-6",
+      "sub": "Win over Luke Woodhouse",
+      "cue": "title"
+     }
+    ]
+   }
+  },
+  {
+   "text": "He completed the victory with a massive 170 checkout!",
+   "spoken": "He completed the victory with a massive one hundred and seventy checkout!",
+   "scene": {
+    "type": "board",
+    "darts": [
+     "T20",
+     "T20",
+     "BULL"
+    ],
+    "score_from": 170,
+    "cues": [
+     "hundred",
+     "seventy",
+     "checkout"
+    ],
+    "end_text": "CHECK!"
+   }
+  },
+  {
+   "text": "Who's better: Gabriel Clemens or Martin Schindler? Comment 1 or 2!",
+   "spoken": "Who is the better German player: Gabriel Clemens or Martin Schindler? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Better German player?",
+    "options": [
+     "Clemens",
+     "Schindler"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gabriel_Clemens"
+ ]
+}

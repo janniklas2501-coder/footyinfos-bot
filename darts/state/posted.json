@@ -160,5 +160,14 @@
   "buffer_id": "6b15a25a53f3e69d92d7f3b6",
   "length": 31.7,
   "dry_run": false
+ },
+ "2026-12-06_2100": {
+  "topic": "Gabriel Clemens: Der German Giant",
+  "title": "Gabriel Clemens makes German darts history! 🇩🇪",
+  "slot": "2026-12-06T21:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-06_2100_darts.mp4",
+  "buffer_id": "6b15a70e53f3e69d92db9211",
+  "length": 33.8,
+  "dry_run": false
  }
 }

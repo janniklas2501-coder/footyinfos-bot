@@ -1,0 +1,93 @@
+{
+ "topic": "WhatIf: VS: Luke Littler oder Luke Humphries – wer ist der bessere Luke?",
+ "title": "Luke Littler vs Luke Humphries: Who is the better Luke? 🎯",
+ "caption": "The ultimate battle of the Lukes! 🎯\nLittler has 14 majors, but Humphries boasts 31 PDC titles.\nComment 1 for Littler or 2 for Humphries 👇",
+ "hashtags": "#darts #lukelittler #lukehumphries #pdcdarts #worlddartschampionship",
+ "segments": [
+  {
+   "text": "What if both Lukes clash at their peak?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "WHAT IF...?",
+    "big": "VS",
+    "line": "Littler vs Humphries",
+    "reveal_word": "peak"
+   }
+  },
+  {
+   "text": "Littler boasts 2 World titles and 14 major singles, while Humphries answers with 31 PDC titles and his 2024 World crown.",
+   "spoken": "Littler boasts two World titles and fourteen major singles, while Humphries answers with thirty-one PDC titles and his twenty twenty-four World crown.",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Luke Littler",
+     "country": "ENG"
+    },
+    "p2": {
+     "name": "Luke Humphries",
+     "country": "ENG"
+    },
+    "rows": [
+     {
+      "label": "World titles",
+      "v1": "2",
+      "v2": "1",
+      "cue": "World"
+     },
+     {
+      "label": "Major singles",
+      "v1": "14",
+      "v2": "9",
+      "cue": "major"
+     },
+     {
+      "label": "PDC titles",
+      "v1": "30",
+      "v2": "31",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Imagine a deciding set at the Ally Pally! Humphries could punish every missed double, but Littler's explosive power would create pure chaos.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "THE SHOWDOWN",
+    "items": [
+     {
+      "big": "Cool Hand",
+      "sub": "Humphries' relentless scoring",
+      "cue": "Humphries"
+     },
+     {
+      "big": "The Nuke",
+      "sub": "Littler's heavy artillery",
+      "cue": "Littler's"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: Littler or Humphries? Comment 1 or 2!",
+   "spoken": "Who's better: Littler or Humphries? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is better?",
+    "options": [
+     "Littler",
+     "Humphries"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "whatif",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

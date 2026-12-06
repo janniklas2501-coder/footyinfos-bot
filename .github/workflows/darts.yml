@@ -27,12 +27,16 @@ on:
       topic:
         description: "Vorschau-Thema erzwingen (Zeile aus darts/topics.txt)"
         default: ""
+      slot:
+        description: "Termin erzwingen, z. B. 2026-12-06 18:30 (Berliner Zeit; leer = nächster Standardtermin)"
+        default: ""
 permissions:
   contents: write
 concurrency: darts
 env:
   STATE_DIR: ${{ github.workspace }}/darts/state
   SLOTS: "11,15,18"
+  SLOT: ${{ github.event.inputs.slot }}
   POST_NOW: ${{ github.event_name == 'push' && '1' || '0' }}
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"

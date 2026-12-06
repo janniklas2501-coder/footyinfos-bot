@@ -1,0 +1,72 @@
+{
+ "topic": "Deutsche Hoffnung Martin Schindler",
+ "title": "Martin Schindler: Germany's First PDC Major Champion! 🇩🇪",
+ "caption": "Martin Schindler made history for German darts! 🎯\nFrom losing his Tour Card to winning a major title.\nCan 'The Wall' go all the way at the Worlds?",
+ "hashtags": "#darts #martinschindler #pdcdarts #germandarts #dartstok",
+ "segments": [
+  {
+   "text": "Germany finally has a PDC major champion!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GERMAN DARTS",
+    "big": "NO. 1",
+    "line": "First Major Champion",
+    "reveal_word": "major"
+   }
+  },
+  {
+   "text": "Martin Schindler made history as the first German player to win a PDC major title.",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "PDC MAJORS",
+    "big": "1ST",
+    "small": "First German Major Win"
+   }
+  },
+  {
+   "text": "Nicknamed 'The Wall', Schindler battled back after losing his Tour Card in 2021.",
+   "spoken": "Nicknamed The Wall, Schindler battled back after losing his Tour Card in twenty twenty-one.",
+   "scene": {
+    "type": "facts",
+    "title": "MARTIN SCHINDLER",
+    "items": [
+     {
+      "big": "THE WALL",
+      "sub": "Official Nickname",
+      "cue": "Wall"
+     },
+     {
+      "big": "2021",
+      "sub": "Tour Card Regained",
+      "cue": "Card"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Now, he holds 5 PDC ranking titles and climbed all the way to world number 12.",
+   "spoken": "Now, he holds five P D C ranking titles and climbed all the way to world number twelve.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD RANKING",
+    "big": "NO. 12",
+    "small": "5 PDC Ranking Titles"
+   }
+  },
+  {
+   "text": "Can Schindler win a World Championship next? Drop it in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Can he win Worlds?"
+   }
+  }
+ ],
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Martin_Schindler",
+  "https://de.wikipedia.org/wiki/Martin_Schindler"
+ ]
+}

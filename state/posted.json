@@ -98,5 +98,14 @@
   "buffer_id": "6b1591d10b3f568c37bd47c3",
   "length": 75.3,
   "dry_run": false
+ },
+ "2026-12-07_1200": {
+  "topic": "WM-Viertelfinale 1986: Argentinien – England 2:1 (Hand Gottes und Jahrhunderttor)",
+  "title": "Die Hand Gottes & das Jahrhunderttor! 🖐️⚽",
+  "slot": "2026-12-07T12:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1200.mp4",
+  "buffer_id": "6b15a3d50b3f568c37c87f1b",
+  "length": 71.4,
+  "dry_run": false
  }
 }

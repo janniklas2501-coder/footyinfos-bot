@@ -1,0 +1,420 @@
+{
+ "title": "Die Hand Gottes & das Jahrhunderttor! 🖐️⚽",
+ "caption": "Das skandalöseste und genialste Spiel der WM-Geschichte! 🔥\nMaradonas Trikots wurden erst Tage vor dem Spiel in Mexiko-Stadt gekauft.\nWar das Jahrhunderttor das beste WM-Tor aller Zeiten? 💬",
+ "hashtags": "#argentinien #england #wm1986 #maradona #lineker #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1986",
+  "https://en.wikipedia.org/wiki/Argentina_v_England_%281986_FIFA_World_Cup%29",
+  "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1986",
+  "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)"
+ ],
+ "teams": {
+  "A": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#1C39BB",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#008000"
+  },
+  "B": {
+   "short": "ENG",
+   "name": "England",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000080",
+   "socks": "#FFFFFF",
+   "keeper": "#FFFF00"
+  }
+ },
+ "segments": [
+  {
+   "text": "Vier Minuten machten Diego Maradona zur unsterblichen Legende des Fußballs.",
+   "spoken": "Vier Minuten machten Diego Maradona zur unsterblichen Legende des Fußballs.",
+   "scene": {
+    "type": "hook",
+    "label": "WM-VIERTELFINALE",
+    "big": "2 : 1",
+    "line": "Die Hand Gottes",
+    "reveal_word": "Maradona",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Mexiko-Stadt, 1986. Im Aztekenstadion treffen Argentinien und England in einem hochexplosiven Viertelfinale aufeinander.",
+   "spoken": "Mexiko-Stadt, neunzehnhundertsechsundachtzig. Im Aztekenstadion treffen Argentinien und England in einem hochexplosiven Viertelfinale aufeinander.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 1986",
+    "headline": "Mexiko 1986",
+    "place": "Estadio Azteca"
+   }
+  },
+  {
+   "text": "Die Stimmung ist extrem angespannt, denn der Falklandkrieg zwischen beiden Nationen liegt erst vier Jahre zurück.",
+   "spoken": "Die Stimmung ist extrem angespannt, denn der Falklandkrieg zwischen beiden Nationen liegt erst vier Jahre zurück.",
+   "scene": {
+    "type": "facts",
+    "title": "HINTERGRUND",
+    "items": [
+     {
+      "big": "Falkland",
+      "sub": "Politischer Konflikt 1982",
+      "cue": "Falklandkrieg"
+     },
+     {
+      "big": "Rivalität",
+      "sub": "Seit der WM 1966",
+      "cue": "angespannt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die erste Halbzeit bleibt torlos, doch Argentinien dominiert und Englands Torwart Peter Shilton muss Schwerstarbeit leisten.",
+   "spoken": "Die erste Halbzeit bleibt torlos, doch Argentinien dominiert und Englands Torwart Peter Schilton muss Schwerstarbeit leisten.",
+   "scene": {
+    "type": "facts",
+    "title": "SPIELVERLAUF",
+    "items": [
+     {
+      "big": "0 : 0",
+      "sub": "Stand zur Pause",
+      "cue": "torlos"
+     },
+     {
+      "big": "Shilton",
+      "sub": "Hält die Null fest",
+      "cue": "Shilton"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann bricht die 51. Minute an und die Fußballwelt hält den Atem an.",
+   "spoken": "Doch dann bricht die einundfünfzigste Minute an und die Fußballwelt hält den Atem an.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "51. MIN",
+    "small": "Der Moment des Skandals"
+   }
+  },
+  {
+   "text": "Maradona springt zum Kopfball, doch er benutzt heimlich seine Faust und boxt den Ball an Shilton vorbei ins Tor!",
+   "spoken": "Maradona springt zum Kopfball, doch er benutzt heimlich seine Faust und boxt den Ball an Schilton vorbei ins Tor.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "chip",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Diego Maradona",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Peter Shilton",
+    "target": "center",
+    "minute": "51'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Tor",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "maradona",
+       "team": "att",
+       "name": "Diego Maradona",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        0,
+        14
+       ],
+       "moves": [
+        [
+         0,
+         8,
+         1.2
+        ]
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "hodge",
+       "team": "def",
+       "name": "Steve Hodge",
+       "num": 18,
+       "role": null,
+       "start": [
+        2,
+        16
+       ],
+       "moves": [
+        [
+         1,
+         12,
+         0.8
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "shilton",
+       "team": "def",
+       "name": "Peter Shilton",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        4
+       ],
+       "moves": [
+        [
+         0,
+         7,
+         1.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "hodge",
+       "at": [
+        1,
+        13
+       ],
+       "kind": "chip",
+       "height": "high"
+      },
+      {
+       "by": "maradona",
+       "at": [
+        0,
+        7
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 0.2,
+      "h": 1.6
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Unglaublich: Kein Schiedsrichter sieht das Handspiel. Maradona nennt es später die „Hand Gottes“.",
+   "spoken": "Unglaublich: Kein Schiedsrichter sieht das Handspiel. Maradona nennt es später die Hand Gottes.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "MANO DE DIOS",
+    "cue_word": "Hand"
+   }
+  },
+  {
+   "text": "Nur vier Minuten später startet er an der Mittellinie das Solo seines Lebens.",
+   "spoken": "Nur vier Minuten später startet er an der Mittellinie das Solo seines Lebens.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "60 METER",
+    "small": "Solo des Jahrhunderts"
+   }
+  },
+  {
+   "text": "Er tanzt fünf Engländer aus, umkurvt Shilton und schiebt nach 60 Metern zum 2:0 ein.",
+   "spoken": "Er tanzt fünf Engländer aus, umkurvt Schilton und schiebt nach sechzig Metern zum zwei zu null ein.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Diego Maradona",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Peter Shilton",
+    "target": "center",
+    "minute": "55'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "ein",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "maradona",
+       "team": "att",
+       "name": "Diego Maradona",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        8,
+        30
+       ],
+       "moves": [
+        [
+         4,
+         20,
+         1.0
+        ],
+        [
+         1,
+         10,
+         2.0
+        ],
+        [
+         -1,
+         4,
+         3.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "shilton",
+       "team": "def",
+       "name": "Peter Shilton",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        3
+       ],
+       "moves": [
+        [
+         1,
+         6,
+         2.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "butcher",
+       "team": "def",
+       "name": "Terry Butcher",
+       "num": 6,
+       "role": null,
+       "start": [
+        3,
+        14
+       ],
+       "moves": [
+        [
+         2,
+         7,
+         2.5
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "maradona",
+       "at": [
+        8,
+        30
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "maradona",
+       "at": [
+        4,
+        18
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "maradona",
+       "at": [
+        1,
+        8
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "maradona",
+       "at": [
+        -1,
+        4
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -0.8,
+      "h": 0.4
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Gary Lineker verkürzt zwar noch auf 2:1, doch Argentinien bringt den Vorsprung über die Zeit.",
+   "spoken": "Gary Linneker verkürzt zwar noch auf zwei zu eins, doch Argentinien bringt den Vorsprung über die Zeit.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "2:0",
+    "goals": [
+     {
+      "minute": "81'",
+      "scorer": "Gary Lineker",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die Albiceleste zieht ins Halbfinale ein und wird am Ende völlig verdient Weltmeister.",
+   "spoken": "Die Albi-tscheleste zieht ins Halbfinale ein und wird am Ende völlig verdient Weltmeister.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "Argentinien 1986"
+   }
+  },
+  {
+   "text": "Genie oder Betrüger: Wie siehst du Maradona? Schreib's in die Kommentare!",
+   "spoken": "Genie oder Betrüger: Wie siehst du Maradona? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "GENIE ODER",
+    "line2": "BETRÜGER?",
+    "question": "Deine Meinung zu Diego?"
+   }
+  }
+ ],
+ "topic": "WM-Viertelfinale 1986: Argentinien – England 2:1 (Hand Gottes und Jahrhunderttor)"
+}

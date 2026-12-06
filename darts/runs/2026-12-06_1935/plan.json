@@ -1,0 +1,67 @@
+{
+ "topic": "Guess: Deutsche Hoffnung Martin Schindler",
+ "title": "Only real darts fans get this player in 3 clues! 🤔",
+ "caption": "Can you guess this star? 🎯\nHe became the first German player to win a PDC major in 2026.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #martinschindler #pdc",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess?",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue one. He threw a nine-darter on the European Tour in 2024.",
+   "spoken": "Clue one. He threw a nine-darter on the European Tour in twenty twenty-four.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Nine-darter in 2024",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue two. He won the Swiss Darts Trophy in 2024.",
+   "spoken": "Clue two. He won the Swiss Darts Trophy in twenty twenty-four.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Swiss Darts Trophy 2024",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue three. He won the 2026 Players Championship Finals.",
+   "spoken": "Clue three. He won the twenty twenty-six Players Championship Finals.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "2026 Players Championship winner",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in comments",
+     "Drop your answer"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Martin_Schindler",
+  "https://de.wikipedia.org/wiki/Martin_Schindler"
+ ]
+}

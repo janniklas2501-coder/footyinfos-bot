@@ -1,0 +1,107 @@
+{
+ "topic": "VS: Peter Wright oder Gary Anderson – Schottlands Bester?",
+ "title": "Peter Wright vs Gary Anderson: Scotland's Greatest? 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+ "caption": "Who takes the Scottish crown? 🎯\nBoth are two-time World Champions!\nComment 1 for Wright or 2 for Anderson 👇",
+ "hashtags": "#peterwright #garyanderson #darts #scotland #pdc",
+ "segments": [
+  {
+   "text": "Who is Scotland's greatest darts legend?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "DEBATE",
+    "big": "VS",
+    "line": "Scotland's greatest?",
+    "reveal_word": "Scotland's"
+   }
+  },
+  {
+   "text": "Both men are 2-time World Champions!",
+   "spoken": "Both men are two-time World Champions!",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Peter Wright",
+     "country": "SCO"
+    },
+    "p2": {
+     "name": "Gary Anderson",
+     "country": "SCO"
+    },
+    "rows": [
+     {
+      "label": "World titles",
+      "v1": "2",
+      "v2": "2",
+      "cue": "2-time"
+     },
+     {
+      "label": "PDC titles",
+      "v1": "48",
+      "v2": "54",
+      "cue": "Champions"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In 2020 Peter Wright won his second World Championship.",
+   "spoken": "In twenty twenty Peter Wright won his second World Championship.",
+   "scene": {
+    "type": "facts",
+    "title": "PETER WRIGHT",
+    "items": [
+     {
+      "big": "2020",
+      "sub": "World Champion",
+      "cue": "2020"
+     },
+     {
+      "big": "8",
+      "sub": "major singles titles",
+      "cue": "Championship."
+     }
+    ]
+   }
+  },
+  {
+   "text": "Gary Anderson won the title in 2015 and 2016.",
+   "spoken": "Gary Anderson won the title in twenty fifteen and twenty sixteen.",
+   "scene": {
+    "type": "facts",
+    "title": "GARY ANDERSON",
+    "items": [
+     {
+      "big": "2015",
+      "sub": "World Champion",
+      "cue": "2015"
+     },
+     {
+      "big": "2016",
+      "sub": "World Champion",
+      "cue": "2016"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: Wright or Anderson? Comment 1 or 2!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Wright",
+     "Anderson"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "versus",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Peter_Wright_%28darts_player%29",
+  "https://en.wikipedia.org/wiki/Gary_Anderson_%28darts_player%29"
+ ]
+}

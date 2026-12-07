@@ -277,5 +277,14 @@
   "buffer_id": "6b16569f66486dea50ab3ebe",
   "length": 26.5,
   "dry_run": false
+ },
+ "2026-12-07_0930": {
+  "topic": "VS: Peter Wright oder Gary Anderson – Schottlands Bester?",
+  "title": "Peter Wright vs Gary Anderson: Scotland's Greatest? 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "slot": "2026-12-07T09:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0930_darts.mp4",
+  "buffer_id": "6b165928171fd13e2f73711b",
+  "length": 25.0,
+  "dry_run": false
  }
 }

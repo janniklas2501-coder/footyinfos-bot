@@ -1,0 +1,80 @@
+{
+ "topic": "TrueFalse: Luke Humphries: Cool Hand Luke",
+ "title": "Test your Luke Humphries knowledge! 🎯",
+ "caption": "How well do you know Cool Hand Luke? 🧠\nHe won the World Championship in 2024!\nComment 1 for 2 out of 2, 2 if you got fooled 👇",
+ "hashtags": "#lukehumphries #darts #worldchampion #quiz",
+ "segments": [
+  {
+   "text": "Test your darts IQ",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "In 2019, Luke Humphries won the World Youth Championship. True or false?",
+   "spoken": "In 2019, Luke Humphries won the World Youth Championship. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Luke Humphries won the 2019 World Youth Championship",
+    "answer": true,
+    "reveal": "false",
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He beat Adam Gawlas 6-0 in the final.",
+   "spoken": "True! He beat Adam Gawlas six to zero in the final.",
+   "scene": {
+    "type": "tf",
+    "statement": "Luke Humphries won the 2019 World Youth Championship",
+    "answer": true,
+    "reveal": "true",
+    "fact": "Beat Adam Gawlas 6-0 in the final"
+   }
+  },
+  {
+   "text": "In 2021, Luke Humphries suffered a defeat to Paul Lim. True or false?",
+   "spoken": "In 2021, Luke Humphries suffered a defeat to Paul Lim. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Luke Humphries suffered a defeat to Paul Lim in 2021",
+    "answer": true,
+    "reveal": "false",
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He lost 3-2 against 66-year-old Paul Lim.",
+   "spoken": "True! He lost three to two against sixty-six-year-old Paul Lim.",
+   "scene": {
+    "type": "tf",
+    "statement": "Luke Humphries suffered a defeat to Paul Lim in 2021",
+    "answer": true,
+    "reveal": "true",
+    "fact": "Lost 3-2 to 66-year-old Paul Lim"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment one for two out of two, two if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

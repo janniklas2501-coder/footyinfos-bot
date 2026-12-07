@@ -457,5 +457,14 @@
   "buffer_id": "6b16dbc9cde26374dda6692b",
   "length": 29.4,
   "dry_run": false
+ },
+ "2026-12-07_2000": {
+  "topic": "Guess: Michael van Gerwen: Mighty Mike",
+  "title": "Only real darts fans get this one 🤔",
+  "slot": "2026-12-07T20:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_2000_darts.mp4",
+  "buffer_id": "6b16eccdd9995ed1b15ea97f",
+  "length": 33.0,
+  "dry_run": false
  }
 }

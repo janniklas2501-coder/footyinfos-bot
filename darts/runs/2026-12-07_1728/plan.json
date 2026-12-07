@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Michael van Gerwen: Mighty Mike",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you name this darting icon? 🎯\nHe has won 3 PDC world championships.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #dartstiktok",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "Clue 1: He worked as a tiler before he became a professional darts player.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "He worked as a tiler",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: In 2014, at age 24, he became the then-youngest winner of the PDC World Championship.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Youngest winner of Worlds in 2014",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He holds the record for the highest three-dart average in a televised darts match, hitting a 123.4 average.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Highest televised average of 123.4",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in comments",
+     "Drop your guess"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

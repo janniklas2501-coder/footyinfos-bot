@@ -1,0 +1,87 @@
+{
+ "topic": "VS: Raymond van Barneveld oder Michael van Gerwen – Hollands Größter?",
+ "title": "Barney or Van Gerwen? 🇳🇱",
+ "caption": "Who is Holland's ultimate darts icon? 🎯\nBoth are legendary Dutch world champions!\nComment 1 for van Barneveld or 2 for van Gerwen 👇",
+ "hashtags": "#darts #raymondvanbarneveld #michaelvangerwen #skysportsdarts",
+ "segments": [
+  {
+   "text": "Who is Holland's greatest?",
+   "spoken": "Who is Holland's greatest?",
+   "scene": {
+    "type": "hook",
+    "top": "DUTCH GOAT",
+    "big": "2",
+    "line": "Who is Holland's greatest?",
+    "reveal_word": "greatest"
+   }
+  },
+  {
+   "text": "Raymond van Barneveld won 5 world titles, while Michael van Gerwen secured 3 world titles in his career.",
+   "spoken": "Raymond van Barneveld won five world titles, while Michael van Gerwen secured three world titles in his career.",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Raymond van Barneveld",
+     "country": "NED"
+    },
+    "p2": {
+     "name": "Michael van Gerwen",
+     "country": "NED"
+    },
+    "rows": [
+     {
+      "label": "World titles",
+      "v1": "5",
+      "v2": "3",
+      "cue": "titles"
+     },
+     {
+      "label": "PDC majors",
+      "v1": "1",
+      "v2": "48",
+      "cue": "career"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Van Gerwen grabbed 48 PDC major singles titles, and van Barneveld claimed 5 world titles.",
+   "spoken": "Van Gerwen grabbed forty-eight PDC major singles titles, and van Barneveld claimed five world titles.",
+   "scene": {
+    "type": "facts",
+    "title": "LEGACY",
+    "items": [
+     {
+      "big": "48",
+      "sub": "PDC major titles for MVG",
+      "cue": "titles"
+     },
+     {
+      "big": "5",
+      "sub": "World titles for Barney",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: van Barneveld or van Gerwen? Comment 1 or 2!",
+   "spoken": "Who is better, van Barneveld or van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "van Barneveld",
+     "van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "versus",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raymond_van_Barneveld",
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

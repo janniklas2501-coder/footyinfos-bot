@@ -1,0 +1,69 @@
+{
+ "topic": "Top3: Gian van Veen: Der Finalist von 2026",
+ "title": "Gian van Veen's biggest career moments! 🎯",
+ "caption": "Counting down Gian van Veen's top career moments! 🇳🇱\nHe won the 2025 European Championship.\nComment 1 for Major or 2 for Youth 👇",
+ "hashtags": "#gianvanveen #darts #pdc #worldchampionship",
+ "segments": [
+  {
+   "text": "Top 3 moments!",
+   "spoken": "Top three moments!",
+   "scene": {
+    "type": "hook",
+    "top": "TOP 3",
+    "big": "TOP 3",
+    "line": "Top moments",
+    "reveal_word": "moments"
+   }
+  },
+  {
+   "text": "Number 3: Winning the 2025 European Championship.",
+   "spoken": "Number three: Winning the twenty twenty five European Championship.",
+   "scene": {
+    "type": "rank",
+    "n": 3,
+    "big": "2025",
+    "title": "European Championship",
+    "sub": "First PDC major title"
+   }
+  },
+  {
+   "text": "Number 2: Reaching the 2026 World Championship final.",
+   "spoken": "Number two: Reaching the twenty twenty six World Championship final.",
+   "scene": {
+    "type": "rank",
+    "n": 2,
+    "big": "2026",
+    "title": "World Championship",
+    "sub": "Runner-up finish"
+   }
+  },
+  {
+   "text": "Number 1: Defending the PDC World Youth Championship in 2025.",
+   "spoken": "Number one: Defending the PDC World Youth Championship in twenty twenty five.",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "2025",
+    "title": "World Youth Title",
+    "sub": "Back-to-back champion"
+   }
+  },
+  {
+   "text": "Which moment was the greatest? Comment 1 or 2!",
+   "spoken": "Which moment was the greatest? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Greatest moment?",
+    "options": [
+     "2025 Major",
+     "2025 Youth"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "top3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gian_van_Veen"
+ ]
+}

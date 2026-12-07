@@ -1,0 +1,450 @@
+{
+ "title": "Das Drama dahoam! 😱 Champions-League-Finale 2012",
+ "caption": "Bayern hatte alles im eigenen Stadion… und dann schlug Chelsea zu 🤯\nWusstest du, dass die Bayern das Spiel dominiert haben?\nWer war 2012 dein Favorit?",
+ "hashtags": "#ucl #championsleague #fcbayern #chelsea #dramadahoam #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2012",
+  "https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final"
+ ],
+ "teams": {
+  "A": {
+   "short": "FCB",
+   "name": "FC Bayern München",
+   "color": "#dc052d",
+   "color2": null,
+   "shorts": "#ffffff",
+   "socks": "#dc052d",
+   "keeper": "#00ab66"
+  },
+  "B": {
+   "short": "CHE",
+   "name": "FC Chelsea",
+   "color": "#034694",
+   "color2": null,
+   "shorts": "#034694",
+   "socks": "#ffffff",
+   "keeper": "#00ff00"
+  }
+ },
+ "segments": [
+  {
+   "text": "Finale dahoam 2012: Die Bayern vor dem historischen Triumph!",
+   "spoken": "Finale dahoam 2012: Die Bayern vor dem historischen Triumph!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-FINALE 2012",
+    "big": "1 : 1",
+    "line": "Das Finale dahoam!",
+    "reveal_word": "Triumph!",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Das spektakuläre Endspiel steigt vor 62.500 Fans in der Allianz Arena in München.",
+   "spoken": "Das spektakuläre Endspiel steigt vor zweiundsechzigtausend fünfhundert Fans in der Allianz Arena in München.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "München 2012",
+    "place": "Allianz Arena"
+   }
+  },
+  {
+   "text": "Bayern drückt die Gäste aus London über das gesamte Spiel komplett an die Wand.",
+   "spoken": "Bayern drückt die Gäste aus London über das gesamte Spiel komplett an die Wand.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "62.500",
+    "small": "Fans im Stadion"
+   }
+  },
+  {
+   "text": "Erst in der 83. Minute bricht Thomas Müller den Bann und köpft das 1:0 für Bayern!",
+   "spoken": "Erst in der dreiundachtzigsten Minute bricht Thomas Müller den Bann und köpft das eins zu null für Bayern!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Thomas Müller",
+     "num": 25
+    },
+    "assist": null,
+    "keeper": "Petr Čech",
+    "target": "top_left",
+    "minute": "83'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "1:0",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "mueller",
+       "team": "att",
+       "name": "Thomas Müller",
+       "num": 25,
+       "role": "scorer",
+       "start": [
+        2,
+        7
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "cech",
+       "team": "def",
+       "name": "Petr Čech",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "mueller",
+       "at": [
+        2,
+        7
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -2.0,
+      "h": 2.2
+     },
+     "result": "goal",
+     "banner": null
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Doch dann schlägt Chelseas alte Garde in Person von Didier Drogba eiskalt zurück!",
+   "spoken": "Doch dann schlägt Chelseas alte Garde in Person von Didier Drogba eiskalt zurück!",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "Späte Wende",
+    "place": "Allianz Arena"
+   }
+  },
+  {
+   "text": "In der 88. Minute trifft Drogba nach einer Ecke per Kopf zum dramatischen 1:1-Ausgleich!",
+   "spoken": "In der achtundachtzigsten Minute trifft Drogba nach einer Ecke per Kopf zum dramatischen eins zu eins Ausgleich!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Didier Drogba",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": "top_right",
+    "minute": "88'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "1:1",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "drogba",
+       "team": "att",
+       "name": "Didier Drogba",
+       "num": 11,
+       "role": "scorer",
+       "start": [
+        1,
+        6
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "drogba",
+       "at": [
+        1,
+        6
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Es geht in die Verlängerung. Arjen Robben vergibt dort einen Elfmeter gegen Petr Čech!",
+   "spoken": "Es geht in die Verlängerung. Arjen Robben vergibt dort einen Elfmeter gegen Petr Čech!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Arjen Robben",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Petr Čech",
+    "target": "bottom_left",
+    "minute": "95'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Elfmeter",
+    "play": {
+     "actors": [
+      {
+       "id": "robben",
+       "team": "att",
+       "name": "Arjen Robben",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "cech",
+       "team": "def",
+       "name": "Petr Čech",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "robben",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 0.5
+     },
+     "result": "saved",
+     "banner": "GEHALTEN!"
+    },
+    "key": true,
+    "goal_text": "TOR!"
+   }
+  },
+  {
+   "text": "Die Entscheidung muss jetzt im ultimativen Elfmeterschießen fallen.",
+   "spoken": "Die Entscheidung muss jetzt im ultimativen Elfmeterschießen fallen.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "Elfmeterschießen",
+    "place": "Allianz Arena"
+   }
+  },
+  {
+   "text": "Petr Čech und seine Londoner behalten im nervenaufreibenden Duell am Ende die Oberhand.",
+   "spoken": "Petr Čech und seine Londoner behalten im nervenaufreibenden Duell am Ende die Oberhand.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Philipp Lahm",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juan Mata",
+      "num": 10,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Mario Gómez",
+      "num": 33,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "David Luiz",
+      "num": 4,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Manuel Neuer",
+      "num": 1,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Frank Lampard",
+      "num": 8,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Ivica Olić",
+      "num": 11,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Ashley Cole",
+      "num": 3,
+      "team": "B",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 4
+   }
+  },
+  {
+   "text": "Nun tritt Didier Drogba an zum allerletzten Elfmeter und verwandelt unhaltbar.",
+   "spoken": "Nun tritt Didier Drogba an zum allerletzten Elfmeter und verwandelt unhaltbar.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Philipp Lahm",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juan Mata",
+      "num": 10,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Mario Gómez",
+      "num": 33,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "David Luiz",
+      "num": 4,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Manuel Neuer",
+      "num": 1,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Frank Lampard",
+      "num": 8,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Ivica Olić",
+      "num": 11,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Ashley Cole",
+      "num": 3,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 31,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Didier Drogba",
+      "num": 11,
+      "team": "B",
+      "result": "goal"
+     }
+    ],
+    "from": 8,
+    "to": 10
+   }
+  },
+  {
+   "text": "Chelsea gewinnt mit 4:3 im Elfmeterschießen und holt den ersten Titel!",
+   "spoken": "Chelsea gewinnt mit vier zu drei im Elfmeterschießen und holt den ersten Titel!",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "CHAMPIONS",
+    "sub": "CL-Sieger 2012"
+   }
+  },
+  {
+   "text": "Hätten die Bayern das gewinnen müssen? Schreib's in die Kommentare!",
+   "spoken": "Hätten die Bayern das gewinnen müssen? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "FC Chelsea",
+    "line2": "Champions 2012",
+    "question": "Wer war dein Favorit?"
+   }
+  }
+ ],
+ "topic": "CL-Finale 2012: FC Bayern – FC Chelsea 1:1, Chelsea gewinnt im Elfmeterschießen (Finale dahoam)"
+}

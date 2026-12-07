@@ -1,0 +1,81 @@
+{
+ "topic": "TrueFalse: Deutsche Hoffnung Martin Schindler",
+ "title": "The Wall: Martin Schindler Quiz! 🇩🇪🎯",
+ "caption": "Think you know the German Wall? 🧱\nMartin Schindler made history in 2026 as Germany's first major winner!\nComment 1 for 2 out of 2 or 2 if you got fooled 👇",
+ "hashtags": "#martinschindler #darts #pdc #dartsquiz #thewall",
+ "segments": [
+  {
+   "text": "TRUE OR FALSE? Test your darts IQ!",
+   "spoken": "True or false? Test your darts IQ!",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "Schindler was the 2018 World Youth Championship runner-up. True or false?",
+   "spoken": "Schindler was the twenty eighteen World Youth Championship runner-up. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Schindler was the 2018 World Youth Championship runner-up",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He lost the 2018 final to Dimitri Van den Bergh.",
+   "spoken": "True! He lost the twenty eighteen final to Dimitri Van den Bergh.",
+   "scene": {
+    "type": "tf",
+    "statement": "Schindler was the 2018 World Youth Championship runner-up",
+    "answer": true,
+    "reveal": true,
+    "fact": "2018 runner-up"
+   }
+  },
+  {
+   "text": "In 2026, he became the first German major winner. True or false?",
+   "spoken": "In twenty twenty-six, he became the first German major winner. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "First German to win a PDC major title",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He won the 2026 Players Championship Finals.",
+   "spoken": "True! He won the twenty twenty-six Players Championship Finals.",
+   "scene": {
+    "type": "tf",
+    "statement": "First German to win a PDC major title",
+    "answer": true,
+    "reveal": true,
+    "fact": "2026 Major Champion"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment one for two out of two, two if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Martin_Schindler",
+  "https://de.wikipedia.org/wiki/Martin_Schindler"
+ ]
+}

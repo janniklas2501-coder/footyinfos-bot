@@ -385,5 +385,14 @@
   "buffer_id": "6b16a463992d84edac584aea",
   "length": 26.6,
   "dry_run": false
+ },
+ "2026-12-07_1600": {
+  "topic": "TrueFalse: Deutsche Hoffnung Martin Schindler",
+  "title": "The Wall: Martin Schindler Quiz! 🇩🇪🎯",
+  "slot": "2026-12-07T16:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1600_darts.mp4",
+  "buffer_id": "6b16a992a6491a520c1b6048",
+  "length": 35.7,
+  "dry_run": false
  }
 }

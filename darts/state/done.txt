@@ -42,3 +42,4 @@ WhatIf: WI: Was wäre, wenn Beau Greaves gegen Fallon Sherrock spielte?
 TrueFalse: Phil Taylor: Der Rekordweltmeister
 News: Franko Giuliani wins WDF Darts World Championship
 VS: Raymond van Barneveld oder Michael van Gerwen – Hollands Größter?
+TrueFalse: Deutsche Hoffnung Martin Schindler

@@ -399,7 +399,11 @@ def preview_plan(topic=None):
     lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
     done = read(f"{STATE}/done.txt")
     if topic is None:
-        topic = next((l for l in lines if not l.startswith("WI:") and l.split("|")[0].strip() not in done), None)
+        free = [l for l in lines if not l.startswith("WI:") and l.split("|")[0].strip() not in done][:5]
+        recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-6:]).lower() if free else ""
+        names = lambda l: [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
+        # Abwechslung: unter den nächsten 5 Themen eines ohne Spieler aus den letzten Folgen nehmen
+        topic = min(free, key=lambda l: sum(n in recent for n in names(l))) if free else None
         if topic is None:
             return None
     parts = [x.strip() for x in topic.split("|")]

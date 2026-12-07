@@ -34,3 +34,4 @@ VS: Peter Wright oder Gary Anderson – Schottlands Bester?
 TrueFalse: Michael van Gerwen: Mighty Mike
 Top3: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick
 Raymond van Barneveld: Barney
+Guess: Luke Humphries: Cool Hand Luke

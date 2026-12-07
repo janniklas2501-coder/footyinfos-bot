@@ -1,0 +1,61 @@
+{
+ "topic": "Guess: Luke Humphries: Cool Hand Luke",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess the player in three clues? 🎯\nHe won the World Championship in 2024.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #worldchampion #pdc #dartscommunity",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": "Can you guess this player in three clues?",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO?",
+    "big": "?",
+    "line": "Can you name him?",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "He won the World Cup of Darts for England twice, in 2024 and 2026.",
+   "spoken": "He won the World Cup of Darts for England twice, in twenty twenty four and twenty twenty six.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Won World Cup twice for England"
+   }
+  },
+  {
+   "text": "In 2025, he was appointed an MBE for services to darts.",
+   "spoken": "In twenty twenty five, he was appointed an M B E for services to darts.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Appointed MBE in 2025"
+   }
+  },
+  {
+   "text": "In 2024, he won the World Championship final 7-4.",
+   "spoken": "In twenty twenty four, he won the World Championship final seven sets to four.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Won 2024 World Final 7-4",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": null
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Humphries"
+ ]
+}

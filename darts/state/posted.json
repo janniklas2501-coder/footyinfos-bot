@@ -268,5 +268,14 @@
   "buffer_id": "6b1651bc171fd13e2f6fcbe1",
   "length": 27.6,
   "dry_run": false
+ },
+ "2026-12-07_0900": {
+  "topic": "Guess: Phil Taylor: Der Rekordweltmeister",
+  "title": "Only real darts fans get this one 🤔",
+  "slot": "2026-12-07T09:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0900_darts.mp4",
+  "buffer_id": "6b16569f66486dea50ab3ebe",
+  "length": 26.5,
+  "dry_run": false
  }
 }

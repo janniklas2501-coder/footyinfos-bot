@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Phil Taylor: Der Rekordweltmeister",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you name this darts legend? 🎯\nHe won a record sixteen World Championships in his career.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #philtaylor #sportshistory",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": "Can you guess this player in three clues?",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "Clue 1: He was mentored by Eric Bristow.",
+   "spoken": "Clue one: He was mentored by Eric Bristow.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Mentored by Eric Bristow",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He hit a record 11 televised nine-dart finishes.",
+   "spoken": "Clue two: He hit a record eleven televised nine-dart finishes.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Record 11 televised nine-dart finishes",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He dominated darts across 3 decades!",
+   "spoken": "Clue three: He dominated darts across three decades!",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Dominated darts across 3 decades",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in comments",
+     "Drop your guess"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phil_Taylor_%28darts_player%29"
+ ]
+}

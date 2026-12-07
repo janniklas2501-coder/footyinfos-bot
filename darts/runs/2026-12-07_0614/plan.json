@@ -1,0 +1,99 @@
+{
+ "topic": "WhatIf: WI: Was wäre, wenn Gary Anderson in Bestform auf Gerwyn Price träfe?",
+ "title": "What if prime Anderson met Price? 🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+ "caption": "What if the Flying Scotsman faced the Iceman? 🎯\nAnderson hit a record 133.35 average in 2011!\nComment 1 for Anderson or 2 for Price 👇",
+ "hashtags": "garyanderson gerwynprice darts whatif pdc",
+ "segments": [
+  {
+   "text": "What if prime Gary Anderson met Gerwyn Price?",
+   "spoken": "What if prime Gary Anderson met Gerwyn Price?",
+   "scene": {
+    "type": "hook",
+    "top": "WHAT IF...?",
+    "big": "PRIME",
+    "line": "Anderson vs Price",
+    "reveal_word": "Price"
+   }
+  },
+  {
+   "text": "Imagine the scoring! Anderson has 54 PDC titles, Price has 46. Two legends at their peak.",
+   "spoken": "Imagine the scoring! Anderson has fifty-four PDC titles, Price has forty-six. Two legends at their peak.",
+   "scene": {
+    "type": "versus",
+    "title": "CAREER STATS",
+    "p1": {
+     "name": "Gary Anderson",
+     "country": "SCO"
+    },
+    "p2": {
+     "name": "Gerwyn Price",
+     "country": "WAL"
+    },
+    "rows": [
+     {
+      "label": "World Titles",
+      "v1": "2",
+      "v2": "1",
+      "cue": "titles"
+     },
+     {
+      "label": "PDC Titles",
+      "v1": "54",
+      "v2": "46",
+      "cue": "peak"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Gary hit a record 133.35 average in 2011. Simply unstoppable.",
+   "spoken": "Gary hit a record one hundred and thirty-three point three-five average in twenty-eleven. Simply unstoppable.",
+   "scene": {
+    "type": "stat",
+    "top": "RECORD AVERAGE",
+    "big": "133.35",
+    "small": "2011 UK Qualifier"
+   }
+  },
+  {
+   "text": "Price beat Gary 16-13 in that heated 2018 Grand Slam final. Could the Scotsman get revenge?",
+   "spoken": "Price beat Gary sixteen-thirteen in that heated twenty-eighteen Grand Slam final. Could the Scotsman get revenge?",
+   "scene": {
+    "type": "duel",
+    "label": "Grand Slam Final",
+    "p1": {
+     "name": "Gerwyn Price",
+     "country": "WAL",
+     "avg": null
+    },
+    "p2": {
+     "name": "Gary Anderson",
+     "country": "SCO",
+     "avg": null
+    },
+    "score": "16:13",
+    "winner": "1",
+    "decider": false,
+    "result_word": "revenge"
+   }
+  },
+  {
+   "text": "Who's better: Anderson or Price? Comment 1 or 2!",
+   "spoken": "Who's better: Anderson or Price? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Anderson",
+     "Price"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "whatif",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gary_Anderson_%28darts_player%29",
+  "https://en.wikipedia.org/wiki/Gerwyn_Price"
+ ]
+}

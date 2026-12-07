@@ -250,5 +250,14 @@
   "buffer_id": "6b16165dc706e62d56210b9e",
   "length": 35.6,
   "dry_run": false
+ },
+ "2026-12-07_0800": {
+  "topic": "WhatIf: WI: Was wäre, wenn Gary Anderson in Bestform auf Gerwyn Price träfe?",
+  "title": "What if prime Anderson met Price? 🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+  "slot": "2026-12-07T08:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0800_darts.mp4",
+  "buffer_id": "6b164ebc34ef1bbed7030ff0",
+  "length": 33.2,
+  "dry_run": false
  }
 }

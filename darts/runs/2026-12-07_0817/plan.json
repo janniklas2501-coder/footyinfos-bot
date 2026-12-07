@@ -1,0 +1,78 @@
+{
+ "topic": "Raymond van Barneveld: Barney",
+ "title": "The legendary rise of Barney 🎯",
+ "caption": "From 3-0 down to World Champion! 🏆\nRaymond van Barneveld made history against Phil Taylor in 2007.\nComment 1 for Van Barneveld or 2 for Van Gerwen 👇",
+ "hashtags": "darts barney vangerwen worldchampionship pdc",
+ "segments": [
+  {
+   "text": "5 world titles and a legendary comeback.",
+   "spoken": "Five world titles and a legendary comeback.",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD TITLES",
+    "big": "5",
+    "line": "The Dutch Legend",
+    "reveal_word": "legendary"
+   }
+  },
+  {
+   "text": "In 2007, you saw the greatest final ever. Barney trailed Phil Taylor 3-0 but won 7-6 in sudden death!",
+   "spoken": "In two thousand and seven, you saw the greatest final ever. Barney trailed Phil Taylor three nil but won seven six in sudden death!",
+   "scene": {
+    "type": "duel",
+    "label": "2007 World Final",
+    "p1": {
+     "name": "Phil Taylor",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Raymond van Barneveld",
+     "country": "NED",
+     "avg": null
+    },
+    "score": "6:7",
+    "winner": "2",
+    "decider": true,
+    "result_word": "death"
+   }
+  },
+  {
+   "text": "He made history in 2007 as the first to defend the UK Open crown. Unbelievably, this right-handed star is naturally left-handed!",
+   "spoken": "He made history in two thousand and seven as the first to defend the U K Open crown. Unbelievably, this right-handed star is naturally left-handed!",
+   "scene": {
+    "type": "facts",
+    "title": "BARNEY RECORDS",
+    "items": [
+     {
+      "big": "UK OPEN",
+      "sub": "First to defend",
+      "cue": "defend"
+     },
+     {
+      "big": "LEFTY",
+      "sub": "Naturally left-handed",
+      "cue": "naturally"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: Van Barneveld or Van Gerwen? Comment 1 or 2!",
+   "spoken": "Who is better: Van Barneveld or Van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Better Dutch player?",
+    "options": [
+     "Van Barneveld",
+     "Van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raymond_van_Barneveld"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "topic": "Stephen Bunting: The Bullet",
+ "title": "The Rise of The Bullet! 🎯",
+ "caption": "Can Stephen Bunting claim more PDC glory?\nHe won the Masters in 2024!\nComment 1 for Bunting or 2 for van Gerwen 👇",
+ "hashtags": "#stephenbunting #darts #pdc #thebullet",
+ "segments": [
+  {
+   "text": "The Bullet!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "THE BULLET",
+    "big": "2014",
+    "line": "World Champion",
+    "reveal_word": "Champion"
+   }
+  },
+  {
+   "text": "In 2014, he won the BDO World Championship.",
+   "spoken": "In twenty fourteen, he won the BDO World Championship.",
+   "scene": {
+    "type": "stat",
+    "top": "BDO CROWN",
+    "big": "2014",
+    "small": "World Champion"
+   }
+  },
+  {
+   "text": "He switched to the PDC after accepting a tour card in 2014.",
+   "spoken": "He switched to the PDC after accepting a tour card.",
+   "scene": {
+    "type": "facts",
+    "title": "PDC CAREER",
+    "items": [
+     {
+      "big": "2014",
+      "sub": "Joined the PDC",
+      "cue": "PDC"
+     },
+     {
+      "big": "10",
+      "sub": "Titles won",
+      "cue": "titles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "He won his first PDC major title at the 2024 Masters, defeating Michael van Gerwen.",
+   "spoken": "He won his first PDC major title at the twenty twenty four Masters, defeating Michael van Gerwen.",
+   "scene": {
+    "type": "duel",
+    "label": "2024 Masters Final",
+    "p1": {
+     "name": "Stephen Bunting",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Michael van Gerwen",
+     "country": "NED",
+     "avg": null
+    },
+    "score": "1-0",
+    "winner": "1",
+    "decider": false,
+    "result_word": "defeating"
+   }
+  },
+  {
+   "text": "Who's better: Bunting or van Gerwen? Comment 1 or 2!",
+   "spoken": "Who is better: Bunting or van Gerwen? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is better?",
+    "options": [
+     "Bunting",
+     "van Gerwen"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Stephen_Bunting"
+ ]
+}

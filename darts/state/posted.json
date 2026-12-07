@@ -421,5 +421,14 @@
   "buffer_id": "6b16c084784f31f9487e380f",
   "length": 24.5,
   "dry_run": false
+ },
+ "2026-12-07_1800": {
+  "topic": "Stephen Bunting: The Bullet",
+  "title": "The Rise of The Bullet! 🎯",
+  "slot": "2026-12-07T18:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1800_darts.mp4",
+  "buffer_id": "6b16c5d927136c9b54505351",
+  "length": 25.4,
+  "dry_run": false
  }
 }

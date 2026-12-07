@@ -1,0 +1,77 @@
+{
+ "topic": "WhatIf: WI: Was wäre, wenn Beau Greaves gegen Fallon Sherrock spielte?",
+ "title": "What if Beau Greaves met Fallon Sherrock? 🎯",
+ "caption": "Imagine this dream clash of queens! 👑\nBoth are PDC Women's Series icons.\nWho wins? Comment 1 for Greaves or 2 for Sherrock 👇",
+ "hashtags": "#beaugreaves #fallonsherrock #darts #tiktokdarts",
+ "segments": [
+  {
+   "text": "What if Beau Greaves played Fallon Sherrock?",
+   "spoken": "What if Beau Greaves played Fallon Sherrock?",
+   "scene": {
+    "type": "hook",
+    "top": "WHAT IF",
+    "big": "DREAM",
+    "line": "Greaves vs Sherrock?",
+    "reveal_word": "Sherrock"
+   }
+  },
+  {
+   "text": "Greaves won 61 PDC Women's Series titles while Sherrock took 21.",
+   "spoken": "Greaves won sixty one PDC Women's Series titles while Sherrock took twenty one.",
+   "scene": {
+    "type": "versus",
+    "title": "CAREER STATS",
+    "p1": {
+     "name": "Beau Greaves",
+     "country": "ENG"
+    },
+    "p2": {
+     "name": "Fallon Sherrock",
+     "country": "ENG"
+    },
+    "rows": [
+     {
+      "label": "Women's Series",
+      "v1": "61",
+      "v2": "21",
+      "cue": "titles"
+     },
+     {
+      "label": "World Matchplay",
+      "v1": "3",
+      "v2": "1",
+      "cue": "Sherrock"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Could Greaves overpower the Queen of the Palace?",
+   "spoken": "Could Greaves overpower the Queen of the Palace?",
+   "scene": {
+    "type": "stat",
+    "top": "HYPOTHETICAL",
+    "big": "VS",
+    "small": "Epic showdown"
+   }
+  },
+  {
+   "text": "Who wins: Greaves or Sherrock? Comment 1 or 2!",
+   "spoken": "Who wins: Greaves or Sherrock? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins: Greaves or Sherrock?",
+    "options": [
+     "Greaves",
+     "Sherrock"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "whatif",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Beau_Greaves",
+  "https://en.wikipedia.org/wiki/Fallon_Sherrock"
+ ]
+}

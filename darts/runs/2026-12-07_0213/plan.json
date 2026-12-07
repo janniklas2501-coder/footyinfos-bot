@@ -1,0 +1,78 @@
+{
+ "topic": "TrueFalse: Gabriel Clemens: Der German Giant",
+ "title": "Gabriel Clemens: True or False Quiz! 🎯",
+ "caption": "Test your Gabriel Clemens darts IQ! 🎯\nCan you get 2 out of 2 on these facts?\nComment 1 for 2 out of 2 or 2 if you got fooled! 👇",
+ "hashtags": "gabrielclemens darts pdcdarts worldchampionship",
+ "segments": [
+  {
+   "text": "Can you ace this Gabriel Clemens darts quiz?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "quiz"
+   }
+  },
+  {
+   "text": "Clemens won his first PDC title with a 170 finish. True or false?",
+   "spoken": "Clemens won his first PDC title with a one hundred and seventy finish. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Clemens won his first PDC title with a 170 finish.",
+    "answer": true,
+    "reveal": false
+   }
+  },
+  {
+   "text": "True! He beat Luke Woodhouse 8-6 in July 2026.",
+   "spoken": "True! He beat Luke Woodhouse eight six in July twenty twenty-six.",
+   "scene": {
+    "type": "tf",
+    "statement": "Clemens won his first PDC title with a 170 finish.",
+    "answer": true,
+    "reveal": true,
+    "fact": "He beat Woodhouse 8-6 in 2026"
+   }
+  },
+  {
+   "text": "Clemens reached the 2023 World final. True or false?",
+   "spoken": "Clemens reached the twenty twenty-three World final. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Clemens reached the 2023 World final.",
+    "answer": false,
+    "reveal": false
+   }
+  },
+  {
+   "text": "False! In fact, he lost in the semi-finals to Michael Smith.",
+   "spoken": null,
+   "scene": {
+    "type": "tf",
+    "statement": "Clemens reached the 2023 World final.",
+    "answer": false,
+    "reveal": true,
+    "fact": "He lost in the semi-finals"
+   }
+  },
+  {
+   "text": "Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "Comment one for two out of two, two if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gabriel_Clemens"
+ ]
+}

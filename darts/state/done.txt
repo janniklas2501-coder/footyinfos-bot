@@ -26,3 +26,4 @@ Guess: Deutsche Hoffnung Martin Schindler
 Guess: Fallon Sherrock: Die Frau, die Ally Pally verzauberte
 Peter Wright: Snakebite und seine Frisuren
 TrueFalse: Michael Smith: Der Neun-Darter im WM-Finale
+TrueFalse: Gabriel Clemens: Der German Giant

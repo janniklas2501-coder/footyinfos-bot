@@ -1,0 +1,88 @@
+{
+ "topic": "Gary Anderson: The Flying Scotsman",
+ "title": "The Flying Scotsman’s Record Average! 🎯",
+ "caption": "133.35. The highest average in darts history! 🏴󠁧󠁢󠁳󠁣󠁴󠁿\nGary Anderson won back-to-back world titles in 2015 and 2016.\nComment 1 for Anderson or 2 for Wright 👇",
+ "hashtags": "garyanderson darts worldchampionship flyingscotsman pdc",
+ "segments": [
+  {
+   "text": "133.35 average!",
+   "spoken": "One hundred and thirty-three point three five average!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD RECORD",
+    "big": "133.35",
+    "line": "Highest average ever",
+    "reveal_word": "average"
+   }
+  },
+  {
+   "text": "Back-to-back titles.",
+   "spoken": "Gary Anderson is the Flying Scotsman. He won back-to-back world titles in twenty-fifteen and twenty-sixteen.",
+   "scene": {
+    "type": "facts",
+    "title": "WORLD CHAMPION",
+    "items": [
+     {
+      "big": "2",
+      "sub": "PDC World Titles",
+      "cue": "titles"
+     },
+     {
+      "big": "2015-2016",
+      "sub": "Back-to-back wins",
+      "cue": "back-to-back"
+     }
+    ]
+   }
+  },
+  {
+   "text": "7-6 win over Taylor.",
+   "spoken": "In twenty-fifteen, he reached the summit. He beat Phil Taylor seven six to claim his first crown.",
+   "scene": {
+    "type": "duel",
+    "label": "2015 World Final",
+    "p1": {
+     "name": "Gary Anderson",
+     "country": "SCO",
+     "avg": null
+    },
+    "p2": {
+     "name": "Phil Taylor",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "7-6",
+    "winner": "1",
+    "decider": true,
+    "result_word": "six"
+   }
+  },
+  {
+   "text": "54 titles by 2025.",
+   "spoken": "With fifty-four P D C titles by twenty-twenty-five, you cannot ignore his smooth throwing style.",
+   "scene": {
+    "type": "stat",
+    "top": "TOTAL TITLES",
+    "big": "54",
+    "small": "PDC titles by 2025"
+   }
+  },
+  {
+   "text": "Who's better?",
+   "spoken": "Who is the better Scotsman? Comment one for Anderson or two for Wright!",
+   "scene": {
+    "type": "outro",
+    "question": "Better Scotsman?",
+    "options": [
+     "Anderson",
+     "Wright"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gary_Anderson_%28darts_player%29"
+ ]
+}

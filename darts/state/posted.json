@@ -394,5 +394,14 @@
   "buffer_id": "6b16a992a6491a520c1b6048",
   "length": 35.7,
   "dry_run": false
+ },
+ "2026-12-07_1630": {
+  "topic": "Top3: Michael Smith: Der Neun-Darter im WM-Finale",
+  "title": "Michael Smith's top career moments! 🎯",
+  "slot": "2026-12-07T16:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1630_darts.mp4",
+  "buffer_id": "6b16b0da67b5bdf13535716e",
+  "length": 29.3,
+  "dry_run": false
  }
 }

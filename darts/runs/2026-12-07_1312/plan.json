@@ -1,0 +1,69 @@
+{
+ "topic": "Top3: Michael Smith: Der Neun-Darter im WM-Finale",
+ "title": "Michael Smith's top career moments! 🎯",
+ "caption": "The Bully Boy's greatest moments ranked! 🏆\nHe won the 2023 World Championship and the 2013 World Youth Championship.\nComment 1 for World Champ or 2 for Youth Champ 👇",
+ "hashtags": "#michaelsmith #bullyboy #darts #pdc #worldchampionship",
+ "segments": [
+  {
+   "text": "Michael Smith's top moments!",
+   "spoken": "Michael Smith's top moments!",
+   "scene": {
+    "type": "hook",
+    "top": "TOP 3",
+    "big": "3",
+    "line": "Top career moments",
+    "reveal_word": "moments"
+   }
+  },
+  {
+   "text": "Number 3: winning the 2013 World Youth Championship with a 6-1 victory.",
+   "spoken": "Number three: winning the two thousand and thirteen World Youth Championship with a six to one victory.",
+   "scene": {
+    "type": "rank",
+    "n": 3,
+    "big": "2013",
+    "title": "World Youth Champion",
+    "sub": "6-1 win over Ricky Evans"
+   }
+  },
+  {
+   "text": "Number 2: beating Phil Taylor 4-3 in 2014 with a 128 finish.",
+   "spoken": "Number two: beating Phil Taylor four to three in two thousand and fourteen with a one hundred and twenty-eight finish.",
+   "scene": {
+    "type": "rank",
+    "n": 2,
+    "big": "2014",
+    "title": "Beat Phil Taylor",
+    "sub": "128 finish on the bullseye"
+   }
+  },
+  {
+   "text": "Number 1: hitting a nine-darter in 2023 and winning 7-4.",
+   "spoken": "Number one: hitting a nine-darter in two thousand and twenty-three and winning seven to four.",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "7-4",
+    "title": "World Champion",
+    "sub": "Nine-darter in the final"
+   }
+  },
+  {
+   "text": "Which was his greatest? Comment 1 or 2!",
+   "spoken": "Which was his greatest? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Which was his best?",
+    "options": [
+     "World Champ",
+     "Youth Champ"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "top3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_Smith_%28darts_player%29"
+ ]
+}

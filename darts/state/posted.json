@@ -484,5 +484,14 @@
   "buffer_id": "6b16f85dfe1b18a6f1a64cb1",
   "length": 31.0,
   "dry_run": false
+ },
+ "2026-12-07_2130": {
+  "topic": "Guess: Gerwyn Price: Der Iceman",
+  "title": "Only real darts fans get this one 🤔 Can you guess him?",
+  "slot": "2026-12-07T21:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_2130_darts.mp4",
+  "buffer_id": "6b16fdacf3b7fae7f461fb6e",
+  "length": 31.0,
+  "dry_run": false
  }
 }

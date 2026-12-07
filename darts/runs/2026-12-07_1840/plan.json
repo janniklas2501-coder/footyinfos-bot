@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Gerwyn Price: Der Iceman",
+ "title": "Only real darts fans get this one 🤔 Can you guess him?",
+ "caption": "Can you guess this star? 🎯\nHe won the PDC World Championship in 2021 and four Grand Slam titles.\nWho is it? Comment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdcdarts #worldchampion",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess",
+    "reveal_word": "guess"
+   }
+  },
+  {
+   "text": "Clue 1: In 2021, he defeated Gary Anderson in the final to become the first Welsh PDC World Champion.",
+   "spoken": "In twenty twenty-one, he defeated Gary Anderson in the final to become the first Welsh PDC World Champion.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "First Welsh PDC World Champion in 2021",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He won his first major title at the 2018 Grand Slam of Darts.",
+   "spoken": "He won his first major title at the twenty eighteen Grand Slam of Darts.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Won 2018 Grand Slam of Darts",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He has won a total of 46 PDC titles in his professional career.",
+   "spoken": "He has won a total of forty-six PDC titles in his professional career.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "46 PDC titles in his career",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in comments",
+     "Drop your guess"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gerwyn_Price"
+ ]
+}

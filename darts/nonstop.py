@@ -52,8 +52,17 @@ def pick():
     now = dt.datetime.now(TZ)
     posted = json.load(open(f"{STATE}/posted.json"))
     slot = free_slot(now, posted)
-    if slot - now > dt.timedelta(minutes=int(c.get("ahead_min", 75))):
+    wait = (slot - now - dt.timedelta(minutes=int(c.get("ahead_min", 75)))).total_seconds()
+    if wait > 35 * 60:
         print(f"Nächster freier Termin {slot:%d.%m. %H:%M} ist noch weit weg – später.")
+        out("GITHUB_OUTPUT", "skip=1")
+        return
+    if wait > 0 and os.environ.get("SCHEDULE") != HEARTBEAT:
+        # Kette nicht abreißen lassen (GitHub-Zeitpläne sind nachts unzuverlässig): kurz warten statt aufhören
+        import time
+        print(f"Genug vorproduziert – warte {wait/60:.0f} Min bis zum Termin {slot:%H:%M}.", flush=True)
+        time.sleep(wait)
+    elif wait > 0:
         out("GITHUB_OUTPUT", "skip=1")
         return
     fm = c.get("formats") or DEFAULT_FORMATS

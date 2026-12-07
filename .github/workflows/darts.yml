@@ -48,7 +48,7 @@ env:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 85
     steps:
       - uses: actions/checkout@v4
       - name: Termin wählen (Nonstop)

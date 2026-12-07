@@ -1,0 +1,88 @@
+{
+ "topic": "Rob Cross: Vom Elektriker zum Weltmeister",
+ "title": "Rob Cross: From Electrician to World Champion ⚡️",
+ "caption": "From electrician to World Champion in one year! ⚡️\nRob Cross beat Phil Taylor 7-2 to win the 2018 title.\nComment 1 for Cross or 2 for Smith 👇",
+ "hashtags": " #robcross #darts #worldchampionship #pdc #voltage",
+ "segments": [
+  {
+   "text": "From fixing lights to winning the World Championship!",
+   "spoken": "From fixing lights to winning the World Championship!",
+   "scene": {
+    "type": "hook",
+    "top": "ELECTRICIAN",
+    "big": "2018",
+    "line": "From fixing lights to gold",
+    "reveal_word": "Championship"
+   }
+  },
+  {
+   "text": "In 2018, Rob Cross won the title as a debutant.",
+   "spoken": "In twenty eighteen, Rob Cross won the title as a debutant.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD DEBUT",
+    "big": "WINNER",
+    "small": "First year on tour",
+    "cue": "debutant"
+   }
+  },
+  {
+   "text": "He crushed the legend Phil Taylor 7-2 in the final.",
+   "spoken": "He crushed the legend Phil Taylor seven two in the final.",
+   "scene": {
+    "type": "facts",
+    "title": "WORLD FINAL",
+    "items": [
+     {
+      "big": "7-2",
+      "sub": "Beat Phil Taylor",
+      "cue": "final"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Voltage even struck a televised 9-darter in 2025.",
+   "spoken": "Voltage even struck a televised nine darter in twenty twenty five.",
+   "scene": {
+    "type": "facts",
+    "title": "VOLTAGE",
+    "items": [
+     {
+      "big": "9-DARTER",
+      "sub": "2025 Premier League",
+      "cue": "darter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "He is the only player to win after surviving match darts 2x!",
+   "spoken": "He is the only player to win after surviving match darts twice!",
+   "scene": {
+    "type": "stat",
+    "top": "RECORD SURVIVAL",
+    "big": "2x",
+    "small": "Match darts survived",
+    "cue": "twice"
+   }
+  },
+  {
+   "text": "Who's better: Cross or Smith? Comment 1 or 2!",
+   "spoken": "Who's better: Cross or Smith? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Cross",
+     "Smith"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rob_Cross"
+ ]
+}

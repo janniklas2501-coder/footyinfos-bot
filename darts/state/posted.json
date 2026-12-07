@@ -331,5 +331,14 @@
   "buffer_id": "6b167cdd6f5b46a2efe644ff",
   "length": 31.6,
   "dry_run": false
+ },
+ "2026-12-07_1300": {
+  "topic": "TrueFalse: Gian van Veen: Der Finalist von 2026",
+  "title": "Gian van Veen: The 2026 World Finalist! 🎯",
+  "slot": "2026-12-07T13:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1300_darts.mp4",
+  "buffer_id": "6b16826c40cf23ed6e18550a",
+  "length": 35.6,
+  "dry_run": false
  }
 }

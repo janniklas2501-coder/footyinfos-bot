@@ -1,0 +1,78 @@
+{
+ "topic": "TrueFalse: Gian van Veen: Der Finalist von 2026",
+ "title": "Gian van Veen: The 2026 World Finalist! 🎯",
+ "caption": "Think you know this Dutch star? 🎯\nGian van Veen reached the 2026 World Championship final!\nComment 1 for Littler or 2 for Humphries 👇",
+ "hashtags": "#gianvanveen #lukelittler #lukehumphries #darts #pdc",
+ "segments": [
+  {
+   "text": "Gian van Veen: 2026 world finalist!",
+   "spoken": "Gian van Veen: twenty twenty six world finalist!",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "finalist"
+   }
+  },
+  {
+   "text": "He won the 2026 World Championship. True or false?",
+   "spoken": "He won the twenty twenty six World Championship. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Gian van Veen won the 2026 World Championship.",
+    "answer": false,
+    "reveal": false
+   }
+  },
+  {
+   "text": "False! In 2026, he lost 7-1 to Luke Littler.",
+   "spoken": "False! In twenty twenty six, he lost seven one to Luke Littler.",
+   "scene": {
+    "type": "tf",
+    "statement": "Gian van Veen won the 2026 World Championship.",
+    "answer": false,
+    "reveal": true,
+    "fact": "Lost 7-1 to Luke Littler"
+   }
+  },
+  {
+   "text": "He earned a bachelor's degree in aviation. True or false?",
+   "spoken": "He earned a bachelor's degree in aviation. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Gian van Veen has an aviation degree.",
+    "answer": true,
+    "reveal": false
+   }
+  },
+  {
+   "text": "True! He finished his studies in 2023.",
+   "spoken": "True! He finished his studies in twenty twenty three.",
+   "scene": {
+    "type": "tf",
+    "statement": "Gian van Veen has an aviation degree.",
+    "answer": true,
+    "reveal": true,
+    "fact": "Degree in aviation (2023)"
+   }
+  },
+  {
+   "text": "Who's better: Littler or Humphries? Comment 1 or 2!",
+   "spoken": "How did you do? Who is better: Littler or Humphries? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Littler",
+     "Humphries"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gian_van_Veen"
+ ]
+}

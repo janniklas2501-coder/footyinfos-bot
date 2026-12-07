@@ -1,0 +1,59 @@
+{
+ "topic": "News: Franko Giuliani wins WDF Darts World Championship",
+ "title": "First Austrian World Champion! 🇦🇹",
+ "caption": "History made at the WDF World Championship! 🎯\nFranko Giuliani claims the world title.\nComment 1 for Giuliani or 2 for Lawrie 👇",
+ "hashtags": "#wdf #worldchampionship #dartsnews #frankogiuliani",
+ "segments": [
+  {
+   "text": "First Austrian world champion!",
+   "spoken": "First Austrian world champion!",
+   "scene": {
+    "type": "hook",
+    "top": "HISTORY",
+    "big": "WDF",
+    "line": "First Austrian world champion!",
+    "reveal_word": "champion!"
+   }
+  },
+  {
+   "text": "Franko Giuliani claims men's championship!",
+   "spoken": "Franko Giuliani claims men's championship!",
+   "scene": {
+    "type": "reveal",
+    "name": "Franko Giuliani",
+    "country": "AUT",
+    "line": "World Champion!"
+   }
+  },
+  {
+   "text": "Mitchell Lawrie retains his Lakeside youth title!",
+   "spoken": "Mitchell Lawrie retains his Lakeside youth title!",
+   "scene": {
+    "type": "facts",
+    "title": "YOUTH FINAL",
+    "items": [
+     {
+      "big": "16",
+      "sub": "Mitchell Lawrie retains title",
+      "cue": "retains"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: Giuliani or Lawrie? Comment 1 or 2!",
+   "spoken": "Who is better: Giuliani or Lawrie? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Giuliani",
+     "Lawrie"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "news",
+ "sources": []
+}

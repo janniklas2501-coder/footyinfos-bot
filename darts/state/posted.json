@@ -367,5 +367,14 @@
   "buffer_id": "6b169bf1de874287613534e9",
   "length": 35.8,
   "dry_run": false
+ },
+ "2026-12-07_1500": {
+  "topic": "News: Franko Giuliani wins WDF Darts World Championship",
+  "title": "First Austrian World Champion! 🇦🇹",
+  "slot": "2026-12-07T15:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1500_darts.mp4",
+  "buffer_id": "6b16a20f525e89171c637b0e",
+  "length": 19.6,
+  "dry_run": false
  }
 }

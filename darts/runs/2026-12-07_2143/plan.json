@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Raymond van Barneveld: Barney",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this five-time world champion? \nHe switched from the BDO to the PDC in 2006. \nWho is it? Drop your guess in the comments 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #bdo #worldchampion",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": "Can you guess this player in three clues?",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess this",
+    "reveal_word": "this"
+   }
+  },
+  {
+   "text": "Clue 1: He won five world titles, with four BDO and one PDC titles.",
+   "spoken": "Clue one: He won five world titles, with four BDO and one PDC titles.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Five-time world champion",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: In February 2007, he won the 2007 Masters of Darts tournament.",
+   "spoken": "Clue two: In February 2007, he won the 2007 Masters of Darts tournament.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Won Masters of Darts in 2007",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He threw a televised nine-dart finish in the 2009 World Championship.",
+   "spoken": "Clue three: He threw a televised nine-dart finish in the 2009 World Championship.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Nine-dart finish in 2009",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in comments",
+     "Drop your guess"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raymond_van_Barneveld"
+ ]
+}

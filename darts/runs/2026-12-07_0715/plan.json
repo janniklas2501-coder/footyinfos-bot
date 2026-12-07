@@ -1,0 +1,80 @@
+{
+ "topic": "TrueFalse: Michael van Gerwen: Mighty Mike",
+ "title": "Test your Michael van Gerwen darts knowledge! 🎯",
+ "caption": "Can you beat this quick Mighty Mike quiz? 🧠\nMichael van Gerwen won 3 PDC world titles!\nComment 1 for 2 out of 2 or 2 if you got fooled 👇",
+ "hashtags": "#michaelvangerwen #darts #quiz #pdc",
+ "segments": [
+  {
+   "text": "TRUE OR FALSE?",
+   "spoken": "Test your darts IQ!",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "Van Gerwen won his first PDC world title in 2014 at age 24. True or false?",
+   "spoken": "Van Gerwen won his first PDC world title in 2014 at age twenty-four. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Van Gerwen won his first PDC world title in 2014 at age 24.",
+    "answer": true,
+    "reveal": false,
+    "fact": ""
+   }
+  },
+  {
+   "text": "True! In fact, in 2014, at age 24, Van Gerwen became the then-youngest winner of the PDC World Championship.",
+   "spoken": "True! In fact, in twenty-fourteen, at age twenty-four, Van Gerwen became the then-youngest winner of the PDC World Championship.",
+   "scene": {
+    "type": "tf",
+    "statement": "Van Gerwen won his first PDC world title in 2014 at age 24.",
+    "answer": true,
+    "reveal": true,
+    "fact": "Youngest winner of the PDC World Championship"
+   }
+  },
+  {
+   "text": "He won 48 PDC major singles titles. True or false?",
+   "spoken": "He won forty-eight PDC major singles titles. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "He won 48 PDC major singles titles.",
+    "answer": true,
+    "reveal": false,
+    "fact": ""
+   }
+  },
+  {
+   "text": "True! In fact, he has won 48 PDC major singles titles, placing him second behind Phil Taylor.",
+   "spoken": "True! In fact, he has won forty-eight PDC major singles titles, placing him second behind Phil Taylor.",
+   "scene": {
+    "type": "tf",
+    "statement": "He won 48 PDC major singles titles.",
+    "answer": true,
+    "reveal": true,
+    "fact": "Won 48 PDC major singles titles"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_van_Gerwen"
+ ]
+}

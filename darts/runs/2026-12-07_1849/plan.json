@@ -1,0 +1,80 @@
+{
+ "topic": "TrueFalse: Fallon Sherrock: Die Frau, die Ally Pally verzauberte",
+ "title": "Fallon Sherrock Darts IQ Quiz! 🎯",
+ "caption": "Test your darts knowledge! 🧠\nShe made history at the Alexandra Palace in 2019.\nComment 1 for 2 out of 2, 2 if you got fooled 👇",
+ "hashtags": "#fallonsherrock #darts #worldchampionship #alypally #quiz",
+ "segments": [
+  {
+   "text": "Test your darts IQ",
+   "spoken": "Test your darts IQ",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "IQ"
+   }
+  },
+  {
+   "text": "Fallon Sherrock was runner-up to Lisa Ashton at the 2015 BDO World Championship. True or false?",
+   "spoken": "Fallon Sherrock was runner-up to Lisa Ashton at the 2015 BDO World Championship. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Sherrock was runner-up to Lisa Ashton at the 2015 BDO final",
+    "answer": false,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "False! In fact, Sherrock won the inaugural Women's World Matchplay in 2022.",
+   "spoken": "False! In fact, Sherrock won the inaugural Women's World Matchplay in 2022.",
+   "scene": {
+    "type": "tf",
+    "statement": "Sherrock was runner-up to Lisa Ashton at the 2015 BDO final",
+    "answer": false,
+    "reveal": true,
+    "fact": "Won Women's World Matchplay in 2022"
+   }
+  },
+  {
+   "text": "At the 2021 Grand Slam of Darts, Sherrock defeated Mike De Decker with a 101.55 average. True or false?",
+   "spoken": "At the 2021 Grand Slam of Darts, Sherrock defeated Mike De Decker with a 101.55 average. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Sherrock averaged 101.55 against Mike De Decker in 2021",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! That was a women's record televised average.",
+   "spoken": "True! That was a women's record televised average.",
+   "scene": {
+    "type": "tf",
+    "statement": "Sherrock averaged 101.55 against Mike De Decker in 2021",
+    "answer": true,
+    "reveal": true,
+    "fact": "Women's record televised average"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fallon_Sherrock"
+ ]
+}

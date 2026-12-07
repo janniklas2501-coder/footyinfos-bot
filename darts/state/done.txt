@@ -58,3 +58,4 @@ TrueFalse: Fallon Sherrock: Die Frau, die Ally Pally verzauberte
 Top3: Deutsche Hoffnung Martin Schindler
 Guess: Raymond van Barneveld: Barney
 Guess: Gary Anderson: The Flying Scotsman
+Guess: Rob Cross: Vom Elektriker zum Weltmeister

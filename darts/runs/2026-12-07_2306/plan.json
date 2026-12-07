@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Rob Cross: Vom Elektriker zum Weltmeister",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this darts star?\nHe was an electrician before turning professional.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #worldchampionship #pdc",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "3 clues",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "Clue 1: He was an electrician before turning professional.",
+   "spoken": "Clue one: He was an electrician before turning professional.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Electrician before turning professional",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He won the PDC World Darts Championship in 2018.",
+   "spoken": "Clue two: He won the PDC World Darts Championship in 2018.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Won 2018 World Championship",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He defeated Phil Taylor seven to two in the final.",
+   "spoken": "Clue three: He defeated Phil Taylor seven to two in the final.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Defeated Phil Taylor 7-2 in final",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": "Who is it? Drop your guess in the comments!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Player A",
+     "Player B"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rob_Cross"
+ ]
+}

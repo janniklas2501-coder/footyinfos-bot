@@ -1,0 +1,80 @@
+{
+ "topic": "TrueFalse: Phil Taylor: Der Rekordweltmeister",
+ "title": "Can you beat the Phil Taylor IQ quiz? 🎯",
+ "caption": "Test your darts knowledge! 🏆\nThe Power won a record 16 World Championships.\nComment 1 for 2 out of 2 or 2 for Got fooled 👇",
+ "hashtags": "#philtaylor #darts #pdc #thepower #worldchampionship",
+ "segments": [
+  {
+   "text": "Can you beat the Power's darts quiz?",
+   "spoken": "Can you beat the Power's darts quiz?",
+   "scene": {
+    "type": "hook",
+    "top": "TRUE OR FALSE?",
+    "big": "?",
+    "line": "Test your darts IQ",
+    "reveal_word": "quiz"
+   }
+  },
+  {
+   "text": "In 1990, Taylor beat Dennis Priestley for his first world title. True or false?",
+   "spoken": "In nineteen ninety, Taylor beat Dennis Priestley for his first world title. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Taylor beat Priestley for his first world title",
+    "answer": false,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "False! He actually beat Eric Bristow 6-1.",
+   "spoken": "False! He actually beat Eric Bristow six-one.",
+   "scene": {
+    "type": "tf",
+    "statement": "Taylor beat Priestley for his first world title",
+    "answer": false,
+    "reveal": true,
+    "fact": "He beat Eric Bristow 6-1 in 1990"
+   }
+  },
+  {
+   "text": "Taylor won 8 consecutive PDC World Championships starting in 1995. True or false?",
+   "spoken": "Taylor won eight consecutive P-D-C World Championships starting in nineteen ninety-five. True or false?",
+   "scene": {
+    "type": "tf",
+    "statement": "Taylor won 8 straight PDC worlds from 1995",
+    "answer": true,
+    "reveal": false,
+    "fact": null
+   }
+  },
+  {
+   "text": "True! He was unbeaten until 2003.",
+   "spoken": "True! He was unbeaten until two thousand and three.",
+   "scene": {
+    "type": "tf",
+    "statement": "Taylor won 8 straight PDC worlds from 1995",
+    "answer": true,
+    "reveal": true,
+    "fact": "Unbeaten for 8 years until 2003"
+   }
+  },
+  {
+   "text": "How did you do? Comment 1 for 2 out of 2, 2 if you got fooled!",
+   "spoken": "How did you do? Comment one for two out of two, two if you got fooled!",
+   "scene": {
+    "type": "outro",
+    "question": "How did you do?",
+    "options": [
+     "2 out of 2",
+     "Got fooled"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "truefalse",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Phil_Taylor_%28darts_player%29"
+ ]
+}

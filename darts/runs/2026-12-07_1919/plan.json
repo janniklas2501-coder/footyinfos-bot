@@ -1,0 +1,70 @@
+{
+ "topic": "Top3: Deutsche Hoffnung Martin Schindler",
+ "title": "Martin Schindler's historic career milestones! 🇩🇪🎯",
+ "caption": "The Wall's incredible achievements! 🧱\nIn 2026 he won a PDC major.\nComment 1 for European Tour or 2 for Major Win 👇",
+ "hashtags": "#martinschindler #darts #pdc #germany",
+ "segments": [
+  {
+   "text": "TOP 3 milestones!",
+   "spoken": "Top three milestones!",
+   "scene": {
+    "type": "hook",
+    "top": "TOP 3",
+    "big": "3",
+    "line": "Milestones!",
+    "reveal_word": "milestones!"
+   }
+  },
+  {
+   "text": "Number 3: In 2024 he won the International Darts Open!",
+   "spoken": "Number three: In twenty twenty-four he won the International Darts Open!",
+   "scene": {
+    "type": "rank",
+    "n": 3,
+    "big": "2024",
+    "title": "International Darts Open",
+    "sub": "First senior PDC title"
+   }
+  },
+  {
+   "text": "Number 2: In 2025 he entered the top 16 of the PDC World Rankings!",
+   "spoken": "Number two: In twenty twenty-five he entered the top 16 of the PDC World Rankings!",
+   "scene": {
+    "type": "rank",
+    "n": 2,
+    "big": "2025",
+    "title": "Top 16 Ranking",
+    "sub": "First German in top 16"
+   }
+  },
+  {
+   "text": "Number 1: In 2026 he won the Players Championship Finals!",
+   "spoken": "Number one: In twenty twenty-six he won the Players Championship Finals!",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "2026",
+    "title": "Major Champion",
+    "sub": "First German to win a PDC major"
+   }
+  },
+  {
+   "text": "Which one was better? Comment 1 or 2!",
+   "spoken": "Which one was better? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Which one was better?",
+    "options": [
+     "European Tour",
+     "Major Win"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "top3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Martin_Schindler",
+  "https://de.wikipedia.org/wiki/Martin_Schindler"
+ ]
+}

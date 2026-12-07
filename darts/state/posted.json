@@ -502,5 +502,14 @@
   "buffer_id": "6b16ffb80cad667525c9b844",
   "length": 39.7,
   "dry_run": false
+ },
+ "2026-12-07_2230": {
+  "topic": "Top3: Deutsche Hoffnung Martin Schindler",
+  "title": "Martin Schindler's historic career milestones! 🇩🇪🎯",
+  "slot": "2026-12-07T22:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_2230_darts.mp4",
+  "buffer_id": "6b1706cb824c41499176ba06",
+  "length": 28.4,
+  "dry_run": false
  }
 }

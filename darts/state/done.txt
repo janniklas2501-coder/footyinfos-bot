@@ -55,3 +55,4 @@ Guess: Peter Wright: Snakebite und seine Frisuren
 Guess: Michael Smith: Der Neun-Darter im WM-Finale
 Guess: Gerwyn Price: Der Iceman
 TrueFalse: Fallon Sherrock: Die Frau, die Ally Pally verzauberte
+Top3: Deutsche Hoffnung Martin Schindler

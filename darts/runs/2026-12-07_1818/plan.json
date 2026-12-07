@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Michael Smith: Der Neun-Darter im WM-Finale",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this player?\nHe won the world championship in 2023!\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #bullyboy",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "guess this player",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue 1: He was born on September 18, 1990.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Born on September 18, 1990",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He won the 2013 PDC World Youth Championship.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Won 2013 World Youth Championship",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He hit a famous nine-dart finish during the 2023 final!",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Nine-dart finish in 2023 final",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess",
+     "Guess"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michael_Smith_%28darts_player%29"
+ ]
+}

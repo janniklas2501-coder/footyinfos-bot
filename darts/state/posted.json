@@ -475,5 +475,14 @@
   "buffer_id": "6b16f3bfd9995ed1b162cf7b",
   "length": 27.3,
   "dry_run": false
+ },
+ "2026-12-07_2100": {
+  "topic": "Guess: Michael Smith: Der Neun-Darter im WM-Finale",
+  "title": "Only real darts fans get this one 🤔",
+  "slot": "2026-12-07T21:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_2100_darts.mp4",
+  "buffer_id": "6b16f85dfe1b18a6f1a64cb1",
+  "length": 31.0,
+  "dry_run": false
  }
 }

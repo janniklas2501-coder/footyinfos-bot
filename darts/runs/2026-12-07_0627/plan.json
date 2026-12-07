@@ -1,0 +1,78 @@
+{
+ "topic": "Gerwyn Price: Der Iceman",
+ "title": "From rugby to world champion! 🧊🎯",
+ "caption": "The incredible rise of Gerwyn Price! 🏴󠁧󠁢󠁷󠁬󠁳󠁿\nHe won the Grand Slam of Darts in 2018.\nComment 1 for Price or 2 for Anderson 👇",
+ "hashtags": "#gerwynprice #darts #iceman #pdc",
+ "segments": [
+  {
+   "text": "Gerwyn Price!",
+   "spoken": "Gerwyn Price!",
+   "scene": {
+    "type": "hook",
+    "top": "THE ICEMAN",
+    "big": "2021",
+    "line": "Gerwyn Price!",
+    "reveal_word": "Price!"
+   }
+  },
+  {
+   "text": "In 2018, Price won his first televised PDC major at the Grand Slam of Darts.",
+   "spoken": "In twenty eighteen, Price won his first televised PDC major at the Grand Slam of Darts.",
+   "scene": {
+    "type": "stat",
+    "top": "MAJOR WINNER",
+    "big": "1st",
+    "small": "Televised Major"
+   }
+  },
+  {
+   "text": "He defeated Gary Anderson 16-13 in the final.",
+   "spoken": "He defeated Gary Anderson sixteen-thirteen in the final.",
+   "scene": {
+    "type": "duel",
+    "label": "2018 Final",
+    "p1": {
+     "name": "Gerwyn Price",
+     "country": "WAL",
+     "avg": null
+    },
+    "p2": {
+     "name": "Gary Anderson",
+     "country": "SCO",
+     "avg": null
+    },
+    "score": "16-13",
+    "winner": "1",
+    "decider": false,
+    "result_word": "final."
+   }
+  },
+  {
+   "text": "Price has won 46 PDC titles in his professional career.",
+   "spoken": "Price has won forty-six PDC titles in his professional career.",
+   "scene": {
+    "type": "stat",
+    "top": "CAREER STATS",
+    "big": "46",
+    "small": "Total PDC Titles"
+   }
+  },
+  {
+   "text": "Who's better: Price or Anderson? Comment 1 or 2!",
+   "spoken": "Who is better: Price or Anderson? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Price",
+     "Anderson"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gerwyn_Price"
+ ]
+}

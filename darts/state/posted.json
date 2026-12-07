@@ -259,5 +259,14 @@
   "buffer_id": "6b164ebc34ef1bbed7030ff0",
   "length": 33.2,
   "dry_run": false
+ },
+ "2026-12-07_0830": {
+  "topic": "Gerwyn Price: Der Iceman",
+  "title": "From rugby to world champion! 🧊🎯",
+  "slot": "2026-12-07T08:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_0830_darts.mp4",
+  "buffer_id": "6b1651bc171fd13e2f6fcbe1",
+  "length": 27.6,
+  "dry_run": false
  }
 }

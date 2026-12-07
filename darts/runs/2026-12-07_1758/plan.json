@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Peter Wright: Snakebite und seine Frisuren",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this legendary player?\nHe won the World Championships in 2020 and 2022!\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #worldchampion",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue 1: He represents Scotland in sports.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Represents Scotland in sports",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He won his first major PDC title at the 2017 UK Open.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Won the 2017 UK Open",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He won the 2020 and 2022 World Championships.",
+   "spoken": null,
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Won 2020 and 2022 Worlds",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess",
+     "Comment"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Peter_Wright_%28darts_player%29"
+ ]
+}

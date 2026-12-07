@@ -295,5 +295,14 @@
   "buffer_id": "6b165cfdd51de05ba661684a",
   "length": 42.8,
   "dry_run": false
+ },
+ "2026-12-07_1030": {
+  "topic": "Top3: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+  "title": "Top 3 Luke Littler moments! 🎯",
+  "slot": "2026-12-07T10:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1030_darts.mp4",
+  "buffer_id": "6b1660c6171fd13e2f77b9f6",
+  "length": 32.3,
+  "dry_run": false
  }
 }

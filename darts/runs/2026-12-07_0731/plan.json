@@ -1,0 +1,70 @@
+{
+ "topic": "Top3: Wer stoppt Luke Littler? Der Titelverteidiger will den WM-Hattrick",
+ "title": "Top 3 Luke Littler moments! 🎯",
+ "caption": "Relive the incredible rise of the Nuke! 🚀\nFrom world champion to World Matchplay winner.\nComment 1 for 2025 or 2 for World Matchplay 👇",
+ "hashtags": "#lukelittler #darts #pdc #worldchampionship",
+ "segments": [
+  {
+   "text": "Top 3 Luke Littler moments.",
+   "spoken": "Top three Luke Littler moments.",
+   "scene": {
+    "type": "hook",
+    "top": "TOP 3",
+    "big": "MOMENTS",
+    "line": "Luke Littler moments",
+    "reveal_word": "moments"
+   }
+  },
+  {
+   "text": "Rank 3. In 2025, Luke Littler defeated Michael van Gerwen 7-3 in sets to win his maiden World Championship!",
+   "spoken": "Rank three. In twenty twenty five, Luke Littler defeated Michael van Gerwen seven to three in sets to win his maiden World Championship!",
+   "scene": {
+    "type": "rank",
+    "n": 3,
+    "big": "2025",
+    "title": "Maiden World Title",
+    "sub": "7-3 vs Michael van Gerwen"
+   }
+  },
+  {
+   "text": "Rank 2. In 2026, he defeated Gian van Veen 7-1 to win his second world title.",
+   "spoken": "Rank two. In twenty twenty six, he defeated Gian van Veen seven to one to win his second world title.",
+   "scene": {
+    "type": "rank",
+    "n": 2,
+    "big": "2026",
+    "title": "Second World Title",
+    "sub": "7-1 vs Gian van Veen"
+   }
+  },
+  {
+   "text": "Rank 1. He defeated James Wade 18-13 to win the World Matchplay.",
+   "spoken": "Rank one. He defeated James Wade eighteen to thirteen to win the World Matchplay.",
+   "scene": {
+    "type": "rank",
+    "n": 1,
+    "big": "18-13",
+    "title": "World Matchplay",
+    "sub": "18-13 vs James Wade"
+   }
+  },
+  {
+   "text": "Which one was the biggest? Comment 1 or 2!",
+   "spoken": "Which one was the biggest? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Which was the biggest?",
+    "options": [
+     "2025 World Title",
+     "World Matchplay"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "top3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Luke_Littler",
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+ ]
+}

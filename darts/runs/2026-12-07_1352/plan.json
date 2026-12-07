@@ -1,0 +1,68 @@
+{
+ "topic": "Ricardo Pietreczko: Pikachu aus Berlin",
+ "title": "Pikachu's stunning PDC title! ⚡️",
+ "caption": "Did you know how Ricardo Pietreczko won his maiden title?\nHe defeated Peter Wright 8-4 in 2023!\nComment 1 for Pietreczko or 2 for Wright 👇",
+ "hashtags": "#ricardopietreczko #darts #pdc #peterwright #pikachu",
+ "segments": [
+  {
+   "text": "Pikachu shines!",
+   "spoken": "Pikachu shines!",
+   "scene": {
+    "type": "hook",
+    "top": "GERMAN DARTS",
+    "big": "2023",
+    "line": "Pikachu shines!",
+    "reveal_word": "shines!"
+   }
+  },
+  {
+   "text": "In 2023, Ricardo Pietreczko won his maiden PDC title.",
+   "spoken": "In twenty twenty-three, Ricardo Pietreczko won his maiden PDC title.",
+   "scene": {
+    "type": "stat",
+    "top": "MAIDEN TITLE",
+    "big": "2023",
+    "small": "German Darts Championship"
+   }
+  },
+  {
+   "text": "He beat Peter Wright 8 to 4 in the final.",
+   "spoken": "He beat Peter Wright eight to four in the final.",
+   "scene": {
+    "type": "duel",
+    "label": "2023 Final",
+    "p1": {
+     "name": "Ricardo Pietreczko",
+     "country": "GER",
+     "avg": null
+    },
+    "p2": {
+     "name": "Peter Wright",
+     "country": "SCO",
+     "avg": null
+    },
+    "score": "8:4",
+    "winner": "1",
+    "decider": false,
+    "result_word": "final."
+   }
+  },
+  {
+   "text": "Who's better: Pietreczko or Wright? Comment 1 or 2!",
+   "spoken": "Who is better: Pietreczko or Wright? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Pietreczko or Wright?",
+    "options": [
+     "Pietreczko",
+     "Wright"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ricardo_Pietreczko"
+ ]
+}

@@ -403,5 +403,14 @@
   "buffer_id": "6b16b0da67b5bdf13535716e",
   "length": 29.3,
   "dry_run": false
+ },
+ "2026-12-07_1700": {
+  "topic": "Ricardo Pietreczko: Pikachu aus Berlin",
+  "title": "Pikachu's stunning PDC title! ⚡️",
+  "slot": "2026-12-07T17:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1700_darts.mp4",
+  "buffer_id": "6b16ba1a55cdef4d6c3ae97d",
+  "length": 20.8,
+  "dry_run": false
  }
 }

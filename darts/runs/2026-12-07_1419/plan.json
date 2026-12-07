@@ -1,0 +1,78 @@
+{
+ "topic": "Josh Rock: Rocky",
+ "title": "Josh Rock: From Pro Tour to World Cup champion! 🎯",
+ "caption": "Josh Rock won the World Cup of Darts in 2025! 🎯\nHe has six PDC ranking titles to his name.\nComment 1 for Rock or 2 for Littler 👇",
+ "hashtags": "#joshrock #darts #pdc #worldcup #180",
+ "segments": [
+  {
+   "text": "SIX PDC RANKING TITLES!",
+   "spoken": "Six PDC ranking titles!",
+   "scene": {
+    "type": "hook",
+    "top": "PRO TOUR",
+    "big": "6",
+    "line": "Six PDC ranking titles",
+    "reveal_word": "titles"
+   }
+  },
+  {
+   "text": "In 2024, he won the Dutch Darts Championship by defeating Jonny Clayton 8-4.",
+   "spoken": "In twenty-twenty-four, he won the Dutch Darts Championship by defeating Jonny Clayton eight-four.",
+   "scene": {
+    "type": "duel",
+    "label": "Dutch Darts Championship",
+    "p1": {
+     "name": "Josh Rock",
+     "country": "NIR",
+     "avg": null
+    },
+    "p2": {
+     "name": "Jonny Clayton",
+     "country": "WAL",
+     "avg": null
+    },
+    "score": "8:4",
+    "winner": "1",
+    "decider": false,
+    "result_word": "eight-four"
+   }
+  },
+  {
+   "text": "In 2025, he won the World Cup of Darts for Northern Ireland alongside Daryl Gurney.",
+   "spoken": "In twenty-twenty-five, he won the World Cup of Darts for Northern Ireland alongside Daryl Gurney.",
+   "scene": {
+    "type": "facts",
+    "title": "PDC CAREER",
+    "items": [
+     {
+      "big": "2025",
+      "sub": "World Cup Winner",
+      "cue": "twenty-five"
+     },
+     {
+      "big": "Northern Ireland",
+      "sub": "Represented team",
+      "cue": "Ireland"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who's better: Rock or Littler? Comment 1 or 2!",
+   "spoken": "Who is better: Rock or Littler? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Rock",
+     "Littler"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Josh_Rock"
+ ]
+}

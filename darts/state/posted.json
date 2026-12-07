@@ -412,5 +412,14 @@
   "buffer_id": "6b16ba1a55cdef4d6c3ae97d",
   "length": 20.8,
   "dry_run": false
+ },
+ "2026-12-07_1730": {
+  "topic": "Josh Rock: Rocky",
+  "title": "Josh Rock: From Pro Tour to World Cup champion! 🎯",
+  "slot": "2026-12-07T17:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1730_darts.mp4",
+  "buffer_id": "6b16c084784f31f9487e380f",
+  "length": 24.5,
+  "dry_run": false
  }
 }

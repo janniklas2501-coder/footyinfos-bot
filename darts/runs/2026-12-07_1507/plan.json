@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Gabriel Clemens: Der German Giant",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this darts star? 🎯\nHe made history at the World Championship in 2023!\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #worldchampionship",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "3 clues",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "Clue one: In December 2020, he beat Peter Wright 4-3 to reach the last 16.",
+   "spoken": "Clue one: In December two thousand and twenty, he beat Peter Wright four to three to reach the last sixteen.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Beat Peter Wright 4-3 in 2020",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue two: In 2023, he reached the World Championship semi-finals.",
+   "spoken": "Clue two: In twenty twenty-three, he reached the World Championship semi-finals.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "2023 World Championship semi-finalist",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue three: In July 2026, he won his first PDC ranking title at Players Championship 24.",
+   "spoken": "Clue three: In July twenty twenty-six, he won his first PDC ranking title at Players Championship twenty-four.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Won first PDC title in July 2026",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Player A",
+     "Player B"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gabriel_Clemens"
+ ]
+}

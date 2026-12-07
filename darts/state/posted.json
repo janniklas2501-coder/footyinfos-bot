@@ -430,5 +430,14 @@
   "buffer_id": "6b16c5d927136c9b54505351",
   "length": 25.4,
   "dry_run": false
+ },
+ "2026-12-07_1830": {
+  "topic": "Guess: Gabriel Clemens: Der German Giant",
+  "title": "Only real darts fans get this one 🤔",
+  "slot": "2026-12-07T18:30:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-07_1830_darts.mp4",
+  "buffer_id": "6b16cbcc27136c9b5454e62f",
+  "length": 31.0,
+  "dry_run": false
  }
 }

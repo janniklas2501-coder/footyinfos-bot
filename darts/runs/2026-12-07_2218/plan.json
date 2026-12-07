@@ -1,0 +1,66 @@
+{
+ "topic": "Guess: Gary Anderson: The Flying Scotsman",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Can you guess this legendary star? \nHe retained the Dutch Pentathlon title in 2009 with a score of 502 points! \nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #garyanderson",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO",
+    "big": "?",
+    "line": "Can you guess",
+    "reveal_word": "player"
+   }
+  },
+  {
+   "text": "Clue 1: In 2009 he retained the Dutch Pentathlon title with 502 points!",
+   "spoken": "Clue one: In two thousand and nine he retained the Dutch Pentathlon title with five hundred and two points!",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Retained Dutch Pentathlon with 502 points",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 2: He defeated Phil Taylor 7-6 in the 2015 final!",
+   "spoken": "Clue two: He defeated Phil Taylor seven to six in the twenty fifteen final!",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "Defeated Phil Taylor 7-6 in 2015",
+    "countdown": false
+   }
+  },
+  {
+   "text": "Clue 3: He won the UK Open, World Matchplay, and Champions League in 2018!",
+   "spoken": "Clue three: He won the UK Open, World Matchplay, and Champions League in twenty eighteen!",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "Won 3 majors in 2018",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess in the comments!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": [
+     "Guess in chat",
+     "Comment below"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gary_Anderson_%28darts_player%29"
+ ]
+}

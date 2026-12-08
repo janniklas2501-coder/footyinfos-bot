@@ -116,5 +116,14 @@
   "buffer_id": "6b17422576c4ee6bb1d4f12a",
   "length": 72.4,
   "dry_run": false
+ },
+ "2026-12-08_1900": {
+  "topic": "WM-Viertelfinale 2010: Uruguay – Ghana 1:1, Suárez-Handspiel und Elfmeterschießen",
+  "title": "Das dreisteste Handspiel der WM-Geschichte! ✋🇺🇾",
+  "slot": "2026-12-08T19:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-08_1900.mp4",
+  "buffer_id": "6b183b9bdb024893293af6d5",
+  "length": 76.6,
+  "dry_run": false
  }
 }

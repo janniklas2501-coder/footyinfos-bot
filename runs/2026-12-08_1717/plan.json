@@ -1,0 +1,485 @@
+{
+ "title": "Das dreisteste Handspiel der WM-Geschichte! ✋🇺🇾",
+ "caption": "Luis Suárez rettet Uruguay mit den Händen – und Ghana verzweifelt! 😱\nDer dramatischste Moment der WM 2010 in Südafrika.\nGenialer Reflex oder unsportlich? Schreib’s in die Kommentare! 👇",
+ "hashtags": "#uruguay #ghana #wm2010 #suarez #forlan #fussballdrama",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2010/Finalrunde",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2010",
+  "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_knockout_stage",
+  "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup"
+ ],
+ "teams": {
+  "A": {
+   "short": "URU",
+   "name": "Uruguay",
+   "color": "#87CEEB",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#000000",
+   "keeper": "#FFD700"
+  },
+  "B": {
+   "short": "GHA",
+   "name": "Ghana",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#000000"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das ist das wohl dreisteste Handspiel der WM-Geschichte!",
+   "spoken": "Das ist das wohl dreisteste Handspiel der We-Em Geschichte!",
+   "scene": {
+    "type": "hook",
+    "label": "WM-VIERTELFINALE",
+    "big": "1 : 1",
+    "line": "DAS DREISTESTE HANDSPIEL!",
+    "reveal_word": "Handspiel",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Wir schreiben das Jahr 2010. In Südafrika träumt ganz Afrika vom Halbfinale, doch Uruguay steht im Weg.",
+   "spoken": "Wir schreiben das Jahr Zweitausendzehn. In Südafrika träumt ganz Afrika vom Halbfinale, doch Uruguay steht im Weg.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2010",
+    "headline": "JOHANNESBURG",
+    "place": "Soccer City"
+   }
+  },
+  {
+   "text": "Kurz vor der Pause der Schock: Sulley Muntari zieht aus der Distanz ab. Der Ball flattert zum 0:1 ins Netz!",
+   "spoken": "Kurz vor der Pause der Schock: Sulley Mun-tah-ri zieht aus der Distanz ab. Der Ball flattert zum Null zu eins ins Netz!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Sulley Muntari",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Uruguay",
+    "target": "bottom_left",
+    "minute": "45+1'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Netz",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "muntari",
+       "team": "att",
+       "name": "Sulley Muntari",
+       "num": 11,
+       "role": "scorer",
+       "start": [
+        14,
+        34
+       ],
+       "foot": "left",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "muntari",
+       "at": [
+        12,
+        32
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -3.2,
+      "h": 0.5
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Doch Diego Forlán antwortet in der 55. Minute. Sein Freistoß lässt Torwart Kingson keine Chance. Der Ausgleich!",
+   "spoken": "Doch Diego For-lann antwortet in der fünfundfünfzigsten Minute. Sein Freistoß lässt Torwart King-son keine Chance. Der Ausgleich!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Diego Forlán",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Richard Kingson",
+    "target": "top_right",
+    "minute": "55'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Ausgleich",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "forlan",
+       "team": "att",
+       "name": "Diego Forlán",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -19,
+        25
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "kingson",
+       "team": "def",
+       "name": "Richard Kingson",
+       "num": 22,
+       "role": "keeper",
+       "start": [
+        -1,
+        1
+       ],
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "forlan",
+       "at": [
+        -19,
+        25
+       ],
+       "kind": "free_kick",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.9,
+      "h": 2.2
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "120. Minute: Ein Kopfball fliegt aufs leere Tor, doch Luis Suárez rettet mit beiden Händen auf der Linie!",
+   "spoken": "Einhundertzwanzigste Minute: Ein Kopfball fliegt aufs leere Tor, doch Luis Su-ah-ress rettet mit beiden Händen auf der Linie!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "save",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Ghana",
+     "num": 18
+    },
+    "assist": null,
+    "keeper": "Uruguay",
+    "target": "center",
+    "minute": "120'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Linie",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "ghana",
+       "team": "att",
+       "name": "Ghana",
+       "num": 18,
+       "role": "scorer",
+       "start": [
+        2,
+        6
+       ],
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "suarez",
+       "team": "def",
+       "name": "Luis Suárez",
+       "num": 9,
+       "start": [
+        0.5,
+        0.2
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "role": "keeper",
+       "start": [
+        -2,
+        0.5
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "ghana",
+       "at": [
+        1,
+        5.5
+       ],
+       "kind": "header",
+       "height": "low"
+      },
+      {
+       "by": "suarez",
+       "at": [
+        0.5,
+        0.1
+       ],
+       "kind": "save",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 0.5,
+      "h": 0.8
+     },
+     "result": "saved",
+     "banner": "HANDSPIEL!"
+    }
+   }
+  },
+  {
+   "text": "Suárez sieht Rot, aber Ghana bekommt den Elfmeter. Asamoah Gyan tritt an, das ganze Stadion hält den Atem an.",
+   "spoken": "Su-ah-ress sieht Rot, aber Ghana bekommt den Elfmeter. Asamoah J-ann tritt an, das ganze Stadion hält den Atem an.",
+   "scene": {
+    "type": "facts",
+    "title": "DRAMA PUR",
+    "items": [
+     {
+      "big": "Rote Karte",
+      "sub": "Luis Suárez",
+      "cue": "Rot"
+     },
+     {
+      "big": "Elfmeter",
+      "sub": "120. Minute",
+      "cue": "Elfmeter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch die Nerven versagen! Der Ball knallt nur gegen die Latte. Suárez jubelt im Tunnel wie ein Verrückter.",
+   "spoken": "Doch die Nerven versagen! Der Ball knallt nur gegen die Latte. Su-ah-ress jubelt im Tunnel wie ein Verrückter.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Asamoah Gyan",
+     "num": 3
+    },
+    "assist": null,
+    "keeper": "Uruguay",
+    "target": "top_center",
+    "minute": "120+'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Latte",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "gyan",
+       "team": "att",
+       "name": "Asamoah Gyan",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gyan",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 0,
+      "h": 2.5
+     },
+     "result": "post"
+    }
+   }
+  },
+  {
+   "text": "Es geht ins Elfmeterschießen. Forlán und Gyan treffen, doch dann verlieren Ghanas Schützen die Nerven.",
+   "spoken": "Es geht ins Elfmeterschießen. For-lann und J-ann treffen, doch dann verlieren Ghanas Schützen die Nerven.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Forlán",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gyan",
+      "num": 3,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Uruguay",
+      "num": 6,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Ghana",
+      "num": 8,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Uruguay",
+      "num": 19,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Ghana",
+      "num": 18,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Uruguay",
+      "num": 13,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 4
+   }
+  },
+  {
+   "text": "Uruguay gewinnt am Ende mit 4:2 und zieht ins Halbfinale ein. Ein ganzer Kontinent weint mit Ghana.",
+   "spoken": "Uruguay gewinnt am Ende mit vier zu zwei und zieht ins Halbfinale ein. Ein ganzer Kontinent weint mit Ghana.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Forlán",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gyan",
+      "num": 3,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Uruguay",
+      "num": 6,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Ghana",
+      "num": 8,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Uruguay",
+      "num": 19,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Ghana",
+      "num": 18,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Uruguay",
+      "num": 13,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "text": "War das Handspiel von Suárez genial oder einfach nur unsportlich? Schreib’s in die Kommentare!",
+   "spoken": "War das Handspiel von Su-ah-ress genial oder einfach nur unsportlich? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "URUGUAY SIEGT",
+    "line2": "GHANA WEINT",
+    "question": "Genial oder unfair?"
+   }
+  }
+ ],
+ "topic": "WM-Viertelfinale 2010: Uruguay – Ghana 1:1, Suárez-Handspiel und Elfmeterschießen"
+}

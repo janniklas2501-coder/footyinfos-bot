@@ -1,0 +1,518 @@
+{
+ "title": "Das größte CL-Wunder aller Zeiten? 🤯 Real Madrid vs. Man City 2022",
+ "caption": "In der 89. Minute war Real Madrid praktisch ausgeschieden. 🤯\nDann traf Rodrygo zweimal innerhalb von 90 Sekunden!\nWar das das krasseste Comeback der Fußballgeschichte?",
+ "hashtags": "#realmadrid #mancity #championsleague #ucl2022 #rodrygo #benzema",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2021/22"
+ ],
+ "teams": {
+  "A": {
+   "short": "RMA",
+   "name": "Real Madrid",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#008F39"
+  },
+  "B": {
+   "short": "MCI",
+   "name": "Manchester City",
+   "color": "#6CABDD",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#6CABDD",
+   "keeper": "#FF8200"
+  }
+ },
+ "segments": [
+  {
+   "text": "Zwei Tore in zwei Minuten drehen dieses legendäre Halbfinale komplett um!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "CL-HALBFINALE 2022",
+    "big": "3 : 1",
+    "line": "DAS BERNABÉU-WUNDER",
+    "reveal_word": "drehen",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Rückspiel 2022 in Madrid. Nach dem spektakulären 3:4 im Hinspiel braucht Real ein echtes Wunder.",
+   "spoken": "Rückspiel zweitausendzweiundzwanzig in Madrid. Nach dem spektakulären drei zu vier im Hinspiel braucht Real ein echtes Wunder.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Madrid 2022",
+    "place": "Santiago Bernabéu"
+   }
+  },
+  {
+   "text": "Lange passiert wenig, doch in der 73. Minute schlägt Riyad Mahrez zu: 0:1 für Manchester City!",
+   "spoken": "Lange passiert wenig, doch in der dreiundsiebzigsten Minute schlägt Rijjäd Mahräs zu: null zu eins für Mänttschester Sitti!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Riyad Mahrez",
+     "num": 26
+    },
+    "assist": {
+     "name": "Bernardo Silva",
+     "num": 20
+    },
+    "keeper": "Thibaut Courtois",
+    "target": "top_right",
+    "minute": "73'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "schlägt",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "silva",
+       "team": "att",
+       "name": "Bernardo Silva",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        5,
+        26
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "mahrez",
+       "team": "att",
+       "name": "Riyad Mahrez",
+       "num": 26,
+       "role": "scorer",
+       "start": [
+        18,
+        18
+       ],
+       "foot": "left",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "courtois",
+       "team": "def",
+       "name": "Thibaut Courtois",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        1,
+        3
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "mendy",
+       "team": "def",
+       "name": "Ferland Mendy",
+       "num": 23,
+       "role": null,
+       "start": [
+        12,
+        14
+       ],
+       "foot": "left",
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "silva",
+       "at": [
+        8,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "mahrez",
+       "at": [
+        14,
+        15
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.5,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Die Uhr tickt gnadenlos herunter. Pep Guardiolas Team steht bereits mit beiden Beinen im Finale.",
+   "spoken": "Die Uhr tickt gnadenlos herunter. Pepp Gwardi-olas Team steht bereits mit beiden Beinen im Finale.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "ALLES VORBEI?",
+    "cue_word": "herunter"
+   }
+  },
+  {
+   "text": "Doch dann bricht die 90. Minute an – und die Magie des Bernabéu erwacht.",
+   "spoken": "Doch dann bricht die neunzigste Minute an – und die Magie des Bernabé-u erwacht.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "90. MIN",
+    "small": "Die Wende beginnt"
+   }
+  },
+  {
+   "text": "Flanke Benzema in die Mitte, Rodrygo spitzelt den Ball artistisch rein zum 1:1!",
+   "spoken": "Flanke Benssemá in die Mitte, Hoddrihgo spitzelt den Ball artistisch rein zum eins zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Rodrygo",
+     "num": 21
+    },
+    "assist": {
+     "name": "Karim Benzema",
+     "num": 9
+    },
+    "keeper": "Ederson",
+    "target": "bottom_left",
+    "minute": "90'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "spitzelt",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "benzema",
+       "team": "att",
+       "name": "Karim Benzema",
+       "num": 9,
+       "role": "assist",
+       "start": [
+        -10,
+        8
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "rodrygo",
+       "team": "att",
+       "name": "Rodrygo",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        2,
+        10
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "ederson",
+       "team": "def",
+       "name": "Ederson",
+       "num": 31,
+       "role": "keeper",
+       "start": [
+        -1,
+        3
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "laporte",
+       "team": "def",
+       "name": "Aymeric Laporte",
+       "num": 14,
+       "role": null,
+       "start": [
+        4,
+        7
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "dark"
+      }
+     ],
+     "touches": [
+      {
+       "by": "benzema",
+       "at": [
+        -8,
+        6
+       ],
+       "kind": "volley",
+       "height": "low"
+      },
+      {
+       "by": "rodrygo",
+       "at": [
+        -1,
+        5
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.1,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Nur neunzig Sekunden später fliegt Carvajals Flanke herein. Rodrygo köpft unhaltbar ein zum 2:1!",
+   "spoken": "Nur neunzig Sekunden später fliegt Karwahals Flanke herein. Hoddrihgo köpft unhaltbar ein zum zwei zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Rodrygo",
+     "num": 21
+    },
+    "assist": {
+     "name": "Dani Carvajal",
+     "num": 2
+    },
+    "keeper": "Ederson",
+    "target": "top_right",
+    "minute": "90+1'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "köpft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "carvajal",
+       "team": "att",
+       "name": "Dani Carvajal",
+       "num": 2,
+       "role": "assist",
+       "start": [
+        24,
+        22
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "dark"
+      },
+      {
+       "id": "rodrygo",
+       "team": "att",
+       "name": "Rodrygo",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        1,
+        12
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "ederson",
+       "team": "def",
+       "name": "Ederson",
+       "num": 31,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "dias",
+       "team": "def",
+       "name": "Rúben Dias",
+       "num": 3,
+       "role": null,
+       "start": [
+        3,
+        9
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "carvajal",
+       "at": [
+        22,
+        20
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "rodrygo",
+       "at": [
+        1,
+        9
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.4,
+      "h": 1.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Das Stadion explodiert vor Ekstase! Mit 5:5 nach Hin- und Rückspiel geht es in die Verlängerung.",
+   "spoken": "Das Stadion explodiert vor Ekstase! Mit fünf zu fünf nach Hin- und Rückspiel geht es in die Verlängerung.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "HASTA EL FINAL!",
+    "cue_word": "explodiert"
+   }
+  },
+  {
+   "text": "Dort holt Karim Benzema gegen Rúben Dias einen Foulelfmeter heraus.",
+   "spoken": "Dort holt Karim Benssemá gegen Rúben Di-asch einen Foulelfmeter heraus.",
+   "scene": {
+    "type": "facts",
+    "title": "VERLÄNGERUNG",
+    "items": [
+     {
+      "big": "95. MINUTE",
+      "sub": "Foul im Sechzehner",
+      "cue": "Foulelfmeter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der 95. Minute tritt Benzema selbst an und verwandelt flach ins Eck: 3:1 für Real Madrid!",
+   "spoken": "In der fünfundneunzigsten Minute tritt Benssemá selbst an und verwandelt flach ins Eck: drei zu eins für Real Madrid!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Karim Benzema",
+     "num": 9
+    },
+    "assist": null,
+    "keeper": "Ederson",
+    "target": "bottom_right",
+    "minute": "95'",
+    "score_before": "2 : 1",
+    "score_after": "3 : 1",
+    "goal_word": "verwandelt",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "benzema",
+       "team": "att",
+       "name": "Karim Benzema",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "ederson",
+       "team": "def",
+       "name": "Ederson",
+       "num": 31,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "benzema",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.8,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "War das das verrückteste Comeback der Champions-League-Geschichte? Schreib's in die Kommentare!",
+   "spoken": "War das das verrückteste Comeback der Tschämpijons-Liek-Geschichte? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "UNFASSBARES",
+    "line2": "COMEBACK",
+    "question": "Größtes Spiel aller Zeiten?"
+   }
+  }
+ ],
+ "topic": "CL-Halbfinale 2022: Real Madrid – Manchester City 3:1 n.V. (Rodrygo-Doppelpack)"
+}

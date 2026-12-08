@@ -125,5 +125,14 @@
   "buffer_id": "6b183b9bdb024893293af6d5",
   "length": 76.6,
   "dry_run": false
+ },
+ "2026-12-09_1200": {
+  "topic": "CL-Halbfinale 2022: Real Madrid – Manchester City 3:1 n.V. (Rodrygo-Doppelpack)",
+  "title": "Das größte CL-Wunder aller Zeiten? 🤯 Real Madrid vs. Man City 2022",
+  "slot": "2026-12-09T12:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-09_1200.mp4",
+  "buffer_id": "6b1876f0696dd8524cf165c3",
+  "length": 74.3,
+  "dry_run": false
  }
 }

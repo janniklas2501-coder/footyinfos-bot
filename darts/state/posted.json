@@ -538,5 +538,14 @@
   "buffer_id": "6b173bfd6c365516ba83cc6a",
   "length": 27.6,
   "dry_run": false
+ },
+ "2026-12-09_1500": {
+  "topic": "News: Phil Taylor lent Hearn prize money",
+  "title": "Phil Taylor lent Hearn prize money! 😱",
+  "slot": "2026-12-09T15:00:00+01:00",
+  "url": "https://raw.githubusercontent.com/janniklas2501-coder/footyinfos-videos/main/videos/2026-12-09_1500_darts.mp4",
+  "buffer_id": "6b194bb697ce14ed7cbe826e",
+  "length": 28.8,
+  "dry_run": false
  }
 }

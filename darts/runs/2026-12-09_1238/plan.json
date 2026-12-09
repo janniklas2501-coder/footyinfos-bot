@@ -1,0 +1,87 @@
+{
+ "topic": "News: Phil Taylor lent Hearn prize money",
+ "pick": 7,
+ "title": "Phil Taylor lent Hearn prize money! 😱",
+ "caption": "Phil Taylor lent the prize money? 🎯\nBarry Hearn reveals Phil Taylor once lent him the money to pay the players.\nComment 1 for Taylor or 2 for Hearn 👇",
+ "hashtags": "#philtaylor #barryhearn #darts #worldchampionship #pdc",
+ "segments": [
+  {
+   "text": "Phil Taylor lent prize money!",
+   "spoken": "Phil Taylor lent Barry Hearn prize money!",
+   "scene": {
+    "type": "hook",
+    "top": "LOAN REVEALED",
+    "big": "MONEY",
+    "line": "Taylor lent prize money",
+    "reveal_word": "money"
+   }
+  },
+  {
+   "text": "Barry Hearn reveals all.",
+   "spoken": "Barry Hearn has revealed a story from the sport's history.",
+   "scene": {
+    "type": "facts",
+    "title": "BARRY HEARN",
+    "items": [
+     {
+      "big": "The Reveal",
+      "sub": "Prize money story",
+      "cue": "revealed"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Money to pay prizes.",
+   "spoken": "Hearn explained how Taylor once lent him money to pay the prize money.",
+   "scene": {
+    "type": "stat",
+    "top": "THE LOAN",
+    "big": "MONEY",
+    "small": "To pay prize money"
+   }
+  },
+  {
+   "text": "Taylor provided the money.",
+   "spoken": "Phil Taylor stepped up to provide the money himself!",
+   "scene": {
+    "type": "reveal",
+    "name": "Phil Taylor",
+    "country": "ENG",
+    "line": "Lent the money"
+   }
+  },
+  {
+   "text": "Covering the prizes.",
+   "spoken": "This money was used to cover the darts prize money.",
+   "scene": {
+    "type": "facts",
+    "title": "THE REVEAL",
+    "items": [
+     {
+      "big": "Prize Money",
+      "sub": "Paid by Phil Taylor",
+      "cue": "money"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Taylor or Hearn?",
+   "spoken": "Who is more important: Taylor or Hearn? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who is more important?",
+    "options": [
+     "Taylor",
+     "Hearn"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "news",
+ "sources": [
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnY1bnp0UUU4c19EUWhVanJZSmxFWmx6Uk50eFZoX09MMWtDSHB3UUVtbXJ2MkY5Zi1Sa0hSa1J2SDVQb1RzN3RiVTZRWXEzX1IxeHVXSEtJMi1sRzkyU3JMZGRZNEVrRXdpZWI0akdzakdjZ3JiZktFWTJfaUxhYTBRaUpFemdGVTJueHItRkEyYUZqd1IwaDhWeHFIYVNSSlE?oc=5"
+ ]
+}

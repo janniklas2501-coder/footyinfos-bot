@@ -1,0 +1,385 @@
+{
+ "title": "Drama pur: Das Ende des Sommermärchens 2006! 🇩🇪🇮🇹",
+ "caption": "Das Spiel, das Deutschland das Herz brach! 💔\nItalien beendet das Sommermärchen in der allerletzten Minute der Verlängerung.\nWar das die bitterste Niederlage unserer Geschichte? 👇",
+ "hashtags": "5–6 passende Hashtags: #deutschland #italien #wm2006 #fussball #sommermärchen #delpiero",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006",
+  "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage",
+  "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Italien"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#ffffff",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#ffffff",
+   "keeper": "#ffff00"
+  },
+  "B": {
+   "short": "ITA",
+   "name": "Italien",
+   "color": "#0000ff",
+   "color2": null,
+   "shorts": "#0000ff",
+   "socks": "#0000ff",
+   "keeper": "#c0c0c0"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das Spiel, das ein ganzes Land zum Weinen brachte.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE",
+    "big": "0 : 2",
+    "line": "DAS ENDE DES MÄRCHENS",
+    "reveal_word": "Land",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "WM-Halbfinale 2006. Dortmund. Deutschland gegen Italien. Das Sommermärchen steht kurz vor der Krönung.",
+   "spoken": "We-Em-Halbfinale zweitausendsechs. Dortmund. Deutschland gegen Italien. Das Sommermärchen steht kurz vor der Krönung.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2006",
+    "headline": "DORTMUND 2006",
+    "place": "Westfalenstadion"
+   }
+  },
+  {
+   "text": "Doch die Vorzeichen sind mies: Torsten Frings fehlt gesperrt und Italien ist unser historischer Angstgegner.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "DIE LAGE",
+    "items": [
+     {
+      "big": "FRINGS",
+      "sub": "Gesperrt nach Rangelei",
+      "cue": "Frings"
+     },
+     {
+      "big": "ANGSTGEGNER",
+      "sub": "Italien ungeschlagen",
+      "cue": "Angstgegner"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die Stimmung im Stadion ist gigantisch, doch auf dem Rasen ist es ein taktisches Schachspiel.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "SOMMERMÄRCHEN",
+    "cue_word": "Stimmung"
+   }
+  },
+  {
+   "text": "Nach 90 Minuten steht es 0:0. Es geht in die Verlängerung. Die Angst vor dem Fehler regiert.",
+   "spoken": "Nach neunzig Minuten steht es null zu null. Es geht in die Verlängerung. Die Angst vor dem Fehler regiert.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "90 MIN.",
+    "small": "Spielstand 0 : 0"
+   }
+  },
+  {
+   "text": "Wir schreiben die 119. Minute. Italien bekommt eine Ecke. Die Abwehr klärt, aber der Ball landet bei Pirlo.",
+   "spoken": "Wir schreiben die einhundertneunzehnte Minute. Italien bekommt eine Ecke. Die Abwehr klärt, aber der Ball landet bei Pirlo.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "save",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Andrea Pirlo",
+     "num": 21
+    },
+    "assist": null,
+    "keeper": "Jens Lehmann",
+    "target": null,
+    "minute": "119'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "Pirlo",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "pirlo",
+       "team": "att",
+       "name": "Andrea Pirlo",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        15,
+        22
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "lehmann",
+       "team": "def",
+       "name": "Jens Lehmann",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "pirlo",
+       "at": [
+        12,
+        18
+       ],
+       "kind": "dribble",
+       "height": "low"
+      }
+     ],
+     "result": "saved"
+    }
+   }
+  },
+  {
+   "text": "Pirlo behält die Ruhe, bedient Fabio Grosso und der schlenzt das Leder unhaltbar ins lange Eck!",
+   "spoken": "Pirlo behält die Ruhe, bedient Fabio Grosso und der schlenzt das Leder unhaltbar ins lange Eck!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Fabio Grosso",
+     "num": 3
+    },
+    "assist": {
+     "name": "Andrea Pirlo",
+     "num": 21
+    },
+    "keeper": "Jens Lehmann",
+    "target": "top_right",
+    "minute": "119'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "pirlo",
+       "team": "att",
+       "name": "Andrea Pirlo",
+       "num": 21,
+       "role": "assist",
+       "start": [
+        12,
+        18
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "grosso",
+       "team": "att",
+       "name": "Fabio Grosso",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        18,
+        14
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "lehmann",
+       "team": "def",
+       "name": "Jens Lehmann",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "pirlo",
+       "at": [
+        16,
+        15
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "grosso",
+       "at": [
+        18,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -3.2,
+      "h": 1.2
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "0:1! Deutschland wirft alles nach vorne, doch Italien kontert eiskalt über Gilardino.",
+   "spoken": "Null zu eins! Deutschland wirft alles nach vorne, doch Italien kontert eiskalt über Dschilardino.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "SCHOCKSTARRE",
+    "cue_word": "geschockt"
+   }
+  },
+  {
+   "text": "Er bedient Alessandro Del Piero, der den Ball traumhaft in den Winkel schlenzt. 0:2. Alles vorbei.",
+   "spoken": "Er bedient Alessandro Del Pjero, der den Ball traumhaft in den Winkel schlenzt. Null zu zwei. Alles vorbei.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Alessandro Del Piero",
+     "num": 7
+    },
+    "assist": {
+     "name": "Alberto Gilardino",
+     "num": 11
+    },
+    "keeper": "Jens Lehmann",
+    "target": "top_right",
+    "minute": "121'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "gilardino",
+       "team": "att",
+       "name": "Alberto Gilardino",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        -10,
+        15
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "delpiero",
+       "team": "att",
+       "name": "Alessandro Del Piero",
+       "num": 7,
+       "role": "scorer",
+       "start": [
+        -18,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "lehmann",
+       "team": "def",
+       "name": "Jens Lehmann",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gilardino",
+       "at": [
+        -14,
+        12
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "delpiero",
+       "at": [
+        -18,
+        10
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.4,
+      "h": 2.1
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Italien zieht ins Finale ein und wird später Weltmeister. Für Deutschland endet die Reise im Halbfinale.",
+   "spoken": null,
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "WELTMEISTER",
+    "sub": "Italiens 4. Titel"
+   }
+  },
+  {
+   "text": "War das die bitterste Niederlage der deutschen Geschichte? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "BITTERES AUS",
+    "line2": "DORTMUND 2006",
+    "question": "Deine schlimmste Pleite?"
+   }
+  }
+ ],
+ "topic": "WM-Halbfinale 2006: Deutschland – Italien 0:2 n.V. (Grosso und Del Piero)"
+}

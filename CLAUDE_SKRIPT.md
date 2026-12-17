@@ -49,6 +49,9 @@ Repo: `janniklas2501-coder/footyinfos-bot`, Branch `main`. Alles auf Deutsch mel
    - Erlaubt ohne Beleg (reine Grafik, keine Behauptung): Spielzug-Koordinaten in `play`, Haut/Haare der Comicfiguren,
      Trikotfarben, Emojis, die Abstimmungsfrage.
    - Jede Zahl ab 2 Ziffern in Titel, Caption und `text` muss so in den Quellen stehen.
+   - **Länge (footy):** Das Video darf höchstens 80 s lang sein. Animationen kosten zusätzlich Zeit: mit Elfmeterschießen
+     oder vielen `goal_replay`-Szenen nur ca. 145–155 Wörter und höchstens ~7 animierte Elfmeter. (EM 2016 DEU–ITA:
+     175 Wörter + 10 animierte Elfmeter = 89 s → abgelehnt; 146 Wörter + 7 = 75 s → ok.)
 6. **Prüfen:** `python3 auto/queued.py <ch> --check queue/<ch>/<key>.json` – Fehler beheben, bis „OK“.
    Danach selbst noch einmal skeptisch jedes Segment gegen die Quellen lesen (Verwechslungen: wer gegen wen, Jahr, Runde,
    Torschütze, Reihenfolge Team A : Team B).

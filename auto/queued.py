@@ -108,6 +108,12 @@ def nxt():
 
 
 # ---------------- Quellen (läuft auf GitHub, Claude erreicht Wikipedia nicht) ----------------
+def raw_wiki(lang, title):
+    import urllib.request
+    u = f"https://{lang}.wikipedia.org/w/index.php?action=raw&redirect=yes&title=" + urllib.parse.quote(title.replace(" ", "_"))
+    return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "footyinfos-bot/1.0"}), timeout=40).read().decode()
+
+
 def sources(refs=None):
     info = nxt()
     refs = (refs or info.get("refs") or "").strip()
@@ -124,11 +130,18 @@ def sources(refs=None):
         lang, title = r.split(":", 1) if re.match(r"^[a-z]{2}:", r) else ("en", r)
         try:
             if raw:
-                txt = D.raw_wiki(lang, title) if CH == "darts" else ""
+                txt = raw_wiki(lang, title)
                 i = max(txt.find("Draw"), txt.find("Results"), txt.find("Turnierverlauf"), 0)
                 real, ext = title, txt[i:i + 60000]
             else:
                 real, ext = P.wiki_get(lang, title)
+                if not ext:   # Titel nicht exakt -> Suche, notfalls Wikitext
+                    hits = P.wiki_search(lang, title.split("#")[0], 1)
+                    print("Leer:", r, "– Suche ergibt:", hits)
+                    if hits:
+                        real, ext = P.wiki_get(lang, hits[0] + ("#" + title.split("#")[1] if "#" in title else ""))
+                    if not ext:
+                        real, ext = (hits or [title])[0], raw_wiki(lang, (hits or [title.split("#")[0]])[0])
                 ext = ext[:25000]
         except Exception as e:
             print("Wikipedia-Fehler:", r, e)

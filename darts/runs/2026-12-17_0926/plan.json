@@ -1,0 +1,89 @@
+{
+ "topic": "Match: Jonny Clayton – Joe Hunt (round 1)",
+ "title": "FIFTH SEED DUMPED OUT! 😱 Joe Hunt stuns Jonny Clayton!",
+ "caption": "Fifth seed Jonny Clayton is OUT! 💥\nJoe Hunt wins 3-2 on his World Championship debut.\nComment 1 for Hunt or 2 for Self 👇",
+ "hashtags": "#darts #worlddartschampionship #jonnyclayton #joehunt #allypally",
+ "segments": [
+  {
+   "text": "Fifth seed Jonny Clayton crashes out at Ally Pally!",
+   "spoken": "Fifth seed Jonny Clayton crashes out at Ally Pally!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "OUT!",
+    "line": "5th seed Clayton out",
+    "reveal_word": "Pally"
+   }
+  },
+  {
+   "text": "Challenge Tour winner Joe Hunt faced fifth seed Jonny Clayton.",
+   "spoken": "Challenge Tour winner Joe Hunt faced fifth seed Jonny Clayton.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 1",
+    "p1": {
+     "name": "Jonny Clayton",
+     "country": "WAL",
+     "avg": "93.62"
+    },
+    "p2": {
+     "name": "Joe Hunt",
+     "country": "ENG",
+     "avg": "87.45"
+    },
+    "score": "2:3",
+    "winner": "2",
+    "decider": true,
+    "result_word": "Clayton"
+   }
+  },
+  {
+   "text": "Hunt led 2-0 before Clayton fought back with a 170 checkout!",
+   "spoken": "Hunt led two nil before Clayton fought back with a one hundred and seventy checkout!",
+   "scene": {
+    "type": "stat",
+    "top": "BIG CHECKOUT",
+    "big": "170",
+    "small": "Clayton maximum finish"
+   }
+  },
+  {
+   "text": "Clayton forced a decider, but Hunt won 3-2 on his tournament debut.",
+   "spoken": "Clayton forced a decider, but Hunt won three sets to two on his tournament debut.",
+   "scene": {
+    "type": "facts",
+    "title": "MASSIVE UPSET",
+    "items": [
+     {
+      "big": "3-2",
+      "sub": "Deciding set win",
+      "cue": "two"
+     },
+     {
+      "big": "Debut",
+      "sub": "Joe Hunt advances",
+      "cue": "debut"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who wins their round 2 clash: Hunt or Self? Comment 1 or 2!",
+   "spoken": "Who wins their round two clash: Hunt or Self? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins Round 2?",
+    "options": [
+     "Hunt",
+     "Self"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

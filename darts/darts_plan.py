@@ -14,7 +14,7 @@ import datetime as dt, itertools, json, os, random, re, sys, urllib.parse, urlli
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 os.environ.setdefault("STATE_DIR", f"{HERE}/state")
-os.environ.setdefault("SLOTS", "11,15,18,21")
+os.environ.setdefault("SLOTS", "11,18")  # 15 (News) und 21 (Formate) nur mit bezahltem Gemini-Tarif
 sys.path.insert(0, f"{ROOT}/auto")
 from plan import gemini, extract, wiki_get  # noqa: E402  (Gemini-Aufruf + Wikipedia wie bei Footyinfos)
 from publish import next_slot, STATE  # noqa: E402

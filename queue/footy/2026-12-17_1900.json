@@ -37,8 +37,8 @@
    }
   },
   {
-   "text": "2. Juli 2016, Bordeaux. Laut Experten die zwei Teams, die bei dieser EM am meisten überzeugt haben.",
-   "spoken": "Zweiter Juli zweitausendsechzehn, Bordeaux. Laut Experten die zwei Teams, die bei dieser E-M am meisten überzeugt haben.",
+   "text": "2. Juli 2016, Bordeaux: laut Experten die zwei überzeugendsten Teams der EM.",
+   "spoken": "Zweiter Juli zweitausendsechzehn, Bordeaux: laut Experten die zwei überzeugendsten Teams der E-M.",
    "scene": {
     "type": "matchup",
     "competition": "EM-VIERTELFINALE 2016",
@@ -47,7 +47,7 @@
    }
   },
   {
-   "text": "Italien presst hoch, Deutschland findet kaum ins Spiel. Schweinsteigers Treffer zählt nicht – Offensivfoul!",
+   "text": "Italien presst hoch. Schweinsteigers Treffer zählt nicht – Offensivfoul!",
    "spoken": null,
    "scene": {
     "type": "big_stat",
@@ -57,8 +57,8 @@
    }
   },
   {
-   "text": "Dann die 65. Minute: Mario Gómez leitet ein, Mesut Özil trifft – 1:0!",
-   "spoken": null,
+   "text": "65. Minute: Gómez leitet ein, Mesut Özil trifft – 1:0!",
+   "spoken": "Fünfundsechzigste Minute: Gómez leitet ein, Mesut Özil trifft – eins zu null!",
    "scene": {
     "type": "goal_replay",
     "pattern": "tap_in",
@@ -217,8 +217,8 @@
    }
   },
   {
-   "text": "Doch dann: Handspiel Jérôme Boateng! Leonardo Bonucci verwandelt den Elfmeter – 1:1 in der 78. Minute.",
-   "spoken": null,
+   "text": "Doch dann: Handspiel Boateng! Bonucci verwandelt den Elfmeter – 1:1 in der 78. Minute.",
+   "spoken": "Doch dann: Handspiel Boateng! Bonucci verwandelt den Elfmeter – eins zu eins in der achtundsiebzigsten Minute.",
    "scene": {
     "type": "goal_replay",
     "pattern": "penalty",
@@ -296,7 +296,7 @@
    }
   },
   {
-   "text": "Auch die Verlängerung bleibt ein Taktik-Duell. Also: Elfmeterschießen!",
+   "text": "Die Verlängerung bleibt ein Taktik-Duell. Elfmeterschießen!",
    "spoken": null,
    "scene": {
     "type": "fans",
@@ -307,7 +307,7 @@
    }
   },
   {
-   "text": "Insigne trifft, Kroos trifft. Dann jagt Zaza den Ball drüber!",
+   "text": "Insigne und Kroos treffen. Dann jagt Zaza den Ball drüber!",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -421,12 +421,12 @@
       "result": "goal"
      }
     ],
-    "from": 0,
+    "from": 2,
     "to": 3
    }
   },
   {
-   "text": "Doch Buffon hält gegen Müller, Barzagli trifft – und Özil schießt an den Pfosten!",
+   "text": "Buffon hält gegen Müller, Barzagli trifft, Özil an den Pfosten!",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -545,7 +545,7 @@
    }
   },
   {
-   "text": "Pellè schießt vorbei, Draxler trifft, Neuer hält gegen Bonucci. Und Schweinsteiger? Drüber!",
+   "text": "Pellè vorbei, Neuer hält gegen Bonucci – und Schweinsteiger schießt drüber!",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -659,13 +659,13 @@
       "result": "goal"
      }
     ],
-    "from": 7,
+    "from": 8,
     "to": 9
    }
   },
   {
-   "text": "Danach treffen alle – bis Neuer gegen Matteo Darmian hält. Sieben Fehlschüsse, so viele wie nie bei einem EM-Elfmeterschießen!",
-   "spoken": "Danach treffen alle – bis Neuer gegen Matteo Darmian hält. Sieben Fehlschüsse, so viele wie nie bei einem E-M-Elfmeterschießen!",
+   "text": "Dann treffen alle – bis Neuer gegen Darmian hält. Sieben Fehlschüsse, EM-Rekord!",
+   "spoken": "Dann treffen alle – bis Neuer gegen Darmian hält. Sieben Fehlschüsse, E-M-Rekord!",
    "scene": {
     "type": "shootout",
     "kicks": [
@@ -783,7 +783,7 @@
    }
   },
   {
-   "text": "Jetzt Jonas Hector. Er legt sich den Ball zurecht … läuft an …",
+   "text": "Jonas Hector legt sich den Ball zurecht … läuft an …",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -912,7 +912,7 @@
    }
   },
   {
-   "text": "Welcher Fehlschuss war für dich der verrückteste? Schreib's in die Kommentare!",
+   "text": "Welcher Fehlschuss war der verrückteste? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",

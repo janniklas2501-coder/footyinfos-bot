@@ -396,15 +396,23 @@ def ask(prompt, src, **lim):
     raise SystemExit(f"Plan unbrauchbar: {errs}")
 
 
+def topic_lines():
+    return [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
+
+
+def pick_preview_topic(skip=()):
+    """Nächste Spieler-/Rekordfolge aus topics.txt (Zeile mit Wikipedia-Verweisen) oder None."""
+    done = read(f"{STATE}/done.txt") | set(skip)
+    free = [l for l in topic_lines() if not l.startswith("WI:") and l.split("|")[0].strip() not in done][:5]
+    recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-6:]).lower() if free else ""
+    names = lambda l: [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
+    # Abwechslung: unter den nächsten 5 Themen eines ohne Spieler aus den letzten Folgen nehmen
+    return min(free, key=lambda l: sum(n in recent for n in names(l))) if free else None
+
+
 def preview_plan(topic=None):
-    lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
-    done = read(f"{STATE}/done.txt")
     if topic is None:
-        free = [l for l in lines if not l.startswith("WI:") and l.split("|")[0].strip() not in done][:5]
-        recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-6:]).lower() if free else ""
-        names = lambda l: [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
-        # Abwechslung: unter den nächsten 5 Themen eines ohne Spieler aus den letzten Folgen nehmen
-        topic = min(free, key=lambda l: sum(n in recent for n in names(l))) if free else None
+        topic = pick_preview_topic()
         if topic is None:
             return None
     parts = [x.strip() for x in topic.split("|")]
@@ -509,22 +517,29 @@ then the vote: "Which one was the biggest? Comment 1 or 2!" with options = two o
 }
 
 
+def pick_format_topic(fmt, skip=()):
+    """Nächstes Thema für ein Format (Schlüssel in done.txt = "<Präfix>: <Thema>") oder None."""
+    F = FORMATS[fmt]
+    done = read(f"{STATE}/done.txt") | set(skip)
+    kind = lambda l: "WI:" if l.startswith("WI:") else ("VS:" if l.startswith("VS:") else "")
+    person = lambda l: not re.search(r"Championship|finish|Palace|Masters|Premier League", (l.split("|") + ["", ""])[1])
+    cands = [l for l in topic_lines() if kind(l) == F["kind"] and (F["kind"] or person(l)) and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
+    if not cands:
+        return None
+    # Abwechslung: Spieler aus den letzten Folgen nach hinten stellen
+    recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-8:]).lower() if os.path.exists(f"{STATE}/done.txt") else ""
+    def seen(l):
+        names = [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
+        return sum(n in recent for n in names)
+    return min(cands, key=seen)
+
+
 def format_plan(fmt, topic=None):
     F = FORMATS[fmt]
-    lines = [x.strip() for x in open(f"{HERE}/topics.txt", encoding="utf-8") if x.strip() and not x.startswith("#")]
-    done = read(f"{STATE}/done.txt")
     if topic is None:
-        kind = lambda l: "WI:" if l.startswith("WI:") else ("VS:" if l.startswith("VS:") else "")
-        person = lambda l: not re.search(r"Championship|finish|Palace|Masters|Premier League", (l.split("|") + ["", ""])[1])
-        cands = [l for l in lines if kind(l) == F["kind"] and (F["kind"] or person(l)) and f"{F['prefix']}: {l.split('|')[0].strip()}" not in done]
-        if not cands:
+        topic = pick_format_topic(fmt)
+        if topic is None:
             return None
-        # Abwechslung: Spieler aus den letzten Folgen nach hinten stellen
-        recent = " ".join(open(f"{STATE}/done.txt", encoding="utf-8").read().splitlines()[-8:]).lower() if os.path.exists(f"{STATE}/done.txt") else ""
-        def seen(l):
-            names = [r.split(":", 1)[-1].split("(")[0].strip().split()[-1].lower() for r in l.split("|")[1:] if r.strip()]
-            return sum(n in recent for n in names)
-        topic = min(cands, key=seen)
     parts = [x.strip() for x in topic.split("|")]
     name = parts[0]
     src, urls = wiki_texts(parts[1:])

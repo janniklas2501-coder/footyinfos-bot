@@ -1,14 +1,13 @@
 name: Tägliches Video
 on:
   schedule:
-    # Mehrere Startzeiten, weil GitHub geplante Läufe oft verspätet oder gar nicht startet.
+    # Hauptstart ist Claudes geplante Aufgabe (10:17 / 17:17 Uhr Berlin): Claude schreibt das Skript (queue/footy/), startet dann diesen Lauf.
+    # Diese Zeiten sind nur Ersatz, falls das nicht klappt (dann schreibt Gemini das Skript). Winterzeit (UTC+1).
     # Doppelte Posts verhindert state/posted.json (Termin schon belegt -> Lauf beendet sich).
-    - cron: "5 9 * * *"     # 10:05 Uhr (Winter) -> Post 12:00
-    - cron: "35 9 * * *"
-    - cron: "5 10 * * *"
-    - cron: "5 16 * * *"    # 17:05 Uhr (Winter) -> Post 19:00
-    - cron: "35 16 * * *"
-    - cron: "5 17 * * *"
+    - cron: "5 10 * * *"    # 11:05 Uhr -> Post 12:00
+    - cron: "20 10 * * *"
+    - cron: "5 17 * * *"    # 18:05 Uhr -> Post 19:00
+    - cron: "20 17 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -55,6 +54,12 @@ jobs:
           REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |
+          # Zuerst das von Claude vorbereitete Skript (queue/footy/<termin>.json), sonst schreibt Gemini
+          if [ -z "${{ github.event.inputs.topic }}" ] && [ "$REPLACE" != "1" ]; then
+            rc=0; python auto/queued.py footy out/plan.json || rc=$?
+            if [ $rc -eq 0 ]; then exit 0; fi
+            if [ $rc -ne 3 ]; then echo "::warning::Warteschlange: Fehler $rc – Gemini übernimmt"; fi
+          fi
           if [ -n "${{ github.event.inputs.topic }}" ]; then python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; else python auto/plan.py out/plan.json; fi
       - name: Video rendern
         if: steps.plan.outputs.skip != '1'
@@ -75,7 +80,7 @@ jobs:
           mkdir -p runs/$(date +%F_%H%M) && cp out/plan.json out/meta.json out/kontaktbogen.png runs/$(date +%F_%H%M)/ 2>/dev/null || true
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 runs/$(date +%F_%H%M)/ 2>/dev/null || true
           git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
-          git add state runs && git commit -m "Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
+          git add state runs queue && git commit -m "Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:

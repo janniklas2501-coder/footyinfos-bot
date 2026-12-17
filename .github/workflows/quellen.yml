@@ -1,0 +1,31 @@
+name: Quellen holen (für Claude-Skripte)
+# Claude erreicht Wikipedia nicht direkt: dieser Lauf legt die Texte für den nächsten Termin in queue/<kanal>/<termin>.quellen.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "footy oder darts"
+        default: "footy"
+      refs:
+        description: "Wikipedia-Artikel, z. B. de:Titel|en:Title#Abschnitt|raw:en:Title (leer = Verweise des Themas)"
+        default: ""
+permissions:
+  contents: write
+concurrency: quellen
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wikipedia-Texte holen
+        env:
+          CH: ${{ github.event.inputs.channel }}
+          REFS: ${{ github.event.inputs.refs }}
+        run: |
+          case "$CH" in footy|darts) ;; *) echo "Kanal muss footy oder darts sein"; exit 1;; esac
+          python auto/queued.py "$CH" --sources "$REFS"
+      - name: Speichern
+        run: |
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add queue && git commit -m "Quellen $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push

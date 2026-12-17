@@ -1,13 +1,12 @@
 name: Daily Checkout 180 (Darts)
 on:
   schedule:
-    # Winterzeit (UTC+1). Mehrere Starts, weil GitHub geplante Läufe oft verspätet;
+    # Hauptstart ist Claudes geplante Aufgabe (09:17 / 16:17 Uhr Berlin): Claude schreibt das Skript (queue/darts/), startet dann diesen Lauf.
+    # Diese Zeiten sind nur Ersatz, falls das nicht klappt (dann schreibt Gemini). Winterzeit (UTC+1);
     # doppelte Posts verhindert darts/state/posted.json.
-    - cron: "5 8 * * *"     # 09:05 -> Post 11:00
-    - cron: "35 8 * * *"
+    - cron: "5 9 * * *"     # 10:05 -> Post 11:00
     - cron: "20 9 * * *"
-    - cron: "5 15 * * *"    # 16:05 -> Post 18:00
-    - cron: "35 15 * * *"
+    - cron: "5 16 * * *"    # 17:05 -> Post 18:00
     - cron: "20 16 * * *"
     # Herzschlag für den Nonstop-Modus (darts/state/nonstop.json); ohne Nonstop endet er nach Sekunden
     - cron: "10,40 * * * *"
@@ -74,6 +73,12 @@ jobs:
           MODE="${{ github.event.inputs.mode }}"
           [ -z "$MODE" ] && MODE="$NONSTOP_MODE"
           if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | awk '{print $1}'); fi
+          # Zuerst das von Claude vorbereitete Skript (queue/darts/<termin>.json), sonst schreibt Gemini
+          if [ -z "${{ github.event.inputs.mode }}${{ github.event.inputs.topic }}" ] && [ "$POST_NOW" != "1" ] && [ "$NONSTOP" != "1" ]; then
+            rc=0; python auto/queued.py darts out/plan.json || rc=$?
+            if [ $rc -eq 0 ]; then exit 0; fi
+            if [ $rc -ne 3 ]; then echo "::warning::Warteschlange: Fehler $rc – Gemini übernimmt"; fi
+          fi
           python darts/darts_plan.py out/plan.json --mode "$MODE" --topic "${{ github.event.inputs.topic }}"
       - name: Video rendern
         if: steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
@@ -97,7 +102,7 @@ jobs:
           D=darts/runs/$(date +%F_%H%M); mkdir -p $D && cp out/plan.json out/meta.json out/kontaktbogen.png $D/ 2>/dev/null || true
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 $D/ 2>/dev/null || true
           git config user.name "dailycheckout180-bot" && git config user.email "bot@users.noreply.github.com"
-          git add darts/state darts/runs && git commit -m "Darts-Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
+          git add darts/state darts/runs queue && git commit -m "Darts-Lauf $(date +%F_%H%M) [skip ci]" && git pull --rebase && git push || true
       - name: Nächsten Lauf starten (Nonstop-Kette)
         if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.dry_run != 'true'
         env:

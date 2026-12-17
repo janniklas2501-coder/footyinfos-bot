@@ -1,0 +1,364 @@
+{
+ "title": "WM 2006: Als Italien das deutsche Sommermärchen zerstörte 💔",
+ "caption": "Das bitterste WM-Halbfinale der deutschen Geschichte 🇩🇪\nDeutschland hatte zuvor noch nie in Dortmund verloren!\nHast du damals auch geweint? Schreib's in die Kommentare!",
+ "hashtags": "#wm2006 #deutschland #italien #sommermärchen #delpiero #grosso",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006",
+  "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Italien",
+  "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2006",
+  "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_2006/Finalrunde"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#1A1A1A",
+   "socks": "#FFFFFF",
+   "keeper": "#E65100"
+  },
+  "B": {
+   "short": "ITA",
+   "name": "Italien",
+   "color": "#004FB6",
+   "color2": null,
+   "shorts": "#004FB6",
+   "socks": "#004FB6",
+   "keeper": "#4A4A4A"
+  }
+ },
+ "segments": [
+  {
+   "text": "Dieses Halbfinale beendete das deutsche Sommermärchen auf die grausamste Art!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM 2006",
+    "big": "0 : 2",
+    "line": "Sommermärchen-Drama",
+    "reveal_word": "Sommermärchen",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Heim-WM 2006, ganz Deutschland träumt vom Titel unter dem Motto: Die Welt zu Gast bei Freunden.",
+   "spoken": "Heim-We-Emm zweitausendsechs, ganz Deutschland träumt vom Titel unter dem Motto: Die Welt zu Gast bei Freunden.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM-HALBFINALE 2006",
+    "headline": "Dortmund 2006",
+    "place": "Westfalenstadion"
+   }
+  },
+  {
+   "text": "Im Halbfinale von Dortmund wartet Italien – doch die DFB-Elf muss einen herben Rückschlag verkraften.",
+   "spoken": "Im Halbfinale von Dortmund wartet Italien – doch die De-Ef-Be-Elf muss einen herben Rückschlag verkraften.",
+   "scene": {
+    "type": "facts",
+    "title": "PERSONAL-SCHOCK",
+    "items": [
+     {
+      "big": "Frings fehlt",
+      "sub": "Gesperrt fürs Halbfinale",
+      "cue": "Rückschlag"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Torsten Frings fehlt gesperrt. Nach einer Rangelei im Argentinien-Spiel hatten italienische TV-Bilder die FIFA-Ermittlungen neu entfacht.",
+   "spoken": "Torsten Frings fehlt gesperrt. Nach einer Rangelei im Argentinien-Spiel hatten italienische Te-Vau-Bilder die Fifa-Ermittlungen neu entfacht.",
+   "scene": {
+    "type": "facts",
+    "title": "URTEIL DER FIFA",
+    "items": [
+     {
+      "big": "5000 Franken",
+      "sub": "Geldstrafe plus Sperre",
+      "cue": "FIFA-Ermittlungen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Trotzdem ist das Selbstvertrauen riesig, denn im Westfalenstadion hat die deutsche Nationalmannschaft noch nie ein Länderspiel verloren.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "FESTUNG",
+    "small": "Ungeschlagen in Dortmund"
+   }
+  },
+  {
+   "text": "Auf dem Rasen liefern sich beide Teams ein extrem intensives Duell auf Augenhöhe.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "FINALE DAHEIM!",
+    "cue_word": "Augenhöhe"
+   }
+  },
+  {
+   "text": "Nach 90 torlosen Minuten geht der Nervenkrimi in die Verlängerung. Doch dann schlägt Italien brutal zu!",
+   "spoken": "Nach neunzig torlosen Minuten geht der Nervenkrimi in die Verlängerung. Doch dann schlägt Italien brutal zu!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "0 : 0",
+    "small": "Ab in die Verlängerung"
+   }
+  },
+  {
+   "text": "In der Verlängerung zirkelt Fabio Grosso den Ball unhaltbar ins deutsche Tor zum 0:1!",
+   "spoken": "In der Verlängerung zirkelt Fabio Grosso den Ball unhaltbar ins deutsche Tor zum null zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Fabio Grosso",
+     "num": 3
+    },
+    "assist": {
+     "name": "Andrea Pirlo",
+     "num": 21
+    },
+    "keeper": "Jens Lehmann",
+    "target": "bottom_left",
+    "minute": "119'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "0:1",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "pirlo",
+       "team": "att",
+       "name": "Andrea Pirlo",
+       "num": 21,
+       "role": "assist",
+       "start": [
+        4,
+        18
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "grosso",
+       "team": "att",
+       "name": "Fabio Grosso",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        13,
+        16
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "metzelder",
+       "team": "def",
+       "name": "Christoph Metzelder",
+       "num": 21,
+       "role": null,
+       "start": [
+        6,
+        12
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "lehmann",
+       "team": "def",
+       "name": "Jens Lehmann",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "pirlo",
+       "at": [
+        4,
+        18
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "grosso",
+       "at": [
+        13,
+        16
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.8,
+      "h": 0.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Deutschland wirft verzweifelt alles nach vorne, doch Alessandro Del Piero vollendet einen Konter zum 0:2-Endstand.",
+   "spoken": "Deutschland wirft verzweifelt alles nach vorne, doch Alessandro Del Pjero vollendet einen Konter zum null zu zwei-Endstand.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Alessandro Del Piero",
+     "num": 7
+    },
+    "assist": {
+     "name": "Alberto Gilardino",
+     "num": 11
+    },
+    "keeper": "Jens Lehmann",
+    "target": "top_right",
+    "minute": "120'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "0:2-Endstand",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "gilardino",
+       "team": "att",
+       "name": "Alberto Gilardino",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        -4,
+        18
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "delpiero",
+       "team": "att",
+       "name": "Alessandro Del Piero",
+       "num": 7,
+       "role": "scorer",
+       "start": [
+        -11,
+        14
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "schneider",
+       "team": "def",
+       "name": "Bernd Schneider",
+       "num": 19,
+       "role": null,
+       "start": [
+        -2,
+        15
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "lehmann",
+       "team": "def",
+       "name": "Jens Lehmann",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -1,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gilardino",
+       "at": [
+        -4,
+        18
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "delpiero",
+       "at": [
+        -11,
+        14
+       ],
+       "kind": "chip",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.6,
+      "h": 1.9
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Das Sommermärchen platzt: Zum ersten Mal überhaupt verliert Deutschland eine Partie in Dortmund.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "MÄRCHEN VORBEI",
+    "cue_word": "platzt"
+   }
+  },
+  {
+   "text": "Welches Spiel dieser WM war noch dramatischer? Schreib's in die Kommentare!",
+   "spoken": "Welches Spiel dieser We-Emm war noch dramatischer? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DRAMA 2006",
+    "line2": "ITALIEN JUBELT",
+    "question": "Welches Spiel toppte das?"
+   }
+  }
+ ],
+ "topic": "WM-Halbfinale 2006: Deutschland – Italien 0:2 n.V. (Grosso und Del Piero)"
+}

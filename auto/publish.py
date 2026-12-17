@@ -2,10 +2,8 @@
 
 python auto/publish.py out/   (ENV: BUFFER_API_KEY, DRY_RUN=1 für Test)
 Der API-Schlüssel braucht die Rechte assets:write und assets:read.
-Nur falls Buffer den Upload verweigert (Schlüssel ohne diese Rechte) und VIDEOS_TOKEN gesetzt ist,
-wird wie früher über das öffentliche Repo footyinfos-videos gegangen.
 """
-import base64, datetime as dt, glob, json, os, shutil, subprocess, sys, time, urllib.error, urllib.request
+import base64, datetime as dt, json, os, sys, time, urllib.error, urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,8 +11,6 @@ TZ = ZoneInfo("Europe/Berlin")
 SLOTS = [int(x) for x in os.environ.get("SLOTS", "12,19").split(",")]
 STATE = os.environ.get("STATE_DIR", f"{ROOT}/state")
 SUFFIX = os.environ.get("VIDEO_SUFFIX", "")
-USER = os.environ.get("GITHUB_USER", "janniklas2501-coder")
-VREPO = f"{USER}/footyinfos-videos"
 
 
 BASE_TAGS = os.environ.get("BASE_TAGS", "#fußball #footyinfos #fußballgeschichte #legendärespiele").split()
@@ -111,34 +107,6 @@ def buffer_upload(src, name, org_id):
     return aid
 
 
-def upload_video(src, name):
-    """Alter Weg (Fallback): Video ins öffentliche Repo footyinfos-videos legen und per URL an Buffer geben."""
-    tok = os.environ["VIDEOS_TOKEN"]
-    d = "/tmp/videos_repo"
-    shutil.rmtree(d, ignore_errors=True)
-    subprocess.run(["git", "clone", "--depth", "1", f"https://x-access-token:{tok}@github.com/{VREPO}.git", d], check=True)
-    os.makedirs(f"{d}/videos", exist_ok=True)
-    shutil.copy(src, f"{d}/videos/{name}")
-    cutoff = (dt.date.today() - dt.timedelta(days=14)).isoformat()
-    for f in glob.glob(f"{d}/videos/*.mp4"):
-        if os.path.basename(f)[:10] < cutoff:
-            os.remove(f)
-    g = ["git", "-C", d, "-c", "user.name=footyinfos-bot", "-c", "user.email=bot@users.noreply.github.com"]
-    subprocess.run(g + ["add", "-A"], check=True)
-    subprocess.run(g + ["commit", "-m", f"Video {name}"], check=True)
-    subprocess.run(g + ["push"], check=True)
-    url = f"https://raw.githubusercontent.com/{VREPO}/main/videos/{name}"
-    for _ in range(12):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30)
-            if r.status == 200:
-                return url
-        except Exception:
-            pass
-        time.sleep(10)
-    raise RuntimeError(f"Video-URL nicht erreichbar: {url}")
-
-
 def main():
     out = sys.argv[1]
     meta = json.load(open(f"{out}/meta.json", encoding="utf-8"))
@@ -161,20 +129,15 @@ def main():
     if not dry and not os.environ.get("BUFFER_API_KEY"):
         print("BUFFER_API_KEY fehlt – nur Testlauf.")
         dry = True
-    url, asset_id, post_id = None, None, None
+    asset_id, post_id = None, None
     if not dry:
         ch = tiktok_channel()
         fname = f"{key}{SUFFIX}.mp4"
         try:
             asset_id = buffer_upload(f"{out}/video.mp4", fname, ch["organizationId"])
-            video = "id: %s" % json.dumps(asset_id)
         except urllib.error.HTTPError as e:
-            if e.code not in (401, 403) or not os.environ.get("VIDEOS_TOKEN"):
-                raise RuntimeError(f"Buffer-Upload fehlgeschlagen: HTTP {e.code} {e.read()[:300]!r}")
-            print(f"::warning::Buffer-Upload verweigert (HTTP {e.code}) – API-Schlüssel braucht assets:write. "
-                  "Nutze vorerst den alten Weg über footyinfos-videos.")
-            url = upload_video(f"{out}/video.mp4", fname)
-            video = "url: %s" % json.dumps(url)
+            raise RuntimeError(f"Buffer-Upload fehlgeschlagen: HTTP {e.code} {e.read()[:300]!r}")
+        video = "id: %s" % json.dumps(asset_id)
         due = max(slot, dt.datetime.now(TZ) + dt.timedelta(minutes=10)).astimezone(dt.timezone.utc)
         q = ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: customScheduled, "
              "dueAt: %s, assets: [{ video: { %s, metadata: { thumbnailOffset: 1500 } } }] }) { "
@@ -184,7 +147,7 @@ def main():
         if "message" in res:
             raise RuntimeError("Buffer: " + res["message"])
         post_id = res["post"]["id"]
-    rec = dict(topic=plan.get("topic"), title=plan["title"], slot=slot.isoformat(), url=url, asset_id=asset_id, buffer_id=post_id,
+    rec = dict(topic=plan.get("topic"), title=plan["title"], slot=slot.isoformat(), asset_id=asset_id, buffer_id=post_id,
                length=round(meta["length"], 1), dry_run=dry)
     print(json.dumps(rec, ensure_ascii=False, indent=1))
     if not dry:

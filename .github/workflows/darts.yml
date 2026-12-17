@@ -92,7 +92,6 @@ jobs:
         env:
           SLOT: ${{ env.NS_SLOT || github.event.inputs.slot }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python auto/publish.py out
       - name: Ergebnis sichern

@@ -1,0 +1,640 @@
+{
+ "title": "Das Wembley-Tor 1966: War er wirklich drin? 🏴󠁧󠁢󠁥󠁮󠁧󠁿🇩🇪",
+ "caption": "Das umstrittenste Tor der Fußballgeschichte entschied das WM-Finale 1966! 😱\nGeoff Hurst schoss den ersten Hattrick in einem WM-Endspiel.\nWar der Ball damals hinter der Linie oder nicht?",
+ "hashtags": "#wm1966 #wembley #england #dfbteam #geoffhurst #fussballgeschichte",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1966",
+  "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
+  "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+  "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1966"
+ ],
+ "teams": {
+  "A": {
+   "short": "ENG",
+   "name": "England",
+   "color": "#CC0000",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#CC0000",
+   "keeper": "#F5B041"
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#1A1A1A",
+   "socks": "#FFFFFF",
+   "keeper": "#2C3E50"
+  }
+ },
+ "segments": [
+  {
+   "text": "War dieser Ball wirklich im Tor?",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE 1966",
+    "big": "4 : 2",
+    "line": "DAS WEMBLEY-TOR",
+    "reveal_word": "wirklich",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "London, 1966: Fast 97.000 Zuschauer im Wembley-Stadion erleben ein Finale für die Ewigkeit.",
+   "spoken": "London, neunzehnhundertsechsundsechzig: Fast siebenundneunzigtausend Zuschauer im Wembley-Stadion erleben ein Finale für die Ewigkeit.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 1966 FINALE",
+    "headline": "LONDON 1966",
+    "place": "Wembley Stadium"
+   }
+  },
+  {
+   "text": "Nach elf Minuten der Schock für England: Helmut Haller trifft nach einem Abwehrfehler zum 0:1!",
+   "spoken": "Nach elf Minuten der Schock für England: Helmut Haller trifft nach einem Abwehrfehler zum null zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Helmut Haller",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Gordon Banks",
+    "target": "bottom_left",
+    "minute": "11'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "trifft",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "haller",
+       "team": "att",
+       "name": "Helmut Haller",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        -4,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -2,
+        9
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "banks",
+       "team": "def",
+       "name": "Gordon Banks",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "def1",
+       "at": [
+        -2,
+        9
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "haller",
+       "at": [
+        -4,
+        11
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.8,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Doch die Gastgeber schlagen zurück: Geoff Hurst köpft nach einem Freistoß zum 1:1 ein.",
+   "spoken": "Doch die Gastgeber schlagen zurück: Geoff Hurst köpft nach einem Freistoß zum eins zu eins ein.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Geoff Hurst",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Hans Tilkowski",
+    "target": null,
+    "minute": "18'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "köpft",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "hurst",
+       "team": "att",
+       "name": "Geoff Hurst",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -1,
+        9
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "kicker",
+       "team": "att",
+       "name": null,
+       "num": null,
+       "role": "assist",
+       "start": [
+        -18,
+        28
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "tilkowski",
+       "team": "def",
+       "name": "Hans Tilkowski",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        1,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "kicker",
+       "at": [
+        -18,
+        28
+       ],
+       "kind": "free_kick",
+       "height": "high"
+      },
+      {
+       "by": "hurst",
+       "at": [
+        -1,
+        9
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 1.8,
+      "h": 1.6
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
+   }
+  },
+  {
+   "text": "In der zweiten Halbzeit drückt England auf den Sieg. Martin Peters staubt in der 78. Minute zum 2:1 ab!",
+   "spoken": "In der zweiten Halbzeit drückt England auf den Sieg. Martin Peters staubt in der achtundsiebzigsten Minute zum zwei zu eins ab!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Martin Peters",
+     "num": 16
+    },
+    "assist": null,
+    "keeper": "Hans Tilkowski",
+    "target": null,
+    "minute": "78'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "ab",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "peters",
+       "team": "att",
+       "name": "Martin Peters",
+       "num": 16,
+       "role": "scorer",
+       "start": [
+        2,
+        7
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "tilkowski",
+       "team": "def",
+       "name": "Hans Tilkowski",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -2,
+        6
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "peters",
+       "at": [
+        2,
+        7
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 0.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "England wähnt sich schon als Weltmeister. Doch dann schlägt Wolfgang Weber in der 90. Minute zu: 2:2!",
+   "spoken": "England wähnt sich schon als Weltmeister. Doch dann schlägt Wolfgang Weber in der neunzigsten Minute zu: zwei zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Wolfgang Weber",
+     "num": 6
+    },
+    "assist": null,
+    "keeper": "Gordon Banks",
+    "target": null,
+    "minute": "90'",
+    "score_before": "2 : 1",
+    "score_after": "2 : 2",
+    "goal_word": "zwei",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "weber",
+       "team": "att",
+       "name": "Wolfgang Weber",
+       "num": 6,
+       "role": "scorer",
+       "start": [
+        3,
+        4
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "banks",
+       "team": "def",
+       "name": "Gordon Banks",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -1,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "weber",
+       "at": [
+        3,
+        4
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Verlängerung im Hexenkessel von Wembley. 101. Minute: Geoff Hurst zieht ab, der Ball kracht an die Latte!",
+   "spoken": "Verlängerung im Hexenkessel von Wembley. Hunderterste Minute: Geoff Hurst zieht ab, der Ball kracht an die Latte!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Geoff Hurst",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Hans Tilkowski",
+    "target": "top_right",
+    "minute": "101'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "kracht",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "hurst",
+       "team": "att",
+       "name": "Geoff Hurst",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        6,
+        13
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "tilkowski",
+       "team": "def",
+       "name": "Hans Tilkowski",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        1,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        3,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "hurst",
+       "at": [
+        6,
+        13
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 1.2,
+      "h": 2.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Der Ball prallt nach unten auf den Rasen. Nur: War er mit vollem Umfang hinter der Torlinie?",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "WEMBLEY-TOR",
+    "items": [
+     {
+      "big": "101. MINUTE",
+      "sub": "Latte, Boden, wieder raus",
+      "cue": "Rasen"
+     },
+     {
+      "big": "DIE LINIE",
+      "sub": "Vollständiger Umfang im Tor?",
+      "cue": "Torlinie"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Schiedsrichter Dienst läuft zu Linienrichter Bahramov. Nach kurzer Beratung geben die Schiedsrichter das umstrittenste Tor aller Zeiten!",
+   "spoken": "Schiedsrichter Dienst läuft zu Linienrichter Bach-rah-mowf. Nach kurzer Beratung geben die Schiedsrichter das umstrittenste Tor aller Zeiten!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "3 : 2",
+    "small": "DIENST & BAHRAMOV"
+   }
+  },
+  {
+   "text": "In der letzten Minute vollendet Hurst sogar seinen Hattrick zum 4:2-Endstand für England!",
+   "spoken": "In der letzten Minute vollendet Hurst sogar seinen Hattrick zum vier zu zwei Endstand für England!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Geoff Hurst",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "Hans Tilkowski",
+    "target": null,
+    "minute": "120'",
+    "score_before": "3 : 2",
+    "score_after": "4 : 2",
+    "goal_word": "Hattrick",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "hurst",
+       "team": "att",
+       "name": "Geoff Hurst",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -8,
+        14
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "tilkowski",
+       "team": "def",
+       "name": "Hans Tilkowski",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -2,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "hurst",
+       "at": [
+        -8,
+        14
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -2.2,
+      "h": 2.0
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "England holt im eigenen Land den ersten und bisher einzigen WM-Titel der Geschichte.",
+   "spoken": null,
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "England siegt 4:2 n.V."
+   }
+  },
+  {
+   "text": "War das Wembley-Tor von 1966 wirklich drin? Schreib's in die Kommentare!",
+   "spoken": "War das Wembley-Tor von neunzehnhundertsechsundsechzig wirklich drin? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DRIN ODER",
+    "line2": "NICHT DRIN?",
+    "question": "Deine Meinung?"
+   }
+  }
+ ],
+ "topic": "WM-Finale 1966: England – Deutschland 4:2 n.V. (Wembley-Tor)"
+}

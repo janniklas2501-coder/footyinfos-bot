@@ -45,41 +45,848 @@ Die Portugiesen schafften es zuerst nicht, ordentlich in das Spiel zu finden, wa
 
 == Einzelnachweise ==
 
-### UEFA Euro 2016 knockout stage (en, abgerufen 2026-12-17)
+### UEFA Euro 2016 knockout stage (en, Wikitext, abgerufen 2026-12-17)
 URL: https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage
 
-the fans unsportsmanlike. Consequently, England manager Roy Hodgson announced his resignation following the match.
+a|Slovenia]])
+<br />[[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+<br />'''Reserve assistant referee:'''
+<br />Elenito Di Liberatore ([[Italian Football Federation|Italy]])
+|}
 
+===Germany vs Italy===
+{{see also|Germany–Italy football rivalry}}
+<section begin=h3 />{{Football box
+|date={{Start date|2016|7|2|df=y}}
+|time=21:00
+|team1={{fb-rt|GER}}
+|score={{score link|UEFA Euro 2016 knockout stage#Germany vs Italy|1–1}}
+|aet=yes
+|report=https://www.uefa.com/uefaeuro/match/2017903/
+|team2={{fb|ITA}}
+|goals1=
+*[[Mesut Özil|Özil]] {{goal|65}}
+|goals2=
+*[[Leonardo Bonucci|Bonucci]] {{goal|78|pen.}}
+|stadium=[[Nouveau Stade de Bordeaux|Stade de Bordeaux]], [[Bordeaux]]
+|attendance=38,764<ref>{{cite web |url=http://www.uefa.com/newsfiles/euro/2016/2017903_fr.pdf |archive-url=https://web.archive.org/web/20161008093928/http://www.uefa.com/newsfiles/euro/2016/2017903_fr.pdf |url-status=dead |archive-date=8 October 2016 |title=Full Time Summary – Germany v Italy |work=UEFA.com |publisher=Union of European Football Associations |date=2 July 2016 |access-date=2 July 2016}}</ref>
+|referee=[[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
+|penalties1=
+*[[Toni Kroos|Kroos]] {{pengoal}}
+*[[Thomas Müller|Müller]] {{penmiss}}
+*[[Mesut Özil|Özil]] {{penmiss}}
+*[[Julian Draxler|Draxler]] {{pengoal}}
+*[[Bastian Schweinsteiger|Schweinsteiger]] {{penmiss}}
+*[[Mats Hummels|Hummels]] {{pengoal}}
+*[[Joshua Kimmich|Kimmich]] {{pengoal}}
+*[[Jérôme Boateng|Boateng]] {{pengoal}}
+*[[Jonas Hector|Hector]] {{pengoal}}
+|penaltyscore=6–5
+|penalties2=
+*{{pengoal}} [[Lorenzo Insigne|Insigne]]
+*{{penmiss}} [[Simone Zaza|Zaza]]
+*{{pengoal}} [[Andrea Barzagli|Barzagli]]
+*{{penmiss}} [[Graziano Pellè|Pellè]]
+*{{penmiss}} [[Leonardo Bonucci|Bonucci]]
+*{{pengoal}} [[Emanuele Giaccherini|Giaccherini]]
+*{{pengoal}} [[Marco Parolo|Parolo]]
+*{{pengoal}} [[Mattia De Sciglio|De Sciglio]]
+*{{penmiss}} [[Matteo Darmian|Darmian]]
+}}<section end=h3 />
 
-== Quarter-finals ==
+{| width=92%
+|-
+|{{Football kit
+ |pattern_la = _ger16h
+ |pattern_b  = _ger16h
+ |pattern_ra = _ger16h
+ |pattern_sh = _ger16h
+ |pattern_so = _juventus1617t
+ |leftarm    = FFFFFF
+ |body       = FFFFFF
+ |rightarm   = FFFFFF
+ |shorts     = 000000
+ |socks      = FFFFFF
+ |title      = Germany<ref name="ger-ita_line-ups">{{cite web|url=http://www.uefa.com/newsfiles/euro/2016/2017903_lu.pdf|archive-url=https://web.archive.org/web/20170328135140/http://www.uefa.com/newsfiles/euro/2016/2017903_lu.pdf|url-status=dead|archive-date=28 March 2017|title=Tactical Line-ups – Germany v Italy|website=UEFA.com |publisher=Union of European Football Associations |date=2 July 2016|access-date=2 July 2016}}</ref>
+}}
+|{{Football kit
+ |pattern_la = _ita16h
+ |pattern_b  = _ita16home
+ |pattern_ra = _ita16h
+ |pattern_sh =
+ |pattern_so = _ita16h
+ |leftarm    = 113ED7
+ |body       = 113ED7
+ |rightarm   = 113ED7
+ |shorts     = FFFFFF
+ |socks      = 113ED7
+ |title      = Italy<ref name="ger-ita_line-ups"/>
+}}
+|}
 
+{| style="width:100%;"
+|-
+| style="vertical-align:top; width:40%;"|
+{| style="font-size:90%" cellspacing="0" cellpadding="0"
+|-
+!width="25"| !!width="25"|
+|-
+|GK ||'''1''' ||[[Manuel Neuer]] ([[Captain (association football)|c]])
+|-
+|RB ||'''4''' ||[[Benedikt Höwedes]]
+|-
+|CB ||'''17'''||[[Jérôme Boateng]]
+|-
+|CB ||'''5''' ||[[Mats Hummels]] || {{yel|90}}
+|-
+|LB ||'''3''' ||[[Jonas Hector]]
+|-
+|RM ||'''21'''||[[Joshua Kimmich]]
+|-
+|CM ||'''6''' ||[[Sami Khedira]] || || {{suboff|16}}
+|-
+|CM ||'''18'''||[[Toni Kroos]]
+|-
+|LM ||'''8''' ||[[Mesut Özil]]
+|-
+|CF ||'''13'''||[[Thomas Müller]]
+|-
+|CF ||'''23'''||[[Mario Gómez]] || || {{suboff|72}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|MF ||'''7''' ||[[Bastian Schweinsteiger]] || {{yel|112}} || {{subon|16}}
+|-
+|MF ||'''11'''||[[Julian Draxler]] || || {{subon|72}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Joachim Löw]]
+|}
+|valign="top"|[[File:GER-ITA 2016-07-02.svg|300px]]
+|style="vertical-align:top; width:50%;"|
+{| style="font-size:90%; margin:auto;" cellspacing="0" cellpadding="0"
+|-
+!width=25| !!width=25|
+|-
+|GK ||'''1''' ||[[Gianluigi Buffon]] ([[Captain (association football)|c]])
+|-
+|CB ||'''15'''||[[Andrea Barzagli]]
+|-
+|CB ||'''19'''||[[Leonardo Bonucci]]
+|-
+|CB ||'''3''' ||[[Giorgio Chiellini]] || || {{suboff|120+1}}
+|-
+|DM ||'''18'''||[[Marco Parolo]] || {{yel|59}}
+|-
+|CM ||'''14'''||[[Stefano Sturaro]] || {{yel|56}}
+|-
+|CM ||'''23'''||[[Emanuele Giaccherini]] || {{yel|103}}
+|-
+|RW ||'''8''' ||[[Alessandro Florenzi]] || || {{suboff|86}}
+|-
+|LW ||'''2''' ||[[Mattia De Sciglio]] || {{yel|57}}
+|-
+|CF ||'''9''' ||[[Graziano Pellè]] || {{yel|91}}
+|-
+|CF ||'''17'''||[[Éder (footballer, born 1986)|Éder]] || || {{suboff|108}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|DF ||'''4''' ||[[Matteo Darmian]] || || {{subon|86}}
+|-
+|FW ||'''20'''||[[Lorenzo Insigne]] || || {{subon|108}}
+|-
+|FW ||'''7''' ||[[Simone Zaza]] || || {{subon|120+1}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Antonio Conte]]
+|}
+|}
 
-=== Poland vs Portugal ===
+{| style="width:100%; font-size:90%;"
+|
+'''Man of the Match:'''
+<br />[[Manuel Neuer]] (Germany)<ref>{{cite news |first=Sam |last=Adams |title=Hector the shoot-out hero as Germany finally defeat Italy |url=https://www.uefa.com/uefaeuro/history/news/0253-0d81e3c149c5-d7e77fb31e24-1000--germany-finally-defeat-italy-to-stride-into-euro-2016-semis/ |website=UEFA.com |publisher=Union of European Football Associations |date=2 July 2016 |access-date=3 July 2016 }}</ref>
 
+'''Assistant referees:'''<ref name="referees"/>
+<br />György Ring ([[Hungarian Football Federation|Hungary]])
+<br />Vencel Tóth ([[Hungarian Football Federation|Hungary]])
+<br />'''Fourth official:'''
+<br />[[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+<br />'''Additional assistant referees:'''
+<br />[[Tamás Bognár]] ([[Hungarian Football Federation|Hungary]])
+<br />Ádám Farkas ([[Hungarian Football Federation|Hungary]])
+<br />'''Reserve assistant referee:'''
+<br />Paweł Sokolnicki ([[Polish Football Association|Poland]])
+|}
 
-=== Wales vs Belgium ===
+===France vs Iceland===
+<section begin=h4 />{{Football box
+|date={{Start date|2016|7|3|df=y}}
+|time=21:00
+|team1={{fb-rt|FRA|1974}}
+|score={{score link|UEFA Euro 2016 knockout stage#France vs Iceland|5–2}}
+|report=https://www.uefa.com/uefaeuro/match/2017904/
+|team2={{fb|ISL}}
+|goals1=
+*[[Olivier Giroud|Giroud]] {{goal|12||59}}
+*[[Paul Pogba|Pogba]] {{goal|20}}
+*[[Dimitri Payet|Payet]] {{goal|43}}
+*[[Antoine Griezmann|Griezmann]] {{goal|45}}
+|goals2=
+*[[Kolbeinn Sigþórsson|Sigþórsson]] {{goal|56}}
+*[[Birkir Bjarnason|B. Bjarnason]] {{goal|84}}
+|stadium=[[Stade de France]], [[Saint-Denis, Seine-Saint-Denis|Saint-Denis]]
+|attendance=76,833<ref>{{cite web |url=http://www.uefa.com/newsfiles/euro/2016/2017904_fr.pdf |archive-url=https://web.archive.org/web/20161020184937/http://www.uefa.com/newsfiles/euro/2016/2017904_fr.pdf |url-status=dead |archive-date=20 October 2016 |title=Full Time Summary – France v Iceland |work=UEFA.com |publisher=Union of European Football Associations |date=3 July 2016 |access-date=3 July 2016}}</ref>
+|referee=[[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
+}}<section end=h4 />
 
+{| width=92%
+|-
+|{{Football kit
+ |pattern_la = _fra16h
+ |pattern_b  = _fra16H
+ |pattern_ra = _fra16h
+ |pattern_sh = _fra16h
+ |pattern_so = _fra16h
+ |leftarm    = 12366B
+ |body       = 115AB9
+ |rightarm   = 12366B
+ |shorts     = 0000FF
+ |socks      = FF0000
+ |title      = France<ref name="fra-isl_line-ups">{{cite web|url=http://www.uefa.com/newsfiles/euro/2016/2017904_lu.pdf|archive-url=https://web.archive.org/web/20170328133603/http://www.uefa.com/newsfiles/euro/2016/2017904_lu.pdf|url-status=dead|archive-date=28 March 2017|title=Tactical Line-ups – France v Iceland|website=UEFA.com |publisher=Union of European Football Associations |date=3 July 2016|access-date=3 July 2016}}</ref>
+}}
+|{{Football kit
+ |pattern_la = _ijsland16a
+ |pattern_b  = _ijsland16a
+ |pattern_ra = _ijsland16a
+ |pattern_sh =
+ |pattern_so = _ijsland16a
+ |leftarm    = FFFFFF
+ |body       = FFFFFF
+ |rightarm   = FFFFFF
+ |shorts     = FFFFFF
+ |socks      = FFFFFF
+ |title      = Iceland<ref name="fra-isl_line-ups"/>
+}}
+|}
 
-=== Germany vs Italy ===
+{| style="width:100%;"
+|-
+| style="vertical-align:top; width:40%;"|
+{| style="font-size:90%" cellspacing="0" cellpadding="0"
+|-
+!width="25"| !!width="25"|
+|-
+|GK ||'''1''' ||[[Hugo Lloris]] ([[Captain (association football)|c]])
+|-
+|RB ||'''19'''||[[Bacary Sagna]]
+|-
+|CB ||'''22'''||[[Samuel Umtiti]] || {{yel|75}}
+|-
+|CB ||'''21'''||[[Laurent Koscielny]] || || {{suboff|72}}
+|-
+|LB ||'''3''' ||[[Patrice Evra]]
+|-
+|CM ||'''15'''||[[Paul Pogba]]
+|-
+|CM ||'''14'''||[[Blaise Matuidi]]
+|-
+|RW ||'''18'''||[[Moussa Sissoko]]
+|-
+|AM ||'''7''' ||[[Antoine Griezmann]]
+|-
+|LW ||'''8''' ||[[Dimitri Payet]] || || {{suboff|80}}
+|-
+|CF ||'''9''' ||[[Olivier Giroud]] || || {{suboff|60}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|FW ||'''10'''||[[André-Pierre Gignac]] || || {{subon|60}}
+|-
+|DF ||'''13'''||[[Eliaquim Mangala]] || || {{subon|72}}
+|-
+|FW ||'''20'''||[[Kingsley Coman]] || || {{subon|80}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Didier Deschamps]]
+|}
+|valign="top"|[[File:FRA-ISL 2016-07-03.svg|300px]]
+|style="vertical-align:top; width:50%;"|
+{| style="font-size:90%; margin:auto;" cellspacing="0" cellpadding="0"
+|-
+!width=25| !!width=25|
+|-
+|GK ||'''1''' ||[[Hannes Þór Halldórsson]]
+|-
+|RB ||'''2''' ||[[Birkir Már Sævarsson]]
+|-
+|CB ||'''14'''||[[Kári Árnason (footballer, born 1982)|Kári Árnason]] || || {{suboff|46}}
+|-
+|CB ||'''6''' ||[[Ragnar Sigurðsson]]
+|-
+|LB ||'''23'''||[[Ari Freyr Skúlason]]
+|-
+|RM ||'''7''' ||[[Jóhann Berg Guðmundsson]]
+|-
+|CM ||'''17'''||[[Aron Gunnarsson]] ([[Captain (association football)|c]])
+|-
+|CM ||'''10'''||[[Gylfi Sigurðsson]]
+|-
+|LM ||'''8''' ||[[Birkir Bjarnason]] || {{yel|58}}
+|-
+|CF ||'''9''' ||[[Kolbeinn Sigþórsson]] || || {{suboff|83}}
+|-
+|CF ||'''15'''||[[Jón Daði Böðvarsson]] || || {{suboff|46}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|FW ||'''11'''||[[Alfreð Finnbogason]] || || {{subon|46}}
+|-
+|DF ||'''5''' ||[[Sverrir Ingi Ingason]] || || {{subon|46}}
+|-
+|FW ||'''22'''||[[Eiður Guðjohnsen]] || || {{subon|83}}
+|-
+|colspan=3|'''Managers:'''
+|-
+|colspan=3|[[Heimir Hallgrímsson]]<br />{{flagicon|SWE}} [[Lars Lagerbäck]]
+|}
+|}
 
+{| style="width:100%; font-size:90%;"
+|
+'''Man of the Match:'''
+<br />[[Olivier Giroud]] (France)<ref>{{cite news |first=Chris |last=Burke |title=Slick France end Iceland saga |url=https://www.uefa.com/uefaeuro/history/news/0253-0d81dede0cb1-2e38182395f1-1000--slick-france-end-iceland-saga/ |website=UEFA.com |publisher=Union of European Football Associations |date=3 July 2016 |access-date=3 July 2016 }}</ref>
 
-=== France vs Iceland ===
+'''Assistant referees:'''<ref name="referees"/>
+<br />Sander van Roekel ([[Royal Dutch Football Association|Netherlands]])
+<br />Erwin Zeinstra ([[Royal Dutch Football Association|Netherlands]])
+<br />'''Fourth official:'''
+<br />[[Milorad Mažić]] ([[Football Association of Serbia|Serbia]])
+<br />'''Additional assistant referees:'''
+<br />[[Pol van Boekel]] ([[Royal Dutch Football Association|Netherlands]])
+<br />Richard Liesveld ([[Royal Dutch Football Association|Netherlands]])
+<br />'''Reserve assistant referee:'''
+<br />Milovan Ristić ([[Football Association of Serbia|Serbia]])
+|}
 
+==Semi-finals==
 
-== Semi-finals ==
+===Portugal vs Wales===
+<section begin=i1 />{{Football box
+|date={{Start date|2016|7|6|df=y}}
+|time=21:00
+|team1={{fb-rt|POR}}
+|score={{score link|UEFA Euro 2016 knockout stage#Portugal vs Wales|2–0}}
+|report=https://www.uefa.com/uefaeuro/match/2017905/
+|team2={{fb|WAL}}
+|goals1=
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|50}}
+*[[Nani (footballer)|Nani]] {{goal|53}}
+|goals2=
+|stadium=[[Parc Olympique Lyonnais]], [[Décines-Charpieu]]
+|attendance=55,679<ref>{{cite web |url=http://www.uefa.com/newsfiles/euro/2016/2017905_fr.pdf |archive-url=https://web.archive.org/web/20160709115842/http://www.uefa.com/newsfiles/euro/2016/2017905_fr.pdf |url-status=dead |archive-date=9 July 2016 |title=Full Time Summary – Portugal v Wales |work=UEFA.com |publisher=Union of European Football Associations |date=6 July 2016 |access-date=6 July 2016}}</ref>
+|referee=[[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
+}}<section end=i1 />
 
+{| width=92%
+|-
+|{{Football kit
+ |pattern_la = _por16a
+ |pattern_b  = _por16A
+ |pattern_ra = _por16a
+ |pattern_sh = _por16a
+ |pattern_so = _por16A
+ |leftarm    = 15EE99
+ |body       = 15EE99
+ |rightarm   = 15EE99
+ |shorts     = 15EE99
+ |socks      = 15EE99
+ |title      = Portugal<ref name="por-wal_line-ups">{{cite web|url=http://www.uefa.com/newsfiles/euro/2016/2017905_lu.pdf|archive-url=https://web.archive.org/web/20160709115844/http://www.uefa.com/newsfiles/euro/2016/2017905_lu.pdf|url-status=dead|archive-date=9 July 2016|title=Tactical Line-ups – Portugal v Wales|website=UEFA.com |publisher=Union of European Football Associations |date=6 July 2016|access-date=6 July 2016}}</ref>
+}}
+|{{Football kit
+ |pattern_la = _wal16a
+ |pattern_b  = _wal16a
+ |pattern_ra = _wal16a
+ |pattern_sh = _paisdegales16a
+ |pattern_so = _paisdegales16a
+ |leftarm    = 313131
+ |body       = 313131
+ |rightarm   = 313131
+ |shorts     = 313131
+ |socks      = 313131
+ |title      = Wales<ref name="por-wal_line-ups"/>
+}}
+|}
 
-=== Portugal vs Wales ===
+{| style="width:100%;"
+|-
+| style="vertical-align:top; width:40%;"|
+{| style="font-size:90%" cellspacing="0" cellpadding="0"
+|-
+!width="25"| !!width="25"|
+|-
+|GK ||'''1''' ||[[Rui Patrício]]
+|-
+|RB ||'''21'''||[[Cédric Soares|Cédric]]
+|-
+|CB ||'''2''' ||[[Bruno Alves]] || {{yel|71}}
+|-
+|CB ||'''4''' ||[[José Fonte]]
+|-
+|LB ||'''5''' ||[[Raphaël Guerreiro]]
+|-
+|DM ||'''13'''||[[Danilo Pereira (Portuguese footballer)|Danilo]]
+|-
+|CM ||'''10'''||[[João Mário (footballer, born January 1993)|João Mário]]
+|-
+|CM ||'''23'''||[[Adrien Silva]] || || {{suboff|79}}
+|-
+|AM ||'''16'''||[[Renato Sanches]] || || {{suboff|74}}
+|-
+|CF ||'''17'''||[[Nani (footballer)|Nani]] || || {{suboff|86}}
+|-
+|CF ||'''7''' ||[[Cristiano Ronaldo]] ([[Captain (association football)|c]]) || {{yel|72}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|MF ||'''15'''||[[André Gomes]] || || {{subon|74}}
+|-
+|MF ||'''8''' ||[[João Moutinho]] || || {{subon|79}}
+|-
+|FW ||'''20'''||[[Ricardo Quaresma]] || || {{subon|86}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Fernando Santos (Portuguese footballer)|Fernando Santos]]
+|}
+|valign="top"|[[File:POR-WAL 2016-07-06.svg|300px]]
+|style="vertical-align:top; width:50%;"|
+{| style="font-size:90%; margin:auto;" cellspacing="0" cellpadding="0"
+|-
+!width=25| !!width=25|
+|-
+|GK ||'''1''' ||[[Wayne Hennessey]]
+|-
+|CB ||'''5''' ||[[James Chester]] || {{yel|62}}
+|-
+|CB ||'''19'''||[[James Collins (footballer, born 1983)|James Collins]] || || {{suboff|66}}
+|-
+|CB ||'''6''' ||[[Ashley Williams (footballer)|Ashley Williams]] ([[Captain (association football)|c]])
+|-
+|RWB||'''2''' ||[[Chris Gunter]]
+|-
+|LWB||'''3''' ||[[Neil Taylor (footballer)|Neil Taylor]]
+|-
+|DM ||'''16'''||[[Joe Ledley]] || || {{suboff|58}}
+|-
+|CM ||'''7''' ||[[Joe Allen (footballer, born 1990)|Joe Allen]] || {{yel|8}}
+|-
+|CM ||'''8''' ||[[Andy King (footballer, born 1988)|Andy King]]
+|-
+|CF ||'''9''' ||[[Hal Robson-Kanu]] || || {{suboff|63}}
+|-
+|CF ||'''11'''||[[Gareth Bale]] || {{yel|88}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|FW ||'''18'''||[[Sam Vokes]] || || {{subon|58}}
+|-
+|FW ||'''23'''||[[Simon Church]] || || {{subon|63}}
+|-
+|MF ||'''20'''||[[Jonny Williams]] || || {{subon|66}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Chris Coleman (footballer)|Chris Coleman]]
+|}
+|}
 
+{| style="width:100%; font-size:90%;"
+|
+'''Man of the Match:'''
+<br />[[Cristiano Ronaldo]] (Portugal)<ref>{{cite news |first=Atkin |last=John |title=Portugal reach EURO final as Wales fairy tale ends |url=https://www.uefa.com/uefaeuro/history/news/0253-0d81e2a4e79e-1fa42500c63d-1000--portugal-reach-euro-2016-final-as-wales-fairy-tale-ends/ |website=UEFA.com |publisher=Union of European Football Associations |date=6 July 2016 |access-date=6 July 2016 }}</ref>
 
-=== Germany vs France ===
+'''Assistant referees:'''<ref name="referees"/>
+<br />Mathias Klasenius ([[Swedish Football Association|Sweden]])
+<br />Daniel Wärnmark ([[Swedish Football Association|Sweden]])
+<br />'''Fourth official:'''
+<br />[[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+<br />'''Additional assistant referees:'''
+<br />[[Stefan Johannesson]] ([[Swedish Football Association|Sweden]])
+<br />[[Markus Strömbergsson]] ([[Swedish Football Association|Sweden]])
+<br />'''Reserve assistant referee:'''
+<br />Paweł Sokolnicki ([[Polish Football Association|Poland]])
+|}
 
+===Germany vs France===
+{{see also|France–Germany football rivalry}}
+<section begin=i2 />{{Football box
+|date={{Start date|2016|7|7|df=y}}
+|time=21:00
+|team1={{fb-rt|GER}}
+|score={{score link|UEFA Euro 2016 knockout stage#Germany vs France|0–2}}
+|report=https://www.uefa.com/uefaeuro/match/2017906/
+|team2={{fb|FRA|1974}}
+|goals1=
+|goals2=
+*[[Antoine Griezmann|Griezmann]] {{goal|45+2|pen.|72}}
+|stadium=[[Stade Vélodrome]], [[Marseille]]
+|attendance=64,078<ref>{{cite web |url=http://www.uefa.com/newsfiles/euro/2016/2017906_fr.pdf |archive-url=https://web.archive.org/web/20160709115845/http://www.uefa.com/newsfiles/euro/2016/2017906_fr.pdf |url-status=dead |archive-date=9 July 2016 |title=Full Time Summary – Germany v France |work=UEFA.com |publisher=Union of European Football Associations |date=7 July 2016 |access-date=7 July 2016}}</ref>
+|referee=[[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
+}}<section end=i2 />
 
-== Final ==
+{| width=92%
+|-
+|{{Football kit
+ |pattern_la = _ger16h
+ |pattern_b  = _ger16h
+ |pattern_ra = _ger16h
+ |pattern_sh = _ger16h
+ |pattern_so = _ger16h
+ |leftarm    = FFFFFF
+ |body       = FFFFFF
+ |rightarm   = FFFFFF
+ |shorts     = 000000
+ |socks      = 000000
+ |title      = Germany<ref name="ger-fra_line-ups">{{cite web|url=http://www.uefa.com/newsfiles/euro/2016/2017906_lu.pdf|archive-url=https://web.archive.org/web/20160709115848/http://www.uefa.com/newsfiles/euro/2016/2017906_lu.pdf|url-status=dead|archive-date=9 July 2016|title=Tactical Line-ups – Germany v France|website=UEFA.com |publisher=Union of European Football Associations |date=7 July 2016|access-date=7 July 2016}}</ref>
+}}
+|{{Football kit
+ |pattern_la = _fra16h
+ |pattern_b  = _fra16H
+ |pattern_ra = _fra16h
+ |pattern_sh = _fra16h
+ |pattern_so = _fra16h
+ |leftarm    = 12366B
+ |body       = 115AB9
+ |rightarm   = 12366B
+ |shorts     = 0000FF
+ |socks      = FF0000
+ |title      = France<ref name="ger-fra_line-ups"/>
+}}
+|}
 
+{| style="width:100%;"
+|-
+| style="vertical-align:top; width:40%;"|
+{| style="font-size:90%" cellspacing="0" cellpadding="0"
+|-
+!width="25"| !!width="25"|
+|-
+|GK ||'''1''' ||[[Manuel Neuer]]
+|-
+|RB ||'''21'''||[[Joshua Kimmich]]
+|-
+|CB ||'''17'''||[[Jérôme Boateng]] || || {{suboff|61}}
+|-
+|CB ||'''4''' ||[[Benedikt Höwedes]]
+|-
+|LB ||'''3''' ||[[Jonas Hector]]
+|-
+|CM ||'''14'''||[[Emre Can]] || {{yel|36}} || {{suboff|67}}
+|-
+|CM ||'''7''' ||[[Bastian Schweinsteiger]] ([[Captain (association football)|c]]) || {{yel|45+1}} || {{suboff|79}}
+|-
+|RW ||'''8''' ||[[Mesut Özil]] || {{yel|45+1}}
+|-
+|AM ||'''18'''||[[Toni Kroos]]
+|-
+|LW ||'''11'''||[[Julian Draxler]] || {{yel|50}}
+|-
+|CF ||'''13'''||[[Thomas Müller]]
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|DF ||'''2''' ||[[Shkodran Mustafi]] || || {{subon|61}}
+|-
+|MF ||'''19'''||[[Mario Götze]] || || {{subon|67}}
+|-
+|MF ||'''20'''||[[Leroy Sané]] || || {{subon|79}}
+|-
+|colspan=3|'''Manager:'''
+|-
+|colspan=3|[[Joachim Löw]]
+|}
+|valign="top"|[[File:GER-FRA 2016-07-07.svg|300px]]
+|style="vertical-align:top; width:50%;"|
+{| style="font-size:90%; margin:auto;" cellspacing="0" cellpadding="0"
+|-
+!width=25| !!width=25|
+|-
+|GK ||'''1''' ||[[Hugo Lloris]] ([[Captain (association football)|c]])
+|-
+|RB ||'''19'''||[[Bacary Sagna]]
+|-
+|CB ||'''21'''||[[Laurent Koscielny]]
+|-
+|CB ||'''22'''||[[Samuel Umtiti]]
+|-
+|LB ||'''3''' ||[[Patrice Evra]] || {{yel|43}}
+|-
+|CM ||'''15'''||[[Paul Pogba]]
+|-
+|CM ||'''14'''||[[Blaise Matuidi]]
+|-
+|RW ||'''18'''||[[Moussa Sissoko]]
+|-
+|AM ||'''7''' ||[[Antoine Griezmann]] || || {{suboff|90+2}}
+|-
+|LW ||'''8''' ||[[Dimitri Payet]] || || {{suboff|71}}
+|-
+|CF ||'''9''' ||[[Olivier Giroud]] || || {{suboff|78}}
+|-
+|colspan=3|'''Substitutions:'''
+|-
+|MF ||'''5''' ||[[N'Golo Kanté]] || {{yel|75}} || {{s
 
-== References ==
+### Fußball-Europameisterschaft 2016/Finalrunde (de, Wikitext, abgerufen 2026-12-17)
+URL: https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde
 
+ GAST pattern_sh = 
+| GAST pattern_so = _belg16A
+| GAST leftarm    = ade9fc
+| GAST body       = ade9fc
+| GAST rightarm   = ade9fc
+| GAST shorts     = 000000
+| GAST socks      = ade9fc
+}}
 
-== External links ==
-UEFA Euro 2016 official history
+=== {{Anker|Deutschland – Italien}} Deutschland – Italien 1:1 n. V. (1:1, 0:0), 6:5 i. E. ===
+{{Fußball Gruppenspiel
+| HEIM NAME      = '''Deutschland'''
+| GAST NAME      = Italien
+| HEIM FLAGGE    = DEU
+| GAST FLAGGE    = ITA
+| SPIELTAG       = 3. Viertelfinale
+| ORT            = [[Bordeaux]] ([[Stade Matmut-Atlantique|Stade de Bordeaux]])
+| DATUM          = 2. Juli 2016 um 21:00 Uhr
+| ZUSCHAUER      = 38.764
+| SCHIEDSRICHTER = [[Viktor Kassai]] ({{HUN}})
+| SPIELBERICHT   = https://de.uefa.com/newsfiles/euro/2016/2017903_fr.pdf
+| HEIM SPIELER   = [[Manuel Neuer]] {{Kapitän}} <small>bis zur 16.</small> – [[Benedikt Höwedes]], [[Jérôme Boateng]], [[Mats Hummels]], [[Jonas Hector]] – [[Joshua Kimmich]], [[Sami Khedira]] (16. [[Bastian Schweinsteiger]] {{Kapitän}} <small>ab Einwechselung</small>), [[Toni Kroos]], [[Mesut Özil]] – [[Thomas Müller]], [[Mario Gómez]] (72. [[Julian Draxler]])
+| HEIM TRAINER   = [[Joachim Löw]]
+| GAST SPIELER   = [[Gianluigi Buffon]] {{Kapitän}} – [[Andrea Barzagli]], [[Leonardo Bonucci]], [[Giorgio Chiellini]] (120. [[Simone Zaza]]) – [[Alessandro Florenzi]] (86. [[Matteo Darmian]]), [[Stefano Sturaro]], [[Marco Parolo]], [[Emanuele Giaccherini]], [[Mattia De Sciglio]] – [[Graziano Pellè]], [[Éder Citadin Martins|Éder]] (108. [[Lorenzo Insigne]])
+| GAST TRAINER   = [[Antonio Conte]]
+| HEIM TORE      = {{Tor}} 1:0 Özil (65.)
+| HEIM ELFMETER =<br />{{Straftor}} 1:1 Kroos<br /><br />{{Straffehl}} Buffon hält gegen Müller<br /><br />{{Straffehl}} Özil schießt gegen den Pfosten<br /><br />{{Straftor}} 2:2 Draxler<br /><br />{{Straffehl}} Schweinsteiger schießt drüber<br /><br />{{Straftor}} 3:3 Hummels<br /><br />{{Straftor}} 4:4 Kimmich<br /><br />{{Straftor}} 5:5 Boateng<br /><br />{{Straftor}} 6:5 Hector
+| HEIM GELBE KARTEN = Hummels (90.), Schweinsteiger (112.)
+| GAST TORE      =<br />{{Tor|3=SS}} 1:1 Bonucci (78., Handelfmeter)
+| GAST ELFMETER = {{Straftor}} 0:1 Insigne<br /><br />{{Straffehl}} Zaza schießt drüber<br /><br />{{Straftor}} 1:2 Barzagli<br /><br />{{Straffehl}} Pellè schießt vorbei<br /><br />{{Straffehl}} Neuer hält gegen Bonucci<br /><br />{{Straftor}} 2:3 Giaccherini<br /><br />{{Straftor}} 3:4 Parolo<br /><br />{{Straftor}} 4:5 De Sciglio<br /><br />{{Straffehl}} Neuer hält gegen Darmian
+| GAST GELBE KARTEN = Sturaro (56.), De Sciglio (57.), Parolo (59.), Pellè (91.), Giaccherini (103.)
+| AUFSTELLUNGSPLAN = GER-ITA 2016-07-02.svg
+| PLAYER OF THE MATCH = [[Manuel Neuer]] (Deutschland)
+| HEIM pattern_la = _ger16h
+| HEIM pattern_b  = _ger16h
+| HEIM pattern_ra = _ger16h
+| HEIM pattern_sh = _ger16h
+| HEIM pattern_so = _ger16t
+| HEIM leftarm    = FFFFFF
+| HEIM body       = FFFFFF
+| HEIM rightarm   = FFFFFF
+| HEIM shorts     = 000000
+| HEIM socks      = FFFFFF
+| GAST pattern_la = _ita16h
+| GAST pattern_b  = _ita16home
+| GAST pattern_ra = _ita16h
+| GAST pattern_sh =
+| GAST pattern_so = _ita16h
+| GAST leftarm    = 113ED7
+| GAST body       = 113ED7
+| GAST rightarm   = 113ED7
+| GAST shorts     = FFFFFF
+| GAST socks      = 113ED7
+}}
+
+Deutschland und Italien galten laut Experten als die Mannschaften, die im Laufe des Turniers am meisten überzeugen konnten. Italien begann sehr engagiert und presste hoch, sodass die deutsche Nationalmannschaft kaum Zugriff im Mittelfeld fand und ihr Passspiel nicht wie gewohnt aufziehen konnte. Im Laufe der ersten Halbzeit erarbeitete sich Deutschland mehr Spielanteile, jedoch mit wenigen Torchancen. Ein Treffer durch den bereits früh eingewechselten Bastian Schweinsteiger wurde wegen eines Offensiv-Fouls nicht anerkannt (27.). Italien blieb durch lange Bälle in die Spitze immer wieder gefährlich. Im Laufe der zweiten Halbzeit erarbeitete sich Deutschland die 1:0-Führung durch Mesut Özil (65.). Mario Gómez, der schon das 1:0 eingeleitet hatte, scheiterte mit einem Hackenschuss (68.). Nach einem Handspiel durch Jérôme Boateng konnte Leonardo Bonucci per Elfmeter zum 1:1 ausgleichen (78.). In der Verlängerung war das Spiel weiterhin von Taktik geprägt. Im Elfmeterschießen scheiterten mit Simone Zaza,&nbsp;Thomas Müller, Mesut Özil, Graziano Pellè, Leonardo Bonucci, Bastian Schweinsteiger und Matteo Darmian sieben Schützen – so viele wie nie zuvor bei einem [[Fußball-Europameisterschaft/Rekorde#Elfmeterschießen|EM-Elfmeterschießen]]. Jonas Hector verwandelte den entscheidenden Elfmeter, womit Deutschland nach neun Turnierspielen bei einer EM oder WM erstmals Italien ausschalten konnte.<ref>{{Internetquelle |url=http://www.bundesliga.de/de/liga/news/deutschland-spielbericht-deutschland-italien-em2016-euro2016-noblsp.jsp |titel=Deutschland - Italien {{!}} Spielbericht Deutschland - Italien {{!}} EM 2016 {{!}} DFB-Team |hrsg=[[Die Liga – Fußballverband|DFL]] |werk=bundesliga.de |datum=2016-07-02 |abruf=2016-07-11 |archiv-datum=2016-07-11 |archiv-url=https://web.archive.org/web/20160711130358/http://www.bundesliga.de/de/liga/news/deutschland-spielbericht-deutschland-italien-em2016-euro2016-noblsp.jsp |offline=ja}}</ref>
+
+Die italienische Nationalmannschaft spielte in Trauerflor, da neun Landsleute bei der [[Geiselnahme in Dhaka 2016|Geiselnahme in Dhaka]] getötet wurden.
+
+=== {{Anker|Frankreich – Island}} Frankreich – Island 5:2 (4:0) ===
+{{Fußball Gruppenspiel
+| HEIM NAME      = '''Frankreich'''
+| GAST NAME      = Island
+| HEIM FLAGGE    = FRA
+| GAST FLAGGE    = ISL
+| SPIELTAG       = 4. Viertelfinale
+| ORT            = [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]] ([[Stade de France]])
+| DATUM          = 3. Juli 2016 um 21:00 Uhr
+| ZUSCHAUER      = 76.833
+| SCHIEDSRICHTER = [[Björn Kuipers]] ({{NLD}})
+| SPIELBERICHT   = https://de.uefa.com/newsfiles/euro/2016/2017904_fr.pdf
+| HEIM SPIELER   = [[Hugo Lloris]] {{Kapitän}} – [[Bacary Sagna]], [[Samuel Umtiti]], [[Laurent Koscielny]] (72. [[Eliaquim Mangala]]), [[Patrice Evra]] – [[Paul Pogba]], [[Blaise Matuidi]] – [[Moussa Sissoko]], [[Antoine Griezmann]], [[Dimitri Payet]] (80. [[Kingsley Coman]]) – [[Olivier Giroud]] (60. [[André-Pierre Gignac]])
+| HEIM TRAINER   = [[Didier Deschamps]]
+| GAST SPIELER   = [[Hannes Þór Halldórsson]] – [[Birkir Már Sævarsson]], [[Kári Árnason (Fußballspieler, 1982)|Kári Árnason]] (46. [[Sverrir Ingi Ingason]]), [[Ragnar Sigurðsson]], [[Ari Freyr Skúlason]] – [[Jóhann Berg Guðmundsson]], [[Aron Gunnarsson]] {{Kapitän}}, [[Gylfi Sigurðsson]], [[Birkir Bjarnason]] – [[Kolbeinn Sigþórsson]] (83. [[Eiður Guðjohnsen]]), [[Jón Daði Böðvarsson]] (46. [[Alfreð Finnbogason]])
+| GAST TRAINER   = [[Lars Lagerbäck]] ({{SWE}})
+| HEIM TORE      = {{Tor}} 1:0 Giroud (12.)<br />{{Tor}} 2:0 Pogba (19.)<br />{{Tor}} 3:0 Payet (43.)<br />{{Tor}} 4:0 Griezmann (45.)<br /><br />{{Tor}} 5:1 Giroud (59.)
+| HEIM GELBE KARTEN = Umtiti (75.)
+| GAST TORE      =<br /><br /><br /><br />{{Tor}} 4:1 Sigþórsson (56.)<br /><br />{{Tor}} 5:2 Bjarnason (84.)
+| GAST GELBE KARTEN = Bjarnason (58.)
+| AUFSTELLUNGSPLAN = FRA-ISL_2016-07-03.svg
+| PLAYER OF THE MATCH = [[Olivier Giroud]] (Frankreich)
+| HEIM pattern_la = _fra16h
+| HEIM pattern_b  = _fra16h
+| HEIM pattern_ra = _fra16h
+| HEIM pattern_sh = _fra16h
+| HEIM pattern_so = 
+| HEIM leftarm    = 12366B
+| HEIM body       = 115AB9
+| HEIM rightarm   = 12366B
+| HEIM shorts     = 0000FF
+| HEIM socks      = FF0000
+| GAST pattern_la = _ijsland16a
+| GAST pattern_b  = _ijsland16a
+| GAST pattern_ra = _ijsland16a
+| GAST pattern_sh = 
+| GAST pattern_so = _ijsland16a
+| GAST leftarm    = FFFFFF
+| GAST body       = FFFFFF
+| GAST rightarm   = FFFFFF
+| GAST shorts     = FFFFFF
+| GAST socks      = FFFFFF
+}}
+
+== {{Anker|Halbfinale}} Halbfinale ==
+=== {{Anker|Portugal – Wales}} Portugal – Wales 2:0 (0:0) ===
+{{Fußball Gruppenspiel
+| HEIM NAME      = '''Portugal'''
+| GAST NAME      = Wales
+| HEIM FLAGGE    = PRT
+| GAST FLAGGE    = WAL
+| SPIELTAG       = 1. Halbfinale
+| ORT            = [[Décines-Charpieu]] ([[Parc Olympique Lyonnais|Stade de Lyon]])
+| DATUM          = 6. Juli 2016 um 21:00 Uhr
+| ZUSCHAUER      = 55.679
+| SCHIEDSRICHTER = [[Jonas Eriksson (Schiedsrichter)|Jonas Eriksson]] ({{SWE}})
+| SPIELBERICHT   = https://de.uefa.com/newsfiles/euro/2016/2017905_fr.pdf
+| HEIM SPIELER   = [[Rui Patrício]] – [[Cédric Soares|Cédric]], [[Bruno Alves]], [[José Fonte]], [[Raphaël Guerreiro]] – [[Danilo Pereira]] – [[João Mário (Fußballspieler, Januar 1993)|João Mário]], [[Adrien Silva]] (79. [[João Moutinho]]) – [[Renato Sanches]] (74. [[André Gomes]]) – [[Nani]] (87. [[Ricardo Quaresma]]), [[Cristiano Ronaldo]] {{Kapitän}}
+| HEIM TRAINER   = [[Fernando Santos (Fußballtrainer)|Fernando Santos]]
+| GAST SPIELER   = [[Wayne Hennessey]] – [[Chris Gunter]], [[James Chester]], [[James Collins (Fußballspieler, 1983)|James Collins]] (66. [[Jonny Williams]]), [[Ashley Williams (Fußballspieler, 1984)|Ashley Williams]] {{Kapitän}}, [[Neil Taylor]] – [[Joe Ledley]] (57. [[Sam Vokes]]) – [[Joe Allen (Fußballspieler, 1990)|Joe Allen]], [[Andy King (Fußballspieler, 1988)|Andy King]] – [[Hal Robson-Kanu]] (63. [[Simon Church]]), [[Gareth Bale]]
+| GAST TRAINER   = [[Chris Coleman (Fußballspieler)|Chris Coleman]]
+| HEIM TORE = {{Tor}} 1:0 Cristiano Ronaldo (50.)<br />{{Tor}} 2:0 Nani (53.)
+| HEIM GELBE KARTEN = Alves (71.), Cristiano Ronaldo (72.)
+| GAST GELBE KARTEN = Allen (8.), Chester (62.), Bale (88.)
+| AUFSTELLUNGSPLAN = POR-WAL 2016-07-06.svg
+| PLAYER OF THE MATCH = [[Cristiano Ronaldo]] (Portugal)
+| HEIM pattern_la = _por16a
+| HEIM pattern_b  = _por16a
+| HEIM pattern_ra = _por16a
+| HEIM pattern_sh = _por16a
+| HEIM pattern_so = _por16a
+| HEIM leftarm    = 000000
+| HEIM body       = 000000
+| HEIM rightarm   = 000000
+| HEIM shorts     = 153873
+| HEIM socks      = 003029
+| GAST pattern_la = _wal16a
+| GAST pattern_b  = _wal16a
+| GAST pattern_ra = _wal16a
+| GAST pattern_sh = _welsh16a
+| GAST pattern_so = _welsh16a
+| GAST leftarm    = 444444
+| GAST body       = 444444
+| GAST rightarm   = 444444
+| GAST shorts     = 000000
+| GAST socks      = 191919
+}}
+Portugal und Wales spielten beide in Auswärtstrikots, da das dunkle Rot des portugiesischen Heimtrikots den dunklen Farben des walisischen Auswärtstrikots zu ähnlich sah.
+
+=== {{Anker|Deutschland – Frankreich}} Deutschland – Frankreich 0:2 (0:1) ===
+{{Fußball Gruppenspiel
+| HEIM NAME      = Deutschland
+| GAST NAME      = '''Frankreich'''
+| HEIM FLAGGE    = DEU
+| GAST FLAGGE    = FRA
+| SPIELTAG       = 2. Halbfinale
+| ORT            = [[Marseille]] ([[Stade Vélodrome]])
+| DATUM          = 7. Juli 2016 um 21:00 Uhr
+| ZUSCHAUER      = 64.078
+| SCHIEDSRICHTER = [[Nicola Rizzoli]] ({{ITA}})
+| SPIELBERICHT   = https://de.uefa.com/newsfiles/euro/2016/2017906_fr.pdf
+| HEIM SPIELER   = [[Manuel Neuer]] – [[Joshua Kimmich]], [[Jérôme Boateng]] (61. [[Shkodran Mustafi]]), [[Benedikt Höwedes]], [[Jonas Hector]] – [[Emre Can]] (67. [[Mario Götze]]), [[Bastian Schweinsteiger]] {{Kapitän}} (79. [[Leroy Sané]]) – [[Mesut Özil]], [[Toni Kroos]], [[Julian Draxler]] – [[Thomas Müller]]
+| HEIM TRAINER   = [[Joachim Löw]]
+| GAST SPIELER   = [[Hugo Lloris]] {{Kapitän}} – [[Bacary Sagna]], [[Laurent Koscielny]], [[Samuel Umtiti]], [[Patrice Evra]] – [[Paul Pogba]], [[Blaise Matuidi]] – [[Moussa Sissoko]], [[Antoine Griezmann]] (90.+2′ [[Yohan Cabaye]]), [[Dimitri Payet]] (71. [[N’Golo Kanté]]) – [[Olivier Giroud]] (78. [[André-Pierre Gignac]])
+| GAST TRAINER   = [[Didier Deschamps]]
+| HEIM GELBE KARTEN = Can (36.), Schweinsteiger (45.+1′), Özil (45.+1′), Draxler (50.)
+| GAST TORE      = {{Tor|3=SS}} 0:1 Griezmann (45.+2′, Handelfmeter)<br />{{Tor}} 0:2 Griezmann (72.)
+| GAST GELBE KARTEN = Evra (43.), Kanté (75.)
+| AUFSTELLUNGSPLAN = GER-FRA_2016-07-07.svg
+| PLAYER OF THE MATCH = [[Antoine Griezmann]] (Frankreich)
+| HEIM pattern_la = _ger16h
+| HEIM pattern_b  = _ger16h
+| HEIM pattern_ra = _ger16h
+| HEIM pattern_sh = _ger16h
+| HEIM pattern_so = _ger16h
+| HEIM leftarm    = FFFFFF
+| HEIM body       = FFFFFF
+| HEIM rightarm   = FFFFFF
+| HEIM shorts     = 000000
+| HEIM socks      = 000000
+| GAST pattern_la = _fra16h
+| GAST pattern_b  = _fra16h
+| GAST pattern_ra = _fra16h
+| GAST pattern_sh = _fra16h
+| GAST pattern_so = 
+| GAST leftarm    = 12366B
+| GAST body       = 115AB9
+| GAST rightarm   = 12366B
+| GAST shorts     = 0000FF
+| GAST socks      = FF0000
+}}
+Die französische Nationalmannschaft startete druckvoll in die Partie und drängte Deutschland zusehends in die Defensive. Nach einer Kombination hatte Antoine Griezmann die erste gefährliche Torchance des Spiels (7.). Nach zehn Minuten fand die deutsche Nationalmannschaft immer besser in die Partie und kontrollierte fortan das Spielgeschehen. Torchancen durch Emre Can (14.) und Bastian Schweinsteiger (26.) konnten jedoch nicht genutzt werden. In der Nachspielzeit der ersten Hälfte bekam die französische Nationalmannschaft nach einem Eckball einen Handelfmeter, verursacht durch Bastian Schweinsteiger, zugesprochen. Diesen konnte Antoine Griezmann zum 1:0 verwerten (45.+2′). In der zweiten Halbzeit kontrollierte Deutschland das Spiel weiter und Frankreich lauerte auf Konter. Nach einer Fehlerkette im deutschen Strafraum erzielte Frankreich das 2:0 (72.). Torschütze war erneut Antoine Griezmann mit seinem nunmehr sechsten Turniertreffer. In der verbleibenden Spielzeit konnte sich die deutsche Nationalmannschaft noch einige nennenswerte Chancen erspielen, wie beispielsweise einen Pfostenschuss durch Joshua Kimmich (74.). Doch diese führten nicht mehr zum Torerfolg. Frankreich zog in sein fünftes Finale bei einem großen Turnier (WM oder EM) ein.<ref>{{Internetquelle |url=http://www.kicker.de/news/fussball/em/spielplan/europameisterschaft/2016/6/2394944/spielbericht_deutschland_frankreich.html |titel=Doppelpacker Griezmann schickt DFB-Elf nach Hause: Deutschland - Frankreich 0:2 (0:1) |hrsg=[[Kicker-Sportmagazin]] |werk=kicker.de |datum=2016-07-07 |abruf=2016-07-08}}</ref>
+
+== {{Anker|Finale}} Finale ==
+=== {{Anker|Portugal – Frankreich}} Portugal – Frankreich 1:0 n.&nbsp;V. ===
+{{Fußball Gruppenspiel
+| HEIM NAME      = '''Portugal'''
+| GAST NAME      = Frankreich
+| HEIM FLAGGE    = PRT
+| GAST FLAGGE    = FRA
+| SPIELTAG       = Finale
+| ORT            = [[Saint-Denis (Seine-Saint-Denis)|Saint-Denis]] ([[Stade de France]])
+| DATUM          = 10. Juli 2016 um 21:00 Uhr
+| ZUSCHAUER      = 75.868
+| SCHIEDSRICHTER = [[Mark Clattenburg]] ({{ENG}})
+| SPIELBERICHT   = https://de.uefa.com/newsfiles/euro/2016/2017907_fr.pdf
+| HEIM SPIELER   = [[Rui Patrício]] – [[Cédric Soares|Cédric]], [[Pepe (Fußballspieler, 1983)|Pepe]], [[José Fonte]], [[Raphaël Guerreiro]] – [[William Carvalho]] – [[Renato Sanches]] (79. [[Éder (Fußballspieler, 1987)|Éder]]), [[Adrien Silva]] (66. [[João Moutinho]]), [[João Mário (Fußballspieler, Januar 1993)|João Mário]] – [[Nani]], [[Cristiano Ronaldo]] {{Kapitän}} (25. [[Ricardo Quaresma]])
+| HEIM TRAINER   = [[Fernando Santos (Fußballtrainer)|Fernando Santos]]
+| GAST SPIELER   = [[Hugo Lloris]] {{Kapitän}} – [[Bacary Sagna]], [[Laurent Koscielny]], [[Samuel Umtiti]], [[Patrice Evra]] – [[Moussa Sissoko]] (110. [[Anthony Martial]]), [[Paul Pogba]], [[Blaise Matuidi]], [[Dimitri Payet]] (58. [[Kingsley Coman]]) – [[Antoine Griezmann]], [[Olivier Giroud]] (78. [[André-Pierre Gignac]])
+| GAST TRAINER   = [[Didier Deschamps]]
+| HEIM TORE      = {{Tor}} 1:0 Éder (109.)
+| HEIM GELBE KARTEN = Cédric (34.), Mário (62.), Guerreiro (92.), W. Carvalho (95.), Fonte (119.), Patrício (120.+3′)
+| GAST GELBE KARTEN = Umtiti (80.), Matuidi (97.), Koscielny (107.), Pogba (115.)
+| AUFSTELLUNGSPLAN = POR-FRA 2016-07-10.svg
+| PLAYER OF THE MATCH = [[Pepe (Fußballspieler, 1983)|Pepe]] (Portugal)
+| HEIM pattern_la = _por16h
+| HEIM pattern_b  = _por16H
+| HEIM pattern_ra = _por16h
+| HEIM pattern_sh = _green_stripes
+| HEIM pattern_so = _por16h
+| HEIM leftarm    = FF0000
+| HEIM body       = FF0000
+| HEIM rightarm   = FF0000
+| HEIM shorts     = FF0000
+| HEIM socks      = 008000
+| GAST pattern_la = _fra16h
+| GAST pattern_b  = _fra16h
+| GAST pattern_ra = _fra16h
+| GAST pattern_sh = _fra16h
+| GAST pattern_so = _liverpool0405h
+| GAST leftarm    = 12366B
+| GAST body       = 115AB9
+| GAST rightarm   = 12366B
+| GAST shorts     = 0000FF
+| GAST socks      = FF0000
+}}
+
+Die Portugiesen schafften es zuerst nicht, ordentlich in das Spiel zu finden, was sich durch die Hektik im portugiesischen Spiel zeigte. Dazu kam noch, dass Cristiano Ronaldo nach einem heftigen Zusammenprall mit Payet (8.) in der 25. Minute ausgewechselt werden musste. Innerhalb der ersten Hälfte konnte sich Portugal jedoch wieder ordnen und bekam mehr Kontrolle in sein Spiel. Bei den Franzosen stach vor allem Moussa Sissoko heraus, der sich mehrere Male vor Patrício blicken ließ und auch sonst ein gutes Spiel zeigte. Frankreich wies eine geringe Chancenverwertung auf. Obwohl die französische Mannschaft das Spiel bis zu den letzten 15 Minuten offensiv gänzlich dominierte, schaffte sie es trotz Großchancen, z. B. des Kopfballs von Griezmann (66.), des Distanzschusses von Sissoko (84.) oder des Pfostenschusses aus fünf Metern durch den eingewechselten Gignac (90+2′) nicht, den Ball im Tor der Portugiesen unterzubringen. Nachdem letztere schon seit der 75. Minute auch offensiv agiert hatten, machten sie in der Verlängerung genau so weiter. Nach dem Kopfball von Éder (104.), den Lloris noch abwehren konnte, und dem Lattenschuss von Raphaël Guerreiro per Freistoß schaffte es Éder, den Ball aus 24 Metern flach genau in die linke Ecke zu schießen (109.), was die Führung erbrachte und wodurch Portugal das Finale für sich entscheiden konnte.
+
+== Einzelnachweise ==
+<references />
+
+{{Navigationsleiste Spiele Fußball-Europameisterschaft 2016}}
+
+{{SORTIERUNG:Fussball-Europameisterschaft 2016 Finalrunde}}
+[[Kategorie:Fußball-Europameisterschaft 2016|Finalrunde]]

@@ -23,6 +23,11 @@ Repo: `janniklas2501-coder/footyinfos-bot`, Branch `main`. Alles auf Deutsch mel
    - **footy:** Mit WebSearch die genauen Titel der Wikipedia-Artikel zum Spiel finden: eigener Spielartikel, sonst
      Turnier-/Saisonartikel mit Abschnitt (`de:Titel#Abschnitt`). Möglichst 1 deutscher + 1 englischer Artikel, z. B.
      `de:Fußball-Weltmeisterschaft 2014/Finale|en:2014 FIFA World Cup final`.
+     **Immer zusätzlich die Spielbox als Wikitext** – nur dort stehen Aufstellung, Rückennummern, Trikotfarben, Torminuten und
+     das Elfmeterschießen (deutsch sogar mit „hält gegen“ / „Pfosten“ / „drüber“ / „vorbei“ und Zwischenstand = echte Reihenfolge):
+     `raw:de:<Artikel>#<Abschnitt>` und `raw:en:<Artikel>#<Abschnitt>`, z. B.
+     `de:Fußball-Europameisterschaft 2016/Finalrunde#Deutschland – Italien|raw:en:UEFA Euro 2016 knockout stage#Germany vs Italy|raw:de:Fußball-Europameisterschaft 2016/Finalrunde#Deutschland – Italien`.
+     Was die Animation nicht exakt kann (z. B. Elfmeter „vorbei“ – es gibt nur `over`), nicht animieren (nicht in `from`/`to`), nur erzählen.
    - **darts:** `refs` aus Schritt 2 nehmen (leer lassen geht auch).
    - Starten: `gh api -X POST repos/janniklas2501-coder/footyinfos-bot/actions/workflows/quellen.yml/dispatches -f ref=main -f 'inputs[channel]=<ch>' -f 'inputs[refs]=<refs>'`
    - Warten bis fertig (`gh run list -R janniklas2501-coder/footyinfos-bot -w quellen.yml -L 1`, ca. 1 Minute), dann `git pull`.

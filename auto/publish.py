@@ -1,8 +1,11 @@
-"""Video ins öffentliche Repo legen und über Buffer für TikTok zur festen Uhrzeit planen.
+"""Video direkt zu Buffer hochladen und für TikTok zur festen Uhrzeit planen.
 
-python auto/publish.py out/   (ENV: BUFFER_API_KEY, VIDEOS_TOKEN, GITHUB_USER, DRY_RUN=1 für Test)
+python auto/publish.py out/   (ENV: BUFFER_API_KEY, DRY_RUN=1 für Test)
+Der API-Schlüssel braucht die Rechte assets:write und assets:read.
+Nur falls Buffer den Upload verweigert (Schlüssel ohne diese Rechte) und VIDEOS_TOKEN gesetzt ist,
+wird wie früher über das öffentliche Repo footyinfos-videos gegangen.
 """
-import datetime as dt, glob, json, os, shutil, subprocess, sys, time, urllib.request
+import base64, datetime as dt, glob, json, os, shutil, subprocess, sys, time, urllib.error, urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -72,13 +75,44 @@ def tiktok_channel(name=None):
                     % json.dumps(o["id"]))["channels"]
         for c in chans:
             if c["service"].lower() == "tiktok":
+                c["organizationId"] = o["id"]
                 found.append(c)
                 if name in c["name"].lower().replace(" ", ""):
                     return c
     raise RuntimeError(f"Kein TikTok-Kanal mit '{name}' in Buffer gefunden: {[c['name'] for c in found]}")
 
 
+def buffer_upload(src, name, org_id):
+    """Video direkt auf Buffers Server laden (tus, ein Request bis 100 MB) und warten, bis es fertig ist."""
+    data = open(src, "rb").read()
+    if len(data) >= 100 * 1024 * 1024:
+        raise RuntimeError(f"Video zu groß für Einzel-Upload: {len(data) / 1e6:.0f} MB")
+    b64 = lambda v: base64.b64encode(v.encode()).decode()
+    req = urllib.request.Request("https://uploads.buffer.com/uploads", data=data, method="POST", headers={
+        "Authorization": f"Bearer {os.environ['BUFFER_API_KEY']}",
+        "Tus-Resumable": "1.0.0",
+        "Content-Type": "application/offset+octet-stream",
+        "Upload-Length": str(len(data)),
+        "Upload-Metadata": f"filename {b64(name)},organizationId {b64(org_id)}",
+    })
+    asset = json.load(urllib.request.urlopen(req, timeout=300))
+    aid = asset["id"]
+    print(f"Buffer-Upload: {aid} ({asset.get('status')})")
+    wait, waited = 5, 0
+    while asset.get("status") != "ready":
+        if asset.get("status") == "failed":
+            raise RuntimeError(f"Buffer konnte das Video nicht verarbeiten (Asset {aid})")
+        if waited > 600:
+            raise RuntimeError(f"Buffer verarbeitet das Video nach 10 Minuten immer noch (Asset {aid})")
+        time.sleep(wait); waited += wait; wait = min(wait * 2, 60)
+        edges = gql('query { assets(input: {organizationId: %s, ids: [%s]}) { edges { node { id status type } } } }'
+                    % (json.dumps(org_id), json.dumps(aid)))["assets"]["edges"]
+        asset = edges[0]["node"] if edges else asset
+    return aid
+
+
 def upload_video(src, name):
+    """Alter Weg (Fallback): Video ins öffentliche Repo footyinfos-videos legen und per URL an Buffer geben."""
     tok = os.environ["VIDEOS_TOKEN"]
     d = "/tmp/videos_repo"
     shutil.rmtree(d, ignore_errors=True)
@@ -124,23 +158,33 @@ def main():
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return
     caption = f"{plan.get('caption') or plan['title']}\n\n{hashtags(plan)}".strip()[:2150]
     dry = os.environ.get("DRY_RUN") == "1"
-    if not dry and not (os.environ.get("BUFFER_API_KEY") and os.environ.get("VIDEOS_TOKEN")):
-        print("BUFFER_API_KEY oder VIDEOS_TOKEN fehlt – nur Testlauf.")
+    if not dry and not os.environ.get("BUFFER_API_KEY"):
+        print("BUFFER_API_KEY fehlt – nur Testlauf.")
         dry = True
-    url, post_id = None, None
+    url, asset_id, post_id = None, None, None
     if not dry:
-        url = upload_video(f"{out}/video.mp4", f"{key}{SUFFIX}.mp4")
         ch = tiktok_channel()
+        fname = f"{key}{SUFFIX}.mp4"
+        try:
+            asset_id = buffer_upload(f"{out}/video.mp4", fname, ch["organizationId"])
+            video = "id: %s" % json.dumps(asset_id)
+        except urllib.error.HTTPError as e:
+            if e.code not in (401, 403) or not os.environ.get("VIDEOS_TOKEN"):
+                raise RuntimeError(f"Buffer-Upload fehlgeschlagen: HTTP {e.code} {e.read()[:300]!r}")
+            print(f"::warning::Buffer-Upload verweigert (HTTP {e.code}) – API-Schlüssel braucht assets:write. "
+                  "Nutze vorerst den alten Weg über footyinfos-videos.")
+            url = upload_video(f"{out}/video.mp4", fname)
+            video = "url: %s" % json.dumps(url)
         due = max(slot, dt.datetime.now(TZ) + dt.timedelta(minutes=10)).astimezone(dt.timezone.utc)
         q = ("mutation { createPost(input: { text: %s, channelId: %s, schedulingType: automatic, mode: customScheduled, "
-             "dueAt: %s, assets: [{ video: { url: %s, metadata: { thumbnailOffset: 1500 } } }] }) { "
+             "dueAt: %s, assets: [{ video: { %s, metadata: { thumbnailOffset: 1500 } } }] }) { "
              "... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"
-             % (json.dumps(caption), json.dumps(ch["id"]), json.dumps(due.strftime("%Y-%m-%dT%H:%M:%S.000Z")), json.dumps(url)))
+             % (json.dumps(caption), json.dumps(ch["id"]), json.dumps(due.strftime("%Y-%m-%dT%H:%M:%S.000Z")), video))
         res = gql(q)["createPost"]
         if "message" in res:
             raise RuntimeError("Buffer: " + res["message"])
         post_id = res["post"]["id"]
-    rec = dict(topic=plan.get("topic"), title=plan["title"], slot=slot.isoformat(), url=url, buffer_id=post_id,
+    rec = dict(topic=plan.get("topic"), title=plan["title"], slot=slot.isoformat(), url=url, asset_id=asset_id, buffer_id=post_id,
                length=round(meta["length"], 1), dry_run=dry)
     print(json.dumps(rec, ensure_ascii=False, indent=1))
     if not dry:

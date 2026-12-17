@@ -130,9 +130,14 @@ def sources(refs=None):
         lang, title = r.split(":", 1) if re.match(r"^[a-z]{2}:", r) else ("en", r)
         try:
             if raw:
-                txt = raw_wiki(lang, title)
-                i = max(txt.find("Draw"), txt.find("Results"), txt.find("Turnierverlauf"), 0)
-                real, ext = title, txt[i:i + 60000]
+                page, sec = (title.split("#", 1) + [None])[:2]
+                txt = raw_wiki(lang, page)
+                if sec and sec in txt:     # Abschnitt samt Spielbox (Aufstellung, Tore, Elfmeterschießen)
+                    i = txt.index(sec)
+                    real, ext = page, txt[max(0, i - 200): i + 20000]
+                else:
+                    i = max(txt.find("Draw"), txt.find("Results"), txt.find("Turnierverlauf"), 0)
+                    real, ext = page, txt[i:i + 60000]
             else:
                 real, ext = P.wiki_get(lang, title)
                 if not ext:   # Titel nicht exakt -> Suche, notfalls Wikitext

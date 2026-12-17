@@ -6,12 +6,15 @@ on:
     - cron: "5 8 * * *"     # 09:05 -> Post 11:00
     - cron: "35 8 * * *"
     - cron: "20 9 * * *"
-    - cron: "5 12 * * *"    # 13:05 -> Post 15:00 (News, nur wenn es welche gibt)
+    - cron: "5 12 * * *"    # 13:05 -> Post 15:00 (News, sonst normale Folge)
     - cron: "35 12 * * *"
     - cron: "20 13 * * *"
     - cron: "5 15 * * *"    # 16:05 -> Post 18:00
     - cron: "35 15 * * *"
     - cron: "20 16 * * *"
+    - cron: "5 18 * * *"    # 19:05 -> Post 21:00
+    - cron: "35 18 * * *"
+    - cron: "20 19 * * *"
     # Herzschlag für den Nonstop-Modus (darts/state/nonstop.json); ohne Nonstop endet er nach Sekunden
     - cron: "10,40 * * * *"
   push:
@@ -38,7 +41,7 @@ permissions:
 concurrency: darts
 env:
   STATE_DIR: ${{ github.workspace }}/darts/state
-  SLOTS: "11,15,18"
+  SLOTS: "11,15,18,21"
   POST_NOW: ${{ github.event_name == 'push' && '1' || '0' }}
   VIDEO_SUFFIX: "_darts"
   BUFFER_CHANNEL: "checkout"

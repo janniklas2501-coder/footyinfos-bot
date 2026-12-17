@@ -4,7 +4,7 @@ python darts/nonstop.py pick   -> wählt den nächsten freien Halbstunden-Termin
 python darts/nonstop.py next <job-status>  -> startet am Ende den nächsten Lauf (Kette), außer nach 3 Fehlschlägen in Folge
 
 nonstop.json: {"until": "2026-12-08T00:00:00+01:00", "formats": [...], "ahead_min": 75}
-Standardtermine 11/15/18 Uhr behalten ihren normalen Modus (WM-Drama/News/Spielerfolge).
+Standardtermine 11/15/18/21 Uhr behalten ihren normalen Modus (WM-Drama/News/Spielerfolge).
 """
 import datetime as dt, json, os, subprocess, sys
 from zoneinfo import ZoneInfo
@@ -66,7 +66,7 @@ def pick():
         out("GITHUB_OUTPUT", "skip=1")
         return
     fm = c.get("formats") or DEFAULT_FORMATS
-    mode = "" if slot.minute == 0 and slot.hour in (11, 15, 18) else fm[(slot.hour * 2 + slot.minute // 30) % len(fm)]
+    mode = "" if slot.minute == 0 and slot.hour in (11, 15, 18, 21) else fm[(slot.hour * 2 + slot.minute // 30) % len(fm)]
     out("GITHUB_ENV", f"NS_SLOT={slot:%Y-%m-%d %H:%M}")
     out("GITHUB_ENV", f"NONSTOP_MODE={mode}")
     out("GITHUB_ENV", "NONSTOP=1")

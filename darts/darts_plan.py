@@ -5,15 +5,16 @@ python darts/darts_plan.py out/plan.json [--mode preview|drama] [--topic "..."]
 Sprache: Englisch (internationales Publikum). Jede Folge endet mit einer Kommentar-Abstimmung (1 oder 2).
 Jedes Skript läuft durch einen zweiten Gemini-Faktencheck (Beleg-Zitat aus den Quellen nötig).
 Termine (Berlin): 11:00 = WM-Drama vom Vortag (während der WM), sonst Spieler/Rekord-Folge,
-                  15:00 = Darts-News des Tages (Google-News-RSS), nur wenn es etwas Neues gibt,
-                  18:00 = Spieler/Rekord-Folge aus darts/topics.txt. (Keine Checkout-Rätsel.)
+                  15:00 = Darts-News des Tages (Google-News-RSS), ohne News eine normale Folge,
+                  18:00 = Spieler/Rekord-Folge aus darts/topics.txt,
+                  21:00 = Format-Folge im Wechsel (Guess / True-False / Top 3 / What if). (Keine Checkout-Rätsel.)
 """
 import datetime as dt, itertools, json, os, random, re, sys, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 os.environ.setdefault("STATE_DIR", f"{HERE}/state")
-os.environ.setdefault("SLOTS", "11,15,18")
+os.environ.setdefault("SLOTS", "11,15,18,21")
 sys.path.insert(0, f"{ROOT}/auto")
 from plan import gemini, extract, wiki_get  # noqa: E402  (Gemini-Aufruf + Wikipedia wie bei Footyinfos)
 from publish import next_slot, STATE  # noqa: E402
@@ -613,10 +614,15 @@ def news_plan():
     return plan
 
 
+EVENING_FORMATS = ["guess", "truefalse", "top3", "whatif"]
+
+
 def choose_mode(slot):
     d = slot.date()
     if slot.hour == 15:
         return "news"
+    if slot.hour >= 20:   # Abendtermin: Formate im Tageswechsel
+        return EVENING_FORMATS[d.toordinal() % len(EVENING_FORMATS)]
     if slot.hour >= 16:
         return "preview"
     if WM_START < d <= WM_END + dt.timedelta(days=1) and d not in (dt.date(2026, 12, 25), dt.date(2026, 12, 26)):
@@ -637,13 +643,9 @@ def main():
     plan = None
     if mode == "news":
         plan = news_plan()
-        if plan is None and os.environ.get("NONSTOP") == "1":
-            print("Keine News – Nonstop: stattdessen normale Folge.")
+        if plan is None:
+            print("Keine News – stattdessen normale Folge.")
             mode = "preview"
-        elif plan is None:
-            print("Keine News – Termin wird ausgelassen.")
-            open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("skip=1\n")
-            return
     if mode in FORMATS:
         try:
             plan = format_plan(mode)
@@ -660,7 +662,7 @@ def main():
         except SystemExit as e:
             print("Vorschau fehlgeschlagen:", e)
             plan = None
-    if plan is None and os.environ.get("NONSTOP") == "1":
+    if plan is None:
         for fm in ("guess", "truefalse", "top3", "whatif"):   # Themenliste leer -> anderes Format
             try:
                 plan = format_plan(fm)

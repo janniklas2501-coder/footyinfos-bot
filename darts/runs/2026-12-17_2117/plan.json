@@ -1,0 +1,79 @@
+{
+ "topic": "Match: Ryan Searle – Tom Sykes",
+ "title": "Ryan Searle survives 6 match darts in Ally Pally thriller! 🎯",
+ "caption": "21 maximums in an Ally Pally classic! 🎯\nRyan Searle survived six match darts from Tom Sykes.\nComment 1 for Searle or 2 for Sykes 👇",
+ "hashtags": "#darts #worlddartschampionship #ryansearle #tomsykes #allypally",
+ "segments": [
+  {
+   "text": "21 maximums in one match!",
+   "spoken": "Twenty-one maximums in one match!",
+   "scene": {
+    "type": "hook",
+    "top": "RECORD 180s",
+    "big": "21",
+    "line": "Combined maximums",
+    "reveal_word": "maximums"
+   }
+  },
+  {
+   "text": "Searle survives 6 match darts",
+   "spoken": "Ryan Searle survived six match darts against Tom Sykes.",
+   "scene": {
+    "type": "duel",
+    "label": "Ally Pally",
+    "p1": {
+     "name": "Ryan Searle",
+     "country": "ENG",
+     "avg": "95.96"
+    },
+    "p2": {
+     "name": "Tom Sykes",
+     "country": "ENG",
+     "avg": "100.30"
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "darts"
+   }
+  },
+  {
+   "text": "Searle hits 81 on bullseye",
+   "spoken": "Searle converted an eighty-one checkout on the bullseye to prevail.",
+   "scene": {
+    "type": "facts",
+    "title": "MATCH CHECKOUT",
+    "items": [
+     {
+      "big": "81",
+      "sub": "Bullseye finish",
+      "cue": "bullseye"
+     },
+     {
+      "big": "100.30",
+      "sub": "Sykes average",
+      "cue": "convert"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Searle or Sykes?",
+   "spoken": "Who deserved the win: Ryan Searle or Tom Sykes? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who deserved the win?",
+    "options": [
+     "Ryan Searle",
+     "Tom Sykes"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

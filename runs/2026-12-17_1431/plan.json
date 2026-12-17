@@ -1,0 +1,1017 @@
+{
+ "topic": "EM-Viertelfinale 2016: Deutschland – Italien 1:1, Sieg im Elfmeterschießen",
+ "title": "Elfer-Krimi von Bordeaux: Deutschland wirft endlich Italien raus! 🇩🇪",
+ "caption": "Neun Turnierspiele lang konnte Deutschland Italien nie ausschalten 😮\nIm Elfmeterschießen verschossen sieben Schützen – so viele wie nie bei einer EM.\nWelcher Fehlschuss war der verrückteste?",
+ "hashtags": "#em2016 #deutschland #italien #elfmeterschießen #hector #neuer",
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#2E7D32"
+  },
+  "B": {
+   "short": "ITA",
+   "name": "Italien",
+   "color": "#113ED7",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#113ED7",
+   "keeper": "#2B2B2B"
+  }
+ },
+ "segments": [
+  {
+   "text": "Neun Turnierspiele lang hat Deutschland Italien nie rausgeworfen – bis zu diesem Abend!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "EM-VIERTELFINALE",
+    "big": "1 : 1",
+    "line": "Elfer-Krimi in Bordeaux",
+    "reveal_word": "Abend",
+    "icon": null
+   }
+  },
+  {
+   "text": "2. Juli 2016, Bordeaux. Laut Experten die zwei Teams, die bei dieser EM am meisten überzeugt haben.",
+   "spoken": "Zweiter Juli zweitausendsechzehn, Bordeaux. Laut Experten die zwei Teams, die bei dieser E-M am meisten überzeugt haben.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM-VIERTELFINALE 2016",
+    "headline": "Bordeaux 2016",
+    "place": "Stade de Bordeaux"
+   }
+  },
+  {
+   "text": "Italien presst hoch, Deutschland findet kaum ins Spiel. Schweinsteigers Treffer zählt nicht – Offensivfoul!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "ABERKANNT",
+    "small": "Schweinsteiger (27.)"
+   }
+  },
+  {
+   "text": "Dann die 65. Minute: Mario Gómez leitet ein, Mesut Özil trifft – 1:0!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Mesut Özil",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Gianluigi Buffon",
+    "target": null,
+    "minute": "65'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "trifft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "oezil",
+       "team": "att",
+       "name": "Mesut Özil",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        -6,
+        12
+       ],
+       "moves": [
+        [
+         -2,
+         6,
+         1.6
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "gomez",
+       "team": "att",
+       "name": "Mario Gómez",
+       "num": 23,
+       "role": null,
+       "start": [
+        3,
+        22
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "mate",
+       "team": "att",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -14,
+        24
+       ],
+       "moves": [
+        [
+         -22,
+         14,
+         1.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "buffon",
+       "team": "def",
+       "name": "Gianluigi Buffon",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "bonucci",
+       "team": "def",
+       "name": "Leonardo Bonucci",
+       "num": 19,
+       "role": null,
+       "start": [
+        1,
+        8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "barzagli",
+       "team": "def",
+       "name": "Andrea Barzagli",
+       "num": 15,
+       "role": null,
+       "start": [
+        5,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gomez",
+       "at": [
+        3,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "mate",
+       "at": [
+        -22,
+        14
+       ],
+       "kind": "cross",
+       "height": "low"
+      },
+      {
+       "by": "oezil",
+       "at": [
+        -2,
+        6
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Doch dann: Handspiel Jérôme Boateng! Leonardo Bonucci verwandelt den Elfmeter – 1:1 in der 78. Minute.",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Leonardo Bonucci",
+     "num": 19
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "78'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "verwandelt",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "bonucci",
+       "team": "att",
+       "name": "Leonardo Bonucci",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        0,
+        13
+       ],
+       "moves": [
+        [
+         0,
+         11.5,
+         0.8
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "bonucci",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 1.9,
+      "h": 0.5
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Auch die Verlängerung bleibt ein Taktik-Duell. Also: Elfmeterschießen!",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "ELFER-KRIMI",
+    "cue_word": "Elfmeterschießen"
+   }
+  },
+  {
+   "text": "Insigne trifft, Kroos trifft. Dann jagt Zaza den Ball drüber!",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lorenzo Insigne",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Toni Kroos",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Simone Zaza",
+      "num": 7,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Thomas Müller",
+      "num": 13,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Andrea Barzagli",
+      "num": 15,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mesut Özil",
+      "num": 8,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Graziano Pellè",
+      "num": 9,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Julian Draxler",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Leonardo Bonucci",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 7,
+      "team": "A",
+      "result": "over"
+     },
+     {
+      "name": "Emanuele Giaccherini",
+      "num": 23,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mats Hummels",
+      "num": 5,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Marco Parolo",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Mattia De Sciglio",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Jérôme Boateng",
+      "num": 17,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Matteo Darmian",
+      "num": 4,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jonas Hector",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 0,
+    "to": 3
+   }
+  },
+  {
+   "text": "Doch Buffon hält gegen Müller, Barzagli trifft – und Özil schießt an den Pfosten!",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lorenzo Insigne",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Toni Kroos",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Simone Zaza",
+      "num": 7,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Thomas Müller",
+      "num": 13,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Andrea Barzagli",
+      "num": 15,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mesut Özil",
+      "num": 8,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Graziano Pellè",
+      "num": 9,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Julian Draxler",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Leonardo Bonucci",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 7,
+      "team": "A",
+      "result": "over"
+     },
+     {
+      "name": "Emanuele Giaccherini",
+      "num": 23,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mats Hummels",
+      "num": 5,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Marco Parolo",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Mattia De Sciglio",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Jérôme Boateng",
+      "num": 17,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Matteo Darmian",
+      "num": 4,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jonas Hector",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "text": "Pellè schießt vorbei, Draxler trifft, Neuer hält gegen Bonucci. Und Schweinsteiger? Drüber!",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lorenzo Insigne",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Toni Kroos",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Simone Zaza",
+      "num": 7,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Thomas Müller",
+      "num": 13,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Andrea Barzagli",
+      "num": 15,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mesut Özil",
+      "num": 8,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Graziano Pellè",
+      "num": 9,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Julian Draxler",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Leonardo Bonucci",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 7,
+      "team": "A",
+      "result": "over"
+     },
+     {
+      "name": "Emanuele Giaccherini",
+      "num": 23,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mats Hummels",
+      "num": 5,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Marco Parolo",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Mattia De Sciglio",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Jérôme Boateng",
+      "num": 17,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Matteo Darmian",
+      "num": 4,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jonas Hector",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "text": "Danach treffen alle – bis Neuer gegen Matteo Darmian hält. Sieben Fehlschüsse, so viele wie nie bei einem EM-Elfmeterschießen!",
+   "spoken": "Danach treffen alle – bis Neuer gegen Matteo Darmian hält. Sieben Fehlschüsse, so viele wie nie bei einem E-M-Elfmeterschießen!",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lorenzo Insigne",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Toni Kroos",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Simone Zaza",
+      "num": 7,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Thomas Müller",
+      "num": 13,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Andrea Barzagli",
+      "num": 15,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mesut Özil",
+      "num": 8,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Graziano Pellè",
+      "num": 9,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Julian Draxler",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Leonardo Bonucci",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 7,
+      "team": "A",
+      "result": "over"
+     },
+     {
+      "name": "Emanuele Giaccherini",
+      "num": 23,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mats Hummels",
+      "num": 5,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Marco Parolo",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Mattia De Sciglio",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Jérôme Boateng",
+      "num": 17,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Matteo Darmian",
+      "num": 4,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jonas Hector",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "text": "Jetzt Jonas Hector. Er legt sich den Ball zurecht … läuft an …",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lorenzo Insigne",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Toni Kroos",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Simone Zaza",
+      "num": 7,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Thomas Müller",
+      "num": 13,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Andrea Barzagli",
+      "num": 15,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mesut Özil",
+      "num": 8,
+      "team": "A",
+      "result": "post"
+     },
+     {
+      "name": "Graziano Pellè",
+      "num": 9,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Julian Draxler",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Leonardo Bonucci",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Bastian Schweinsteiger",
+      "num": 7,
+      "team": "A",
+      "result": "over"
+     },
+     {
+      "name": "Emanuele Giaccherini",
+      "num": 23,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Mats Hummels",
+      "num": 5,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Marco Parolo",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Joshua Kimmich",
+      "num": 21,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Mattia De Sciglio",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Jérôme Boateng",
+      "num": 17,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Matteo Darmian",
+      "num": 4,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jonas Hector",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "text": "Drin! 6:5 – erstmals wirft Deutschland Italien bei einer EM oder WM raus!",
+   "spoken": "Drin! Sechs zu fünf – erstmals wirft Deutschland Italien bei einer E-M oder W-M raus!",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "HALBFINALE",
+    "sub": "Erstmals Italien raus!"
+   }
+  },
+  {
+   "text": "Welcher Fehlschuss war für dich der verrückteste? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "ELFER-KRIMI",
+    "line2": "BORDEAUX 2016",
+    "question": "Verrücktester Fehlschuss?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "claim": "Erstmals nach neun Turnierspielen bei EM/WM Italien ausgeschaltet; Hector verwandelte den entscheidenden Elfmeter",
+   "quote": "Jonas Hector verwandelte den entscheidenden Elfmeter, womit Deutschland nach neun Turnierspielen bei einer EM oder WM erstmals Italien ausschalten konnte.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Datum 2. Juli 2016, Bordeaux, Viertelfinale",
+   "quote": "SPIELTAG = 3. Viertelfinale | ORT = [[Bordeaux]] ([[Stade Matmut-Atlantique|Stade de Bordeaux]]) | DATUM = 2. Juli 2016 um 21:00 Uhr",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Laut Experten die überzeugendsten Teams des Turniers",
+   "quote": "Deutschland und Italien galten laut Experten als die Mannschaften, die im Laufe des Turniers am meisten überzeugen konnten.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Italien presste hoch, Deutschland fand kaum Zugriff",
+   "quote": "Italien begann sehr engagiert und presste hoch, sodass die deutsche Nationalmannschaft kaum Zugriff im Mittelfeld fand",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Schweinsteiger-Treffer wegen Offensivfoul aberkannt (27.)",
+   "quote": "Ein Treffer durch den bereits früh eingewechselten Bastian Schweinsteiger wurde wegen eines Offensiv-Fouls nicht anerkannt (27.).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "1:0 durch Özil in der 65. Minute",
+   "quote": "Im Laufe der zweiten Halbzeit erarbeitete sich Deutschland die 1:0-Führung durch Mesut Özil (65.).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Gómez leitete das 1:0 ein",
+   "quote": "Mario Gómez, der schon das 1:0 eingeleitet hatte, scheiterte mit einem Hackenschuss (68.).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Handspiel Boateng, Bonucci per Elfmeter 1:1 (78.)",
+   "quote": "Nach einem Handspiel durch Jérôme Boateng konnte Leonardo Bonucci per Elfmeter zum 1:1 ausgleichen (78.).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Verlängerung von Taktik geprägt",
+   "quote": "In der Verlängerung war das Spiel weiterhin von Taktik geprägt.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Elfmeter Italien: Insigne, Zaza drüber, Barzagli, Pellè vorbei, Neuer hält gegen Bonucci, Giaccherini, Parolo, De Sciglio, Neuer hält gegen Darmian",
+   "quote": "Straftor 0:1 Insigne Straffehl Zaza schießt drüber Straftor 1:2 Barzagli Straffehl Pellè schießt vorbei Straffehl Neuer hält gegen Bonucci",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Neuer hält gegen Darmian (letzter Italiener)",
+   "quote": "Straftor 3:4 Parolo Straftor 4:5 De Sciglio Straffehl Neuer hält gegen Darmian",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Elfmeter Deutschland: Kroos, Buffon hält gegen Müller, Özil Pfosten, Draxler, Schweinsteiger drüber",
+   "quote": "Straftor 1:1 Kroos Straffehl Buffon hält gegen Müller Straffehl Özil schießt gegen den Pfosten Straftor 2:2 Draxler Straffehl Schweinsteiger schießt drüber",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Danach Hummels, Kimmich, Boateng, Hector zum 6:5",
+   "quote": "Straftor 3:3 Hummels Straftor 4:4 Kimmich Straftor 5:5 Boateng Straftor 6:5 Hector",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Sieben Fehlschüsse – so viele wie nie bei einem EM-Elfmeterschießen",
+   "quote": "Bastian Schweinsteiger und Matteo Darmian sieben Schützen – so viele wie nie zuvor bei einem EM-Elfmeterschießen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde"
+  },
+  {
+   "claim": "Rückennummern Deutschland (Neuer 1, Hector 3, Hummels 5, Schweinsteiger 7, Özil 8, Draxler 11, Müller 13, Boateng 17, Kroos 18, Kimmich 21, Gómez 23)",
+   "quote": "GK 1 Manuel Neuer RB 4 Benedikt Höwedes CB 17 Jérôme Boateng CB 5 Mats Hummels",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+  },
+  {
+   "claim": "Rückennummern Italien (Buffon 1, Barzagli 15, Bonucci 19)",
+   "quote": "GK 1 Gianluigi Buffon CB 15 Andrea Barzagli CB 19 Leonardo Bonucci",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+  },
+  {
+   "claim": "Trikots: Deutschland weiß/schwarz/weiß, Italien blau 113ED7/weiß/blau",
+   "quote": "leftarm = 113ED7 body = 113ED7 rightarm = 113ED7 shorts = FFFFFF socks = 113ED7",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+  }
+ ],
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016/Finalrunde",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2016_knockout_stage"
+ ],
+ "script_by": "claude"
+}

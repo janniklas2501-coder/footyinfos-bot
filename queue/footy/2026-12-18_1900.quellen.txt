@@ -1,443 +1,1623 @@
-### Felipe Santana (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/Felipe_Santana
+### 2012–13 Borussia Dortmund season (en, Wikitext, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_Borussia_Dortmund_season
 
-Felipe Augusto Santana (Brazilian Portuguese pronunciation: [feˈlipi awˈɡustu sɐ̃ˈtɐnɐ, fiˈ-]; born 17 March 1986) is a Brazilian former professional footballer who played as a centre-back. During a 17-year career, he also played abroad for football clubs in Germany, Greece and Russia.
+y Stadium]]
+|location   = [[London]], England
+|attendance = 86,299
+|referee    = [[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
+|result     = L
+|motm       = [[Arjen Robben|Robben]]
+}}
 
+==Squad information==
+{{fb si header |age=y}}
 
-== Club career ==
+{{fb si player |bg=  |p={{sortname|Roman|Weidenfeller}}                     |eu=y |nb=GER |n=1  |pos=GK |age={{Age|1980|08|06}} |s={{sort|2002.0|2002}} |a=346 |g=0  |e=2013 |f= Free transfer|vc=vice-captain }}
+{{fb si player |bg=y |p={{sortname|Neven|Subotić||Subotic, Neven}}   |eu=y |nb=SER |n=4  |pos=CB |age={{Age|1988|12|10}} |s={{sort|2008|2008}} |a=191  |g=15  |e=2016 |f=€0.8M }}
+{{fb si player |bg=  |p={{sortname||Sebastian Kehl}} |eu=y |nb=GER |n=5  |pos=DM |age={{Age|1980|02|13}} |s={{sort|2001|2001}} |a=300 |g=19  |e=2013 |f=€3.2M |vc=captain }}
+{{fb si player |bg=y |p={{sortname|Sven|Bender}}                      |eu=y |nb=GER |n=6  |pos=DM |age={{Age|1989|03|30}} |s={{sort|2009.0|2009}} |a=122 |g=3 |e=2017 |f= }}
+{{fb si player |bg=  |p={{sortname|Moritz|Leitner}}   |eu=y |nb=GER |n=7  |pos=AM |age={{Age|1992|12|08}} |s={{sort|2011.4|2011}} |a=54  |g=0  |e=2015 |f= }}
+{{fb si player |bg=y |p={{sortname|İlkay|Gündoğan||Gundogan, Ilkay}}                      |eu=y |nb=GER |n=8  |pos=DM |age={{Age|1990|10|24}} |s={{sort|2011|2011}} |a=81|g=8  |e=2015 |f=€5.5M |notes=Second nationality: Turkey }}
+{{fb si player |bg=  |p={{sortname|Robert|Lewandowski}}                 |eu=y |nb=POL |n=9  |pos=CF |age={{Age|1988|08|21}} |s={{sort|2010|2010}} |a=139 |g=75 |e=2014 |f=€4.75M }}
+{{fb si player |bg=y |p={{sortname|Mario|Götze||Gotze, Mario}}                       |eu=y |nb=GER |n=10  |pos=AM |age={{Age|1992|06|30}} |s={{sort|2009.0|2009}} |a=116 |g=30 |e=2016 |f=YS }}
+{{fb si player |bg=  |p={{sortname|Marco|Reus}}                     |eu=y |nb=GER |n=11  |pos=FW |age={{Age|1989|05|31}} |s={{sort|2012|2012}} |a=47 |g=24 |e=2017 |f=€17M |notes=Originally from youth system}}
+{{fb si player |bg=y |p={{sortname|Mats|Hummels}}           |eu=y |nb=GER |n=15 |pos=CB |age={{Age|1988|12|16}} |s={{sort|2008|2008}} |a=191 |g=19 |e=2017 |f=€4M }}
+{{fb si player |bg=  |p={{sortname|Jakub|Błaszczykowski||Blaszczykowski, Jakub}}                  |eu=y |nb=POL |n=16 |pos=AM |age={{Age|1985|12|14}} |s={{sort|2007|2007}} |a=208  |g=29  |e=2016 |f=€3M }}
+{{fb si player |bg=y |p={{sortname|Nuri|Şahin||Sahin, Nuri}}           |eu=y |nb=TUR |n=18 |pos=DM |age={{Age|1988|09|05}} |s={{sort|2013|2013}} |a=19 |g=3 |e=2014|f=YS |notes=Second nationality: Germany }}
+{{fb si player |bg=  |p={{sortname|Kevin|Großkreutz||Grosskreutz, Kevin}}       |eu=y |nb=GER |n=19 |pos=AM |age={{Age|1988|07|19}} |s={{sort|2009|2009}} |a=163  |g=24  |e=2014 |f= }}
+{{fb si player |bg=y |p={{sortname|Mitchell|Langerak}}                       |eu=n |nb=AUS |n=20 |pos=GK |age={{Age|1988|08|22}} |s={{sort|2010|2010}} |a=9 |g=0  |e=2016 |f= }}
+{{fb si player |bg=y |p={{sortname|Oliver|Kirch}}                       |eu=y |nb=GER |n=21 |pos=DF |age={{Age|1982|08|21}} |s={{sort|2012|2012}} |a=6 |g=0  |e=2016 |f=€0.35M }}
+{{fb si player |bg= |p={{sortname|Julian|Schieber}}                       |eu=y |nb=GER |n=23 |pos=CF |age={{Age|1989|02|13}} |s={{sort|2012|2012}} |a=37 |g=5  |e=2016 |f=€5.5M  }}
+{{fb si player |bg=y |p={{sortname|Łukasz|Piszczek||Piszczek, Lukasz}}                       |eu=y |nb=POL |n=26 |pos=RB |age={{Age|1985|06|03}} |s={{sort|2010|2010}} |a=132 |g=6  |e=2017 |f=free }}
+{{fb si player |bg= |p={{sortname|Felipe|Santana}}                       |eu=n |nb=BRA |n=27 |pos=DF |age={{Age|1986|03|17}} |s={{sort|2008|2008}} |a=113 |g=8  |e=2014 |f=€2M }}
+{{fb si player |bg=y |p={{sortname|Marcel|Schmelzer}}                       |eu=y |nb=GER |n=29 |pos=LB |age={{Age|1988|01|22}} |s={{sort|2007|2007}} |a=172 |g=3  |e=2017 |f=YS }}
 
+{{Fb si footer|u=25 May 2013 |c=GER |ss=2012–13 |o=squad number |s=<span class="plainlinks"> [], [[#Transfers|Players transfer]], Wikipedia players' articles (for player numbers, appearances, and goals)</span>|date=January 2011}}
 
-=== Figueirense ===
-Having started his football career at Figueirense since 1996 and progressed through the club's youth system, Santana made his professional football debut for Figueirense, starting the whole game, in a 1–0 win against Paraná on 24 September 2006. On 18 November 2006, he made his second appearance of the season, in a 2–0 win against Flamengo. At the end of the 2006 season, Santana made two appearances in all competitions.
-At the start of the 2007 season, Santana began to establish himself in the first team place, playing in the centre–back position. On 3 July 2007, he scored his first goal of his professional career, in a 2–1 win over Cruzeiro. Two weeks later on 14 July 2007, Santana scored his second goal of the season, in a 2–1 win over Paraná. Twelve days later on 26 July 2007, he scored his third goal of the season, in a 2–2 draw against Corinthians. Santana helped the club keep four consecutive clean sheets between 4 October 2007 and 21 October 2007. At the end of the 2007 season, he went on to make thirty–six appearances and scoring three times in all competitions.
-In the opening game of the 2008 season, Santana scored a brace, in a 5–5 draw against Portuguesa, in what turned out to be his only appearance of the season.
+===Squad and statistics===
+<ref>{{cite web |title=Mannschaftskader Borussia Dortmund (Saison 2012/2013) |url=http://www.bvb.de/?%9E%5B%1B%E7%F4%9D |publisher=bvb.de (Borussia Dortmund) |access-date=18 July 2011 |language=de}}</ref><ref>{{Deprecated archive|url=https://archive.today/20130102224629/http://soccernet.espn.go.com/team/squad/_/id/124/league/ger.1/borussia-dortmund?cc=3436}} </ref>
 
+{{As of|2013|05|25}}
 
-=== Borussia Dortmund ===
-On 16 May 2008, Santana joined Bundesliga club Borussia Dortmund, with a fee in the region of €2,000,000 and signed a five-year deal. Upon joining the club, Borussia Dortmund's sports manager Michael Zorc said about the match: "It doesn't cost one, but also not three million euros. He's a player like Werder Bremen's Naldo. Maybe even a little more aggressive."
-Having appeared in the substitute bench in the first two months of the 2008–09 season, Santana made his debut for the club, starting a match and played 67 minutes before being substituted, in a 2–0 loss against Udinese in the first leg of the UEFA Cup first round. However, Borussia Dortmund were eliminated from the tournament after losing on penalties in the return despite coming back from 2–0 down to equalise. Three days later after making his debut for the club, he made his league debut against Hoffenheim on 21 September 2008 and scored his first goal in a 4–1 loss. This was followed up by scoring his second goal for Borussia Dortmund, in a 3–0 win over Stuttgart. After missing the next six matches due to injury, Santana returned to the starting line–up against Eintracht Frankfurt on 15 November 2008 and scored his third goal for the club, in a 4–0 win. Following this, he regained his first team place, forming a centre–back partnership with Neven Subotić for the rest of the 2008–09 season. Santana then helped Borussia Dortmund keep four consecutive clean sheets between 18 April 2009 and 9 May 2009. During which, he scored his fourth goal for the club, in a 4–0 win against Karlsruher SC. In his first season at Borussia Dortmund, Santana made twenty-three appearances and scoring four times in all competitions.
-At the start of the 2009–10 season, Santana continued to regain his first team place, forming a centre–back partnership with Subotić. In a match against Bayern Munich on 12 September 2009, he was at fault when his mistakes led Thomas Müller scoring Bayern Munich's fourth goal of the game, as the club lost 5–1 on 12 September 2009. As a result, Santana was dropped to the substitute bench between 19 September 2009 and 31 October 2009, though he started two times for Borussia Dortmund. He returned to the starting line–up against Werder Bremen on 8 November 2009 and helped Borussia Dortmund draw 1–1. Following this, Santana found himself in and out of the starting line–up, competing in a centre–back position with Mats Hummels and Subotić throughout the 2009–10 season. At times, he rotated into the starting line–up when either of Hummels and Subotić were absent from the squad. At the end of the 2009–10 season, Santana went on to make twenty–seven appearances in all competitions.
-At the start of the 2010–11 season, Santana found himself placed on the substitute bench, as Mats Hummels and Subotić were continued to be Borussia Dortmund's first choice centre–backs by Manager Jürgen Klopp. On 22 September 2010, he made his first appearance of the season against Kaiserslautern, coming on as a 78th-minute substitute, in a 5–0 win. As a result, Santana found his playing time, mostly coming from the substitute bench. He made his first start of the season, starting the whole game, in a 0–0 draw against rivals, Schalke 04 on 4 February 2011. Santana later made four more starts for the club later in the 2010–11 season. His contributions to the club saw them win the league for the first time since 2002 after they beat Nürnberg 2–0 on 30 April 2011. At the end of the 2010–11 season, he went on to make thirteen appearances in all competitions.
-Ahead of the 2011–12 season, Santana said in an interview that he wanted to leave Borussia Dortmund and doesn't want to stay at the club to be on the substitute bench. But Borussia Dortmund's sport manager Zorc said the player will not be leaving the club. At the start of the 2011–12 season, Santana formed a centre–back partnership with Hummels against rivals, Schalke 04 in the DFL-Supercup and played 120 minutes in a 0–0 draw, as Borussia Dortmund lost 4–3 in the penalty shootout. He then started with Hummels in the first two league matches against Hamburger SV and Hoffenheim. However, Santana suffered ankle injury that saw him recovered, but saw him placed on the substitute bench, with Hummels and Subotić continued to be the club's first choice centre–backs. He made his UEFA Champions League debut against Olympiacos on 1 November 2011 and came on as an 86th-minute substitute, in a 1–0 win. Three weeks later on 23 November 2011, Santana made his first UEFA Champions League start, in a 2–1 loss against Arsenal. Three days later on 26 November 2011, he scored his first goal of the season, in a 2–0 win against rivals, Schalke 04. Following Subotić's injury, Santana started in the next five matches by the end of the year until he suffered an injury during a match against SC Freiburg on 17 December 2011 and was substituted in the 71st minute, as Borussia Dortmund won 4–1. After the match, it was announced that Santana was out for one month with the injury. After returning from injury, Santana continued to remain on the substitute bench, as he continuously found it hard to dispatch Hummels and Subotić, as well as, another injury. Despite this, Santana's contributions at the club win a double: the league, and DFB-Pokal. At the end of the 2011–12 season, he went on to make seventeen appearances and scoring once in all competitions. Following this, Santana had his contract extended with Borussia Dortmund, keeping him until 2014.
-Prior to signing a new contract ahead of the 2012–13 season, Santana said that he had thought about leaving Borussia Dortmund, due to continuously being on the substitute bench. Santana was linked a move to Bayer Leverkusen, but his advisor Volker Struth denied the move from happening. At the start of the 2012–13 season, he continued to be placed on the substitute bench. Santana made his first appearance of the season, starting the whole game, in a 3–0 win against FC Oberneuland in the first round of the DFB–Pokal. As part of Klopp's rotation plan, he was given an opportunity to get more playing time, making a number of starts in the absence of first choice centre–backs, Hummels and Subotić, However, this left Santana unsatisfied with the role, due to his hopes of playing in the FIFA World Cup in his homeland country, Brazil. He scored his first Bundesliga goal in three years, in a 5–0 win over Werder Bremen on 19 January 2013. The second half of the season saw Santana receiving a handful of first team opportunities and formed a centre–back partnership with either Hummels and Subotić. On 3 March 2013, he scored the first UEFA Champions League goal in a 3–0 victory over Shakhtar Donetsk in the second leg of the last 16 with a header directly from a corner to advance to the next round. After the match, Manager Klopp praised Santana's performance. A month later on 9 April 2013, he scored a goal in the last minute against Málaga on 9 April 2013 to win the tie with Borussia Dortmund progressing to the semi-finals. They went on to reach the final of the UEFA Champions League to face Bayern Munich, but lost 2–1. After the match, Santana said the club should not have been disappointed with their progression, but he stated his desire to leave the club in order to get first team football. At the end of the 2012–13 season, Santana went on to make thirty–one appearances and scoring three times in all competitions.
-Since leaving Borussia Dortmund, Santana has been critical of Jürgen Klopp, describing him as "stupid". In response, the club's CEO Hans-Joachim Watzke expressed anger towards him, calling him unprofessional. Despite being critical towards Klopp, Santana described leaving Dortmund for Schalke as a "hard decision", due to the rivalry between two clubs.
+{{Efs start|[[2012–13 Fußball-Bundesliga|Bundesliga]]|[[2012–13 DFB-Pokal|DFB-Pokal]]|[[2012 DFL-Supercup|DFL-Supercup]]|[[2012–13 UEFA Champions League|Champions League]]}}
+{{Efs player|no=1|nat=GER|name=[[Roman Weidenfeller]]|pos=GK|31|0|4|0|1|0|13|0}}
+{{Efs player|no=3|nat=GER|name=[[Marc Hornschuh]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=4|nat=SRB|name=[[Neven Subotić]]|pos=DF|25|3|4|0|1|0|11|0}}
+{{Efs player|no=5|nat=GER|name=[[Sebastian Kehl]]|pos=MF|19+3|0|2+1|0|0|0|5+4|0}}
+{{Efs player|no=6|nat=GER|name=[[Sven Bender]]|pos=MF|15+5|1|1|0|0|0|9+2|0}}
+{{Efs player|no=7|nat=GER|name=[[Moritz Leitner]]|pos=MF|8+17|0|1|0|1|0|1+3|0}}
+{{Efs player|no=8|nat=GER|name=[[İlkay Gündoğan]]|pos=MF|26+2|3|4|0|1|0|11+1|1}}
+{{Efs player|no=9|nat=POL|name=[[Robert Lewandowski]]|pos=FW|29+2|24|4|1|1|1|12+1|10}}
+{{Efs player|no=10|nat=GER|name=[[Mario Götze]]|pos=MF|23+5|10|3+1|4|0+1|0|11|2}}
+{{Efs player|no=11|nat=GER|name=[[Marco Reus]]|pos=FW|27+5|14|3|1|1|0|13|4}}
+{{Efs player|no=14 (44 in Champions League)|nat=CRO|name=[[Ivan Perišić]]|pos=MF|5+9|2|2+1|1|0+1|0|1+4|0}}
+{{Efs player|no=15|nat=GER|name=[[Mats Hummels]]|pos=DF|28|1|2|1|1|0|10+1|1}}
+{{Efs player|no=16|nat=POL|name=[[Jakub Błaszczykowski]]|pos=MF|23+4|11|2+1|2|1|0|8+2|1}}
+{{Efs player|no=18|nat=TUR|name=[[Nuri Şahin]]|pos=MF|9+6|3|0|0|0|0|0+3|0}}
+{{Efs player|no=19|nat=GER|name=[[Kevin Großkreutz]]|pos=MF|19+10|2|3+1|0|1|0|6+4|0}}
+{{Efs player|no=20|nat=AUS|name=[[Mitchell Langerak]]|pos=GK|3|0|0|0|0|0|0|0}}
+{{Efs player|no=21|nat=GER|name=[[Oliver Kirch]]|pos=MF|2+2|0|0|0|0|0|1+1|0}}
+{{Efs player|no=22|nat=GER|name=[[Patrick Owomoyela]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=23|nat=GER|name=[[Julian Schieber]]|pos=FW|6+17|3|0+4|1|0+1|0|1+8|1}}
+{{Efs player|no=24|nat=GER|name=[[Chris Löwe]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=25|nat=GER|name=[[Thomas Meißner]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=26|nat=POL|name=[[Łukasz Piszczek]]|pos=DF|28+1|2|4|0|1|0|12|0}}
+{{Efs player|no=27|nat=BRA|name=[[Felipe Santana]]|pos=DF|15+6|1|2+1|0|0|0|5+2|2}}
+{{Efs player|no=28|nat=AUS|name=[[Mustafa Amini]]|pos=MF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=29|nat=GER|name=[[Marcel Schmelzer]]|pos=DF|29|0|3|1|1|0|13|1}}
+{{Efs player|no=31|nat=GER|name=[[Marvin Bakalorz]]|pos=MF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=32|nat=GER|name=[[Leonardo Bittencourt]]|pos=MF|2+3|1|0+1|0|0|0|0+1|0}}
+{{Efs player|no=33|nat=GER|name=[[Zlatan Alomerović]]|pos=GK|0|0|0|0|0|0|0|0}}
+{{Efs player|no=34|nat=GER|name=[[Marvin Ducksch]]|pos=FW|0|0|0|0|0|0|0|0}}
+{{Efs player|no=35|nat=GER|name=[[Jonas Hofmann]]|pos=MF|2+1|0|0|0|0|0|0|0}}
+{{Efs player|no=38|nat=HUN|name=[[Bálint Bajner]]|pos=MF|0+1|0|0|0|0|0|0|0}}
+|}
 
+===Goal scorers===
+{{col-begin}}
+{{col-4}}
+;All competitions
+{| class="wikitable"
+|-
+!Scorer
+!Goals
+|-
+|{{flagicon|POL}} [[Robert Lewandowski]]
+|align=center|36 (1)*
+|-
+|{{flagicon|GER}} [[Marco Reus]]
+|align=center|19
+|-
+|{{flagicon|GER}} [[Mario Götze]]
+|align=center|16
+|-
+|{{flagicon|POL}} [[Jakub Błaszczykowski]]
+|align=center|14
+|-
+|{{flagicon|GER}} [[Julian Schieber]]
+|align=center|5
+|-
+|{{flagicon|GER}} [[İlkay Gündoğan]]
+|align=center|4
+|-
+|{{flagicon|SRB}} [[Neven Subotić]]
+|rowspan="5" align=center|3
+|-
+|{{flagicon|CRO}} [[Ivan Perišić]]
+|-
+|{{flagicon|GER}} [[Mats Hummels]]
+|-
+|{{flagicon|TUR}} [[Nuri Şahin]]
+|-
+|{{flagicon|BRA}} [[Felipe Santana]]
+|-
+|{{flagicon|GER}} [[Kevin Großkreutz]]
+|rowspan="3" align=center|2
+|-
+|{{flagicon|POL}} [[Łukasz Piszczek]]
+|-
+|{{flagicon|GER}} [[Marcel Schmelzer]]
+|-
+|{{flagicon|GER}} [[Sven Bender]]
+|rowspan="2" align=center|1
+|-
+|{{flagicon|GER}} [[Leonardo Bittencourt]]
+|-
+|}
 
-=== Schalke 04 ===
+{{col-4}}
+;[[2012–13 Bundesliga|Bundesliga]]
+{| class="wikitable"
+|-
+!Scorer
+!Goals
+|-
+|{{flagicon|POL}} [[Robert Lewandowski]]
+|align=center|24
+|-
+|{{flagicon|GER}} [[Marco Reus]]
+|align=center|14
+|-
+|{{flagicon|POL}} [[Jakub Błaszczykowski]]
+|align=center|11
+|-
+|{{flagicon|GER}} [[Mario Götze]]
+|align=center|10
+|-
+|{{flagicon|SRB}} [[Neven Subotić]]
+|rowspan="4" align=center|3
+|-
+|{{flagicon|GER}} [[İlkay Gündoğan]]
+|-
+|{{flagicon|TUR}} [[Nuri Şahin]]
+|-
+|{{flagicon|GER}} [[Julian Schieber]]
+|-
+|{{flagicon|CRO}} [[Ivan Perišić]]
+|rowspan="3" align=center|2
+|-
+|{{flagicon|GER}} [[Kevin Großkreutz]]
+|-
+|{{flagicon|POL}} [[Łukasz Piszczek]]
+|-
+|{{flagicon|GER}} [[Sven Bender]]
+|rowspan="4" align=center|1
+|-
+|{{flagicon|GER}} [[Mats Hummels]]
+|-
+|{{flagicon|BRA}} [[Felipe Santana]]
+|-
+|{{flagicon|GER}} [[Leonardo Bittencourt]]
+|-
+|}
 
-On 28 May 2013, FC Schalke 04 confirmed that Felipe Santana had signed a contract with them until 30 June 2016, with the transfer fee was reported by media as €1,000,000 at the time. Upon joining the club, he was assigned the number 5 shirt, previously worn by Marcelo Bordon. Schalke 04 were monitoring Santana's situation three months before making a move.
-He made his debut for the club, playing the whole game, in a 4–0 loss against Wolfsburg on 17 August 2013. In a match against PAOK in the second leg of the UEFA Champions League play–off round, Santana started the whole game and helped Schalke 04 beat the opposition team 3–2 to advance to the group stage. Since joining the club, he found himself in and out of the first team, competing a place in the centre–back position. Santana then helped Schalke 04 keep three consecutive clean sheets between 15 December 2013 and 26 January 2014. This was followed up when he scored his first goal for the club, in a 2–1 win over Wolfsburg on 1 February 2014. However, Santana suffered a torn muscle fibre while training and this sidelined him out a month. He didn't make his return to the first team against Eintracht Frankfurt on 11 April 2014, coming on as an 82nd-minute substitute, in a 2–0 win. However, in a match against Freiburg on 3 May 2014, Santana was sent–off for a second bookable offence, as Schalke 04 won 2–0 to qualify for the UEFA Champions League next season. At the end of the 2013–14 season, he went on to make twenty–six appearances and scoring once in all competitions.
-At the start of the 2014–15 season, Santana's first appearance of the season came on 18 August 2014 against Dynamo Dresden in the first round of the DFB–Pokal and set up Schalke 04's first goal of the game, as the club lost 2–1. However, during a 1–1 draw against Bayern Munich on 30 August 2014, he suffered a tore his muscle bundle in the 81st minute and was substituted as a result. After the match, it was announced that Santana would be sidelined for weeks. It wasn't until on 22 November 2014 when he made his return to the starting line–up against Wolfsburg and helped Schalke 04 win 3–2. However, his return was short–lived when Santana suffered a thigh injury that kept him out for weeks. But he made his return to the first team, coming on as a second-half substitute, in a 2–1 win against SC Paderborn on 17 December 2014. By the time Santana was loaned out for the rest of the 2014–15 season, he went on to make six appearances in all competitions.
-Ahead of the 2015–16 season, Santana was linked with a move to Köln and agreed with a move. However, the move failed after he failed a medical and stayed at Schalke 04 without making an appearance. Following this, Santana was told by the club's management that he can leave Schalke 04, as they have no future for him.
+{{col-4}}
+;[[2012–13 DFB-Pokal|DFB-Pokal]]
+{| class="wikitable"
+|-
+!Scorer
+!Goals
+|-
+|{{flagicon|GER}} [[Mario Götze]]
+|align=center|4
+|-
+|{{flagicon|POL}} [[Jakub Błaszczykowski]]
+|align=center|2
+|-
+|{{flagicon|POL}} [[Robert Lewandowski]]
+|rowspan="6" align=center|1
+|-
+|{{flagicon|GER}} [[Marco Reus]]
+|-
+|{{flagicon|CRO}} [[Ivan Perišić]]
+|-
+|{{flagicon|GER}} [[Mats Hummels]]
+|-
+|{{flagicon|GER}} [[Julian Schieber]]
+|-
+|{{flagicon|GER}} [[Marcel Schmelzer]]
+|-
+|}
 
+{{col-4}}
+;[[2012–13 UEFA Champions League|Champions League]]
+{| class="wikitable"
+|-
+!Scorer
+!Goals
+|-
+|{{flagicon|POL}} [[Robert Lewandowski]]
+|align=center|10
+|-
+|{{flagicon|GER}} [[Marco Reus]]
+|align=center|4
+|-
+|{{flagicon|GER}} [[Mario Götze]]
+|rowspan="2" align=center|2
+|-
+|{{flagicon|BRA}} [[Felipe Santana]]
+|-
+|{{flagicon|GER}} [[İlkay Gündoğan]]
+|rowspan="5" align=center|1
+|-
+|{{flagicon|GER}} [[Mats Hummels]]
+|-
+|{{flagicon|POL}} [[Jakub Błaszczykowski]]
+|-
+|{{flagicon|GER}} [[Julian Schieber]]
+|-
+|{{flagicon|GER}} [[Marcel Schmelzer]]
+|-
+|}
+|-
+|<small>()* = Goals in DFL Supercup</small>
+|-
+| colspan="12"|<small>Last updated: 26 May 2013</small>
+|-
+{{col-end}}
 
-==== Olympiacos (loan) ====
+===Transfers===
+{{Col-begin}}
+{{Col-2}}
+'''In:'''
+{{Col-2}}
+'''Out:'''
+{{Col-end}}
+{{Col-start}}
+{{Col-2}}
+{{fs start|hidenote=yes}}
+{{fs player|no=11|nat=GER|pos=FW|name=[[Marco Reus]]|other=from [[Borussia Mönchengladbach]]}}<ref name="Reus">{{cite web|title=Borussia Dortmund verpflichtet Marco Reus|trans-title=Borussia Dortmund signs Marco Reus|language=de|date=4 January 2012|access-date=10 April 2012|publisher=[[Borussia Dortmund]]|work=official website|url=http://www.bvb.de/?%87%ECZ%1B%E6%F4%9C_c%E7%8D%95}}</ref>
+{{fs player|no=21|nat=GER|pos=MF|name=[[Oliver Kirch]]|other=from [[1. FC Kaiserslautern]]}}<ref name="Kirch">{{cite web|title=BVB verpflichtet Kirch|trans-title=BVB signs Kirch|language=de|date=18 June 2012|access-date=19 June 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga/news/2011/0000214887.php|archive-date=20 June 2012|archive-url=https://web.archive.org/web/20120620201623/http://www.bundesliga.de/de/liga/news/2011/0000214887.php|url-status=dead}}</ref>
+{{fs player|no=23|nat=GER|pos=FW|name=[[Julian Schieber]]|other=from [[VfB Stuttgart]]}}<ref name="Schieber">{{cite web | url = http://www.bvb.de/?%87%ECY%1B%E7%F4%9C%5El%E5%8D%9B | title = BVB agree deal with VfB Stuttgart for Julian Schieber | access-date = 21 June 2012 | date = 21 June 2012 | publisher = Borussia Dortmund}}</ref>
+{{fs player|no=28|nat=AUS|pos=FW|name=[[Mustafa Amini]]|other=loan return from [[Central Coast Mariners]]}}<ref>{{cite web|title=Perfekt: Schieber wechselt zum BVB|trans-title=Complete:Schieber transfers to BVB|language=de|date=12 July 2012|access-date=21 July 2012|publisher=[[Kicker (sports magazine)|Kicker]]|url=https://www.kicker.de/perfekt_schieber-wechselt-zum-bvb-570838/artikel}}</ref>
+{{fs player|no=32|nat=GER|pos=MF|name=[[Leonardo Bittencourt]]|other=from [[FC Energie Cottbus|Energie Cottbus]]}}<ref name="Bittencourt">{{cite web|title=Leonardo Bittencourt wechselt zu Borussia Dortmund|trans-title=Leonardo Bittencourt transfers to Borussia Dortmund|language=de|date=1 December 2011|access-date=10 April 2012|publisher=[[Borussia Dortmund]]|work=official website|url=http://www.bvb.de/?%87%ECZ%1B%E6%F4%9C_m%E0%82%9A}}</ref>
+{{Fs end}}
+{{col-2}}
+{{fs start|hidenote=yes}}
+{{fs player|no=2 |nat=GER|pos=DF|name=[[Julian Koch]]|other=on loan to [[MSV Duisburg]]}}<ref name="Koch">{{cite web|title=Koch nach Duisburg|trans-title=Koch to Duisburg|language=de|date=8 May 2012|access-date=9 May 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga2/news/2011/0000211970.php|archive-url=https://web.archive.org/web/20120511175235/http://www.bundesliga.de/de/liga2/news/2011/0000211970.php|archive-date=2012-05-11|url-status=dead}}</ref>
+{{fs player|no=6 |nat=GER|pos=MF|name=[[Florian Kringe]]|other=to [[FC St. Pauli]]}}<ref name="Kringe">{{cite web|title=Kringe zum FC St. Pauli|trans-title=Kringe to FC St. Pauli|language=de|date=24 July 2012|access-date=29 July 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga2/news/2011/0000217424.php|archive-url=https://web.archive.org/web/20120727010357/http://www.bundesliga.de/de/liga2/news/2011/0000217424.php|archive-date=2012-07-27|url-status=dead}}</ref>
+{{fs player|no=8 |nat=BRA|pos=MF|name=[[Antônio da Silva (footballer)|Antônio da Silva]]|other=to [[MSV Duisburg]]}}<ref name="dasilva">{{cite web|title=Duisburg verpflichtet da Silva|trans-title=Duisburg signs da Silva|language=de|date=3 August 2012|access-date=5 August 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga2/news/2011/0000218265.php|archive-url=https://web.archive.org/web/20120805052700/http://www.bundesliga.de/de/liga2/news/2011/0000218265.php|archive-date=2012-08-05|url-status=dead}}</ref>
+{{fs player|no=18|nat=PAR|pos=FW|name=[[Lucas Barrios]]|other=to [[Guangzhou Evergrande F.C.|Guangzhou Evergrande]]}}<ref>{{cite web|title=Barrios verlässt den BVB|trans-title=Barrios leaves BVB|language=de|date=2 May 2012|access-date=2 May 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga/news/2011/0000211305.php|archive-date=5 May 2012|archive-url=https://web.archive.org/web/20120505151252/http://www.bundesliga.de/de/liga/news/2011/0000211305.php|url-status=dead}}</ref>
+{{fs player|no=23|nat=JPN|pos=MF|name=[[Shinji Kagawa]]|other=to [[Manchester United F.C.|Manchester United]]}}<ref>{{cite news|title=United agree Kagawa deal|date=4 June 2012|access-date=4 June 2012|publisher=[[BSkyB]]|url=https://www.skysports.com/football/news/7795893/United-agree-Kagawa-deal}}</ref>
+{{fs player|no=37|nat=USA|pos=FW|name=[[Terrence Boyd]]|other=to [[SK Rapid Wien|Rapid Wien]]}}<ref>{{cite web|title=Abgang beim BVB|trans-title=Departure at BVB|language=de|date=11 June 2012|access-date=11 June 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga/news/2011/0000214385.php|archive-date=16 June 2012|archive-url=https://web.archive.org/web/20120616134441/http://www.bundesliga.de/de/liga/news/2011/0000214385.php|url-status=dead}}</ref>
+{{fs player|no=41|nat=GER|pos=GK|name=[[Johannes Focher]]|other=to [[SK Sturm Graz|Sturm Graz]]}}<ref>{{cite web|title=Focher leaves Dortmund|date=12 June 2012|access-date=23 June 2012|publisher=Sky Sports|url=https://www.skysports.com/football/news/7809505/Focher-leaves-Dortmund}}</ref>
+{{fs player|no=--|nat=GER|pos=FW|name=[[Marco Stiepermann]]|other=to [[FC Energie Cottbus|Energie Cottbus]], previously on loan at [[Alemannia Aachen]]}}<ref name="Stiepermann">{{cite web|title=Stiepermann unterschreibt bis 2015|trans-title=Stiepermann signs until 2015|language=de|date=24 May 2012|access-date=24 May 2012|publisher=[[Kicker (sports magazine)|Kicker]]|url=https://www.kicker.de/stiepermann-unterschreibt-bis-2015-569528/artikel}}</ref>
+{{fs player|no=--|nat=GER|pos=DF|name=[[Lasse Sobiech]]|other=on loan to [[SpVgg Greuther Fürth|Greuther Fürth]], previously on loan at [[FC St. Pauli]]}}<ref name="Sobiech">{{cite web|title=Fürth leiht Sobiech aus|trans-title=Fürth loans Sobiech|language=de|date=1 June 2012|access-date=1 June 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga2/news/2011/0000213565.php|archive-url=https://archive.today/20120722002512/http://www.bundesliga.de/de/liga2/news/2011/0000213565.php|archive-date=2012-07-22|url-status=dead}}</ref>
+{{fs player|no=--|nat=GER|pos=FW|name=[[Daniel Ginczek]]|other=on loan to [[FC St. Pauli]], previously on loan at [[VfL Bochum]]}}<ref name="Ginczek">{{cite web|title=Daniel Ginczek verlässt Bochum|trans-title=Daniel Ginczek leaves Bochum|language=de|date=4 May 2012|access-date=4 May 2012|publisher=reviersport.de|url=http://www.reviersport.de/192586---vfl-daniel-ginczek-verlaesst-bochum.html}}</ref><ref name="GinczekII">{{cite web|title=St. Pauli leiht Ginczek aus|trans-title=St. Pauli loans Ginczek|language=de|date=15 June 2012|access-date=15 June 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga2/news/2011/0000214717.php|archive-url=https://archive.today/20130105195149/http://www.bundesliga.de/de/liga2/news/2011/0000214717.php|archive-date=2013-01-05|url-status=dead}}</ref>
+{{fs player|no=--|nat=BUL|pos=FW|name=[[Dimitar Rangelov]]|other=to [[FC Luzern|Luzern]], previously on loan at [[FC Energie Cottbus|Energie Cottbus]]}}<ref name="Rangelov">{{cite web|title=Rangelov verlässt Dortmund Richtung Schweiz|trans-title=Rangelov leaves Dortmund for Switzerland|language=de|date=3 July 2012|access-date=4 July 2012|publisher=[[Deutsche Fussball Liga|DFL]]|url=http://www.bundesliga.de/de/liga/news/2011/0000216131.php}}{{Dead link|date=August 2026 |bot=InternetArchiveBot }}</ref>
+{{Fs end}}
+{{col-end}}
 
-It was announced on 30 January 2015 that Santana left Schalke 04 to sign for Super League Greece side Olympiacos on loan for the rest of the 2014–15 season. It was previously hinted that he could be leaving the club with a suitable offer.
-He made his debut for the club, starting the whole game, in a 2–1 win over Atromitos on 4 February 2015. This was followed up by helping Olympiacos keeping two clean sheets in the next two league matches against PAOK and Ergotelis. However, Santana found himself placed on the substitute bench for the rest of the 2014–15 season. Despite this, his appearances for Olympiacos saw the club win the league. Having made eight appearances in all competitions, he returned to his parent club after Olympiacos did not opt to sign him on a permanent basis.
+====On loan====
+{{Fs start}}
+{{fs player| no= | nat=GER | pos=FW | name=[[Daniel Ginczek]] |other=at [[FC St. Pauli]] until 30 June 2013}}
+{{fs player| no= | nat=GER | pos=DF | name=[[Julian Koch]]    |other=at [[MSV Duisburg]] until 30 June 2013}}
+{{fs player| no= | nat=GER | pos=DF | name=[[Lasse Sobiech]]  |other=at [[SpVgg Greuther Fürth|Greuther Fû]] until 30 June 2013}}
+{{Fs end}}
 
+''For recent transfers, see [[List of German football transfers summer 2012]] and [[List of German football transfers winter 2011–12]].''
 
-=== Kuban Krasnodar ===
-On 11 January 2016, Santana signed a contract with the Russian Premier League side FC Kuban Krasnodar. The contract was due to expire in the summer of 2018. Upon joining Kuban Krasnodar, Santana revealed that Ari and Kevin Kurányi played a role when they persuaded him to play in Russia.
-Santana made his Kuban Krasnodar debut on 5 March 2016, in a 1–0 loss against Rubin Kazan. Having played in the centre–back position, he began to play in the defensive midfield position. However, Santana was unable to help the club survive relegation in the Russian Premier League. At the end of the 2015–16 season, he went on to make twelve appearances in all competitions. Following this, Santana left Kuban Krasnodar in the summer after his contract expired. He acknowledged his struggle to settle in Russia, having to fail to understood the language.
+===Winter transfers===
+{{Col-begin}}
+{{Col-2}}
+'''In:'''
+{{Fs start|hidenote=yes}}
+{{Fs player|no=18|nat=TUR|pos=MID|name=[[Nuri Şahin]]|other=on loan from [[Real Madrid C.F.|Real Madrid]]}}
+{{Fs end}}
+{{Col-2}}
+'''Out:'''
+{{Fs start|hidenote=yes}}
+{{Fs player|no=14|nat=CRO|pos=MID|name=[[Ivan Perišić]]|other=to [[VfL Wolfsburg]]}}
+{{Fs player|no=24|nat=GER|pos=LB|name=[[Chris Löwe]]|other=to [[1. FC Kaiserslautern]]}}
+{{Fs end}}
+{{Col-end}}
 
+==Borussia Dortmund II==
+{{Main|2012–13 Borussia Dortmund II season}}
 
-=== Atlético Mineiro ===
-On 21 December 2016, Brazilian club Atlético Mineiro confirmed the signing of Santana for two seasons. He was previously linked with a move to Primeira Liga side Braga but the move was broken down. Santana also went on trial at his former club, Figueirense.
-He made his debut for the club, starting the whole game, in a 1–1 draw against Flamengo in the opening game of the season. Santana has been involved in a number of first team matches for the next two months, playing in the centre–back position. He scored his first goal for Atlético Mineiro, in a 2–2 draw against Sport Recife on 22 June 2017. However, Santana was plagued with injuries that affected his season. At the end of the 2017 season, he went on to make fourteen appearances in all competitions.
-Ahead of the 2018 season, Santana said he's prepared to face new competitions in the defence. However, his contract was mutually rescinded on 25 April 2018. During his one year and four months at the club, Santana made 29 appearances and scored one goal.
+==References==
+{{Reflist}}
 
+==External links==
+* [http://www.weltfussball.de/teams/borussia-dortmund/2013/3/ 2012–13 Borussia Dortmund season at Weltfussball.de] {{in lang|de}}
+* [https://www.kicker.de/borussia-dortmund/info/bundesliga/2012-13 2012–13 Borussia Dortmund season at kicker.de] {{in lang|de}}
+* [http://www.fussballdaten.de/vereine/borussiadortmund/2013/ 2012–13 Borussia Dortmund season at Fussballdaten.de] {{in lang|de}}
 
-=== Chapecoense ===
-On 10 July 2020, it was announced that Chapecoense signed Santana until on 30 December 2020, ending his two years spell as a free agent.
-Having not appeared in the first team for the next three months, he made his debut for the club, starting the whole game, in a 3–1 win against Sampaio Corrêa on 20 November 2020. His involvement in the first team since December saw Chapecoense promoted to the Série A after a 2–1 win against Figueirense on 12 January 2021. At the end of the 2020 season, Santana went on to make nine appearances in all competitions.
-Following this, he reflected on winning the promotion to Série A, saying: "I opted for Chapecoense, for the affection shown, first, and for the time they would give me. I didn't know that we would achieve goals as we did. Not only access, but the Santa Catarina title, too. When I signed with Chapecoense, they were very bad in Santa Catarina, in the sticking zone, and a rebirth of eighth started, playing against the first and becoming champion. It gave us fuel to start the Brazilian on the right foot. I played two games, but in the first one I didn't know how I would react, since I had not played for two years, only training very hard. Everything went well, then the defender came back, respecting the hierarchy, I went back to the bench and, when the injury came, I started to have a sequence that only put me on the launch pad. And the more games I received, the more I improved. I hope to continue this." After weeks of speculation over his future at the club, Santana signed a contract extension with Chapecoense for another season.
+{{Borussia Dortmund seasons}}
+{{2012–13 in German football}}
 
+{{DEFAULTSORT:2012-13 Borussia Dortmund season}}
+[[Category:2012–13 UEFA Champions League participants seasons|Borussia Dortmund]]
+[[Category:German football clubs 2012–13 season|Borussia Dortmund]]
+[[Category:Borussia Dortmund seasons]]
 
-=== Atlético Catarinense ===
-Being for a year without a team, on January 1, 2023, Santana signed a contract with Atlético Catarinense.
+### 2012–13 Málaga CF season (en, Wikitext, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_M%C3%A1laga_CF_season
 
+ain|Spanish football]]. It covers a period from 1 July 2012 to 30 June 2013.
 
-=== Retirement ===
-On January 16, 2023, after just 15 days with Catarinense, Santana announced on Instagram that he would retire at the end of his contract. He later confirmed his retirement after his departure from Catarinense on February 5, 2023.
+During the season, Málaga competed in the [[UEFA Champions League]] for the first time in their history.
 
+==Players==
 
-== Playing style ==
-Santana is known for his strength, agility and aerial ability in defence. Santana was described in his early 20s by Brazilian experts as a "rising star". His defensive skills and his understanding of the game on the football pitch led to comparisons with defenders Lilian Thuram, Lúcio, and Naldo.
+===Squad information===
+''The numbers are established according to the official website:[http://www.malagacf.es www.malagacf.es] and [http://www.lfp.es www.lfp.es]''
 
+''Updated 2 June 2013''
+{{fb si header |age=y}}
+{{fb si player |bg=y |p=[[Carlos Kameni]]                              |eu=y |nb=CMR |n=1  |pos=GK |age={{Age|1984|2|18|2013|6|30}} |s=2012 |a=12    |g=0  |e=2014 |tw=w |f=Free |notes=Second nationality: France }}
+{{fb si player |bg= |p=[[Jesús Gámez]]                                 |eu=y |nb=ESP |n=2  |pos=RB |age={{Age|1985|04|10|2013|6|30}} |s=2005 |a=242  |g=1  |e=2016 |f=YS| cap=y }}
+{{fb si player |bg=y  |p=[[Weligton]]                                  |eu=n |ni=BRA |n=3  |pos=CB |age={{Age|1979|08|28|2013|6|30}} |s=2007 |a=176 |g=8  |e=2013 |f=Free |vc=VC }}
+{{fb si player |bg= |p=[[Diego Lugano]]                                |eu=y |nb=URU |n=4  |pos=CB |age={{Age|1980|11|02|2013|6|30}} |s=2013 |a=11 |g=0 |e=2013 |f=Loan |notes= Second nationality: Italy}}
+{{fb si player |bg=y |p=[[Martín Demichelis]]                          |eu=y |nb=ARG |n=5  |pos=CB |age={{Age|1980|12|20|2013|6|30}} |s=2011 |a=84 |g=7 |e=2014 |tw=w |f=€3,000,000 |notes=Second nationality: Italy}}
+{{fb si player |bg= |p=[[Ignacio Camacho]]                             |eu=y |nb=ESP |n=6  |pos=DM |age={{Age|1990|05|04|2013|6|30}} |s=2011 |a=61  |g=3  |e=2014 |tw=w |f=€1,500,000 }}
+{{fb si player |bg=y |p=[[Joaquín (footballer, born 1981)|Joaquín]]    |eu=y |nb=ESP |n=7  |pos=RW |age={{Age|1981|07|21|2013|6|30}} |s=2011 |a=57  |g=6 |e=2014 |f=€4,200,000 }}
+{{fb si player |bg= |p=[[Jérémy Toulalan]]                             |eu=y |nb=FRA |n=8  |pos=DM |age={{Age|1983|09|10|2013|6|30}} |s=2011 |a=44  |g=3 |e=2015 |f=€11,000,000  }}
+{{fb si player |bg=y |p=[[Javier Saviola]]                             |eu=y |nb=ARG |n=9  |pos=CF |age={{Age|1981|12|11|2013|6|30}} |s=2012 |a=27 |g=8 |e=2013 |f=Free |notes=Second nationality: Spain }}
+{{fb si player |bg= |p=[[Júlio Baptista]]                             |eu=y |nb=BRA |n=10 |pos=AM |age={{Age|1981|11|1|2013|6|30}}  |s=2011 |a=29  |g=14  |e=2013 |tw=w |f=€2,500,000 |notes=Second nationality: Spain }}
+{{fb si player |bg=y |p=[[Sebastián Fernández (footballer, born 1985)|Sebastián Fernández]]                        |eu=y |nb=URU |n=11 |pos=AM |age={{Age|1985|05|23|2013|6|30}} |s=2010 |a=79  |g=12  |e=2015 |f=€3,600,000 |notes=Second nationality: Spain }}
+{{fb si player |bg= |p=[[Lucas Piazon]]                               |eu=n |nb=BRA |n=12 |pos=FW |age={{Age|1994|01|20|2013|6|30}} |s=2013 |a=11 |g=0 |e=2013 |f=Loan }}
+{{fb si player |bg=y |p=[[Willy Caballero]]                            |eu=y |nb=ARG |n=13 |pos=GK |age={{Age|1981|09|28|2013|6|30}} |s=2011 |a=79 |g=0  |e=2016 |tw=w |f=€900,000 |notes=Second nationality: Spain }}
+{{fb si player |bg= |p=[[Pedro Morales (footballer)|Pedro Morales]]    |eu=n |nb=CHI |n=14 |pos=AM |age={{Age|1985|05|25|2013|6|30}} |s=2013 |a=7  |g=3  |e=2013 |f=Loan }}
+{{fb si player |bg=y |p=[[Manuel Iturra]]                              |eu=y |nb=CHI |n=16 |pos=DM |age={{Age|1984|06|23|2013|6|30}} |s=2012 |a=25  |g=0  |e=2013 |f=Free |notes= Second nationality: Italy }}
+{{fb si player |bg= |p=[[Duda (footballer, born 1980)|Duda]]          |eu=y |nb=POR |n=17 |pos=LW |age={{Age|1980|06|27|2013|6|30}} |s=2008 |a=224 |g=30  |e=2013 |f=Free |vc=VC }}
+{{fb si player |bg=y |p=[[Eliseu]]                                     |eu=y |nb=POR |n=18 |pos=LW |age={{Age|1983|10|01|2013|6|30}} |s=2010 |a=161 |g=17  |e=2014 |f=€2,000,000 }}
+{{fb si player |bg= |p=[[Francisco Portillo (footballer, born 1990)|Francisco Portillo]] |eu=y |nb=ESP |n=19 |pos=RM |age={{Age|1990|06|13|2013|6|30}} |s=2010 |a=47  |g=2  |e=2015 |f=YS }}
+{{fb si player |bg=y |p=[[Sergio Sánchez Ortega|Sergio Sánchez]]       |eu=y |nb=ESP |n=21 |pos=RB |age={{Age|1986|04|03|2013|6|30}} |s=2011 |a=37   |g=0  |e=2015 |f=€2,800,000 }}
+{{fb si player |bg= |p=[[Isco]]                |eu=y |nb=ESP |n=22 |pos=AM |age={{Age|1992|04|21|2013|6|30}} |s=2011 |a=69  |g=14  |e=2017 |f=€6,000,000 }}
+{{fb si player |bg=y |p=[[Oguchi Onyewu]]                              |eu=y |nb=USA |n=23 |pos=CB |age={{Age|1982|05|13|2013|6|30}} |s=2012 |a=2 |g=0 |e=2013 |f=Loan |notes=Second nationality: Belgium }}
+{{fb si player |bg= |p=[[Roque Santa Cruz]]                            |eu=y |nb=PAR |n=24 |pos=CF |age={{Age|1981|08|16|2013|6|30}} |s=2012 |a=31 |g=8 |e=2013 |f=Loan (€800,000) |notes= Second nationality: Spain }}
+{{fb si player |bg=y |p=[[Vitorino Antunes]]                           |eu=y |nb=POR |n=25 |pos=LB |age={{Age|1987|04|01|2013|6|30}} |s=2013 |a=11 |g=1 |e=2013 |f=Loan }}
+{{fb si player |bg= |p=[[Fabrice Olinga]]                              |eu=n |nb=CMR |n=45 |pos=CF |age={{Age|1996|05|12|2013|6|30}} |s=2012 |a=2  |g=1  |e=2012 |f=YS }}
+{{end}}
 
-== Personal life ==
-Santana has stated that his mother is the "most important person" and support in his life. Though born in Brazil, Santana said he has settled in Germany, and applied for a German passport. In addition to speaking Portuguese, Santana speaks German, having learnt the language during his time in the country. Santana speaks a total of 8 languages (Portuguese, Spanish, German, Japanese, Lithuanian, Latvian, Russian and English).
-In November 2009, Santana and his teammate Lucas Barrios were diagnosed with H1N1 (Swine flu) virus that saw the pair being quickly vaccinated. In April 2014, Santana and his then teammate Sead Kolašinac were reprimanded and fined by Jens Keller and manager Horst Heldt after they were caught attending a nightclub at 3am.
-Santana is a motorcycle enthusiastic, saying: "Motorcycling is therapy for me. Out and about for hours, with friends, recently we were in a beautiful corner in the Sauerland. Splendid. This is my world. I can laugh and cry under the helmet." He also said about representing the Brazil national team, but acknowledged that due to the strong competitions in the national team squad, it was unlikely to happen. His performance at Schalke 04 led Der Westen to question his performance and wondered why Santana would recommend himself to be in the squad for the FIFA World Cup.
+===[[Transfers of Undertakings Directive 2001|Transfers]]===
 
+====In====
+{{fb in2 header}}
+{{fb in2 player |tc=ESP |bg=y |type=Loan return |p=[[Xavi Torres]] |eu=y |nb=ESP |n= |pos=MF |age={{Age|1986|11|27|2012|6|30}} |fcl=[[Levante UD|Levante]]|fcnat=ESP|w=S |f=N/A |e=2013 |os= }}
+{{fb in2 player |tc=ESP |bg= |type=Loan return |p=[[Apoño]] |eu=y |nb=ESP |n=10 |pos=MF |age={{Age|1984|2|13|2012|6|30}} |fcl=[[Real Zaragoza|Zaragoza]]|fcnat=ESP|w=S |f=N/A |e=2014 |os= }}
+{{fb in2 player |tc=ESP |bg=y |type=Loan return |p=[[Edinho (footballer, born July 1982)|Edinho]] |eu=y |nb=POR |n= |pos=ST |age={{Age|1982|07|07|2012|6|30}} |fcl=[[Associação Académica de Coimbra – O.A.F.|Académica]]|fcnat=POR|w=S |f=N/A |e=2012|os=}}
+{{fb in2 player |tc=ESP |bg= |type=Transfer |p=[[Manuel Iturra]]  |eu=n |nb=CHI |n= |pos=DM |age={{Age|1984|06|23|2012|8|28}} |fcl=[[U.D. Leiria|União de Leiria]]|fcnat=POR|w=S |f=Free |e=2013 |os=[http://www.malagacf.com/es/noticia/manuel-iturra-nuevo-jugador-malaga-club-futbol/65721 Málagacf.com] }}
+{{fb in2 player |tc=Esp |bg=y |type=Transfer |p=[[Javier Saviola]]   |eu=y |nb=ARG |n= |pos=CF |age={{Age|1981|12|11|2012|8|31}} |fcl=[[S.L. Benfica|Benfica]]|fcnat=POR|w=S |f=Free |e=2013 |os=[http://www.malagacf.com/es/noticia/javier-saviola-llega-al-malaga-club-futbol/65702 Málagacf.com] }}
+{{fb in2 player |tc=ESP |bg= |type=Loan |p=[[Roque Santa Cruz]] | eu=y |nb=PAR |n= |pos=CF |age={{Age|1981|08|16|2012|8|31}} |fcl=[[Manchester City F.C.|Manchester City]]|fcnat=ENG|w=S |f=€800,000 |e=2013 |os=[http://www.malagacf.com/es/noticia/roque-santa-cruz-convierte-tercera-incorporacion-malaga-club-futbol-1213/65771 Málagacf.com] }}
+{{fb in2 player |tc=ESP |bg=y |type=Loan |p=[[Oguchi Onyewu]] |eu=y |nb=USA |n=23 |pos=CB |age={{Age|1982|05|13|2012|8|31}} |fcl=[[Sporting CP]]|fcnat=POR|w=S |f=Free |e=2013 |os=[http://www.malagacf.com/es/noticia/central-onyewu-cuarta-incorporacion-blanquiazul/65811 Málagacf.com] }}
+{{fb in2 player |tc=ESP |bg=y |type=Loan |p=[[Lucas Piazon]] |eu=n |nb=BRA |n= |pos=FW |age={{Age|1994|01|20|2013|01|15}} |fcl=[[Chelsea F.C.|Chelsea]]|fcnat=ENG|w=W |f=NA |e=2013 |os=[http://www.chelseafc.com/news-article/article/3042307/title/benitez-home-improvements ChelseaFC.com] }}
+{{fb in2 player |tc=ESP |bg= |type=Loan |p=[[Diego Lugano]]  |eu=y |nb=URU |n=4 |pos=CB |age={{Age|1980|11|02|2013|01|21}} |fcl=[[Paris Saint-Germain F.C.|Paris&nbsp;Saint-Germain]]|fcnat=FRA|w=W |f=N/A |e=2013 |os=[http://www.malagacf.com/es/noticia/presentacion-sociedad-diego-lugano/69546 Málagacf.com] }}
+{{fb in2 player |tc=ESP |bg=y |type=Loan |p=[[Pedro Morales (footballer)|Pedro Morales]] |eu=n |nb=CHI |n= |pos=AM |age={{Age|1985|05|25|2013|01|31}} |fcl=[[GNK Dinamo Zagreb|Dinamo Zagreb]]|fcnat=CRO|w=W |f=N/A |e=2013 |os= }}
+{{fb in2 player |tc=ESP |bg= |type=Loan |p=[[Vitorino Antunes]] |eu=y |nb=POR |n= |pos=LB |age={{Age|1987|04|01|2013|01|31}}|fcl=[[F.C. Paços de Ferreira|Paços de Ferreira]]|fcnat=POR|w=W |f=N/A |e=2013 |os=[http://www.malagacf.com/es/noticia/lateral-izquierdo-vitorino-antunes-incorpora-disciplina-malaga-cf/69577 Málagacf.com] }}
 
-== Career statistics ==
-As of 25 October 2021
+{{fb in footer|date=Jan 2013}}
 
+<small>Total expenditure: {{Decrease}} €800,000</small>
 
-== Honours ==
-Borussia Dortmund
+====Out====
+{{fb out2 header }}
+{{fb out2 player |tc=NED |bg=y |type=Retirement |p=[[Ruud van Nistelrooy]] |eu=y |nb=NED |n= |pos=FW |age={{Age|1976|7|1|2012|6|30}} |nc= |w=S |f=Free |os= }}
+{{fb out2 player |tc=POR |bg= |type=End of contract |p=[[Hélder Rosário]] |eu=y |nb=POR |n= |pos=DF |age={{Age|1980|03|09|2012|6|30}} |nc= |w=S |f=Free |os= }}
+{{fb out2 player |tc=ESP |bg=y |type=End of contract |p=[[Francisco Javier López Díaz (footballer)|Javi López]] |eu=y |nb=ESP |n= |pos=MF |age={{Age|1988|4|20|2012|6|30}} |nc= |w=S |f=Free |os= }}
+{{fb out2 player |tc=ESP |bg= |type=Loan |p=[[Edinho (footballer, born July 1982)|Edinho]] |eu=y |nb=POR |n= |pos=FW |age={{Age|1982|07|07|2012|6|30}} |ncl=[[Associação Académica de Coimbra – O.A.F.|Académica]]|ncnat=POR|w=S |f=N/A |os=[http://www.todomercadoweb.es/?action=read&id=12410 Todomercado.es]  }}
+{{fb out2 player |tc=ESP |bg=y | type=Loan |p=[[Sandro Silva (footballer)|Sandro Silva]] |eu=n |nb=BRA |n= |pos=MF |age={{Age|1984|4|29|2012|6|30}} |ncl=[[Cruzeiro Esporte Clube|Cruzeiro]] {{flagicon|BRA}} |w=S |f=N/A |os=[http://www.malagacf.com/es/noticia/actualidad/sandro-silva-jugara-como-cedido-cruzeiro/131/64061 Málagacf.com] }}
+{{fb out2 player |tc=ESP |bg= |type=Contract cancellation |p=[[Iván González López|Iván González]] | eu=y |nb=ESP |n= |pos=DF |age={{Age|1988|2|15|2012|7|13}} |nc= |f=Free |w=S |os=[http://www.malagacf.com/es/noticia/actualidad/malaga-cf-e-ivan-gonzalez-llegan-acuerdo-desvinculacion/131/64041 Málagacf.com] }}
+{{fb out2 player |tc=ESP |bg=y |type=Loan |p=[[Rubén Iván Martínez|Rubén Martínez]]|eu=y |nb=ESP |n=1  |pos=GK |age={{Age|1984|06|22|2012|7|18}} |ncl=[[Rayo Vallecano|Rayo&nbsp;Vallecano]]|ncnat=ESP|f=N/A |os= }}
+{{fb out2 player |tc=ESP |bg= |type=Transfer |p=[[Xavi Torres]] |eu=y |nb=ESP |n= |pos=DM |age={{Age|1986|11|27|2012|8|1}} |ncl=[[Getafe CF|Getafe]]|ncnat=ESP|f=€400,000 |w=S |os=[http://www.getafecf.com/index.php?option=com_content&task=view&id=3863&Itemid=22 Getafecf.com] }}
+{{fb out2 player |tc=ESP |bg=y |type=Transfer |p=[[Apoño]] |eu=y |nb=ESP |n= |pos=CM |age={{Age|1984|2|13|2012|6|30}} |ncl=[[Real Zaragoza|Zaragoza]]|ncnat=ESP|f=€1,000,000 |w=S |os=[http://www.malagacf.com/es/noticia/malaga-cf-real-zaragoza-acuerdan-traspaso-apono/64711 Málagacf.com]}}
+{{fb out2 player |tc=ESP |bg= |type=Transfer |p=[[Salomón Rondón]] |eu=y |nb=VEN |n=23 |pos=FW |age={{Age|1989|9|16|2012|6|30}} |ncl=[[FC Rubin Kazan|Rubin Kazan]]|ncnat=RUS|f=€10,000,000 |w=S |os=[https://web.archive.org/web/20120807175806/http://rubin-kazan.ru/news/club/3791.html Rubin-kazan.ru] {{Font color|grey|''(in Russian)''}} }}
+{{fb out2 player |tc=ESP |bg= |type=Transfer |p=[[Santi Cazorla]] |eu=y| nb=ESP |n=12 |pos=MF |age={{Age|1984|12|13|2012|6|30}} |ncl=[[Arsenal F.C.|Arsenal]]|ncnat=ENG|f=€19,000,000 |w=S |os=[http://www.arsenal.com/news/news-archive/arsenal-sign-spain-midfielder-santi-cazorla Arsenal.com]}}
+{{fb out2 player |tc=ESP |bg=y |type=Transfer |p=[[Joris Mathijsen]] |eu=y |nb=NED |n=14 |pos=CB |age={{Age|1980|04|05|2012|6|30}} |ncl=[[Feyenoord]]|ncnat=NED|f=Free |w=S |os=[http://www.malagacf.com/es/noticia/malaga-cf-feyenoord-alcanzan-acuerdo-traspaso-mathijsen/65002 Málagacf.com] }}
+{{fb out2 player |tc=ESP |bg= |type=Contract cancellation |p=[[Javier Malagueño]] |eu=y |nb=ARG |n=24 |pos=CB |age={{Age|1982|10|27|2012|6|30}} |nc= |os=[http://www.malagacf.com/es/noticia/malaga-cf-javier-malagueno-llegan-acuerdo-desvinculacion/65241 Málagacf.com]  }}
+{{fb out2 player |tc=ESP |bg=y |type=Transfer |p=[[Enzo Maresca]] |eu=y |nb=ITA |n=16 |pos=DM |age={{Age|1980|02|10|2012|6|30}} |ncl=[[UC Sampdoria|Sampdoria]]|ncnat=ITA|f=€2,000,000 |w=S |os=[http://www.ligabbva.com/news/2012/08/30/el-malaga-traspasa-a-maresca-a-la-sampdoria.html LigaBBVA.com] }}
+{{fb out2 player |tc=ESP |bg= |type=Loan |p=[[Recio (footballer)|Recio]] |eu=y |nb=ESP |n= |pos=CM |age={{Age|1991|1|11|2012|6|30}} |ncl=[[Granada CF|Granada]]|ncnat=ESP|f=N/A |w=W |os=[http://www.malagacf.com/es/noticia/recio-jugara-cedido-granada-cf-junio/69497 Málagacf.com] }}
+{{fb out2 player |tc=ESP |bg=y |type=Loan |p=[[Juanmi (footballer, born 1993)|Juanmi]] |eu=y |nb=ESP |n=26   |pos=CF |age={{Age|1993|05|20|2012|6|30}} |ncl=[[Racing de Santander|Racing&nbsp;Santander]]|ncnat=ESP|f=N/A |w=W |os= }}
+{{fb out2 player |tc=ESP |bg= |type=Transfer |p=[[Diego Buonanotte]] |eu=y |nb=ARG |n=20 |pos=AM |age={{Age|1988|04|19|2012|6|30}} |ncl=[[Granada CF|Granada]]|ncnat=ESP|f=€2,300,000 |w=W |os=[http://www.malagacf.com/es/noticia/primer-equipo/malaga-cf-granada-cf-acuerdan-traspaso-buonanotte/241/69571 Málagacf.com] }}
+{{fb out2 player |tc=ESP |bg=y |type=Transfer |p=[[Nacho Monreal]] |eu=y |nb=ESP |n=15 |pos=LB |age={{Age|1986|02|26|2012|6|30}} |ncl=[[Arsenal F.C.|Arsenal]]|ncnat=ENG|f=€10,000,000 |w=W |os=[http://www.malagacf.com/es/noticia/primer-equipo/malaga-cf-arsenal-fc-alcanzan-acuerdo-traspaso-monreal/241/69578 Málagacf.com] }}
 
-Bundesliga: 2010–11, 2011–12
-DFB-Pokal: 2011–12
-UEFA Champions League runner-up: 2012–13
-Olympiacos
+{{fb out2 footer|date=August 2011}}
+<small>Total income: {{Increase}} €45,700,000</small>
 
-Super League Greece: 2014–15
-Greek Football Cup: 2014–15
-Atlético Mineiro
+==Club==
 
-Campeonato Mineiro: 2017
-Chapecoense
+===Coaching staff===
+{{Fb cs header}}
+{{Fb cs staff |p=Head coach          |s={{flagicon|CHI}} [[Manuel Pellegrini]] }}
+{{Fb cs staff |p=2nd coach           |s={{flagicon|ARG}} Rubén Cousillas }}
+{{Fb cs staff |p=Technical assistant |s={{flagicon|ESP}} Enrique Ruiz }}
+{{Fb cs staff |p=General manager     |s={{flagicon|QAT}} Moyad Shatat }}
+{{Fb cs staff |p=Sporting director   |s={{flagicon|ARG}} [[Armando Husillos]] }}
+{{Fb cs staff |p=Sporting adviser    |s={{flagicon|ESP}} [[Antonio Tapia]] }}
+{{Fb cs staff |p=Physical trainer    |s={{flagicon|ESP}} José Cabello }}
+{{Fb cs staff |p=Goalkeepers coach   |s={{flagicon|ESP}} Xabi Mancisidor }}
+{{Fb cs staff |p=Physical readaptor  |s={{flagicon|ESP}} Fernando Lacomba }}
+{{Fb cs staff |p=Head of medical services |s={{flagicon|ESP}} Juan Carlos Pérez Frías }}
+{{Fb cs staff |p=Masseuse            |s={{flagicon|ESP}} Marcelino Torrontegui }}
+{{Fb cs staff |p=Physiotherapists    |s={{flagicon|ESP}} Luis Barbado<br>{{flagicon|ESP}} Hugo Camarero }}
+{{Fb cs staff |p=Team delegate       |s={{flagicon|ESP}} [[Vicente Valcarce]] }}
+{{Fb cs staff |p=Field delegates     |s={{flagicon|ESP}} Giráldez Carrasco<br>{{flagicon|ESP}} Miguel Zambrana<br>{{flagicon|ESP}} Juan Carlos Salcedo }}
+{{Fb cs footer|s=[http://www.malagacf.com/es/equipo/malaga/cuerpo-tecnico/1/9 Malagacf.com]|date=July 2011}}
 
-Campeonato Brasileiro Série B: 2020
+==Competitions==
 
+===La Liga===
+{{main|2012–13 La Liga}}
 
-== References ==
+====League table====
+{{:2012–13 La Liga|showteam=MCF}}
 
+====Results summary====
+{{Fb_rs |hw=10 |hd=5 |hl=4 |hgf=33 |hga=18 |aw=6 |ad=4 |al=9 |agf=20 |aga=32}}
+{{Fb_rs_footer |u=26 May 2013|s=[[#Matches|Competitive matches]] |date=August}}
 
-== External links ==
-Guardian Stats Centre at the Wayback Machine (archived 28 January 2012)
-Felipe Santana at fussballdaten.de (in German)
+====Results by round====
+{{#invoke:sports rbr table|table|legendpos=b|header=Round
 
-### Felipe Santana (de, abgerufen 2026-12-18)
-URL: https://de.wikipedia.org/wiki/Felipe_Santana
+|label1= Ground
+| res1=A/H/A/H/A/H/A/H/A/H/H/A/H/A/H/A/H/A/H/H/A/H/A/H/A/A/H/A/A/A/H/A/H/A/H/A/H/A
+|label2= Result
+| res2=W/D/W/W/D/W/L/W/D/L/L/D/W/L/W/W/W/L/L/D/W/D/W/W/L/D/D/L/W/L/W/L/W/L/L/D/W/L
+|label3= Position
+| res3=6/8/4/3/4/3/3/3/3/5/5/5/4/5/4/4/4/4/5/5/4/5/4/4/5/5/5/5/5/5/5/6/5/6/6/6/6/6
+<!-- -->
+|text_H=Home|text_A=Away
+|color_W=green2|text_W=Win
+|color_D=yellow2|text_D=Draw
+|color_L=red2|text_L=Loss
+|color_1=gold|color_2–3=green1|color_4=green2|color_5=blue1|color_6=blue2|color_7=blue3|color_18-20=red1
+|updated=2 June 2013 
+|source=[[2011–12 La Liga#Positions by round|La Liga]] 
+|date=August 2012
+}}
 
-Felipe Augusto Santana (* 17. März 1986 in Rio Claro) ist ein ehemaliger brasilianischer Fußballspieler.
+====Matches====
+{{football box collapsible
+|round=1
+|date=18 August 2012
+|time= 22:00 [[Central European Summer Time|CEST]]
+|team1= [[Celta de Vigo|Celta Vigo]]
+|score= 0–1
+|report=[https://web.archive.org/web/20130402055620/http://int.soccerway.com/matches/2012/08/18/spain/primera-division/real-club-celta-de-vigo/malaga-club-de-futbol/1322546/ Summary]
+|team2= [[Málaga CF|Málaga]]
+|goals1=
+* [[Borja Oubiña|Oubiña]] {{yel|80}}
+* [[Hugo Mallo|Mallo]] {{yel|82}}
+|goals2= 
+* [[Fabrice Olinga|Olinga]] {{goal|84}}
+|location=[[Vigo]]
+|stadium=[[Balaídos]]
+|attendance=16,360
+|referee=[[Carlos del Cerro Grande]] ([[Madrid Football Federation|Community of Madrid]])
+|result=W
+|motm=
+}}
+{{football box collapsible
+|round=2
+|date=27 August 2012
+|time= 00:00 [[Central European Summer Time|CEST]]
+|team1= [[Málaga CF|Málaga]]
+|score= 1–1
+|report=[https://web.archive.org/web/20150227151030/http://int.soccerway.com/matches/2012/08/25/spain/primera-division/malaga-club-de-futbol/real-club-deportivo-mallorca/1322958/ Summary]
+|team2= [[RCD Mallorca|Mallorca]]
+|goals1= 
+* [[Martín Demichelis|Demichelis]] {{yel|74}}
+* [[Juanmi (footballer, born 1993)|Juanmi]] {{goal|76}}
+* [[Duda (Portuguese footballer)|Duda]] {{yel|86}}
+* [[Eliseu]] {{sentoff|0|89}}
+|goals2= 
+* [[Javi Márquez|Márquez]] {{yel|43}}
+* [[Víctor Casadesús|Víctor]] {{yel|58}}
+* [[Tomer Hemed|Hemed]] {{goal|67}}
+* [[Tomás Pina Isla|Pina]] {{yel|83}}
+* [[Dudu Aouate|Aouate]] {{yel|85}}
+|location=[[Málaga]]
+|stadium=[[La Rosaleda Stadium|La Rosaleda]]
+|attendance= 22,542
+|referee=[[Jesús Gil Manzano]] ([[Extremadura Football Federation|Extremadura]])
+|result= D
+|motm=
+}}
+{{football box collapsible
+|round=3
+|date=1 September 2012
+|time= 18:00 [[Central European Summer Time|CEST]]
+|team1= [[Real Zaragoza|Zaragoza]]
+|score= 0–1
+|report=[https://web.archive.org/web/20130208014309/http://int.soccerway.com/matches/2012/09/01/spain/primera-division/real-zaragoza/malaga-club-de-futbol/1322967/ Summary]
+|team2= [[Málaga CF|Málaga]]
+|goals1=
+* [[José Mari (footballer, born 1987)|José Mari]] {{yel|58}}
+|goals2=
+* [[Weligton Oliveira|Weligton]] {{yel|30}}
+* [[Ignacio Camacho|Camacho]] {{goal|56}}, {{yel|74}}
+* [[Duda (Portuguese footballer)|Duda]] {{yel|84}}
+* [[Javier Saviola|Saviola]] {{yel|90}}
+|location=[[Zaragoza]]
+|stadium=[[La Romareda]]
+|attendance=20,000
+|referee=[[Alberto Undiano Mallenco]] ([[Navarre Football Federation|Navarre]])
+|result=W
+|motm=
+}}
+{{football box collapsible
+|round=4
+|date=16 September 2012
+|time= 00:00 [[Central European Summer Time|CEST]]
+|team1= [[Málaga CF|Málaga]]
+|score= 3–1
+|report=
+|team2=[[Levante UD|Levante]]
+|goals1= 
+* [[Javier Saviola|Saviola]] {{goal|27}}
+* [[Sergio Sánchez Ortega|Sánchez]] {{sentoff|2|36|87}}
+* [[Ignacio Camacho|Camacho]] {{yel|54}}
+* [[Joaquín (footballer, born 1981)|Joaquín]] {{goal|59}}
+* [[Willy Caballero|Caballero]] {{yel|80}}
+* [[Francisco Portillo (footballer, born 1990)|F. Portillo]] {{goal|90+3}}
+|goals2= 
+* [[Christian Lell|Lell]] {{yel|8}}
+* [[Sergio Ballesteros|Ballesteros]] {{yel|25}}
+* [[Miguel Alfonso Herrero|Míchel]] {{goal|46}}, {{yel|86}}
+* [[Papakouli Diop|Diop]] {{yel|69}}
+|location=[[Málaga]]
+|stadium=[[La Rosaleda Stadium|La Rosaleda]]
+|attendance=21,000
+|referee=[[Carlos Velasco Carballo]] ([[Madrid Football Federation|Community of Madrid]])
+|result= W
+|motm=
+}}
+{{football box collapsible
+|round=5
+|date=23 September 2012
+|time= 19:50 [[Central European Summer Time|CEST]]
+|team1= [[Athletic Bilbao]]
+|score= 0–0
+|report= [https://web.archive.org/web/20130208022751/http://int.soccerway.com/matches/2012/09/23/spain/primera-division/athletic-club/malaga-club-de-futbol/1322986/ Report]
+|team2= [[Málaga CF|Málaga]]
+|goals1=
+* [[Carlos Gurpegui|Gurpegui]] {{yel|2}}
+* [[Aritz Aduriz|Aduriz]] {{yel|42}}
+* [[Óscar de Marcos|De Marcos]] {{yel|89}}
+|goals2=
+* [[Martín Demichelis|Demichelis]] {{yel|20}}
+* [[Weligton Oliveira|Weligton]] {{yel|42}}
+* [[Jesús Gámez|Gámez]] {{yel|59}}
+|location=[[Bilbao]]
+|stadium=[[San Mamés Stadium (1913)|San Mamés]]
+|attendance=35,000
+|referee=[[Antonio Mateu Lahoz]] ([[Valencian Football Federation|Valencian Community]])
+|result=D
+|motm=
+}}
+{{football box collapsible
+|round=6
+|date=30 September 2012
+|time= 00:00 [[Central European Summer Time|CEST]]
+|team1= [[Málaga CF|Málaga]]
+|score= 4–0
+|report=[https://web.archive.org/web/20130207100531/http://int.soccerway.com/matches/2012/09/29/spain/primera-division/malaga-club-de-futbol/real-betis/1322996/ Report]
+|team2=[[Real Betis]]
+|goals1= 
+* [[Joaquín (footballer, born 1981)|Joaquín]] {{goal|13|pen.}}
+* [[Javier 
 
+### 2012–13 Borussia Dortmund season (en, Wikitext, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_Borussia_Dortmund_season
 
-== Karriere ==
-Felipe Santana wechselte zur Saison 2008/09 vom brasilianischen Erstligisten Figueirense FC zu Borussia Dortmund und erhielt dort einen bis zum 30. Juni 2013 gültigen Fünfjahresvertrag. Am 21. September 2008 gab er im Spiel gegen 1899 Hoffenheim sein Debüt, als er von Trainer Jürgen Klopp in die Startelf gestellt wurde und ein Tor erzielte. Er wurde 2011 und  2012 Deutscher Meister mit dem BVB. Anfang Juni 2012 verlängerte Santana seinen Vertrag beim BVB vorzeitig um ein Jahr bis zum 30. Juni 2014. Am 9. April 2013 erzielte er in der 92. Minute des Viertelfinal-Rückspieles der UEFA Champions League 2012/13 gegen den FC Málaga den Siegtreffer zum 3:2.
-Zur Saison 2013/14 wechselte Santana zum Erzrivalen FC Schalke 04. Er trug die Rückennummer 5. In der Hinrunde der Saison 2013/14 konnte er sich im Kampf um einen Stammplatz nicht durchsetzen; er spielte lediglich in den letzten Partien des Jahres 2013 regelmäßig nach Verletzungen seiner Mitspieler. Ende Januar 2015 wurde er bis zum Saisonende nach Griechenland zu Olympiakos Piräus verliehen und wurde mit der Mannschaft griechischer Meister und Pokalsieger. Vor der Saison 2015/16 scheiterte ein Transfer Santanas zum 1. FC Köln wegen eines Muskelfaserrisses in der Wade.
-Im Januar 2016 wechselte Santana zum russischen Erstligisten FK Kuban Krasnodar. Nach einem halben Jahr in Krasnodar war Santana ab dem 1. Juli 2016 vereinslos.
-Nach einem halben Jahr ohne Verein unterschrieb Santana am 21. Dezember 2016 einen Zweijahresvertrag beim brasilianischen Erstligisten Atlético Mineiro.
-Zwei Jahre musste Felipe Santana aufgrund einer Verletzung pausieren. Santana hat beim brasilianischen Zweitligisten Chapecoense am 11. Juni 2020 einen Vertrag bis zum Jahresende unterschrieben. Ende Januar 2021 konnte Ribeiro mit dem Klub die Série B 2020 gewinnen. Nachdem er 2022 ohne Anstellung war, spielt er seit 2023 beim CA Catarinense.
+stadium    = [[Allianz Arena]]
+|location   = [[Munich]]
+|attendance = 69,000
+|referee    = [[Michael Weiner (referee)|Michael Weiner]] ([[German Football Association|Germany]])
+|result     = L
+}}
 
+===UEFA Champions League===
+{{main|2012–13 UEFA Champions League}}
 
-== Spielweise ==
-Er gilt als sprungstarker und sprintstarker Manndecker und wurde mit Anfang 20 von brasilianischen Experten als „aufgehender Stern“ beschrieben. Von Fachleuten wurde er aufgrund seiner Fähigkeiten und seines Spielverständnisses mit Naldo verglichen.
+====Group stage====
+{{main|2012–13 UEFA Champions League group stage#Group D}}
+{{:2012–13 UEFA Champions League group stage|transcludesection=Group D|showteam=DOR}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Borussia Dortmund v Ajax|1]]
+|date       = 18 September 2012
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 1–0
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009502--b-dortmund-vs-ajax/ Report]
+|team2      = {{flagicon|NED}} [[AFC Ajax|Ajax]]
+|goals1     = [[Robert Lewandowski|Lewandowski]] {{goal|87}}
+|goals2     = [[Tobias Sana|Sana]] {{yel|37}}<br />[[Ricardo van Rhijn|Van Rhijn]] {{yel|57}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], [[Germany]]
+|attendance = 65,829
+|referee    = [[Paolo Tagliavento]] ([[Italian Football Federation|Italy]])
+|result     = W
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Manchester City v Borussia Dortmund|2]]
+|date       = 3 October 2012
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Manchester City F.C.|Manchester City]] {{flagicon|ENG}}
+|score      = 1–1
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009510--man-city-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Vincent Kompany|Kompany]] {{yel|28}}<br />[[Yaya Touré|Y. Touré]] {{yel|85}}<br />[[Mario Balotelli|Balotelli]] {{goal|90|pen.}}
+|goals2     = [[Jakub Błaszczykowski|Błaszczykowski]] {{yel|58}}<br />[[Marco Reus|Reus]] {{goal|61}}, {{yel|90}}
+|stadium    = [[City of Manchester Stadium]]
+|location   = [[Manchester]], [[England]]
+|attendance = 43,657
+|referee    = [[Pavel Královec]] ([[Football Association of the Czech Republic|Czech Republic]])
+|result     = D
+|motm       = [[Joe Hart]]
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Borussia Dortmund v Real Madrid|3]]
+|date       = 24 October 2012
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 2–1
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009527--b-dortmund-vs-real-madrid/ Report]
+|team2      = {{flagicon|ESP}} [[Real Madrid C.F.|Real Madrid]]
+|goals1     = [[Robert Lewandowski|Lewandowski]] {{goal|36}}<br />[[Marcel Schmelzer|Schmelzer]] {{goal|64}}<br />[[İlkay Gündoğan|Gündoğan]] {{yel|90+3}}
+|goals2     = [[Cristiano Ronaldo|Ronaldo]] {{goal|38}}<br />[[Sergio Ramos|Ramos]] {{yel|47}}<br />[[Xabi Alonso|Alonso]] {{yel|62}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], [[Germany]]
+|attendance = 65,829
+|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
+|result     = W
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Real Madrid v Borussia Dortmund|4]]
+|date       = 6 November 2012
+|time       = 20:45 [[Central European Time|CET]] ([[UTC+01:00]])
+|team1      = [[Real Madrid C.F.|Real Madrid]] {{flagicon|ESP}}
+|score      = 2–2
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009551--real-madrid-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Pepe (footballer, born 1983)|Pepe]] {{goal|34}}<br />[[Mesut Özil|Özil]] {{goal|89}}
+|goals2     = [[Marco Reus|Reus]] {{goal|28}}<br />[[Álvaro Arbeloa|Arbeloa]] {{goal|45|o.g.}}<br />[[Kevin Großkreutz|Großkreutz]] {{yel|57}}<br />[[Mats Hummels|Hummels]] {{yel|66}}
+|stadium    = [[Santiago Bernabéu Stadium]]
+|location   = [[Madrid]], [[Spain]]
+|attendance = 74,932
+|referee    = [[Cüneyt Çakır]] ([[Turkish Football Federation|Turkey]])
+|result     = D
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Ajax v Borussia Dortmund|5]]
+|date       = 21 November 2012
+|time       = 20:45 [[Central European Time|CET]] ([[UTC+01:00]])
+|team1      = [[AFC Ajax|Ajax]] {{flagicon|NED}}
+|score      = 1–4
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009558--ajax-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Eyong Enoh|Enoh]] {{yel|19}}<br />[[Niklas Moisander|Moisander]] {{yel|85}}<br />[[Danny Hoesen|Hoesen]] {{goal|87}}
+|goals2     = [[Marco Reus|Reus]] {{goal|8}}<br />[[Mario Götze|Götze]] {{goal|36}}, {{yel|53}}<br />[[Robert Lewandowski|Lewandowski]] {{goal|43||64}}
+|stadium    = [[Amsterdam Arena]]
+|location   = [[Amsterdam]], [[Netherlands]]
+|attendance = 47,500
+|referee    = [[Pedro Proença]] ([[Portuguese Football Federation|Portugal]])
+|result     = W
+|motm       = [[Mario Götze]]
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League group stage#Borussia Dortmund v Manchester City|6]]
+|date       = 4 December 2012
+|time       = 20:45 [[Central European Time|CET]] ([[UTC+01:00]])
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 1–0
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009582--b-dortmund-vs-man-city/ Report]
+|team2      = {{flagicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     = [[Julian Schieber|Schieber]] {{goal|57}}
+|goals2     = [[Javi García|García]] {{yel|30}}<br />[[Gareth Barry|Barry]] {{yel|58}}<br />[[Mario Balotelli|Balotelli]] {{yel|90+2}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], [[Germany]]
+|attendance = 65,829
+|referee    = [[Milorad Mažić]] ([[Football Association of Serbia|Serbia]])
+|result     = W
+|motm       = [[Jakub Błaszczykowski|Błaszczykowski]]
+}}
 
+====Knockout phase====
+{{main|2012–13 UEFA Champions League knockout phase}}
 
-== Erfolge ==
-Figueirense FC
+=====Round of 16=====
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League knockout phase#Shakhtar Donetsk v Borussia Dortmund|First leg]]
+|date       = 13 February 2013
+|time       = 20:45 [[Central European Time|CET]] ([[UTC+01:00]])
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{flagicon|UKR}}
+|score      = 2–2
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009589--shakhtar-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Darijo Srna|Srna]] {{goal|31}}<br />[[Douglas Costa]] {{goal|68}}<br />[[Fernandinho (footballer, born May 1985)|Fernandinho]] {{yel|70}}
+|goals2     = [[Robert Lewandowski|Lewandowski]] {{goal|41}}<br />[[Mats Hummels|Hummels]] {{goal|87}}
+|stadium    = [[Donbas Arena]]
+|location   = [[Donetsk]], [[Ukraine]]
+|attendance = 49,050
+|referee    = [[Howard Webb]] ([[The Football Association|England]])
+|result     = D
+}}
+{{football box collapsible
+|round          = [[2012–13 UEFA Champions League knockout phase#Borussia Dortmund v Shakhtar Donetsk|Second leg]]
+|date           = 5 March 2013
+|time           = 20:45 [[Central European Time|CET]] ([[UTC+01:00]])
+|team1          = [[Borussia Dortmund]] {{flagicon|GER}}
+|score          = 3–0
+|aggregatescore = 5–2
+|report         = [https://www.uefa.com/uefachampionsleague/match/2009599--b-dortmund-vs-shakhtar/ Report]
+|team2          = {{flagicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|goals1         = [[Felipe Santana|Santana]] {{goal|31}}<br />[[Mario Götze|Götze]] {{goal|37}}<br />[[Jakub Błaszczykowski|Błaszczykowski]] {{goal|59}}
+|goals2         = [[Olexandr Kucher|Kucher]] {{Yel|15}}
+|stadium        = [[Westfalenstadion]]
+|location       = [[Dortmund]], [[Germany]]
+|attendance     = 65,829
+|referee        = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
+|result         = W
+}}
 
-Staatsmeister von Santa Catarina (2): 2006, 2008
-Borussia Dortmund
+=====Quarter-finals=====
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League knockout phase#Málaga v Borussia Dortmund|First leg]]
+|date       = 3 April 2013
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Málaga CF|Málaga]] {{flagicon|ESP}}
+|score      = 0–0
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009600--malaga-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Vitorino Antunes|Antunes]] {{yel|19}}<br />[[Weligton]] {{yel|31}}<br />[[Manuel Iturra|Iturra]] {{yel|78}}
+|goals2     = [[Kevin Großkreutz|Großkreutz]] {{yel|17}}
+|stadium    = [[La Rosaleda Stadium]]
+|location   = [[Málaga]], [[Spain]]
+|attendance = 28,963
+|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
+|result     = D
+}}
+{{football box collapsible
+|round          = [[2012–13 UEFA Champions League knockout phase#Borussia Dortmund v Málaga|Second leg]]
+|date           = 9 April 2013
+|time           = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1          = [[Borussia Dortmund]] {{flagicon|GER}}
+|score          = 3–2
+|aggregatescore = 3–2
+|report         = [https://www.uefa.com/uefachampionsleague/match/2009606--b-dortmund-vs-malaga/ Report]
+|team2          = {{flagicon|ESP}} [[Málaga CF|Málaga]]
+|goals1         = [[Sven Bender|Bender]] {{yel|10}}<br />[[Robert Lewandowski|Lewandowski]] {{goal|40}}<br />[[Marcel Schmelzer|Schmelzer]] {{yel|60}}<br />[[Marco Reus|Reus]] {{goal|90+1}}<br />[[Felipe Santana|Santana]] {{goal|90+3}}
+|goals2         = [[Joaquín (footballer, born 1981)|Joaquín]] {{goal|25}}<br />[[Jesús Gámez|Gámez]] {{yel|62}}<br />[[Eliseu]] {{goal|82}}<br />[[Jérémy Toulalan|Toulalan]] {{yel|88}}
+|stadium        = [[Westfalenstadion]]
+|location       = [[Dortmund]], [[Germany]]
+|attendance     = 65,829
+|referee        = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
+|result         = W
+}}
 
-Deutscher Meister (2): 2011, 2012
-DFB-Pokal-Sieger (1): 2012
-Champions-League-Finalist: 2013
-Olympiakos Piräus
+=====Semi-finals=====
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League knockout phase#Borussia Dortmund v Real Madrid|First leg]]
+|date       = 24 April 2013
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 4–1
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009608--b-dortmund-vs-real-madrid/ Report]
+|team2      = {{flagicon|ESP}} [[Real Madrid C.F.|Real Madrid]]
+|goals1     = [[Robert Lewandowski|Lewandowski]] {{goal|8||50||55||66|pen.}}, {{yel|70}}
+|goals2     = [[Cristiano Ronaldo|Ronaldo]] {{goal|43}}<br />[[Sami Khedira|Khedira]] {{yel|54}}<br />[[Mesut Özil|Özil]] {{yel|64}}<br />[[Sergio Ramos|Ramos]] {{yel|90+2}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], [[Germany]]
+|attendance = 65,829
+|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
+|result     = W
+|motm       = [[Robert Lewandowski|Lewandowski]]
+}}
+{{football box collapsible
+|round          = [[2012–13 UEFA Champions League knockout phase#Real Madrid v Borussia Dortmund|Second leg]]
+|date           = 30 April 2013
+|time           = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1          = [[Real Madrid C.F.|Real Madrid]] {{flagicon|ESP}}
+|score          = 2–0
+|aggregatescore = 3–4
+|report         = [https://www.uefa.com/uefachampionsleague/match/2009611--real-madrid-vs-b-dortmund/ Report]
+|team2          = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1         = [[Fábio Coentrão|Coentrão]] {{yel|26}}<br />[[Gonzalo Higuaín|Higuaín]] {{yel|43}}<br />[[Sergio Ramos|Ramos]] {{yel|79}}, {{goal|88}}<br />[[Sami Khedira|Khedira]] {{yel|81}}<br />[[Karim Benzema|Benzema]] {{goal|83}}
+|goals2         = [[İlkay Gündoğan|Gündoğan]] {{yel|43}}<br />[[Sven Bender|Bender]] {{yel|45+1}}<br />[[Roman Weidenfeller|Weidenfeller]] {{yel|83}}
+|stadium        = [[Santiago Bernabéu Stadium]]
+|location       = [[Madrid]], [[Spain]]
+|attendance     = 69,429
+|referee        = [[Howard Webb]] ([[The Football Association|England]])
+|result         = L
+}}
 
-Griechischer Meister: 2015
-Griechischer Pokalsieger: 2015
-Atlético Mineiro
+=====Final=====
+{{main|2013 UEFA Champions League Final}}
+{{football box collapsible
+|round      = Final
+|date       = 25 May 2013
+|time       = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00]])
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 1–2
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009612--b-dortmund-vs-bayern-munchen/ Report]
+|team2      = {{flagicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     = [[İlkay Gündoğan|Gündoğan]] {{goal|68|pen.}}<br />[[Kevin Großkreutz|Großkreutz]] {{yel|79}}
+|goals2     = [[Dante (footballer)|Dante]] {{yel|29}}<br />[[Mario Mandžukić|Mandžukić]] {{goal|60}}<br />[[Franck Ribéry|Ribéry]] {{yel|73}}<br />[[Arjen Robben|Robben]] {{goal|89}}
+|stadium    = [[Wembley Stadium]]
+|location   = [[London]], England
+|attendance = 86,299
+|referee    = [[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
+|result     = L
+|motm       = [[Arjen Robben|Robben]]
+}}
 
-Staatsmeister von Minas Gerais: 2017
-Chapecoense
+==Squad information==
+{{fb si header |age=y}}
 
-Série B: 2020
+{{fb si player |bg=  |p={{sortname|Roman|Weidenfeller}}                     |eu=y |nb=GER |n=1  |pos=GK |age={{Age|1980|08|06}} |s={{sort|2002.0|2002}} |a=346 |g=0  |e=2013 |f= Free transfer|vc=vice-captain }}
+{{fb si player |bg=y |p={{sortname|Neven|Subotić||Subotic, Neven}}   |eu=y |nb=SER |n=4  |pos=CB |age={{Age|1988|12|10}} |s={{sort|2008|2008}} |a=191  |g=15  |e=2016 |f=€0.8M }}
+{{fb si player |bg=  |p={{sortname||Sebastian Kehl}} |eu=y |nb=GER |n=5  |pos=DM |age={{Age|1980|02|13}} |s={{sort|2001|2001}} |a=300 |g=19  |e=2013 |f=€3.2M |vc=captain }}
+{{fb si player |bg=y |p={{sortname|Sven|Bender}}                      |eu=y |nb=GER |n=6  |pos=DM |age={{Age|1989|03|30}} |s={{sort|2009.0|2009}} |a=122 |g=3 |e=2017 |f= }}
+{{fb si player |bg=  |p={{sortname|Moritz|Leitner}}   |eu=y |nb=GER |n=7  |pos=AM |age={{Age|1992|12|08}} |s={{sort|2011.4|2011}} |a=54  |g=0  |e=2015 |f= }}
+{{fb si player |bg=y |p={{sortname|İlkay|Gündoğan||Gundogan, Ilkay}}                      |eu=y |nb=GER |n=8  |pos=DM |age={{Age|1990|10|24}} |s={{sort|2011|2011}} |a=81|g=8  |e=2015 |f=€5.5M |notes=Second nationality: Turkey }}
+{{fb si player |bg=  |p={{sortname|Robert|Lewandowski}}                 |eu=y |nb=POL |n=9  |pos=CF |age={{Age|1988|08|21}} |s={{sort|2010|2010}} |a=139 |g=75 |e=2014 |f=€4.75M }}
+{{fb si player |bg=y |p={{sortname|Mario|Götze||Gotze, Mario}}                       |eu=y |nb=GER |n=10  |pos=AM |age={{Age|1992|06|30}} |s={{sort|2009.0|2009}} |a=116 |g=30 |e=2016 |f=YS }}
+{{fb si player |bg=  |p={{sortname|Marco|Reus}}                     |eu=y |nb=GER |n=11  |pos=FW |age={{Age|1989|05|31}} |s={{sort|2012|2012}} |a=47 |g=24 |e=2017 |f=€17M |notes=Originally from youth system}}
+{{fb si player |bg=y |p={{sortname|Mats|Hummels}}           |eu=y |nb=GER |n=15 |pos=CB |age={{Age|1988|12|16}} |s={{sort|2008|2008}} |a=191 |g=19 |e=2017 |f=€4M }}
+{{fb si player |bg=  |p={{sortname|Jakub|Błaszczykowski||Blaszczykowski, Jakub}}                  |eu=y |nb=POL |n=16 |pos=AM |age={{Age|1985|12|14}} |s={{sort|2007|2007}} |a=208  |g=29  |e=2016 |f=€3M }}
+{{fb si player |bg=y |p={{sortname|Nuri|Şahin||Sahin, Nuri}}           |eu=y |nb=TUR |n=18 |pos=DM |age={{Age|1988|09|05}} |s={{sort|2013|2013}} |a=19 |g=3 |e=2014|f=YS |notes=Second nationality: Germany }}
+{{fb si player |bg=  |p={{sortname|Kevin|Großkreutz||Grosskreutz, Kevin}}       |eu=y |nb=GER |n=19 |pos=AM |age={{Age|1988|07|19}} |s={{sort|2009|2009}} |a=163  |g=24  |e=2014 |f= }}
+{{fb si player |bg=y |p={{sortname|Mitchell|Langerak}}                       |eu=n |nb=AUS |n=20 |pos=GK |age={{Age|1988|08|22}} |s={{sort|2010|2010}} |a=9 |g=0  |e=2016 |f= }}
+{{fb si player |bg=y |p={{sortname|Oliver|Kirch}}                       |eu=y |nb=GER |n=21 |pos=DF |age={{Age|1982|08|21}} |s={{sort|2012|2012}} |a=6 |g=0  |e=2016 |f=€0.35M }}
+{{fb si player |bg= |p={{sortname|Julian|Schieber}}                       |eu=y |nb=GER |n=23 |pos=CF |age={{Age|1989|02|13}} |s={{sort|2012|2012}} |a=37 |g=5  |e=2016 |f=€5.5M  }}
+{{fb si player |bg=y |p={{sortname|Łukasz|Piszczek||Piszczek, Lukasz}}                       |eu=y |nb=POL |n=26 |pos=RB |age={{Age|1985|06|03}} |s={{sort|2010|2010}} |a=132 |g=6  |e=2017 |f=free }}
+{{fb si player |bg= |p={{sortname|Felipe|Santana}}                       |eu=n |nb=BRA |n=27 |pos=DF |age={{Age|1986|03|17}} |s={{sort|2008|2008}} |a=113 |g=8  |e=2014 |f=€2M }}
+{{fb si player |bg=y |p={{sortname|Marcel|Schmelzer}}                       |eu=y |nb=GER |n=29 |pos=LB |age={{Age|1988|01|22}} |s={{sort|2007|2007}} |a=172 |g=3  |e=2017 |f=YS }}
 
+{{Fb si footer|u=25 May 2013 |c=GER |ss=2012–13 |o=squad number |s=<span class="plainlinks"> [], [[#Transfers|Players transfer]], Wikipedia players' articles (for player numbers, appearances, and goals)</span>|date=January 2011}}
 
-=== Auszeichnungen ===
-Mannschaft des Jahres (1): 2011 (als Mitglied von Borussia Dortmund)
+===Squad and statistics===
+<ref>{{cite web |title=Mannschaftskader Borussia Dortmund (Saison 2012/2013) |url=http://www.bvb.de/?%9E%5B%1B%E7%F4%9D |publisher=bvb.de (Borussia Dortmund) |access-date=18 July 2011 |language=de}}</ref><ref>{{Deprecated archive|url=https://archive.today/20130102224629/http://soccernet.espn.go.com/team/squad/_/id/124/league/ger.1/borussia-dortmund?cc=3436}} </ref>
 
+{{As of|2013|05|25}}
+
+{{Efs start|[[2012–13 Fußball-Bundesliga|Bundesliga]]|[[2012–13 DFB-Pokal|DFB-Pokal]]|[[2012 DFL-Supercup|DFL-Supercup]]|[[2012–13 UEFA Champions League|Champions League]]}}
+{{Efs player|no=1|nat=GER|name=[[Roman Weidenfeller]]|pos=GK|31|0|4|0|1|0|13|0}}
+{{Efs player|no=3|nat=GER|name=[[Marc Hornschuh]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=4|nat=SRB|name=[[Neven Subotić]]|pos=DF|25|3|4|0|1|0|11|0}}
+{{Efs player|no=5|nat=GER|name=[[Sebastian Kehl]]|pos=MF|19+3|0|2+1|0|0|0|5+4|0}}
+{{Efs player|no=6|nat=GER|name=[[Sven Bender]]|pos=MF|15+5|1|1|0|0|0|9+2|0}}
+{{Efs player|no=7|nat=GER|name=[[Moritz Leitner]]|pos=MF|8+17|0|1|0|1|0|1+3|0}}
+{{Efs player|no=8|nat=GER|name=[[İlkay Gündoğan]]|pos=MF|26+2|3|4|0|1|0|11+1|1}}
+{{Efs player|no=9|nat=POL|name=[[Robert Lewandowski]]|pos=FW|29+2|24|4|1|1|1|12+1|10}}
+{{Efs player|no=10|nat=GER|name=[[Mario Götze]]|pos=MF|23+5|10|3+1|4|0+1|0|11|2}}
+{{Efs player|no=11|nat=GER|name=[[Marco Reus]]|pos=FW|27+5|14|3|1|1|0|13|4}}
+{{Efs player|no=14 (44 in Champions League)|nat=CRO|name=[[Ivan Perišić]]|pos=MF|5+9|2|2+1|1|0+1|0|1+4|0}}
+{{Efs player|no=15|nat=GER|name=[[Mats Hummels]]|pos=DF|28|1|2|1|1|0|10+1|1}}
+{{Efs player|no=16|nat=POL|name=[[Jakub Błaszczykowski]]|pos=MF|23+4|11|2+1|2|1|0|8+2|1}}
+{{Efs player|no=18|nat=TUR|name=[[Nuri Şahin]]|pos=MF|9+6|3|0|0|0|0|0+3|0}}
+{{Efs player|no=19|nat=GER|name=[[Kevin Großkreutz]]|pos=MF|19+10|2|3+1|0|1|0|6+4|0}}
+{{Efs player|no=20|nat=AUS|name=[[Mitchell Langerak]]|pos=GK|3|0|0|0|0|0|0|0}}
+{{Efs player|no=21|nat=GER|name=[[Oliver Kirch]]|pos=MF|2+2|0|0|0|0|0|1+1|0}}
+{{Efs player|no=22|nat=GER|name=[[Patrick Owomoyela]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=23|nat=GER|name=[[Julian Schieber]]|pos=FW|6+17|3|0+4|1|0+1|0|1+8|1}}
+{{Efs player|no=24|nat=GER|name=[[Chris Löwe]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=25|nat=GER|name=[[Thomas Meißner]]|pos=DF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=26|nat=POL|name=[[Łukasz Piszczek]]|pos=DF|28+1|2|4|0|1|0|12|0}}
+{{Efs player|no=27|nat=BRA|name=[[Felipe Santana]]|pos=DF|15+6|1|2+1|0|0|0|5+2|2}}
+{{Efs player|no=28|nat=AUS|name=[[Mustafa Amini]]|pos=MF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=29|nat=GER|name=[[Marcel Schmelzer]]|pos=DF|29|0|3|1|1|0|13|1}}
+{{Efs player|no=31|nat=GER|name=[[Marvin Bakalorz]]|pos=MF|0|0|0|0|0|0|0|0}}
+{{Efs player|no=32|nat=GER|name=[[Leonardo Bittencourt]]|pos=MF|2+3|1|0+1|0|0|0|0+1|0}}
+{{Efs player|no=33|nat=GER|name=[[Zlatan Alomerović]]|pos=GK|0|0|0|0|0|0|0|0}}
+{{Efs player|no=34|nat=GER|name=[[Marvin Ducksch]]|pos=FW|0|0|0|0|0|0|0|0}}
+{{Efs player|no=35|nat=GER|name=[[Jonas Hofmann]]|pos=MF|2+1|0|0|0|0|0|0|0}}
+{{Efs player|no=38|nat=HUN|name=[[Bálint Bajner]]|pos=MF|0+1|0|0|0|0|0|0|0}}
+|}
+
+===Goal scorers===
+{{col-begin}}
+{{col-4}}
+;All competitions
+{| class="wikitable"
+|-
+!Scorer
+!Goals
+|-
+|{{flagicon|POL}} [[Robert Lewandowski]]
+|align=center|36 (1)*
+|-
+|{{flagicon|GER}} [[Marco Reus]]
+|align=center|19
+|-
+|{{flagicon|GER}} [[Mario Götze]
+
+### 2012–13 Málaga CF season (en, Wikitext, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_M%C3%A1laga_CF_season
+
+ngala|Mangala]] {{yel|83}}
+|location=[[Málaga]], [[Spain]]
+|stadium=[[La Rosaleda Stadium]]
+|attendance= 29,000
+|referee=[[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
+|result= W
+}}
+
+=====Quarter-finals=====
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League knockout phase#Málaga v Borussia Dortmund|First leg]]
+|date       = 3 April 2013
+|time       = 20:45 [[Central European Summer Time|CEST]]
+|team1      = [[Málaga CF|Málaga]] {{flagicon|ESP}}
+|score      = 0–0
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009600--malaga-vs-b-dortmund/ Report]
+|team2      = {{flagicon|GER}} [[Borussia Dortmund]]
+|goals1     = [[Vitorino Antunes|Antunes]] {{yel|19}}<br>[[Weligton Oliveira|Weligton]] {{yel|31}}<br>[[Manuel Iturra|Iturra]] {{yel|77}}
+|goals2     = [[Kevin Großkreutz|Großkreutz]] {{yel|17}}
+|stadium    = [[La Rosaleda Stadium|La Rosaleda]]
+|location   = [[Málaga]], [[Spain]]
+|attendance = 28,548
+|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
+|result     = D
+}}
+{{football box collapsible
+|round      = [[2012–13 UEFA Champions League knockout phase#Borussia Dortmund v Málaga|Second leg]]
+|date       = 9 April 2013
+|time       = 20:45 [[Central European Summer Time|CEST]]
+|team1      = [[Borussia Dortmund]] {{flagicon|GER}}
+|score      = 3–2
+|aggregatescore = 3–2
+|report     = [https://www.uefa.com/uefachampionsleague/match/2009606--b-dortmund-vs-malaga/ Report]
+|team2      = {{flagicon|ESP}} [[Málaga CF|Málaga]]
+|goals1     = [[Sven Bender|Bender]] {{yel|10}}<br>[[Robert Lewandowski|Lewandowski]] {{goal|40}}<br>[[Marcel Schmelzer|Schmelzer]] {{yel|60}}<br>[[Marco Reus|Reus]] {{goal|90+1}}<br>[[Felipe Santana|Santana]] {{goal|90+3}}
+|goals2     = [[Joaquín (footballer, born 1981)|Joaquín]] {{goal|25}}<br>[[Jesús Gámez|Gámez]] {{yel|62}}<br>[[Eliseu]] {{goal|82}}<br>[[Jérémy Toulalan|Toulalan]] {{yel|88}}
+|stadium    = [[Westfalenstadion|Signal Iduna Park]]
+|location   = [[Dortmund]], [[Germany]]
+|attendance = 65,829
+|referee    = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
+|result     = L
+}}
+
+==Statistics==
+
+===Goals===
+{| class="wikitable"
+|-
+!{{Abbr|R|Ranking}}
+! style="width:150px;"|Player
+!Position
+!League
+!Copa del Rey
+!Europe
+!Total
+|-
+|rowspan="2" style="text-align":center;"|1
+|{{flagicon|PAR}} [[Roque Santa Cruz]]
+|align=center|{{Abbr| CF | Center forward }}
+|align=center|9
+|align=center|3
+|align=center|1
+|align=center|13
+|-
+|{{flagicon|ESP}} [[Isco]]
+|align=center|{{Abbr| AM | Attacking midfielder }}
+|align=center|9
+|align=center|0
+|align=center|3
+|align=center|12
+|-
+|rowspan="2" style="text-align":center;"|3
+|{{flagicon|ESP}} [[Joaquín (footballer, born 1981)|Joaquín]]
+|align=center|{{Abbr| RW | Right winger }}
+|align=center|4
+|align=center|1
+|align=center|4
+|align=center|9
+|-
+|{{flagicon|ARG}} [[Javier Saviola]]
+|align=center|{{Abbr| CF | Center forward}}
+|align=center|8
+|align=center|0
+|align=center|1
+|align=center|9
+|-
+|rowspan="1" style="text-align":center;"|5
+|{{flagicon|POR}} [[Eliseu]]
+|align=center|{{Abbr| LW | Left winger}}
+|align=center|1
+|align=center|0
+|align=center|5
+|align=center|6
+|-
+|rowspan="1" style=="text-align":center;"|6
+|{{flagicon|ARG}} [[Martín Demichelis]]
+|align=center|{{Abbr| CB | Center back}}
+|align=center|4
+|align=center|0
+|align=center|1
+|align=center|5
+|-
+|rowspan="1" style=="text-align":center;"|7
+|{{flagicon|BRA}} [[Júlio Baptista]]
+|align=center|{{Abbr| AM | Attacking midfielder}}
+|align=center|4
+|align=center|0
+|align=center|0
+|align=center|4
+|-
+|rowspan="5" style=="text-align":center;"|8
+|{{flagicon|CHI}} [[Pedro Morales (footballer)|Pedro Morales]]
+|align=center|{{Abbr| AM | Attacking midfielder}}
+|align=center|3
+|align=center|0
+|align=center|0
+|align=center|3
+|-
+|{{flagicon|ESP}} [[Francisco Portillo (footballer, born 1990)|Francisco Portillo]]
+|align=center|{{Abbr| RW | Right winger }}
+|align=center|2
+|align=center|1
+|align=center|0
+|align=center|3
+|-
+|{{flagicon|ESP}} [[Ignacio Camacho]]
+|align=center|{{Abbr| DM |Defensive midfielder}}
+|align=center|2
+|align=center|1
+|align=center|0
+|align=center|3
+|-
+|{{flagicon|POR}} [[Duda (Portuguese footballer)|Duda]]
+|align=center|{{Abbr| LW | Left winger}}
+|align=center|0
+|align=center|1
+|align=center|2
+|align=center|3
+|-
+|{{flagicon|ARG}} [[Diego Buonanotte]]
+|align=center|{{Abbr| LW | Left winger }}
+|align=center|1
+|align=center|2
+|align=center|1
+|align=center|4
+|-
+|rowspan="3" style=="text-align":center;"|13
+|{{flagicon|BRA}} [[Weligton Oliveira|Weligton]]
+|align=center|{{Abbr| CB | Center back}}
+|align=center|2
+|align=center|0
+|align=center|0
+|align=center|2
+|-
+|{{flagicon|USA}} [[Oguchi Onyewu]]
+|align=center|{{Abbr| CB | Center back}}
+|align=center|0
+|align=center|2
+|align=center|0
+|align=center|2
+|-
+|{{flagicon|URU}} [[Sebastián Fernández (footballer, born 1985)|Seba Fernández]]
+|align=center|{{Abbr| RW | Right winger }}
+|align=center|0
+|align=center|1
+|align=center|1
+|align=center|2
+|-
+|rowspan="5" style="text-align":center;"|16
+|{{flagicon|CMR}} [[Fabrice Olinga]]
+|align=center|{{Abbr| CF | Center forward}}
+|align=center|1
+|align=center|0
+|align=center|0
+|align=center|1
+|-
+|{{flagicon|ESP}} [[Juanmi (footballer, born 1993)|Juanmi]]
+|align=center|{{Abbr| CF | Center forward}}
+|align=center|1
+|align=center|0
+|align=center|0
+|align=center|1
+|-
+|{{flagicon|ESP}} [[Nacho Monreal]]
+|align=center|{{Abbr| LB | Left back}}
+|align=center|1
+|align=center|0
+|align=center|0
+|align=center|1
+|-
+|{{flagicon|POR}} [[Vitorino Antunes]]
+|align=center|{{Abbr| LB | Left back}}
+|align=center|1
+|align=center|0
+|align=center|0
+|align=center|1
+|-
+|{{flagicon|CHI}} [[Manuel Iturra]]
+|align=center|{{Abbr| DM |Defensive midfielder}}
+|align=center|0
+|align=center|1
+|align=center|0
+|align=center|1
+|-
+|'''Total'''
+|align=center|N/A
+|align=center|N/A
+|align=center|'''53'''
+|align=center|'''13'''
+|align=center|'''19'''
+|align=center|'''85'''
+|}
+<small>Last updated: 2 June 2013<br>
+Source: Match reports in [[#Matches|Competitive matches]]</small>
+
+==Pre-season and friendlies==
+{{football box collapsible
+|date=17 July
+|time= 10:30 [[Central European Summer Time|CEST]]
+|team1= [[UD Horadada|Horadada]]
+|score= 2–4
+|report=
+|team2= [[Málaga CF|Málaga]]
+|goals1= Kike {{goal|59}}<br> Martín {{goal|86}}
+|goals2= {{goal|12}} [[Sebastián Fernández (footballer, born 1985)|Fernández]]<br>{{goal|26}} [[Jérémy Toulalan|Toulalan]] <br>{{goal|37}} [[Salomón Rondón|Rondón]]<br>{{goal|42}} [[Duda (Portuguese footballer)|Duda]]
+|location= [[Alicante]], Spain
+|stadium= [[Pilar de la Horadada]]
+|attendance=
+|referee=
+|result=W
+|motm=
+}}
+{{football box collapsible
+|date=21 July
+|time= --:-- [[Central European Summer Time|CEST]]
+|team1= [[Xerez CD|Xerez]]
+|score= 2–0
+|report=
+|team2= [[Málaga CF|Málaga]]
+|goals1= {{goal|47}} [[José Mari (footballer, born 1978)|José Mari]]<br> {{goal|59}} [[Francisco José Maldonado|Maldonado]]
+|goals2=
+|location= [[Jerez de la Frontera]], Spain
+|stadium= [[Estadio Municipal de Chapín]]
+|attendance=
+|referee=
+|result= L
+|motm=
+}}
+{{football box collapsible
+|date=26 July
+|time= −−:−− [[Central European Summer Time|CEST]]
+|team1= [[Zamora FC]] {{flagicon|VEN}}
+|score= 0–3
+|report= [http://www.malagacf.com/es/noticia/malaga-cf-vence-al-zamora-primer-partido-venezuela-03/64541 Report]
+|team2= [[Málaga CF|Málaga]]
+|goals1=
+|goals2= {{goal|48}} [[Enzo Maresca|Maresca]]<br>{{goal|63}} [[Diego Buonanotte|Buonanotte]]<br>{{goal|72}}[[Juanmi (footballer, born 1993)|Juanmi]]
+|location= [[San Cristóbal, Táchira]], Venezuela
+|stadium= [[Estadio Polideportivo de Pueblo Nuevo]]
+|attendance=6800
+|referee=Marlon Escalante
+|result=W
+|motm=[[Diego Buonanotte]]
+}}
+{{football box collapsible
+|date=29 July
+|time= 22:30 [[Central European Summer Time|CEST]]
+|team1= [[Caracas F.C.|Caracas]] {{flagicon|VEN}}
+|score= 2–2
+|report= [http://www.malagacf.com/es/noticia/malaga-cf-empata-caracas-cf-ultimo-partido-gira-22/64582 Report]
+|team2= [[Málaga CF|Málaga]]
+|goals1=[[Antonio Cleilson da Silva Feitosa|Silva]] {{goal|48|pen.}}<br>[[Rino Lucas|Lucas]] {{goal|60}}
+|goals2=[[Salomón Rondón|Rondón]] {{goal|13}}<br>{{goal|40}} [[Weligton Oliveira|Weligton]] {{goal|40}}
+|location= [[Caracas]], Venezuela
+|stadium= [[Estadio Olímpico (Caracas)|Estadio Olímpico de la UCV]]
+|attendance=20,000
+|referee=
+|result= D
+|motm=
+}}
+{{football box collapsible
+|date=4 August
+|time= −−:−− [[Central European Summer Time|CEST]]
+|team1= [[Juventus FC|Juventus]] {{flagicon|ITA}}
+|score= 2–0
+|report= [http://www.malagacf.com/es/noticia/malaga-cayo-dignidad-juventus-salerno-20/64742 Report]
+|team2= [[Málaga CF|Málaga]]
+|goals1= [[Alessandro Matri|Matri]] {{goal|5||48}}
+|goals2=
+|location= [[Salerno]], Italy
+|stadium= [[Stadio Arechi]]
+|attendance=24,852
+|referee=[[Domenico Celi]]
+|result= L
+|motm=
+}}
+{{football box collapsible
+|date=7 August
+|time= −−:−− [[Central European Summer Time|CEST]]
+|team1= [[Olympiacos F.C.|Olympiacos]] {{flagicon|GRE}}
+|score= 3–3
+|report=
+|team2= [[Málaga CF|Málaga]]
+|goals1= [[Konstantinos Mitroglou|Mitroglou]] {{goal|55||66}}<br>[[Kostas Manolas|Manolas]] {{goal|78}}
+|goals2= [[Anastasios Papazoglou|Papazoglou]] {{goal|3|o.g.}}<br>[[Eliseu]] {{goal|80}}<br>[[Sebastián Fernández (footballer, born 1985)|Fernández]] {{goal|90}}
+|location= [[Athens]], Greece
+|stadium= [[Karaiskakis Stadium]]
+|attendance=10,000
+|referee=Tritsonis
+|result=D
+|motm=
+}}
+{{football box collapsible
+|round=[[Trofeo Costa del Sol]]
+|date=11 August
+|time= −−:−− [[Central European Summer Time|CEST]]
+|team1= [[Málaga CF|Málaga]]
+|score= 1–0
+|report=[http://www.malagacf.com/es/noticia/malaga-cf-vence-al-everton-fc-ultimo-encuentro-pretemporada-10/65022 Report]
+|team2= {{flagicon|ENG}} [[Everton F.C.|Everton]]
+|goals1= [[Weligton Oliveira|Weligton]] {{goal|74}}
+|goals2=
+|location= [[Málaga]], Spain
+|stadium= [[La Rosaleda]]
+|attendance=6,000
+|referee=Pérez Montero
+|result=W
+|motm=
+}}
+
+==See also==
+* [[2012–13 Copa del Rey]]
+* [[2012–13 La Liga]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|http://www.malagacf.com/}} {{in lang|en|es}}
+
+{{Málaga CF}}
+{{2012–13 in Spanish football}}
+
+{{DEFAULTSORT:2012-13 Malaga CF season}}
+[[Category:Spanish football clubs 2012–13 season|Malaga]]
+[[Category:Málaga CF seasons]]
+[[Category:2012–13 UEFA Champions League participants seasons|Malaga]]
+[[Category:2012 in Andalusia]]
+[[Category:2013 in Andalusia]]
+
+### UEFA Champions League 2012/13 (de, Wikitext, abgerufen 2026-12-18)
+URL: https://de.wikipedia.org/wiki/UEFA_Champions_League_2012/13
+
+ESP| 1:0 | 0:2 }}
+{{TwoLegResult|'''[[Galatasaray Istanbul]]''' |TUR | 4:3| [[FC Schalke 04]]|DEU| 1:1 | 3:2}}
+{{TwoLegResult|[[AC Mailand]] |ITA|2:4|''' [[FC Barcelona]]'''|ESP| 2:0 | 0:4 }}
+|}
+
+=== Viertelfinale ===
+Die Auslosung für das Viertelfinale fand am 15. März in [[Nyon]], [[Schweiz]], statt. Die Hinspiele fanden am 2. und 3.&nbsp;April 2013 statt. Die Rückspiele wurden am 9. und 10.&nbsp;April 2013 ausgetragen.
+{{TwoLegStart}}
+{{TwoLegResult|[[Paris Saint-Germain]] |FRA|{{0|(a)}}3:3(a)|''' [[FC Barcelona]]'''|ESP| 2:2 | 1:1}}
+{{TwoLegResult|'''[[FC Bayern München]]''' |DEU|4:0| [[Juventus Turin]]|ITA| 2:0 | 2:0 }}
+{{TwoLegResult|[[FC Málaga]] |ESP|2:3|''' [[Borussia Dortmund]]'''|DEU| 0:0 | 2:3 }}
+{{TwoLegResult|'''[[Real Madrid]]''' |ESP|5:3| [[Galatasaray Istanbul]]|TUR| 3:0 | 2:3 }}
+|}
+
+=== Halbfinale ===
+Die Auslosung für die Halbfinalspiele fand am 12.&nbsp;April im [[schweiz]]erischen [[Nyon]] statt. Die Hinspiele fanden am 23. und 24.&nbsp;April 2013 statt, die Rückspiele am 30.&nbsp;April und 1.&nbsp;Mai 2013.
+{{TwoLegStart}}
+{{TwoLegResult|'''[[FC Bayern München]]''' |DEU|7:0| [[FC Barcelona]]|ESP| 4:0 | 3:0 }}
+{{TwoLegResult|'''[[Borussia Dortmund]]''' |DEU|4:3| [[Real Madrid]]|ESP| 4:1 | 0:2 }}
+|}
+
+=== Finale ===
+{{Hauptartikel|UEFA-Champions-League-Finale 2013}}
+
+Das Endspiel der UEFA Champions League 2012/13 fand am Samstag, dem 25. Mai 2013, im [[Wembley-Stadion (2007)|Wembley-Stadion]] in [[London]] statt. Die Begegnung zwischen Borussia Dortmund und Bayern München war das erste Aufeinandertreffen zweier deutscher Mannschaften in einem Champions-League-Finale und nach dem [[UEFA-Pokal 1979/80#Finale|Finale des UEFA-Pokals 1980]] das zweite Europapokalfinale mit ausschließlich deutscher Beteiligung.
+
+Aufgrund von Verletzungen fehlten Mario Götze bei Borussia Dortmund und Toni Kroos bei Bayern München.
+
+{{Fußball Gruppenspiel
+| HEIM NAME = '''[[FC Bayern München]]'''
+| GAST NAME = [[Borussia Dortmund]]
+| HEIM LOGO = Logo FC Bayern München (2002–2017).svg
+| GAST LOGO = Borussia Dortmund logo.svg
+| ORT = [[London]] ([[Wembley-Stadion (2007)|Wembley-Stadion]])
+| DATUM = [[25. Mai]] [[2013]] um 20:45 Uhr ([[UTC+2|MESZ]])
+| ERGEBNIS = 2:1 (0:0)
+| ZUSCHAUER = 86.298 (ausverkauft)
+| SCHIEDSRICHTER = [[Nicola Rizzoli]] ({{ITA}}){{FN|gruppe=Schiedsrichter|1}}<ref>{{Internetquelle| url=http://de.uefa.com/uefa/footballfirst/matchorganisation/refereeing/news/newsid=1953395.html| titel=Rizzoli leitet Endspiel der UEFA Champions League| zugriff=2013-05-20| datum=2013-05-20| archiv-url=https://web.archive.org/web/20130731062121/http://de.uefa.com/uefa/footballfirst/matchorganisation/refereeing/news/newsid=1953395.html| archiv-datum=2013-07-31| hrsg=uefa.com}}</ref>
+| SPIELBERICHT = https://de.uefa.com/uefachampionsleague/season=2013/matches/round=2000351/match=2009612/postmatch/index.html
+| HEIM SPIELER = [[Manuel Neuer]] – [[Philipp Lahm]] {{Kapitän}}, [[Jérôme Boateng]], [[Dante (Fußballspieler)|Dante]], [[David Alaba]] – [[Javi Martínez]], [[Bastian Schweinsteiger]] – [[Arjen Robben]], [[Thomas Müller]], [[Franck Ribéry]] (90.+1' [[Luiz Gustavo]]) – [[Mario Mandžukić]] (90.+4' [[Mario Gómez]])
+| HEIM TRAINER = [[Jupp Heynckes]]
+| GAST SPIELER = [[Roman Weidenfeller]] {{Kapitän}} – [[Łukasz Piszczek]], [[Neven Subotić]], [[Mats Hummels]], [[Marcel Schmelzer]] – [[Sven Bender]] (90.+2' [[Nuri Şahin]]), [[İlkay Gündoğan]] – [[Jakub Błaszczykowski]] (90. [[Julian Schieber]]), [[Marco Reus]], [[Kevin Großkreutz]] – [[Robert Lewandowski]]
+| GAST TRAINER = [[Jürgen Klopp]]
+| HEIM TORE = {{Tor}} 1:0 Mario Mandžukić (60.)<br /><br />{{Tor}} 2:1 Arjen Robben (89.)
+| HEIM GELBE KARTEN = Dante (29.), Ribéry (73.)
+| GAST TORE = <br />{{Tor|3=SS}} 1:1 İlkay Gündoğan (68., Foulelfmeter)
+| GAST GELBE KARTEN = Großkreutz (73.)
+| AUFSTELLUNGSPLAN = Borussia Dortmund vs Bayern Munich 2013-05-25.svg
+| PLAYER OF THE MATCH = Arjen Robben
+}}
+{{FNBox|
+{{FNZ|gruppe=Schiedsrichter|1|Assistenten: {{ITA|Ziel=Renato Faverani}} und {{ITA|Ziel=Andrea Stefani}}, Vierter Offizieller: {{SVN|Ziel=Damir Skomina}}}}
+}}
+
+== Beste Torschützen ==
+{{Siehe auch|Liste der Torschützenkönige der UEFA Champions League}}
+Nachfolgend sind die besten Torschützen der Champions-League-Saison (ohne die Qualifikationsrunden) aufgeführt. Die Sortierung erfolgt analog zur UEFA-Torschützenliste nach Anzahl der Tore und bei gleicher Trefferzahl anhand der Spielminuten.
+{|
+|- valign ="top"
+| style=padding-right:20px |
+{| class="wikitable"
+! Rang !! Spieler !! Klub !! Tore
+|-
+! {{0}}1
+|{{PRT|Ziel=Cristiano Ronaldo|3=Portugiese}} || [[Real Madrid]] || style="text-align:center" | 12
+|-
+! {{0}}2
+| {{POL|Ziel=Robert Lewandowski|3=Pole}} || [[Borussia Dortmund]] || style="text-align:center" | 10
+|-
+! {{0}}3
+| {{TUR|Ziel=Burak Yılmaz|3=Türke}}|| [[Galatasaray Istanbul]] || style="text-align:center" | {{0}}8
+|-
+!
+| {{ARG|Ziel=Lionel Messi|3=Argentinier}} || [[FC Barcelona]] || style="text-align:center" | {{0}}8
+|-
+!
+| {{DEU|Ziel=Thomas Müller|3=Deutscher}} || [[FC Bayern München]] || style="text-align:center" | {{0}}8
+|-
+! {{0}}6
+| {{BRA|Oscar (Fußballspieler, 1991)|Oscar|3=Brasilianer}} || [[FC Chelsea]] || style="text-align:center" | {{0}}5
+|-
+!
+| {{BRA|Jonas Gonçalves Oliveira|Jonas|3=Brasilianer}} || [[FC Valencia]] || style="text-align:center" | {{0}}5
+|-
+!
+| {{BRA|Alan (Fußballspieler, 1979)|Alan|3=Brasilianer}} || [[Sporting Braga]] || style="text-align:center" | {{0}}5
+|-
+!
+| {{FRA|Ziel=Karim Benzema|3=Franzose}} || [[Real Madrid]] || style="text-align:center" | {{0}}5
+|-
+!
+| {{ARG|Ziel=Ezequiel Lavezzi|3=Argentinier}} || [[Paris Saint-Germain]] || style="text-align:center" | {{0}}5
+|-
+! 11
+| {{PER|Ziel=Claudio Pizarro|3=Peruaner}} || [[FC Bayern München]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{GRE|Ziel=Konstantinos Mitroglou|3=Grieche}} || [[Olympiakos Piräus (Fußball)|Olympiakos Piräus]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{ITA|Ziel=Fabio Quagliarella|3=Italiener}} || [[Juventus Turin]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{DEU|Ziel=Lukas Podolski|3=Deutscher}} || [[FC Arsenal]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{BRA|Ziel=Willian|3=Brasilianer}} || [[Schachtar Donezk]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{NED|Ziel=Klaas-Jan Huntelaar|3=Niederländer}} || [[FC Schalke 04]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{POR|3=Portugiese|Eliseu Pereira dos Santos|Eliseu}} || [[FC Málaga]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{ESP|Ziel=Roberto Soldado|3=Spanier}} || [[FC Valencia]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{NED|Ziel=Arjen Robben|3=Niederländer}} || [[FC Bayern München]] || style="text-align:center" | {{0}}4
+|-
+!
+| {{DEU|Ziel=Marco Reus|3=Deutscher}} || [[Borussia Dortmund]] || style="text-align:center" | {{0}}4
+|}
+|
+[[Datei:Cristiano Ronaldo, 2012.JPG|mini|hochkant|Cristiano Ronaldo: zum zweiten Mal Torschützenkönig]]
+|}
+
+== Eingesetzte Spieler des FC Bayern München ==
+{| class="wikitable"
+! colspan="2" style="background-color:#DC052D; color:#FFFFFF" | FC Bayern München
+|-
+| [[Datei:Logo FC Bayern München (2002–2017).svg|60px|FC Bayern München]] || 
+* '''Tor:''' [[Manuel Neuer]] (13/-)
+* '''Abwehr:''' [[Dante (Fußballspieler)|Dante]] (12/-); [[Philipp Lahm]] {{Kapitän}} (12/-); [[David Alaba]] (11/2); [[Jérôme Boateng]] (9/-); [[Daniel Van Buyten]] (6/-); [[Holger Badstuber]] (4/-); [[Rafinha (Fußballspieler, 1985)|Rafinha]] (2/-); [[Diego Contento]] (1/-)
+* '''Mittelfeld:''' [[Thomas Müller]] (13/8); [[Bastian Schweinsteiger]] (12/2); [[Franck Ribéry]] (12/1); [[Javi Martínez]] (11/-); [[Luiz Gustavo]] (10/-); [[Arjen Robben]] (9/4); [[Toni Kroos]] (9/3); [[Xherdan Shaqiri]] (7/1); [[Anatolij Tymoschtschuk]] (4/-)
+* '''Angriff:''' [[Mario Mandžukić]] (10/3); [[Mario Gómez]] (7/2); [[Claudio Pizarro]] (6/4)
+* '''Trainer:''' [[Jupp Heynckes]]
+|}
+
+== Schiedsrichter ==
+Die 125 Partien wurden von Referees aus 21 UEFA-Mitgliedsverbänden geleitet. Das Finale pfiff der Italiener Nicola Rizzoli.
+
+{| class="wikitable zebra sortable" style="text-align:center"
+! Name || Geboren || Land || Spiele || [[Datei:Yellow card.svg|12px]] || [[Datei:Yellow-red card.svg|18px]] || [[Datei:Red card.svg|12px]] || class="unsortable" | Anmerkung
+|-
+| style="text-align:left" data-sort-value="Atkinson, Martin" | [[Martin Atkinson]] || {{DatumZelle|1971-03-31}} || style="text-align:left" | {{ENG}} || 2 || 11 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Aydinus, Firat" | [[Firat Aydinus]] || {{DatumZelle|1973-10-25}} || style="text-align:left" | {{TUR}} || 4 || 11 || 1 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Aytekin, Deniz" | [[Deniz Aytekin]] || {{DatumZelle|1978-07-21}} || style="text-align:left" | {{DEU}} || 2 || 8 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Bebek, Ivan" | [[Ivan Bebek]] || {{DatumZelle|1977-05-30}} || style="text-align:left" | {{CRO}} || 2 || 9 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Benquerença, Olegário" | [[Olegário Benquerença]] || {{DatumZelle|1969-10-18}} || style="text-align:left" | {{POR}} || 1 || 7 || 0 || 1 ||
+|-
+| style="text-align:left" data-sort-value="Borski, Marcin" | [[Marcin Borski]] || {{DatumZelle|1973-04-13}} || style="text-align:left" | {{POL}} || 1 || 8 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Brych, Felix" | [[Felix Brych]] || {{DatumZelle|1975-08-03}} || style="text-align:left" | {{DEU}} || 4 || 18 || 1 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Çakır, Cüneyt" | [[Cüneyt Çakır]] || {{DatumZelle|1976-11-23}} || style="text-align:left" | {{TUR}} || 4 || 17 || 0 || 2 || 
+|-
+| style="text-align:left" data-sort-value="Chapron, Tony" | [[Tony Chapron]] || {{DatumZelle|1972-04-23}} || style="text-align:left" | {{FRA}} || 2 || 7 || 0 || 1 || 
+|-
+| style="text-align:left" data-sort-value="Clattenburg, Mark" | [[Mark Clattenburg]] || {{DatumZelle|1975-03-13}} || style="text-align:left" | {{ENG}} || 4 || 14 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Collum, William" | [[William Collum]] || {{DatumZelle|1979-01-18}} || style="text-align:left" | {{SCO}} || 4 || 15 || 1 || 1 ||
+|-
+| style="text-align:left" data-sort-value="Eriksson, Jonas" | [[Jonas Eriksson (Schiedsrichter)|Jonas Eriksson]] || {{DatumZelle|1974-03-28}} || style="text-align:left" | {{SWE}} || 5 || 20 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Fernández Borbalán, David" | [[David Fernández Borbalán]] || {{DatumZelle|1973-05-30}} || style="text-align:left" | {{ESP}} || 1 || 6 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Gautier, Antony" | [[Antony Gautier]] || {{DatumZelle|1977-11-19}} || style="text-align:left" | {{FRA}} || 2 || 10 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Gil, Pawel" | [[Paweł Gil]] || {{DatumZelle|1976-06-28}} || style="text-align:left" | {{POL}} || 2 || 10 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Hagen , Tom" | [[Tom Harald Hagen]] || {{DatumZelle|1978-04-01}} || style="text-align:left" | {{NOR}} || 2 || 10 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Hațegan, Ovidiu" | [[Ovidiu Hațegan]] || {{DatumZelle|1980-07-14}} || style="text-align:left" | {{ROU}} || 1 || 6 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Karassjow, Sergei" | [[Sergei Gennadjewitsch Karassjow|Sergei Karassjow]] || {{DatumZelle|1979-06-12}} || style="text-align:left" | {{RUS}} || 2 || 11 || 0 || 2 || 
+|-
+| style="text-align:left" data-sort-value="Kassai, Viktor" | [[Viktor Kassai]] || {{DatumZelle|1975-09-10}} || style="text-align:left" | {{HUN}} || 5 || 26| 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Kralovec, Pavel" | [[Pavel Královec]] || {{DatumZelle|1977-08-16}} || style="text-align:left" | {{CZE}} || 4 || 19 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Kuipers, Björn" | [[Björn Kuipers]] || {{DatumZelle|1973-03-28}} || style="text-align:left" | {{NED}} || 4 || 14 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Lannoy, Stéphane" | [[Stéphane Lannoy]] || {{DatumZelle|1969-09-18}} || style="text-align:left" | {{FRA}} || 1 || 3 || 1 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Mateu Lahoz, Antonio" | [[Antonio Mateu Lahoz]] || {{DatumZelle|1977-03-12}} || style="text-align:left" | {{ESP}} || 1 || 1 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Mažić, Milorad" | [[Milorad Mažić]] || {{DatumZelle|1973-03-23}} || style="text-align:left" | {{SRB}} || 4 || 17 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Meyer, Florian" | [[Florian Meyer (Schiedsrichter)|Florian Meyer]] || {{DatumZelle|1968-11-21}} || style="text-align:left" | {{DEU}} || 1 || 5 || 0 || 1 || 
+|-
+| style="text-align:left" data-sort-value="Moen, Svein" | [[Svein Oddvar Moen]] || {{DatumZelle|1979-01-22}} || style="text-align:left" | {{NOR}} || 5 || 27 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Nijhuis, Bas" | [[Bas Nijhuis]] || {{DatumZelle|1977-01-02}} || style="text-align:left" | {{NED}} || 2 || 8 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Orsato, Daniele" | [[Daniele Orsato]] || {{DatumZelle|1975-11-23}} || style="text-align:left" | {{ITA}} || 3 || 8 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Proença, Pedro" | [[Pedro Proença (Schiedsrichter)|Pedro Proença]] || {{DatumZelle|1970-11-03}} || style="text-align:left" | {{POR}} || 3 || 10 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Rizzoli, Nicola" | [[Nicola Rizzoli]] || {{DatumZelle|1971-10-05}} || style="text-align:left" | {{ITA}} || 5 || 26 || 1 || 0 || Leiter des Finales
+|-
+| style="text-align:left" data-sort-value="Rocchi, Gianluca" | [[Gianluca Rocchi]] || {{DatumZelle|1973-08-25}} || style="text-align:left" | {{ITA}} || 3 || 12 || 2 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Skomina, Damir" | [[Damir Skomina]] || {{DatumZelle|1976-08-05}} || style="text-align:left" | {{SLO}} || 5 || 15 || 0 || 1 ||
+|-
+| style="text-align:left" data-sort-value="Stark, Wolfgang" | [[Wolfgang Stark]] || {{DatumZelle|1969-11-20}} || style="text-align:left" | {{DEU}} || 3 || 20 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Stavrev, Aleksandar" | [[Aleksandar Stavrev]] || {{DatumZelle|1977-03-30}} || style="text-align:left" | {{MKD}} || 3 || 14 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Strahonja, Marijo" | [[Marijo Strahonja]] || {{DatumZelle|1975-08-21}} || style="text-align:left" | {{CRO}} || 3 || 13 || 1 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Tagliavento, Paolo" | [[Paolo Tagliavento]] || {{DatumZelle|1972-09-19}} || style="text-align:left" | {{ITA}} || 4 || 14 || 1 || 1 ||
+|-
+| style="text-align:left" data-sort-value="Thomson, Craig A." | [[Craig A. Thomson]] || {{DatumZelle|1972-06-20}} || style="text-align:left" | {{SCO}} || 4 || 20 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Todorow, Stanislaw" | [[Stanislaw Todorow]] || {{DatumZelle|1976-09-07}} || style="text-align:left" | {{BUL}} || 1 || 5 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Undiano Mallenco, Alberto" | [[Alberto Undiano Mallenco]] || {{DatumZelle|1973-10-08}} || style="text-align:left" | {{ESP}} || 4 || 15 || 0 || 0 || 
+|-
+| style="text-align:left" data-sort-value="Velasco Carballo, Carlos" | [[Carlos Velasco Carballo]] || {{DatumZelle|1971-03-16}} || style="text-align:left" | {{ESP}} || 4 || 10 || 0 || 0 ||
+|-
+| style="text-align:left" data-sort-value="Webb, Howard" | [[Howard Webb]] || {{DatumZelle|1971-07-14}} || style="text-align:left" | {{ENG}} || 5 || 22 || 0 || 1 ||
+|- class="hintergrundfarbe9 sortbottom"
+! colspan="3" style="text-align:right" | Gesamt: || 125 || 528 || 9{{0}} || 11 || 
+|-
+! colspan="8" style="text-align:right; font-size:smaller;" | Endstand<ref>{{Internetquelle |url=https://www.weltfussball.de/schiedsrichter/champions-league-2012-2013/1/|titel=Schiedsrichter |werk=weltfussball.de |abruf=2023-06-19}}</ref>
+|}
 
 == Weblinks ==
-Felipe Santana in der Datenbank von fussballzz.de
-Felipe Santana in der Datenbank von scorebar.com
-Felipe Santana in der Datenbank von transfermarkt.de
-Felipe Santana in der Datenbank von weltfussball.de
-
+{{Commonscat|2012-2013 UEFA Champions League|UEFA Champions League 2012/13}}
+* [https://de.uefa.com/uefachampionsleague/season=2013/index.html Offizielle Webseite zur UEFA Champions League 2012/13]
 
 == Einzelnachweise ==
+<references />
 
-### Eliseu (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/Eliseu
+{{NaviBlock
+|Navigationsleiste UEFA Champions League
+|Navigationsleiste Europa-Fußball 2013
+}}
 
-ronunciation: [eliˈzew]), is a Portuguese former professional footballer who played either as a left-back or left winger.
-After starting out at Belenenses, he went on to spend most of his career with Málaga after signing in 2007, appearing in 214 official games and scoring 27 goals in two separate spells. In 2014 he signed with Benfica, with whom he won three consecutive Primeira Liga titles among other major trophies over four seasons.
-A full international since 2009, Eliseu was part of the Portugal national squad that won Euro 2016.
+[[Kategorie:UEFA Champions League 2012/13| ]]
+[[Kategorie:UEFA-Champions-League-Saison|#2012]]
+[[Kategorie:Fußballsaison 2012/13]]
 
+### Willy Caballero (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Willy_Caballero
 
-== Early life ==
-Eliseu was born in Angra do Heroísmo, Azores to a Cape Verdean mother, Inês Furtado (a restaurant owner), and a Portuguese father, José (an ambulance driver). The couple divorced when he was a teenager.
-
-
-== Club career ==
-
-
-=== Belenenses ===
-Eliseu moved to Portugal's mainland in 2002, moving from Sport Clube Marítimo de Angra do Heroísmo to C.F. Os Belenenses. He gradually broke into the Lisbon-based club's first team, appearing in 24 Primeira Liga games in his second season and scoring in a 4–0 home win against C.F. Estrela da Amadora on 7 September 2003; his first had come in his only appearance of 2002–03, to close the 1–1 draw with Vitória de Setúbal after just one minute on the pitch.
-After a loan with Varzim S.C. in the Segunda Liga, where he was banned for eight months after a positive doping test, Eliseu continued to be a relatively important attacking player for Belenenses, but was used mainly as a substitute.
-
-
-=== Málaga ===
-
-For 2007–08, Eliseu and his compatriots Hélder Rosário and Paulo Jorge moved to Málaga CF, helping the Andalusians to return to La Liga after a two-year absence, with the trio combining for 108 matches and six goals (three from Eliseu). The following campaign, he continued to be first-choice, scoring his first Spanish top flight goal(s) in a 4–0 away victory over neighbours Recreativo de Huelva on 5 October 2008. He also found the net the following month, but in a 4–3 loss at Real Madrid.
-On 25 June 2009, Eliseu joined S.S. Lazio in Italy for exactly €1 million. However, after receiving few opportunities, he moved to Real Zaragoza on 7 January of the following year, on loan until the end of the season. He scored in only his second match for the Aragonese, who lost 4–2 at Villarreal CF.
-After contributing to Zaragoza avoiding relegation – he also scored in the last fixture, a 35-yard free kick against the same opponents, in a 3–3 home draw– Eliseu returned to La Rosaleda Stadium. Subsequently, he became teammate of fellow Portuguese Duda.
-Eliseu started 2010–11 firmly established in the starting XI. On 27 September 2010, he scored from 25 meters against Villarreal to open the score but, minutes later, he headbutted Carlos Marchena and was sent off in an eventual 2–3 home loss; as his suspension was lifted, he was able to appear in the next fixture at UD Almería, but he again received his marching orders after elbowing Juan Manuel Ortiz in the 1–1 draw.
-Eliseu was a regular starter when available, netting in a 4–1 home win over Racing de Santander on 5 December 2010 from a volley and also providing two assists to Salomón Rondón. Following the arrival of Manuel Pellegrini, who replaced the dismissed Jesualdo Ferreira, he was mostly used as a left-back.
-After the signing of Nacho Monreal, Eliseu played in the midfield more often than not. On 3 October 2012, he scored a brace in a 3–0 away victory against Anderlecht in the group stage of the UEFA Champions League, the first coming from 20 meters and the second through a lob over the goalkeeper.
-
-
-=== Benfica ===
-
-On 24 July 2014, Eliseu signed for Portuguese champions S.L. Benfica for an undisclosed fee rumoured to be around €1.5 million, on a two-year deal with the option for a further one. He was reunited at the club with former Belenenses coach Jorge Jesus, who had previously tried to acquire his services.
-Eliseu made his official debut on 10 August 2014, playing the full 120 minutes as a left-back in a penalty shootout win against Rio Ave F.C. in the Supertaça Cândido de Oliveira (0–0 draw). He scored his first goal for his new team with a strike from outside the box, which ended up being the winner at Boavista FC's artificial turf. His second came on 21 September also in the league, striking from 30 meters in a 3–1 home defeat of Moreirense FC.
-On 21 February 2015, Eliseu also scored from long range against Moreirense in the league (3–1 away win). He ended the campaign with 33 games in all competitions, as Benfica won the national championship for the second time in a row.
-It was reported by Portuguese press in December 2017 that Eliseu had been told by manager Rui Vitória that he would be released at the turn of the year. This did not happen, but in March it was confirmed that his contract would not be renewed once it expired at the end of the campaign.
-Already retired, Eliseu returned to the Estádio da Luz in May 2019 to celebrate the team's league win by driving around the pitch on his scooter, wearing sunglasses at night; he had marked the victory two years prior in the same way.
-
-
-== International career ==
-
-Courtesy of his Málaga performances, Eliseu was first called to the Portugal national team for an exhibition game with Finland on 11 February 2009, but did not leave the bench. He finally made his debut on 10 June, in a 0–0 friendly against Estonia.
-Although not part of the provisional 24-player list for the 2010 FIFA World Cup in South Africa, Eliseu was named in a backup list of six players. He scored his first international goal on 7 October 2011, in a 5–3 home win over Iceland for the UEFA Euro 2012 qualifiers where he featured as a left-back and also made two assists.
-Eliseu did not make any appearances for his country in 2012 and 2013. He was selected by manager Fernando Santos for his Euro 2016 squad, featuring against Hungary in the group stage (3–3) and Poland in the quarter-finals (1–1, win on penalties) as the tournament ended in victory.
-
-
-== Career statistics ==
-
-
-=== Club ===
-
-
-=== International ===
-
-
-== Honours ==
-Lazio
-
-Supercoppa Italiana: 2009
-Benfica
-
-Primeira Liga: 2014–15, 2015–16, 2016–17
-Taça de Portugal: 2016–17
-Taça da Liga: 2014–15, 2015–16
-Supertaça Cândido de Oliveira: 2014, 2016, 2017
-Portugal
-
-UEFA European Championship: 2016
-FIFA Confederations Cup third place: 2017
-Orders
-
- Commander of the Order of Merit
-
-
-== References ==
-
-
-== External links ==
-
-Eliseu at ForaDeJogo (archived) 
-Eliseu at BDFutbol 
-National team data (in Portuguese)
-Eliseu at National-Football-Teams.com 
-Eliseu – UEFA competition record (archive)
-
-### Joaquín (footballer, born 1981) (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/Joaqu%C3%ADn_%28footballer%2C_born_1981%29
-
-Joaquín Sánchez Rodríguez (Spanish pronunciation: [xoaˈkin ˈsantʃeθ roˈðɾiɣeθ]; born 21 July 1981), known mononymously as Joaquín, is a Spanish former professional footballer who played as a right winger.
-He was best known for his pace and acceleration, as well as excellent dribbling and crossing ability. During his career, he was mainly associated with Betis and Valencia, appearing in a joint-record 622 La Liga matches over 20 seasons and scoring 77 goals while winning the Copa del Rey with both clubs (twice with the former). He also represented Málaga in the competition, signing with Fiorentina from Italy in 2013.
-Joaquín was capped for Spain on 51 occasions, representing the nation in two World Cups and Euro 2004.
+Wilfredo Daniel Caballero Lazcano (born 28 September 1981) is an Argentine professional football coach and former goalkeeper who is first-team coach for Premier League club Manchester City.
+He spent most of his career in Spain, representing Elche and Málaga and competing in La Liga with the latter club. In the summer of 2014 he signed for Manchester City, helping them win the 2016 League Cup. In 2017, he joined Chelsea where he was a backup keeper for four seasons.
+Caballero made his senior debut for Argentina in 2018. He represented the nation at the 2018 World Cup, and was also a non-playing member of the squads that won a gold medal at the 2004 Summer Olympics.
 
 
 == Club career ==
 
 
-=== Betis ===
-Joaquín was born in El Puerto de Santa María, Province of Cádiz. In 1999–2000 he started his senior career, appearing regularly for Real Betis B (after spending two years in the youth ranks) as it was eventually relegated from the Segunda División B. He moved to the first team the following season, making his professional debut on 3 September 2000 and having an immediate impact – 38 matches and three goals – as the Andalusians returned to La Liga after one year out.
-Subsequently, Joaquín collected well over 200 official appearances for Betis in the next five years, assisting and scoring alike. During 2004–05 he played all the games, scoring five times, and added three goals in the campaign's Copa del Rey; as the final of the latter was played at the Vicente Calderón Stadium on 11 June 2005, he featured the full 90 minutes plus extra time of the 2–1 win against CA Osasuna.
-Joaquín appeared in all six group-stage matches in the following season's UEFA Champions League, including the 1–0 victory over Chelsea on 1 November 2005 and a 0–0 draw against Liverpool at Anfield late in the same month (third-place finish, UEFA Cup relegation). On the domestic front, he scored three goals from 35 appearances for the 14th-placed side.
-In late July 2006, following a conversation with Joaquín, Betis chairman Pepe León stated that the player had convinced him that he would stay at the club for another year. "It has surprised me a lot,” he admitted. “I came to convince him and on the contrary, he has convinced me", he further added. In mid-August, the player caused shock at the club by declaring in a press conference his intentions to leave.
-
-
-=== Valencia ===
-
-Joaquín was meant to join Valencia CF in early August 2006 for €18 million, in a swap deal that also included Mario Regueiro. However, some difficulties in the payment appeared, along with the Uruguayan's insistence in remaining at Valencia, with the transfer thus being delayed.
-Joaquín was loaned to Albacete Balompié as punishment by Betis owner Manuel Ruiz de Lopera, due to the player taking a certain percentage of the transfer fee. Lopera used a clause in his contract whereby he could be loaned to any club if it was decided by Betis (Joaquín travelled to his new club's facilities using his own transport and, to prove that he did so, had himself photographed by operatives working nearby. The switch was subsequently cancelled).
-In late August 2006, Joaquín officially moved to Valencia for €25 million, making him the club's most expensive signing to that date as the player penned a five-year contract, with the choice of a further one-year extension. In his first year, he played 35 matches and scored five goals as the Che made it to the Champions League's qualifying rounds.
-Joaquín began facing stiff competition for a starting berth in 2009–10, being challenged by younger Pablo Hernández. During the course of the campaign – they also played in the UEFA Europa League – both players received roughly the same number of minutes and scored a similar total of goals.
-With the departure of David Villa to FC Barcelona, Joaquín was given the No. 7 shirt for 2010–11. He led the scoring charts after the first round, netting twice in a 3–1 win at Málaga CF. On 12 February 2011 he scored another brace, helping Valencia come from behind at Atlético Madrid to win 2–1, eventually finishing third and qualifying for the Champions League.
+=== Early career ===
+Born in Santa Elena, Entre Ríos, Caballero started his playing career with Boca Juniors in 2001, where he won three major titles in 2003. On 14 December of that year he witnessed – from the bench – his team beat A.C. Milan 3–1 on penalties, in the 2003 Intercontinental Cup.
+Caballero joined Elche of Spain in 2004, and when his daughter was diagnosed with cancer he agreed to a brief loan spell back in his country with Arsenal de Sarandí to care for her, published on Ivoox. With Elche, after a rough first season, he went on to become the undisputed starter, appearing in nearly 200 Segunda División games.
 
 
 === Málaga ===
-
-On 24 June 2011, Joaquín signed with Málaga for three years, for a fee of €4 million. He made his debut for the club on 28 August in a 2–1 away loss against Sevilla FC, and opened his scoring account by netting twice in another local derby, a 4–0 home defeat of Granada CF.
-In two home games in October 2012 separated by only four days, Joaquín scored to give his team the final win, on both occasions after having missed a penalty: he started against Real Valladolid (2–1), then netted the match's only against AC Milan in the Champions League group stage.
-
-
-=== Fiorentina ===
-On 13 June 2013, aged nearly 32, Joaquín moved abroad for the first time, agreeing a three-year deal with Italy's ACF Fiorentina. He made his competitive debut for his new team on 29 August, starting in a 1–0 home loss against Grasshopper Club Zürich in the Europa League playoff round.
-Joaquín's first goal for the Viola came as a substitute on 20 October 2013, in a 4–2 home win over Serie A champions Juventus FC, and his second of the league season was the only one in a victory at SSC Napoli the following 23 March. He also played a part in the team's run to the final of the Coppa Italia, netting in a 2–0 home win over AC ChievoVerona in the last 16.
-
-
-=== Return to Betis ===
-On 31 August 2015, Joaquín returned to Betis by signing a three-year contract. In 2017, he acquired a 2% share in his first club.
-
-Joaquín found the net in a 1–1 draw against Getafe CF on 15 September 2019, marking his 400th appearance for the green-and-whites – he also drew level with Julio Cardeñosa as the player with most Spanish top-tier appearances for Betis with 307. On 8 December, he scored an 18-minute hat-trick (the first of his long career) in a 3–2 home win over Athletic Bilbao, becoming the oldest player ever to achieve the feat in La Liga at the age of 38 years and 140 days, breaking the previous record of 37 years set by Alfredo Di Stéfano in 1964. At the end of the year, he agreed to an extension until 2021.
-On 16 July 2020, in a 2–1 home loss to Deportivo Alavés, Joaquín made his 551st Spanish top-division appearance, thereby surpassing Raúl as the outfield player with the most games in the competition; only goalkeeper Andoni Zubizarreta remained ahead of him, on 622. On 15 September 2022, after scoring in the 3–2 defeat of PFC Ludogorets Razgrad in the group stage, he became the oldest player to achieve the feat in the history of the Europa League at 41 years and 56 days.
-On 19 April 2023, Joaquín announced that he would retire at the end of the season. He eventually equalled Zubizarreta's record, and helped Betis to qualify for the Europa League after a sixth-place finish.
-
-
-== International career ==
-Joaquín made his debut for the Spain national team on 13 February 2002 against Portugal, in a 1–1 friendly played in Barcelona. Brilliant club form for Betis saw him get called up for that year's FIFA World Cup, where he appeared twice: in his second match, the quarter-finals against co-hosts South Korea, he was involved in a couple of debatable decisions, including one incident where the linesman raised his flag for a goal kick as Joaquín was crossing a ball to Fernando Morientes, who was denied a golden goal – the argument was that the ball had crossed the line. However, replays showed that it did not; the game then went to penalties, and he was chosen to take his team's fourth attempt – despite carrying an injury – which was blocked by Lee Woon-jae.
-Joaquín played again for the nation through their premature exit at UEFA Euro 2004, also being selected for the 2006 World Cup. He totalled five appearances, but was not first-choice at either competition, only starting twice overall.
-During the early stages of the Euro 2008 qualification campaign, Spain lost 3–2 against Northern Ireland. After the match, Joaquín said in a Spanish radio interview: "Right now, the national team is a mess, chaos and Luis doesn't know how to handle it in these difficult moments. I know that what I'm saying is not going to help me get back into the national team, but it's what I feel." He later commented, "The only thing I wanted to say is that these are not clear times for the national squad after losing to Northern Ireland .... but it was not my intention to attack the team or Luis Aragonés". Subsequently, he failed to be selected again as the national side went on to record 35 consecutive games without defeat, winning a record 15 consecutive times and lifting the Euro 2008, 2010 World Cup and Euro 2012 trophies.
-
-
-== Personal life ==
-Joaquín grew up in a big family, with eight brothers and sisters in total. As the third child, he had two elder brothers. Three of the eight children in this family are or have been engaged in football: besides Joaquín, his elder brother Lucas played for Cádiz CF, and his brother Ricardo also played in Betis' youth ranks.
-Growing up, Joaquín wanted to be a bullfighter. Joaquín's uncle, nicknamed "El Chino", firmly believed in Joaquín's talent and paid for his daily round trip between Cádiz and Seville when Joaquín was in Betis' youth system. El Chino died in 2002, and since then Joaquín has dedicated most of his achievements to him, remembering him as his mentor.
-After the 2005 domestic cup conquest, Joaquín married Susana Saborido on 8 July. The trophy was present at the ceremony, as was the entire Betis squad.
-In October 2022, after a long and successful presence on television and social media, he made his debut as a TV host in prime time, with El novato, an interview program with popular personalities with a wide audience since its inception. One year later, he appeared in the Kings League cup finals held at the La Rosaleda Stadium, home of his former club Málaga; he chose to represent Los Troncos FC, playing in the semi-final and contributing an assist on the opening goal as his team went on to beat Aniquiladores FC 2–0 and advance to the decisive match against Ultimate Móstoles later that day.
-
-
-== Career statistics ==
-
-
-=== Club ===
-
-
-=== International ===
-
-Scores and results list Spain's goal tally first, score column indicates score after each Joaquín goal.
-
-
-== Honours ==
-Betis
-
-Copa del Rey: 2004–05, 2021–22
-Valencia
-
-Copa del Rey: 2007–08
-Fiorentina
-
-Coppa Italia runner-up: 2013–14
-Individual
-
-La Liga Breakthrough Player of the Year: 2002
-FIFA World Cup All-Star Team: 2002 (reserve)
-
-
-== See also ==
-List of La Liga players (400+ appearances)
-List of Real Betis players (100+ appearances)
-List of Valencia CF players (100+ appearances)
-
-
-== References ==
-
-
-== External links ==
-
-Joaquín at BDFutbol
-CiberChe stats and bio (in Spanish)
-Joaquín at National-Football-Teams.com
-Joaquín – FIFA competition record (archived)
-
-### Manuel Pellegrini (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/Manuel_Pellegrini
-
-t. The club progressed to the knockout stage unbeaten, winning three and drawing three in the group stage. Málaga then beat Porto 2–1 on aggregate in the round-of-16. They were eliminated by Borussia Dortmund after conceding two stoppage time goals which cost them a semi-final place.
-On 22 May 2013, at Málaga's end-of-season award ceremony, Pellegrini announced he would leave the club at the end of the season, with Málaga finishing sixth and excluded from Europe due to Financial Fair Play. In October 2018, a roundabout in Malaga was named in his honour.
+On 10 February 2011, Caballero was transferred to Málaga in La Liga for €900,000 and two and a half years, as an emergency transfer – after the transfer deadline of 31 January – due to a serious knee injury to Sergio Asenjo (their previous starter, Rubén, was also unavailable due to physical problems); he made his league debut on 20 February, starting in a 1–1 draw at Villarreal, and played all the matches until the end of the campaign, with the Andalusians finally escaping relegation.
+On 1 October 2011, Caballero entered Málaga's history books as he kept his goal clean for 480 minutes, beating the club's previous record of 429 held by Pedro Contreras since the 2001–02 season. On 16 October, he was sent off midway through the first half of an away fixture against Levante after touching the ball with his hands just outside the box – the hosts eventually won it 3–0.
+On 18 January 2012, Caballero signed a contract extension, tying him to the club until 2016. On 25 March, playing against Espanyol, he fractured his left hand early into the game, being sidelined for the rest of the season.
+Caballero returned to full fitness for 2012–13, featuring in all but two games and helping the Boquerones to the sixth position. Goal.com named him as the best player in his position for the campaign. At the end of the following season, he was nominated as the best goalkeeper in the league alongside Thibaut Courtois of Atlético Madrid and Keylor Navas of Levante.
 
 
 === Manchester City ===
 
-On 30 May 2013, Pellegrini stated he had a verbal agreement to become the new manager of Premier League club Manchester City. On 14 June 2013, Manchester City confirmed Pellegrini's appointment as their new first-team manager on a three-year contract. Pellegrini was quoted saying he was "delighted to accept this hugely exciting opportunity." Upon joining Manchester City, Pellegrini became only the fifth coach from outside of Europe to manage in the Premier League, and the first Chilean.
-Pellegrini initially made a shaky start, with four league losses by the end of November, but big wins against Newcastle United, Manchester United and Norwich City showed the team's potential. After their fourth league loss against Sunderland on 10 November 2013, City went on a 20-match unbeaten streak (in all competitions), which included a 6–0 win over Tottenham Hotspur, a 3–2 away win at European champions Bayern Munich, and a 6–3 win over league leaders Arsenal.
-After a hectic Christmas period, City's form showed no signs of abating. A 9–0 aggregate win over West Ham United in the Football League Cup semi-final (a competition record) and a 5–1 humbling of Tottenham Hotspur at White Hart Lane maintained City's average of more than three goals a game. Of the 20 matches, only two were draws, against Southampton and Blackburn Rovers, in the FA Cup – both of which ended 1–1. Some opponents openly described City as the best team in the world, and talk about an unprecedented quadruple soon arose in the media.
-Pellegrini won the Premier League Manager of the Month award for December 2013 and on 18 January 2014, City surpassed 100 goals for the season, in all competitions, in just 34 games – the quickest century in the Premier League era, beating Chelsea's 2012–13 record by eight matches. By the end of January 2014, they had scored 115 goals in all competitions – the most goals scored by any club in Europe. Maintaining such a scoring rate would see them surpass the 143 scored by Manchester United's Busby Babes in the 1957–58 season.
-On 2 March 2014, Pellegrini's Manchester City defeated Sunderland 3–1 at Wembley in the 2014 Football League Cup Final, giving him his first major trophy in European football. On 11 May, Manchester City became Premier League champions, after beating West Ham United 2–0, with goals from Samir Nasri and Vincent Kompany at the City of Manchester Stadium, making Pellegrini the first coach from outside of Europe to win the English league title.
-
-On 29 October 2014, City were defeated 2–0 by Newcastle United in the League Cup, thus failing to defend their title. On 24 January 2015, Pellegrini's men were knocked out of the FA Cup, after a 2–0 loss to Championship team Middlesbrough.
-Despite sharing the top spot in the Premier League on New Year's Day, Manchester City suffered a dip in form in the second half of the season and claimed just 18 points from a possible 36. City were also knocked out of the Champions League in the round of the last 16 for a successive season, following a 3–1 aggregate defeat to Barcelona.
-On 7 August 2015, Manchester City announced that Pellegrini had signed a one-year contract extension, which would keep him with the club until June 2017. Pellegrini commented: "I am proud to manage Manchester City and am therefore very pleased to have agreed to this contract.
-On 1 February 2016, Manchester City confirmed Pellegrini would be leaving in June, at the end of his original contract, and that Pep Guardiola would be taking over for the 2016–17 season. Pellegrini left Manchester City with the fifth-highest win percentage in Premier League history.
+On 8 July 2014, Caballero signed a three-year deal with Manchester City, for a fee believed to be in the region of £6 million excluding add-ons. He reunited at his new club with former Málaga manager Manuel Pellegrini, and his competitive debut came on 10 August in the 2014 FA Community Shield, playing the full 90 minutes in a 0–3 loss to Arsenal at Wembley Stadium; a week later, in the Premier League opener, he was an unused substitute at Newcastle United.
+Caballero's second official appearance for City occurred on 24 September 2014, in the 7–0 home routing of Sheffield Wednesday for the Football League Cup. He made his first league appearance away against Hull City three days later, relegating longtime incumbent Joe Hart to the bench in a 4–2 win.
+Caballero's third league match was on 26 September 2015, a 1–4 defeat at Tottenham Hotspur. Throughout the season, he was first-choice in the League Cup, receiving criticism in the national press before the final following a poor performance in the 1–5 loss to Chelsea in the FA Cup; in the decisive match at Wembley Stadium, he saved three attempts in the 3–1 penalty shootout triumph against Liverpool, and Pellegrini subsequently said he would rather lose the match to keep his word, whilst several pundits added that both player and manager deserved an apology with some remarking the performance was a lesson in loyalty.
+Following the appointment of manager Pep Guardiola in the 2016 off-season, Caballero became the starter over Hart. Soon after, with the signing of Claudio Bravo, he returned to his backup role.
+On 19 October 2016, Caballero appeared as a substitute in a 0–4 defeat by Barcelona at the Camp Nou in the group stage of the UEFA Champions League. After replacing the red-carded Bravo in goal, he saved a penalty from Neymar in the 87th minute of the match. Two weeks later, he deputised for the suspended Bravo in the 3–1 home win over the same opponent for the same competition.
+On 1 February 2017, Caballero replaced Bravo. On his return to the starting XI, he kept a clean sheet in a 4–0 win over West Ham United at the London Olympic Stadium. Late into the month, in a 5–3 Champions League round of 16 win over Monaco, he saved a penalty from Radamel Falcao.
+On 25 May 2017, it was announced Caballero would leave the club on the expiry of his contract, which occurred on 30 June.
 
 
-=== Hebei China Fortune ===
-On 27 August 2016, Pellegrini was named manager of Chinese Super League club Hebei China Fortune, replacing Li Tie. He took charge of his first match on 10 September 2016 in a home game against Guangzhou Evergrande, which Hebei lost 3–0.
-On 19 May 2018, Hebei China Fortune confirmed Pellegrini had left the club. Pellegrini's last match in charge of Hebei was a 2–1 win over Chongqing Dangdai Lifan.
+=== Chelsea ===
+
+On 1 July 2017, Caballero signed for title holders Chelsea on a free transfer. He made his competitive debut on 20 September, in a 5–1 home win against Nottingham Forest for the League Cup.
+On 17 January 2018, Caballero saved a penalty from Nélson Oliveira in the shootout of a third round FA Cup replay win over Norwich City, which had finished 1–1 after extra time. Due to an ankle injury to first-choice Thibaut Courtois, he made his Premier League debut away to Brighton & Hove Albion two days later, in a 4–0 success.
+On 24 February 2019, during the 2019 EFL Cup final against cup holders Manchester City, with the match at 0–0 and a penalty shootout imminent, Chelsea goalkeeper Kepa Arrizabalaga refused to be substituted off for Caballero to face his old club as the team went on to lose 3–4.
+With Arrizabalaga struggling to stay in form during the 2019–20 Premier League season, Caballero was selected as the starting goalkeeper for Chelsea in a cup match against Hull City in late January 2020. Caballero was then the starting goalkeeper for the next four league matches and a Champions League match before Arrizabalaga returned. Caballero played in the 2020 FA Cup final, a 2–1 loss to Arsenal On 20 May 2020, Caballero had his contract with Chelsea extended by one more year.
+On 29 May 2021, Caballero won the 2021 UEFA Champions League final with Chelsea against his former club Manchester City, but was an unused substitute in the game. On 4 June 2021, Chelsea announced he would depart from the club at the end of the month when his contract expired, and thanked him for his contribution to the team with an extended article for his time and feats there.
 
 
-=== West Ham United ===
-
-On 22 May 2018, Premier League club West Ham United appointed Pellegrini as their new manager on a three-year contract. In his first game as West Ham manager, on 12 August, the team lost 4–0 away to Liverpool. His first win with the club came in an EFL Cup match against AFC Wimbledon on 28 August. In the Premier League, having presided over four defeats at the start of the 2018–19 season, Pellegrini oversaw his first win on 16 September with a 3–1 win over Everton. In January 2019, West Ham were knocked out of the FA Cup in the fourth round by Wimbledon, losing 4–2. At the time Wimbledon were five points adrift at the bottom of League One and playing in the fourth round for the first time in the club’s history. West Ham finished in 10th position in the Premier League in Pellegrini's first season in charge; their first top-ten finish since 2016.
-West Ham broke their transfer record twice under Pellegrini, paying £36 million for Felipe Anderson in 2018 and £45 million for striker Sebastien Haller in 2019. They spent £155 million in transfer fees while he was in charge, including £71 million in the summer before the 2019-20 season. However, in the first Premier League game of the season, Pellegrini suffered a heavy 5–0 defeat against his former club, Manchester City. In September 2019, they were knocked out from the EFL Cup, losing 4–0 to Oxford United of League One. He was sacked by the club on 28 December 2019 after a 2–1 home loss to Leicester City, their fourth-straight home defeat, with the club in 17th place and having won only five league games all season. His time at West Ham saw a win rate of 38.98% of all games played.
-
-
-=== Real Betis ===
-On 9 July 2020, it was announced that Pellegrini would become the manager of Real Betis in La Liga ahead of the 2020–21 season, replacing Alexis Trujillo who had served as an interim coach following the dismissal of Rubi the previous month. 
-Under Pellegrini, Real Betis has achieved historic records for the club. They have qualified for European competition five seasons in a row, four for the UEFA Europa League and one for the UEFA Conference League, in which they reached a European final for the first time in Betis history in 2025. Betis secured their first trophy in 17 years after beating Valencia on penalties in the 2022 Copa del Rey final, this was also Pellegrini's first major trophy in Spain after 13 years of managing in the country.
-On 27 November 2025, Pellegrini extended his contract with Real Betis until 2028, with an exit clause allowing him to leave to manage the Chilean national team. In the 2025–26 season, he guided the club to a fifth-place finish in La Liga, securing qualification for the Champions League for only the second time in their history, following the 2005–06 season.
+=== Southampton ===
+On 6 December 2021, Caballero signed for Premier League side Southampton on a one-month contract after Southampton's two main goalkeepers both suffered injuries. Caballero had been training with EFL League One side AFC Wimbledon since leaving Chelsea in June. On 11 December 2021, Caballero made his competitive debut in Southampton's 3–0 defeat to Arsenal. On 7 January 2022, Caballero extended his contract to the end of the season.
+On 1 July 2022, Caballero signed a one-year contract extension with Southampton. On 10 July 2023, he retired from professional football at the age of 41 years old.
 
 
-== Style of management ==
-Pellegrini has been roundly praised throughout his career for his attacking managerial style, calm demeanor and excellent man management. Such was Manchester City's ruthlessness in front of goal from all angles – intricate passing moves, crosses, solo-runs and set pieces – The Daily Telegraph likened City's style to "death by beautiful geometry".
+== International career ==
+Caballero played for Argentina at under-20 level, helping the nation win the 2001 FIFA World Youth Championship by playing in the competition's last two games. In 2004, he was picked for the gold medal-winning squad at the 2004 Summer Olympics as backup to Germán Lux (also first-choice in the previous tournament).
+
+Caballero was an unused member for the senior squad at the 2005 FIFA Confederations Cup. In November 2014, he was called by manager Gerardo Martino for friendlies against Croatia and Portugal. He only won his first cap nearly four years later at the age of 36, starting in a 2–0 defeat of Italy on 23 March 2018 in another exhibition game, played in Manchester.
+Caballero was included in the final squad for the 2018 FIFA World Cup in Russia. He started the tournament due to the injury of habitual first-choice Sergio Romero, and made his debut in the competition on 16 June in a 1–1 group stage draw against Iceland. In the next match against Croatia, his mistake handed the opposition the first goal in a 0–3 defeat, and he was subsequently dropped by manager Jorge Sampaoli in favour of Franco Armani for the team's final group match against Nigeria, which ended in a 2–1 win; he also did not feature in the round of 16 game, a 4–3 loss to France.
 
 
-== Personal life ==
-His son, Manuel Pellegrini Pucci, is a traumatologist who works in the medical staff of Audax Italiano since 2022. As of 26 September 2022, he was under investigation by HMRC for tax evasion. The amount claimed by HMRC is £816,579.80.
+== Style of play ==
+Caballero was mainly known for his shot-stopping, and ability to save penalty kicks. Although he was not initially known to be naturally adept with his feet, Caballero worked to improve his ball skills and distribution as his career progressed, which allowed him to be deployed as a sweeper keeper under manager Pep Guardiola at Manchester City, and to be involved in the build-up of attacking plays, with Guardiola even praising him for his "personality" in August 2016. He is also known for his leadership qualities in the dressing room. Moreover, Caballero has been praised for his ability as a back-up goalkeeper, and for his penchant for being decisive when called upon.
 
 
-== Managerial statistics ==
-As of match played 15 December 2026
+== Coaching career ==
+On 9 July 2023, Caballero was announced as the new assistant manager of Leicester City, becoming part of new manager Enzo Maresca's backroom staff. He moved to a similar role at his former club, Chelsea, in June 2024.
+
+
+== Career statistics ==
+
+
+=== Club ===
+
+
+=== International ===
 
 
 == Honours ==
 
 
 === Player ===
-Universidad de Chile
+Boca Juniors
 
-Copa Chile: 1979
-
-
-=== Manager ===
-
-Universidad Católica
-
-Copa Chile: 1995
-Copa Interamericana: 1993
-LDU Quito
-
-Serie A: 1999
-San Lorenzo
-
-Primera División: 2000–01
-Copa Mercosur: 2001
-River Plate
-
-Primera División: 2002–03
-Villarreal
-
-UEFA Intertoto Cup: 2004
+Argentine Primera División: Apertura 2003
+Copa Libertadores: 2003
+Intercontinental Cup: 2003
 Manchester City
 
-Premier League: 2013–14
-Football League Cup: 2013–14, 2015–16
-Real Betis
+Football League Cup: 2015–16
+Chelsea
 
-Copa del Rey: 2021–22
-UEFA Conference League runner-up: 2024–25
-Individual
+FA Cup: 2017–18; runner-up: 2019–20
+UEFA Champions League: 2020–21
+UEFA Europa League: 2018–19
+EFL Cup runner-up: 2018–19
+Argentina U20
 
-Miguel Muñoz Trophy: 2007–08, 2021–22
-Premier League Manager of the Month: December 2013, January 2014, December 2014, August 2015
-La Liga Manager of the Month: March 2025, February 2026
-Málaga Provincial Council: Gold Shield
+FIFA World Youth Championship: 2001
+Argentina Olympic
+
+Summer Olympic Games: 2004
+CONMEBOL Pre-Olympic Tournament: 2004
+Argentina
+
+FIFA Confederations Cup runner-up: 2005
 
 
-== See also ==
-List of English football championship winning managers
-List of football managers with the most matches
-List of one-club men
+=== Assistant coach ===
+Leicester City
+
+EFL Championship: 2023–24
+Chelsea
+
+UEFA Conference League: 2024–25
+FIFA Club World Cup: 2025
 
 
 == References ==
@@ -445,380 +1625,12 @@ List of one-club men
 
 == External links ==
 
-Manuel Pellegrini manager profile at BDFutbol
-
-### Málaga CF (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/M%C3%A1laga_CF
-
- División in the 2025–26 season.
-They won the UEFA Intertoto Cup in 2002 and qualified for the following season's UEFA Cup, reaching the quarter-final stages. They also qualified for the 2012–13 UEFA Champions League, where they were quarter-finalists. Since June 2010, the owner of the club has been Qatari investor Abdullah bin Nasser Al Thani, who since July 2026 has been wanted under an international arrest warrant for charges including misappropriation of club funds. Jose Maria Muñoz became the court-appointed administrator of the club in 2020.
-
-
-== History ==
-
-
-=== Club Atlético Malagueño ===
-
-Málaga's history traces back to CD Málaga, a club founded in 1904. Club Atlético Malagueño was founded on 25 May 1948 as a former reserve team of CD Málaga, after the club absorbed CD Santo Tomás with the purpose of establishing a reserve team, it took over as Málaga's main team.
-Club Atlético Malagueño and CD Málaga had found themselves together in the 1959–60 Tercera División after CD Málaga was relegated at the end of the 1958–59 Segunda División. As a reserve team, the former should have been relegated to regional competition. To avoid this, they separated from their parent club and registered as an independent club within the Royal Spanish Football Federation. That move made it possible for CA Malagueño to survive after CD Málaga suspended operations.
-The 1992–93 season saw CA Malagueño playing in Tercera División Group 9. After a successful campaign, the club was promoted to the Segunda División B. The following season, however, the club was relegated again and, were in danger of folding due to financial struggles.
-
-
-=== Name change to Málaga CF ===
-On 19 December 1993, in a referendum, the club's members voted in favour of changing names and, on 29 June 1994, CA Malagueño changed their name to Málaga Club de Fútbol S.A.D.
-In the early 2000s, Málaga had a roster of talented young players and a modern stadium. Although they never pushed for a Champions League place, under manager Joaquín Peiro the club won trophies and was promoted to a higher division.
-They made a solitary appearance in the UEFA Intertoto Cup in 2002, clinching their only official trophy by beating Gent, Willem II and Villarreal. Málaga's run in the UEFA Cup was something of an overachievement, and ended in a defeat on penalties in the quarter-finals to Boavista, after beating Željezničar Sarajevo (who had been eliminated from the Champions League by Newcastle United), Amica Wronki, Leeds United (after a 2–1 win at Elland Road, courtesy of two Julio Dely Valdés goals) and AEK Athens.
-After Peiró's retirement, a mass exodus slowly started. Darío Silva, Kiki Musampa, Dely Valdés and Pedro Contreras all left the club. Juande Ramos took over as coach and oversaw a 5–1 home thrashing of Barcelona, the club's biggest victory against the Catalan giants, with a hat-trick from loanee Salva Ballesta, who would end up missing out on the Pichichi Trophy by just two goals. Ramos, however, left for the Sevilla and Gregorio Manzano took charge.
-
-
-=== Slow decline and financial issues ===
-
-Despite steering Málaga to their second consecutive tenth-placed finish, Manzano could not prevent a lackluster side from being relegated, and they finished at the bottom of the league with a paltry 24 points to their name.
-Málaga began the new second division season well. However, their form dipped dramatically and for two of the remaining six weeks were in the relegation zone. Málaga managed to address this situation and survived their first Segunda season.
-The 2007–08 Segunda División also began impressively, with seven straight victories. Málaga seemed to be on track for promotion but, after another slump in form, they were overtaken as leaders by Numancia. They needed a victory in their final game, at home to Tenerife, to assure promotion. Two goals from Antonio Hidalgo secured a 2–1 triumph and Málaga returned to the top flight as runners-up.
-
-
-=== Abdullah Al Thani era (2010–2020) ===
-
-Due to the club's economic problems, then-president Fernando Sanz entered conversations with sheikh Abdullah ben Nasser Al Thani to launch an ambitious project. On 11 June 2010, after a week of negotiations, Al Thani became the entity's new owner, being named president on 28 July in the members' meeting.
-On 28 June 2010, Jesualdo Ferreira was appointed as coach and Moayad Shatat was appointed as vice president and general manager. Following this prominent players like Salomón Rondón and Eliseu were signed. In November, however, Jesualdo was fired because he had not obtained the desired performance, leaving the club in the relegation zone. Later, Shatat confirmed Manuel Pellegrini as coach.
-With "The Caretaker" in charge, it was decided to discard players of the squad and strengthen with players like centre back Martín Demichelis and midfielder Júlio Baptista. A record five consecutive La Liga wins, alongside a draw against Athletic Bilbao at San Mamés at the start of January 2011, helped the team maintain momentum in the league, finishing the 2010–11 season in 11th place.
-In preparation for the 2011–12 season, the club signed with Nike as supplier of the club's kits. Málaga also reached a collaboration agreement with UNESCO, which became the principal sponsor of the club's kit. The more prominent signings of that season were the Dutchman Ruud van Nistelrooy, the ex-Lyon French midfielder, Jérémy Toulalan, and the most expensive signing in the club's history, Santi Cazorla, who arrived from Villarreal in a €21 million deal. Other less prominent players like Isco, former Spanish international midfielder Joaquín and left back Nacho Monreal, were key in the successful season which followed. For the first time in its history, the club qualified for the Champions League after finishing the 2011–12 La Liga campaign in fourth.
-In the Champions League, Málaga were paired with Italian giants Milan and reigning Belgian and Russian champions Anderlecht and Zenit Saint Petersburg, respectively. Málaga made it out of the group stage unbeaten, winning their matches against all three clubs. In the round of 16, the team drew Portuguese champions Porto, losing the first away game 1–0 while winning at home 2–0, advancing to the quarter-finals. In a highly anticipated tie against German champions Borussia Dortmund, the home game ended 0–0, leaving Malagauistas with a reasonable chance to advance on the back of a draw in the away fixture. In a second leg marked by controversial referee decisions, the scoreboard showed 1–2 at the 90 minute mark, seemingly ensuring Málaga's place in the semi-finals, but two late goals by Marco Reus (90+1st minute) and Felipe Santana (90+3rd minute) turned the table in favour of the home team. Immediately after the elimination, club president Abdullah ben Nasser Al Thani announced a formal complaint would be filed with UEFA and FIFA.
-The following season, Málaga was banned by UEFA, along with other clubs for its debts.  In a statement the agency declared that the club would be excluded from a subsequent competition, for which it would otherwise qualify, in the next four seasons. However, the ban was eventually downgraded to one season and the club was excluded from the 2013–14 Europa League.
-
-In the summer of 2013, Isco was sold to Real Madrid, Joaquín to Fiorentina and midfielder Jérémy Toulalan to Monaco. The manager also changed, with Bernd Schuster taking over from Manuel Pellegrini.
-
-Following 2013, Málaga encountered a steady decline that would result in them finishing in a lower position in the league each year.  On 19 April 2018, Málaga faced Levante U.D. hoping to end their run of ten consecutive defeats that left them placed 20th in LaLiga. However, fate took a turn for the worse and Málaga conceded a goal to Levante's Emmanuel Boateng in stoppage time to see the final score at 0–1. This loss meant that Málaga would be relegated to the Segunda División, ending a run of ten consecutive seasons in the top flight.
-In 2019, Málaga came close to being promoted to La Liga, finishing third in the Segunda División, but was eliminated in the first round of the play-offs by Deportivo de La Coruña. For the 2019–20 Segunda División season, Víctor Sánchez del Amo continued as coach.
-In February 2020, a Spanish judge ruled that Abdullah Al Thani was to be excluded from management and control of Málaga, citing irregularities, and Jose Maria Muñoz became the court-appointed administrator of the club. In the following years, Al Thani failed to appear in court, and investigations stalled. Eventually, in April 2026, the Provincial Court of Málaga issued an arrest warrant for Abdullah and a few other members of the Qatari royal family, with charges including misappropriation of funds and imposing abusive agreements. Club funds were allegedly used by the family as "a personal piggy bank", siphoned off "to finance an incredibly lavish lifestyle". After continued non-compliance, a Spanish judge upgraded the judicial pressure to an international arrest warrant which spans 29 European countries within the Schengen Area and can also be executed in countries that hold extradition treaties with Spain, being a
-
-### Marco Reus (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/Marco_Reus
-
-ly had a buy-out clause of €18 million. Reus mentioned that his role model was Tomáš Rosický, who played for Borussia Dortmund, Reus' city of birth and former club.
-
-
-=== Borussia Dortmund ===
-
-
-==== 2012–13 season ====
-On 4 January 2012, Reus signed with his former club Borussia Dortmund for a €17.1 million transfer fee on a five-year deal. He spoke about his transfer saying, "I've made the decision to take the next step forward in the coming season. I'd like to play for a club who can challenge for the league title and guarantee me Champions League football. I see this chance in Dortmund." Reus officially re-joined Dortmund on 1 July, keeping his shirt number 11 from Gladbach days.
-In his league debut with Dortmund on 24 August, he scored a goal as his new side completed a 2–1 win over Werder Bremen. On 29 September, Reus scored two goals for Dortmund in a 5–0 rout of his former club Mönchengladbach, pushing the champions to the top of the Bundesliga table through six games.
-On 3 October, in Reus' second ever Champions League appearance, he opened the scoring as Dortmund earned a 1–1 draw away to Manchester City. He then opened the scoring for the German champions in their 2–2 draw with Real Madrid at the Santiago Bernabéu Stadium on 6 November, netting on a spectacular volley against Iker Casillas, after a kick-down from teammate Robert Lewandowski. In Dortmund's following Champions League match, on 21 November, Reus scored Dortmund's first goal in a 4–1 victory over Ajax at the Amsterdam Arena, securing qualification for the Round of 16 as Group D winners.
-On 16 February 2013, Reus scored a hat-trick, netting all the goals in Dortmund's thumping of Hessian side Eintracht Frankfurt.  On 9 April 2013, Reus scored an injury time goal which was a vital one in the stunning injury time comeback against Malaga in the quarter-final second leg of the UEFA Champions League. Dortmund won the match by 3–2 and progressed on to the next round where they defeated Real Madrid 4–3 on aggregate to reach the final. On 11 May, Reus scored a late brace against VfL Wolfsburg to help Dortmund draw the match after being two goals down. In the final against Bayern Munich at Wembley Stadium, he managed to earn a penalty for Dortmund after he was fouled by Dante, which İlkay Gündoğan managed to score from the penalty, but Bayern went to win the trophy due to a late goal by Arjen Robben.
-
-
-==== 2013–14 season ====
-
-On 27 July 2013, in the 2013 DFL-Supercup against Bayern Munich, Reus netted the game's opening goal and later rounded off the scoring, as Borussia Dortmund claimed a 4–2 victory to lift the trophy. On 18 August, Reus converted a penalty kick which rounded off the scoring as Dortmund defeated Eintracht Braunschweig 2–1 at the Signal Iduna Park in the second game of Dortmund's 2013–14 league campaign. He then scored a brace against SC Freiburg, one from the penalty spot, and started the season hitting impressive form. Reus had confirmed he would be Dortmund's penalty taker for the season, though despite winning a penalty against 1860 Munich in the DFB Pokal, he allowed teammate Pierre-Emerick Aubameyang in taking the penalty which propelled the Borussia-based club into the next round of the competition. On 1 November, Reus scored a goal for Dortmund in a 6–1 league win against VfB Stuttgart.
-On 25 February 2014, Reus scored a goal in a 4–2 win for Dortmund against Zenit Saint Petersburg in the first leg of the round of 16 in the UEFA Champions League. On 29 March, he then scored a hat-trick in a 3–2 win for Dortmund against Stuttgart in the Bundesliga. On 8 April, Reus scored twice in Dortmund's second leg 2–0 win against Real Madrid, though Dortmund were eventually knocked out of the competition after losing 3–2 on aggregate. Reus finished the season with 23 goals and 18 assists in all competitions.
-
-
-==== 2014–15 season ====
-
-At the beginning of the season, Reus was not part of the squad that won the 2014 DFL-Supercup with 2–0 over Bayern Munich, due to the lack of fitness after having returned from a partial tear of the syndesmosis.
-In the second match of the 2014–15 Bundesliga against FC Augsburg, Reus scored one goal and helped set up another. Dortmund went to win the match by 3–2. In September 2014, he was diagnosed with an ankle injury. On 22 October, having returned from injury, Reus contributed a goal and assist in their 4–0 Champions League group stage away win against Galatasaray. On 1 November, he scored the only goal for Dortmund in their 2–1 away loss against their rivals Bayern Munich.
-Despite prior injury concerns, Reus started Dortmund's match away to SC Paderborn on 22 November and scored to put them 2–0 up. He was stretchered off in the second half, however, after which Paderborn equalised for a final score of 2–2. The injury ruled him out until January 2015. On 10 February, Reus signed a contract extension with Dortmund, keeping him at the club until 2019. With Dortmund he would reach the DFB-Pokal final, after a victory on penalties against Bayern in the semis. Reus and his team would lose 3–1 against league runner-up Wolfsburg at Olympiastadion, failing to win his third final with the club and thus his first major trophy. 
-
-
-==== 2015–16 season ====
-On 5 August 2015, Reus scored a goal in Borussia Dortmund's 5–0 win against Wolfsberger AC to advance into the 2015–16 Europa League play-off round. On 15 August, he then opened the 2015–16 league campaign with a goal and an assist in a 4–0 home win against his former club Borussia Mönchengladbach. On 28 August, he scored a hat-trick in their 7–2 home win against Odds BK to qualify for the 2015–16 UEFA Europa League. Reus and Dortmund would be knocked out of the Europa League in April 2016 by Liverpool in the quarterfinals, in a late 4–3 loss (5–4 on aggregate) at Anfield, in which he scored in the 57th minute to make it 3–1 (4–2 on aggregate), after leading the second leg match twice by a two goal difference, failing to qualify for the semi-final of the competition. 
-On 20 April 2016, Reus was one of three goalscorers as Borussia won 3–0 away at Hertha BSC in the semi-final of the DFB-Pokal. He finished the 2015–16 season with total of 23 goals and 8 assists in 43 appearances. Around this time, Reus became part of a collaboration between the German Football Association and The LEGO Group, who in May 2016 released a Europe-exclusive collectible minifigure series, with Reus featured as the thirteenth of sixteen minifigures in the collection.
-
-
-==== 2016–17 season ====
-After being sidelined due to injury, Reus made his return on 22 November 2016. He scored twice and assisted once in a historic 8–4 Champions league group stage win against Legia Warsaw. Reus took the game ball for it was originally a hat-trick game by him, as he also assisted an own-goal deflected by Warsaw player Jakub Rzeźniczak, which was supposed to be a shot on the goal. On 3 December, he assisted three goals in their 4–1 win against his former club Borussia Mönchengladbach. Four days later, Reus scored the late equaliser in a 2–2 draw against Real Madrid; Dortmund subsequently advanced to the round 16 as the winners of Group F, ahead of Madrid. On 19 April 2017, Reus scored in the delayed second leg Champions League quarterfinals match in a 3–1 (6–3 on aggregate) loss against AS Monaco, failing to qualify for the final four of the competition, after having been attacked in a team bus assassination a week prior.
-During the 2017 DFB-Pokal Final, Reus suffered a partial cruciate ligament tear and was substituted at halftime. Dortmund went on to win the match, giving Reus his first major trophy. The initial prognosis suggested that he would miss "several" months.
-
-
-==== 2017–18 season ====
-
-On 10 February 2018, Reus recovered from the ligament damage and made his return against Hamburg in the Bundesliga. Reus scored his first goal since his return from injury and the only goal in the match against his former club Borussia Mönchengladbach in a 1–0 victory. Reus scored Dortmund's only goal in two consecutive matches against Augsburg and RB Leipzig in which both the matches ended in a 1–1 draw. On 9 March, Reus extended his contract with the club until 30 June 2023. On 21 April, Reus scored twice in a 4–0 win over Bayer Leverkusen, where he also missed a penalty. On 29 April, Reus scored a 19th-minute goal in Dortmund's 1–1 draw with Werder Bremen. On 12 May, Reus scored the only goal for the team in Dortmund's 3–1 loss to Hoffenheim. Reus finished the season with 7 goals in 15 appearances in all competitions.
-
-
-==== 2018–19 season ====
-Prior to the start of the 2018–19 season, Reus was made club captain by incoming coach Lucien Favre, who also used to be his coach during his time at Mönchengladbach. On 21 August 2018, Reus scored the winning goal in extra time to help his side earn a 2–1 victory over SpVgg Greuther Fürth in the DFB-Pokal first round match. Reus scored a 90th-minute goal which was his 100th Bundesliga goal as Dortmund defeated RB Leipzig with a 4–1 victory. On 27 September, he scored two goals including his 100th goal for Borussia Dortmund across all competitions in a 7–0 victory over 1. FC Nü
+Willy Caballero at BDFutbol 
+Willy Caballero at Soccerbase 
+Willy Caballero at National-Football-Teams.com
 
 ### Robert Lewandowski (en, abgerufen 2026-12-18)
 URL: https://en.wikipedia.org/wiki/Robert_Lewandowski
 
-wski finished as the DFB-Pokal's top goalscorer, with seven goals from six games.
-
-
-==== 2012–2014: Champions League runner-up and league top goalscorer ====
-
-On 12 August 2012, Lewandowski began the 2012–13 season by scoring in the 1–2 2012 DFL-Supercup defeat to Bayern Munich. He made his first appearance of the 2012–13 Bundesliga campaign in Dortmund's 2–1 victory over Werder Bremen on the opening day of the season.
-He netted his first goal in a 3–0 victory over Bayer Leverkusen on 15 September 2012, extending Dortmund's run to 31 games unbeaten and moved the club into third in the Bundesliga. Three days later, in the club's first Champions League game of the season, Lewandowski scored an 87th-minute winner to defeat Ajax, 1–0. He set club's new record of the longest scoring streak, having scored in 12 consecutive league games, surpassing Friedhelm Konietzka's record from 1964–65 season.
-On 9 February 2013, he opened the scoring in a home match against Hamburg, but was sent off in the 31st minute for a foul on Per Ciljan Skjelbred and Dortmund lost 4–1. According to Borussia Dortmund director Michael Zorc, speaking in February 2013, Lewandowski would not be renewing his contract with the club, and would leave either in the summer of 2013 or after the 2013–14 season. On 27 February, Lewandowski played in his side's 1–0 defeat to Bayern Munich in the 2012–13 DFB-Pokal quarter final. On 24 April, Lewandowski became the first player to score four goals in a Champions League semi-final as Borussia Dortmund defeated Spanish champions Real Madrid 4–1 in the first leg at Dortmund's Signal Iduna Park. On 25 May, he played in the 2013 UEFA Champions League Final in which Borussia Dortmund were defeated 1–2 by Bayern Munich. He finished the 2012–13 season with 24 league goals, one goal short of the Bundesliga's top scorer, Bayer Leverkusen's Stefan Kießling.
-
-On 27 July 2013, Lewandowski won the 2013 DFL-Supercup with Dortmund, 4–2, against Bayern Munich. He scored his first goal of the season in Dortmund's 4–0 win over Augsburg in the club's opening Bundesliga match on 10 August. On 1 November, he scored his only hat-trick of the season in a 6–1 Bundesliga win against Stuttgart.
-On 25 February 2014, Lewandowski scored twice in the Champions League round of 16 first leg against Zenit Saint Petersburg, becoming Dortmund's overall top scorer in European competition, surpassing Stéphane Chapuisat's 16 goals.
-He scored his 100th goal for the club on his 182nd appearance, as Dortmund defeated VfL Wolfsburg 2–0 in the semi-finals of the 2013–14 DFB-Pokal on 15 April, and revealed a shirt with the number 100 during celebration.
-Lewandowski ended the 2013–14 season as the top goalscorer in the Bundesliga with 20 goals, which earned him the Torjägerkanone. He also scored six goals in the Champions League, as Dortmund reached the quarter-finals. During the second leg of the round of 16 match between Borussia Dortmund and Zenit, Lewandowski received a second yellow card, which resulted in his suspension for the first leg of the quarter-final against Real Madrid.
-Lewandowski played his final match for Dortmund in the 2014 DFB-Pokal Final against Bayern Munich on 17 May. Head coach Jürgen Klopp had excused him from some training ahead of the final due to injury concerns; although Lewandowski played all 120 minutes of the final, Dortmund lost, 0–2. He finished the season with 28 goals in 48 matches.
-
-
-=== Bayern Munich ===
-In November 2013, Lewandowski confirmed he would sign a pre-contractual agreement for Borussia Dortmund's rivals Bayern Munich, which officially happened on 4 January 2014, when he signed a five-year contract beginning at the start of the 2014–15 season. Lewandowski was officially presented as a Bayern Munich player on 9 July 2014.
-
-
-==== 2014–2015: Third Bundesliga title ====
-
-Pre-season started on 9 July 2014 at which time he was presented. He made his pre–season debut against MSV Duisburg on 21 July, scoring a goal in the process. On 6 August, he opened the scoring as Bayern contested the 2014 MLS All-Star Game at the Providence Park in Portland, Oregon, eventually losing 1–2.
-He made his competitive debut for his new club in a 0–2 loss to Borussia Dortmund in the 2014 DFL-Supercup on 13 August 2014, and scored his first goal in a 1–1 draw against Schalke 04 in his second league match on 30 August. On 21 October, Lewandowski scored his first Champions League goal for Bayern Munich in a 7–1 away win against Roma. On 1 November, in his first league match against Dortmund, Lewandowski scored in a 2–1 win which put Bayern four points clear at the top of the table while leaving his former club in a relegation play-off place. In his third match of the season against Dortmund on 4 April 2015, Lewandowski scored in the 36th minute in a 1–0 win, after Dortmund's goalkeeper Roman Weidenfeller "parried" Thomas Müller's shot.
-On 21 February 2015, Lewandowski scored twice in Bayern's 6–0 win away at Paderborn, his second goal of the game was his 10th of the league season. He scored twice in the first half on 21 April as Bayern overturned a deficit from the first leg to defeat Porto 7–4 on aggregate and advance to the semi-finals of the Champions League. Five days later, after VfL Wolfsburg lost to Borussia Mönchengladbach, Bayern won the Bundesliga title. He scored again on 28 April, opening a 1–1 draw in the DFB-Pokal semi-final against Dortmund, but was later involved in a mid-air collision with Mitchell Langerak in the 116th minute of extra time. The game ended in Bayern's elimination via a penalty shoot-out (0–2), and, unusually, none of the four attempts were converted by the Munich side, at their own stadium. Although Lewandowski stayed until the end of the match, he didn't participate in the shootout; and tests later confirmed that he had fractured jaw and nose bone, and had a concussion, ruling him out for approximately one week. On 12 May, playing in a protective mask, he curled in at the 59th minute in his team's 3–2 home victory against eventual winners Barcelona in the Champions League semifinal second leg, albeit they were eliminated by an aggregate score of 3–5. With 17 goals in 31 games, Lewandowski was joint-second highest scorer of the Bundesliga season alongside teammate Arjen Robben, behind Eintracht Frankfurt's Alexander Meier. He finished the season with 25 goals in 49 appearances.
-
-
-==== 2015–2017: Domestic success, Torjägerkanone, and 100 Bayern goals ====
-
-Lewandowski's second season began with the 2015 DFL-Supercup on 1 August, with Bayern losing in a penalty shootout away to VfL Wolfsburg; he had been substituted in the 72nd minute for Rafinha. Eight days later in the DFB-Pokal first round match, he scored the last goal in a 3–1 win against Oberliga Baden-Württemberg club Nöttingen. On 14 August, in the opening match of the new Bundesliga season, he scored the second goal of a 5–0 win over Hamburg.
-On 22 September 2015, Lewandowski set a Bundesliga record by coming on as a substitute with Bayern trailing 0–1 to Wolfsburg and scoring five goals in 8 minutes and 59 seconds, the fastest by any player in Bundesliga history, to take a 5–1 lead. He also set Bundesliga records for the fastest hat-trick (three goals in four minutes), and most goals scored by a substitute (five). Lewandowski's five goals in nine minutes was also the fastest in any major European football league since Opta began keeping records, and it ended Wolfsburg's 14-match unbeaten run. He was awarded four certificates by Guinness World Records for this feat.
-Four days later, he scored twice in a 3–0 win at Mainz, the first goal being his 100th Bundesliga goal on his 168th appearance, a league record for a foreign player. He also reached 10 goals in the opening 7 matches with this brace, a feat only achieved before by Gerd Müller. On 29 September, he scored a Champions League hat-trick in a 5–0 win over Dinamo Zagreb, putting him on ten goals in three games in a week. He added two in a 5–1 rout of Dortmund five days later, to total 12 goals in his last four appearances. On 24 October, Lewandowski scored in a 4–0 home win over Köln, a result which made Bayern the first Bundesliga team ever to win all 10 of their opening games of a season. The victory in Cologne was also Bayern's 1,000th win in the Bundesliga. On 11 January 2016, he achieved fourth place at the 2015 FIFA Ballon d'Or awards.
-On 19 March 2016, Lewandowski scored the only goal in a 1–0 win against Köln to bring his league total up to 25 goals; a new personal best. He had scored 24 goals for Borussia Dortmund during the 2012–13 season. He also started Bayern's comeback with a 73rd-minute header in the second leg of the round of 16 on 16 March, after trailing 0–2 home to Juventus, which Munich eventually won 4–2 after extra time, and 6–4 on aggregate. His goal against Atlético Madrid on 3 May in the second leg of Bayern's Champions League semifinal exit saw him end the season's competition with nine goals.
-On 7 May 2016, Lewandowski scored both goals for Bayern in a 2–1 win at Ingolstadt to confirm the Bavarian club as champions of Germany for the fourth consecutive season. A week later, h
-
-### Roman Weidenfeller (de, abgerufen 2026-12-18)
-URL: https://de.wikipedia.org/wiki/Roman_Weidenfeller
-
-ller mit Borussia Dortmund zum zweiten Mal in seiner Karriere Deutscher Meister, am 12. Mai 2012 außerdem DFB-Pokalsieger. Die Mannschaft schlug den FC Bayern München im Finale mit 5:2.
-In der Saison 2012/13 wurde Weidenfeller besonders in der Champions League für seine Leistungen gelobt, die dazu beigetragen hatten, dass Borussia Dortmund ins Finale eingezogen war. Am 25. Mai 2013 unterlag er mit seiner Mannschaft im Finale dem nationalen Konkurrenten FC Bayern München im ersten rein deutschen Finale dieses Wettbewerbs mit 1:2.
-Weidenfeller bestritt am 1. November 2013 beim 6:1-Sieg im Heimspiel gegen den VfB Stuttgart sein 300. Bundesligaspiel.
-
-In der Saison 2014/15 zeigte Weidenfeller schwankende Leistungen, während die Borussia erstmals seit Jahren aus der Bundesligaspitze und sogar bis in den Abstiegskampf abrutschte. Gegen Ende der Hinrunde verlor er zwischenzeitlich seinen Stammplatz an den Australier Mitchell Langerak. Zur Rückrunde wurde er wieder konstant im Tor aufgeboten, u. a. da Langerak an der im Frühjahr stattfindenden Asienmeisterschaft teilnahm. Im Saisonendspurt musste er, während der BVB eine Aufholjagd bis auf einen Europa-League-Startplatz vollendete, wiederum auf der Bank Platz nehmen. Nach einem Einsatz im letzten Saisonspiel gegen Werder Bremen wurde ihm, wie erwartet, im DFB-Pokal-Finale, das 1:3 gegen den VfL Wolfsburg verloren ging, Langerak vorgezogen.
-Nachdem zunächst über eine Etablierung Langeraks und einen Zweikampf mit Weidenfeller spekuliert worden war, verpflichtete Borussia Dortmund unter dem neuen Trainer Thomas Tuchel den Schweizer Torhüter Roman Bürki vom abgestiegenen SC Freiburg. Kurz danach wechselte Langerak zum VfB Stuttgart, und es kam zu einem Duell zwischen Weidenfeller und Bürki. In der Vorbereitungsphase war lange unklar, wen Tuchel im Tor aufbieten würde. In der Qualifikation zur Europa League bekamen beide je einen Einsatz. Schließlich musste Weidenfeller das erste Bundesligaspiel der neuen Saison gegen Borussia Mönchengladbach von der Ersatzbank aus verfolgen. Tuchel erklärte, dass Weidenfeller dafür die internationalen Pokalspiele spielen werde. Seinen ersten Bundesligaeinsatz in der Saison 2015/16 absolvierte Weidenfeller beim 2:0-Auswärtssieg am 24. Spieltag gegen SV Darmstadt 98, als er den erkrankten Bürki vertrat. Am 27. Mai 2017 gewann Weidenfeller mit dem BVB zum zweiten Mal in seiner Karriere den DFB-Pokal. Im Finale gegen Eintracht Frankfurt (2:1) war er Ersatztorwart, zuvor hatte Weidenfeller in den ersten beiden Runden des Wettbewerbs gegen Eintracht Trier (3:0) und den 1. FC Union Berlin (4:1 n. E.) zwischen den Pfosten gestanden.
-Am 9. Mai 2017 verlängerte er seine Vertragslaufzeit beim BVB bis zum 30. Juni 2018. Zum Ende der Saison 2017/18 beendete er nach seiner Einwechslung für Stammtorhüter Bürki am 34. Spieltag seine aktive Karriere, wird aber in anderer Funktion weiterhin beim BVB tätig sein.
-Sein Abschiedsspiel fand am 7. September 2018 vor über 70.000 Zuschauern im Westfalenstadion statt.
-
-
-=== Nationalmannschaft ===
-Sein Debüt in einer DFB-Auswahl gab Weidenfeller am 3. April 1997 in Weinheim bei der 0:1-Niederlage der U-16-Nationalmannschaft gegen die Auswahl der Türkei. Vier Monate darauf absolvierte er am 10. August in Oberhaching, beim 5:1-Sieg gegen die Auswahl des Omans, und am 22. August in Hard, beim 5:2-Sieg gegen die Auswahl Österreichs, seine ersten zwei Länderspiele für die U-17-Nationalmannschaft.
-Im gleichen Jahr bestritt Weidenfeller fünf von sechs Turnierspielen bei der U-17-Weltmeisterschaft in Ägypten und belegte mit der deutschen Mannschaft den vierten Platz. Er wurde dabei als bester Torhüter des Turniers in das All-Star-Team berufen. Sein letztes Länderspiel für diese Auswahlmannschaft bestritt er am 25. November 1997 in Gera beim 1:1-Unentschieden gegen die Auswahl Frankreichs. Ferner kam er zwischen 1999 und 2001 zu drei Länderspielen für die U-21-Nationalmannschaft und im Jahr 2005, seit kurzem Stammtorhüter bei Borussia Dortmund, im Alter von 25 Jahren zu einem Länderspiel für die Perspektivmannschaft Team 2006.
-
-In den folgenden Jahren blieb eine Nominierung für die A-Nationalmannschaft lange aus, bis Bundestrainer Joachim Löw Weidenfeller am 8. November 2013, infolge seiner starken Leistungen auf internationaler Ebene in der Champions League, mittlerweile 33-jährig, kurz vor der anstehenden WM erstmals für die deutsche Nationalmannschaft nominierte. Nach einer Partie auf der Bank gegen Italien kam er am 19. November 2013 beim 1:0-Sieg gegen die Auswahl Englands im Wembley-Stadion über die volle Spielzeit zu seinem Debüt. Mit 33 Jahren und 105 Tagen löste er Toni Turek als ältesten Torhüter beim Debüt ab und ist insgesamt der sechstälteste Nationalspieler beim Debüt. Danach nahm er mit der Nationalelf an der Weltmeisterschaft 2014 teil und absolvierte in der Vorbereitung zwei Partien. Bei dem Turnier in Brasilien fungierte er neben Ron-Robert Zieler als nicht eingesetzter Ersatztorwart hinter Manuel Neuer und wurde mit der Mannschaft Weltmeister. Sein fünfter und letzter Länderspieleinsatz datiert vom Juni 2015 aus einem EM-Qualifikationsmatch gegen Gibraltar, seinem einzigen Pflichtspieleinsatz für die DFB-Elf.
-
-
-== Nach der Karriere ==
-Seit 2018 ist er Experte für RTL bei den Spielen der UEFA Europa League.
-Am 1. Januar 2020 hatte er einen Gastauftritt in der Fernsehsendung Das Traumschiff, in der er einen Torwart bei einem Benefiztorschießen spielte.
-Weidenfeller ist CDU-Mitglied. Am dritten Triell zur Bundestagswahl 2021 nahm er als Mitglied des Unterstützerteams von Armin Laschet, des Kanzlerkandidaten der CDU/CSU, teil. Auch bei der Bundestagswahl 2025 unterstützte er öffentlich die CDU.
-Weiterhin ist er als Markenbotschafter für den BVB tätig, betreut nationale und internationale Sponsoren und war Botschafter der Stadt Dortmund während der Fußball-Europameisterschaft 2024. Außerdem ist er für den Fernsehsender Sky und den Sportartikelhersteller Puma tätig. Daneben absolviert er ein Management-Studium beim DFB und der DFL.
-
-
-== Titel und Auszeichnungen ==
-
-Nationalmannschaft
-Weltmeister: 2014 (ohne Einsatz)
-Borussia Dortmund
-Deutscher Meister (2): 2011, 2012
-Deutscher Pokalsieger (2): 2012, 2017
-Deutscher Supercupsieger: 2013, 2014
-
-
-=== Auszeichnungen ===
-Die weiße Weste: 2009, 2011
-Fußballer des Monats: 03/2005, 05/2005
-Fußballspruch des Jahres: 2011 ( „I think we have a grandios Saison gespielt!“)
-Bester Bundesliga-Torwart laut Kicker-Sportmagazin: 2005 (Note 2,58), 2006 (Note 2,65)
-Kicker-Torwart des Jahres: 2005, 2013
-Mannschaft des Jahres: 2011 (als Mitglied von Borussia Dortmund)
-Einstufung als Weltklasse in der Rangliste des deutschen Fußballs: Sommer 2013
-
-
-== Literatur ==
-Interview: Unsere Weltmeister: Roman! und Kevin!, in: Borussia – Dein Mitgliedermagazin, Ausgabe 199 von Dezember 2022, S. 114 ff.
-
-
-== Weblinks ==
-
-Offizielle Internetpräsenz
-Roman Weidenfeller in der Datenbank von weltfussball.de
-Roman Weidenfeller in der Datenbank von fussballdaten.de
-Roman Weidenfeller in der Datenbank von transfermarkt.de
-Roman Weidenfeller in der Datenbank von National-Football-Teams.com (englisch)
-Roman Weidenfeller bei IMDb
-Interview, Focus, 23. März 2013
-
-
-== Einzelnachweise ==
-
-### 2012–13 in German football (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_in_German_football
-
-The 2012–13 season is the 103rd season of competitive football in Germany.
-
-
-== Promotion and relegation ==
-
-
-=== Pre Season ===
-
-
-=== Post Season ===
-
-
-== Retirements ==
-
-
-== National teams ==
-
-
-=== Germany national football team ===
-
-
-==== 2014 FIFA World Cup qualification ====
-
-
-==== Friendlies ====
-
-
-=== Germany women's national football team ===
-
-
-==== UEFA Women's Euro 2013 qualifying ====
-
-
-==== 2013 Algarve Cup ====
-
-
-==== Friendlies ====
-
-
-== League standings ==
-
-
-=== Men ===
-
-
-==== Bundesliga ====
-
-
-==== 2. Bundesliga ====
-
-
-==== 3. Liga ====
-
-
-=== Women ===
-
-
-==== Bundesliga ====
-
-
-==== 2. Bundesliga ====
-
-
-===== North =====
-
-
-===== South =====
-
-
-== German clubs in Europe ==
-
-
-=== UEFA Champions League ===
-
-
-==== Play-off round ====
-
-
-==== Group stage ====
-
-
-===== Group B =====
-
-
-===== Group D =====
-
-
-===== Group F =====
-
-
-==== Knockout phase ====
-
-
-===== Round of 16 =====
-
-
-===== Quarter-finals =====
-
-
-===== Semi-finals =====
-
-
-===== Final =====
-
-
-=== UEFA Europa League ===
-
-
-==== Third qualifying round ====
-
-
-==== Play-off Round ====
-
-
-==== Group stage ====
-
-
-===== Group C =====
-
-
-===== Group E =====
-
-
-===== Group K =====
-
-
-===== Group L =====
-
-
-==== Knockout phase ====
-
-
-===== Round of 32 =====
-
-
-===== Round of 16 =====
-
-
-=== UEFA Women's Champions League ===
-
-
-==== Round of 32 ====
-
-
-==== Round of 16 ====
-
-
-==== Quarter-finals ====
-
-
-==== Semi-finals ====
-
-
-==== Final ====
-
-
-== Managerial changes ==
-
-
-=== Managerial changes ===
-
-
-== Transfers ==
-List of German football transfers summer 2012
-
-
-== Deaths ==
-19 July 2012 – Hans Nowak, 74, defender for FC Schalke 04, FC Bayern Munich, and Kickers Offenbach and member of the 1962 West Germany World Cup squad.
-11 October 2012 – Helmut Haller, 73, midfielder for FC Augsburg. A German international, Haller played 3 World Cups. Outside Germany, he won almost 200 Serie A caps in Italy.
-22 November 2012 – Raimund Krauth, 59, striker for Karlsruher SC, Eintracht Frankfurt, and FK Pirmasens.
-28 March 2013 – Heinz Patzig, 83, midfielder for Eintracht Braunschweig and others. After his playing career, he worked as Braunschweig's assistant manager for 27 straight seasons.
-7 April 2013 – Hans Jäcker, 80, goalkeeper for Eintracht Braunschweig.
-15 June 2013 – Heinz Flohe, 65, midfielder for 1. FC Köln and TSV 1860 Munich. He was a member of the 1974 World Cup champion West Germany squad as well as the 1976 Euro and 1978 World Cup squads.
-16 June 2013 – Ottmar Walter, 89, forward for 1. FC Kaiserslautern and others. He was a member of the 1954 World Cup champion West Germany squad.
-
-
-== Sources ==
+Robert Lewandowski (Polish pronunciation: [ˈrɔbɛrt lɛvanˈdɔfskʲi] ; born 21 August 1988) is a Polish professional footballer who plays as a striker for Major League Soccer club Chicago Fire and captains the Poland national team. Widely regarded as one of the greatest strikers of all time, he is one of only five players to have scored 100 goals with three different clubs, ranks third for the all-time top goalscorers in the UEFA Champions League with 109 goals, and ranks fourth for the all-time European men's top goalscorers in international football (92). He has scored over 750 senior career goals for club and country. In addition, he is also one of a select number of players who have amassed over 1,100 career appearances (the first Pole to achieve the feat, since the time matches are recorded).
+Beginning his career in the third and second tiers of Polish football with Znicz Pruszków, Lewandowski moved to top-flight Lech Poznań, helping the team win the 2009–10 Ekstraklasa. In 2010, he transferred to Borussia Dortmund, where he won two consecutive Bundesliga titles and the league's top goalscorer award. In 2013, he also featured with Dortmund in the 2013 UEFA Champions League final. Ahead of the 2014–15 season, Lewandowski joined Dortmund's domestic rivals, Bayern Munich, on a free transfer. In Munich, he won the Bundesliga title in all of his eight seasons at the club and was integral in their Champions League win in 2019–20 as part of a treble. Lewandowski was widely expected to win the 2020 Ballon d'Or, but it was not awarded due to the impact of COVID-19. In 2022, he moved to Barcelona, where he won three La Liga titles, the Copa del Rey, and the Pichich

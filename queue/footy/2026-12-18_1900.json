@@ -1,0 +1,294 @@
+{
+ "title": "90 Minuten vorbei, BVB raus – dann kam die Nachspielzeit! 🤯 Dortmund – Málaga 2013",
+ "caption": "Nach 90 Minuten war Dortmund raus – und dann? 😱\nMálagas Klubpräsident kündigte danach Beschwerde bei UEFA und FIFA an.\nFußballwunder oder Schiri-Glück?",
+ "hashtags": "#bvb #malaga #championsleague2013 #santana #reus #lewandowski",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase",
+  "https://en.wikipedia.org/wiki/M%C3%A1laga_CF",
+  "https://en.wikipedia.org/wiki/Felipe_Santana"
+ ],
+ "teams": {
+  "A": {
+   "short": "BVB",
+   "name": "Borussia Dortmund",
+   "color": "#FDE100",
+   "color2": null,
+   "shorts": "#111111",
+   "socks": "#FDE100",
+   "keeper": "#3A3A3A"
+  },
+  "B": {
+   "short": "MCF",
+   "name": "FC Málaga",
+   "color": "#3F9FDC",
+   "color2": "#FFFFFF",
+   "shorts": "#FFFFFF",
+   "socks": "#3F9FDC",
+   "keeper": "#2E8B57"
+  }
+ },
+ "segments": [
+  {
+   "text": "90 Minuten vorbei, Dortmund ist raus – und dann das!",
+   "spoken": "Neunzig Minuten vorbei, Dortmund ist raus – und dann das!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-VIERTELFINALE",
+    "big": "1 : 2",
+    "line": "NACH 90 MINUTEN",
+    "reveal_word": "raus",
+    "icon": null
+   }
+  },
+  {
+   "text": "9. April 2013, Viertelfinal-Rückspiel der Champions League: Borussia Dortmund gegen den FC Málaga.",
+   "spoken": "Neunter April zweitausenddreizehn, Viertelfinal-Rückspiel der Champions League: Borussia Dortmund gegen den FC Malaga.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Dortmund 2013",
+    "place": "Signal Iduna Park"
+   }
+  },
+  {
+   "text": "Das Hinspiel endete 0:0. Málaga blieb in der Gruppenphase ungeschlagen und warf dann Porto raus!",
+   "spoken": "Das Hinspiel endete null zu null. Malaga blieb in der Gruppenphase ungeschlagen und warf dann Porto raus!",
+   "scene": {
+    "type": "facts",
+    "title": "MÁLAGAS WEG",
+    "items": [
+     {
+      "big": "0:0",
+      "sub": "im Hinspiel",
+      "cue": "Hinspiel"
+     },
+     {
+      "big": "UNGESCHLAGEN",
+      "sub": "in der Gruppenphase",
+      "cue": "ungeschlagen"
+     },
+     {
+      "big": "PORTO RAUS",
+      "sub": "im Achtelfinale",
+      "cue": "Porto"
+     }
+    ]
+   }
+  },
+  {
+   "text": "25. Minute: Joaquín trifft – 0:1! In der 40. gleicht Lewandowski aus – 1:1.",
+   "spoken": "Fünfundzwanzigste Minute: Joaquín trifft – null zu eins! In der vierzigsten gleicht Lewandowski aus – eins zu eins.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "25'",
+      "scorer": "Joaquín",
+      "team": "B"
+     },
+     {
+      "minute": "40'",
+      "scorer": "Robert Lewandowski",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch das reicht nicht! Wegen der Auswärtstore wäre Málaga so weiter.",
+   "spoken": "Doch das reicht nicht! Wegen der Auswärtstore wäre Malaga so weiter.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "1 : 1",
+    "small": "MÁLAGA WÄRE WEITER"
+   }
+  },
+  {
+   "text": "Doch dann, 82. Minute: Eliseu trifft – 1:2!",
+   "spoken": "Doch dann, zweiundachtzigste Minute: Eliseu trifft – eins zu zwei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:1",
+    "goals": [
+     {
+      "minute": "82'",
+      "scorer": "Eliseu",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Jetzt fehlen dem BVB 2 Tore. Nach 90 Minuten steht es immer noch 1:2.",
+   "spoken": "Jetzt fehlen dem BVB zwei Tore. Nach neunzig Minuten steht es immer noch eins zu zwei.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "2 TORE FEHLEN",
+    "cue_word": "fehlen"
+   }
+  },
+  {
+   "text": "Nachspielzeit, erste Minute: Marco Reus trifft – 2:2! Jetzt fehlt nur noch eins …",
+   "spoken": "Nachspielzeit, erste Minute: Marco Reus trifft – zwei zu zwei! Jetzt fehlt nur noch eins …",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:2",
+    "goals": [
+     {
+      "minute": "90+1'",
+      "scorer": "Marco Reus",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dritte Minute der Nachspielzeit: Felipe Santana – 3:2! Ein Innenverteidiger bringt Dortmund ins Halbfinale!",
+   "spoken": "Dritte Minute der Nachspielzeit: Felipe Santana – drei zu zwei! Ein Innenverteidiger bringt Dortmund ins Halbfinale!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "2:2",
+    "goals": [
+     {
+      "minute": "90+3'",
+      "scorer": "Felipe Santana",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dabei hatte Santana vor der Saison noch über einen Abschied nachgedacht. Er saß ständig auf der Bank!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "SANTANA",
+    "small": "VOM ERSATZ ZUM HELDEN"
+   }
+  },
+  {
+   "text": "Málaga ist sauer: umstrittene Schiedsrichter-Entscheidungen. Der Klubpräsident kündigt Beschwerde bei UEFA und FIFA an!",
+   "spoken": "Malaga ist sauer: umstrittene Schiedsrichter-Entscheidungen. Der Klubpräsident kündigt Beschwerde bei UEFA und FIFA an!",
+   "scene": {
+    "type": "facts",
+    "title": "DER ÄRGER",
+    "items": [
+     {
+      "big": "UMSTRITTEN",
+      "sub": "Schiedsrichter-Entscheidungen",
+      "cue": "umstrittene"
+     },
+     {
+      "big": "BESCHWERDE",
+      "sub": "bei UEFA und FIFA angekündigt",
+      "cue": "Beschwerde"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dortmund schaltet danach auch Real Madrid aus und steht im Finale!",
+   "spoken": "Dortmund schaltet danach auch Real Madrid aus und steht im Finale!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "FINALE!",
+    "cue_word": "Finale"
+   }
+  },
+  {
+   "text": "Fußballwunder oder Schiri-Glück? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "WUNDER ODER",
+    "line2": "SCHIRI-GLÜCK?",
+    "question": "Was sagst du?"
+   }
+  }
+ ],
+ "topic": "CL-Viertelfinale 2013: Borussia Dortmund – FC Málaga 3:2 (zwei Tore in der Nachspielzeit)",
+ "factcheck": [
+  {
+   "claim": "9. April 2013, Dortmund – Málaga 3:2",
+   "quote": "|date = {{Start date|2013|4|9|df=y}} |time = 20:45 |team1 = Borussia Dortmund {{fbaicon|GER}} |score = 3–2 |team2 = {{fbaicon|ESP}} Málaga",
+   "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "claim": "Dortmunder Tore: Lewandowski 40., Reus 90+1, Santana 90+3",
+   "quote": "*[[Robert Lewandowski|Lewandowski]] {{goal|40}} *[[Marco Reus|Reus]] {{goal|90+1}} *[[Felipe Santana|Santana]] {{goal|90+3}}",
+   "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "claim": "Málagas Tore: Joaquín 25. (0:1), Eliseu 82. (1:2)",
+   "quote": "*[[Joaquín (footballer, born 1981)|Joaquín]] {{goal|25}} *[[Eliseu]] {{goal|82}}",
+   "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "claim": "Spielort Signal Iduna Park",
+   "quote": "|stadium = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]] |attendance = 65,829",
+   "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "claim": "Viertelfinal-Rückspiel der Champions League, Santana Siegtreffer zum 3:2",
+   "quote": "Am 9. April 2013 erzielte er in der 92. Minute des Viertelfinal-Rückspieles der UEFA Champions League 2012/13 gegen den FC Málaga den Siegtreffer zum 3:2.",
+   "source": "https://de.wikipedia.org/wiki/Felipe_Santana"
+  },
+  {
+   "claim": "Hinspiel 0:0 in Málaga; ein Remis mit Toren hätte Málaga gereicht (Auswärtstore)",
+   "quote": "the home game ended 0–0, leaving Malagauistas with a reasonable chance to advance on the back of a draw in the away fixture",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+  },
+  {
+   "claim": "Auswärtstorregel galt in dieser K.-o.-Runde",
+   "quote": "on aggregate; Barcelona won on away goals.",
+   "source": "https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "claim": "Málaga in der Gruppenphase ungeschlagen",
+   "quote": "Málaga made it out of the group stage unbeaten, winning their matches against all three clubs.",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+  },
+  {
+   "claim": "Porto im Achtelfinale ausgeschaltet",
+   "quote": "In the round of 16, the team drew Portuguese champions Porto, losing the first away game 1–0 while winning at home 2–0, advancing to the quarter-finals.",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+  },
+  {
+   "claim": "Nach 90 Minuten 1:2, dann Reus (90+1) und Santana (90+3); umstrittene Schiedsrichter-Entscheidungen",
+   "quote": "In a second leg marked by controversial referee decisions, the scoreboard showed 1–2 at the 90 minute mark, seemingly ensuring Málaga's place in the semi-finals",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+  },
+  {
+   "claim": "Zwei Tore in der Nachspielzeit",
+   "quote": "Die Dortmunder erzielten in der Nachspielzeit jedoch zwei Tore und gewannen schließlich mit 3:2.",
+   "source": "https://de.wikipedia.org/wiki/FC_M%C3%A1laga"
+  },
+  {
+   "claim": "Klubpräsident kündigt Beschwerde bei UEFA und FIFA an",
+   "quote": "club president Abdullah ben Nasser Al Thani announced a formal complaint would be filed with UEFA and FIFA",
+   "source": "https://en.wikipedia.org/wiki/M%C3%A1laga_CF"
+  },
+  {
+   "claim": "Santana dachte vor der Saison über Abschied nach, weil ständig auf der Bank",
+   "quote": "ahead of the 2012–13 season, Santana said that he had thought about leaving Borussia Dortmund, due to continuously being on the substitute bench",
+   "source": "https://en.wikipedia.org/wiki/Felipe_Santana"
+  },
+  {
+   "claim": "Santana ist Innenverteidiger",
+   "quote": "formed a centre–back partnership with either Hummels and Subotić",
+   "source": "https://en.wikipedia.org/wiki/Felipe_Santana"
+  },
+  {
+   "claim": "Danach Real Madrid ausgeschaltet und Finale erreicht",
+   "quote": "progressed on to the next round where they defeated Real Madrid 4–3 on aggregate to reach the final",
+   "source": "https://en.wikipedia.org/wiki/Marco_Reus"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "title": "Das deutsche Wembley-Drama 2013! 🏆🇩🇪",
+ "caption": "Das erste rein deutsche Champions-League-Finale der Geschichte! 🇩🇪🔥\nÜber 360 Millionen Menschen weltweit schauten bei diesem Thriller zu.\nWar Robbens Wembley-Tor sein größter Karriere-Moment? 👇",
+ "hashtags": "#ucl2013 #bvb #fcbayern #robben #wembley #championsleague",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2012/13",
+  "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final",
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2013"
+ ],
+ "teams": {
+  "A": {
+   "short": "BVB",
+   "name": "Borussia Dortmund",
+   "color": "#FDE100",
+   "color2": "#000000",
+   "shorts": "#000000",
+   "socks": "#FDE100",
+   "keeper": "#E60000"
+  },
+  "B": {
+   "short": "FCB",
+   "name": "FC Bayern München",
+   "color": "#DC052D",
+   "color2": null,
+   "shorts": "#DC052D",
+   "socks": "#DC052D",
+   "keeper": "#0099FF"
+  }
+ },
+ "segments": [
+  {
+   "text": "Wembley 2013: Das dramatischste deutsche Finale aller Zeiten!",
+   "spoken": "Wembley zweitausenddreizehn: Das dramatischste deutsche Finale aller Zeiten!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-FINALE 2013",
+    "big": "1 : 2",
+    "line": "ROBBEN IN WEMBLEY",
+    "reveal_word": "dramatischste",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "Fünfundzwanzigster Mai, London. Zum ersten Mal kämpfen zwei Bundesligisten um Europas Krone.",
+   "spoken": "Fünfundzwanzigster Mai, London. Zum ersten Mal kämpfen zwei Bundesligisten um Europas Krone.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "London 2013",
+    "place": "Wembley-Stadion"
+   }
+  },
+  {
+   "text": "Dortmund muss auf den verletzten Mario Götze verzichten, Bayern fehlt Toni Kroos.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "VERLETZTE STARS",
+    "items": [
+     {
+      "big": "Mario Götze",
+      "sub": "Fehlt Borussia Dortmund",
+      "cue": "Götze"
+     },
+     {
+      "big": "Toni Kroos",
+      "sub": "Fehlt Bayern München",
+      "cue": "Kroos"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Über dreihundertsechzig Millionen Menschen weltweit schauen zu, wie sich beide Teams belauern.",
+   "spoken": "Über dreihundertsechzig Millionen Menschen weltweit schauen zu, wie sich beide Teams belauern.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "360 MIO.",
+    "small": "ZUSCHAUER WELTWEIT"
+   }
+  },
+  {
+   "text": "Nach der Pause schlägt München eiskalt zu: Mario Mandžukić bringt Bayern in Führung!",
+   "spoken": "Nach der Pause schlägt München eiskalt zu: Mario Mandschukitsch bringt Bayern in Führung!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Mario Mandžukić",
+     "num": 9
+    },
+    "assist": {
+     "name": "Arjen Robben",
+     "num": 10
+    },
+    "keeper": "Roman Weidenfeller",
+    "target": "center",
+    "minute": "60'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Führung",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "robben",
+       "team": "att",
+       "name": "Arjen Robben",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        -8,
+        5
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "mandzukic",
+       "team": "att",
+       "name": "Mario Mandžukić",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        0,
+        4
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "name": "Roman Weidenfeller",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -3,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "subotic",
+       "team": "def",
+       "name": "Neven Subotić",
+       "num": 4,
+       "role": null,
+       "start": [
+        2,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "robben",
+       "at": [
+        -6,
+        4
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "mandzukic",
+       "at": [
+        0,
+        3
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 0.2,
+      "h": 0.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Doch dann schlägt der BVB zurück! Elfmeter für Dortmund nach einem Foul.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "AUF GEHT'S BVB!",
+    "cue_word": "Elfmeter"
+   }
+  },
+  {
+   "text": "İlkay Gündoğan bleibt vom Punkt eiskalt und schiebt zum eins zu eins ein!",
+   "spoken": "Ilkei Gündo-an bleibt vom Punkt eiskalt und schiebt zum eins zu eins ein!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "İlkay Gündoğan",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": "bottom_right",
+    "minute": "68'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "eins",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "gundogan",
+       "team": "att",
+       "name": "İlkay Gündoğan",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gundogan",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Alles riecht nach Verlängerung in London. Niemand will den entscheidenden Fehler machen.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sing",
+    "banner": "BAYERN MÜNCHEN",
+    "cue_word": "Verlängerung"
+   }
+  },
+  {
+   "text": "Neunundachtzigste Minute: Arjen Robben spitzelt den Ball an Roman Weidenfeller vorbei ins Netz!",
+   "spoken": "Neunundachtzigste Minute: Arjen Robben spitzelt den Ball an Roman Weidenfeller vorbei ins Netz!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Arjen Robben",
+     "num": 10
+    },
+    "assist": {
+     "name": "Franck Ribéry",
+     "num": 7
+    },
+    "keeper": "Roman Weidenfeller",
+    "target": "bottom_left",
+    "minute": "89'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 2",
+    "goal_word": "Netz",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "ribery",
+       "team": "att",
+       "name": "Franck Ribéry",
+       "num": 7,
+       "role": "assist",
+       "start": [
+        -6,
+        17
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "robben",
+       "team": "att",
+       "name": "Arjen Robben",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -2,
+        14
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "keeper",
+       "team": "def",
+       "name": "Roman Weidenfeller",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "hummels",
+       "team": "def",
+       "name": "Mats Hummels",
+       "num": 15,
+       "role": null,
+       "start": [
+        3,
+        9
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "ribery",
+       "at": [
+        -5,
+        15
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "robben",
+       "at": [
+        -1,
+        7
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "robben",
+       "at": [
+        -0.5,
+        5
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.4,
+      "h": 0.2
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Abpfiff! Bayern triumphiert zwei zu eins und macht kurz darauf das historische Triple perfekt.",
+   "spoken": "Abpfiff! Bayern triumphiert zwei zu eins und macht kurz darauf das historische Triple perfekt.",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "CHAMPIONS",
+    "sub": "FC BAYERN MÜNCHEN"
+   }
+  },
+  {
+   "text": "War das Robbens größte Erlösung nach dem Drama von zweitausendzwölf? Schreib's in die Kommentare!",
+   "spoken": "War das Robbens größte Erlösung nach dem Drama von zweitausendzwölf? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "WEMBLEY 2013",
+    "line2": "ROBBENS MOMENT",
+    "question": "Größtes deutsches Finale?"
+   }
+  }
+ ],
+ "topic": "CL-Finale 2013: Borussia Dortmund – FC Bayern 1:2 (Robben in Wembley)"
+}

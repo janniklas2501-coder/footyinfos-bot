@@ -1,0 +1,69 @@
+{
+ "topic": "Match: Gerwyn Price – Raymond Smith (round 1)",
+ "title": "Gerwyn Price STUNNED by Raymond Smith at Ally Pally! 😱",
+ "caption": "Shock exit for Gerwyn Price at Ally Pally! 🎯\nAustralia's Raymond Smith knocks out the 2021 champion 3-2.\nComment 1 for huge upset or 2 for deserved 👇",
+ "hashtags": "#darts #worlddartschampionship #gerwynprice #raymondsmith #allypally",
+ "segments": [
+  {
+   "text": "The third seed is out of Ally Pally!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "ALLY PALLY SHOCK",
+    "big": "3-2",
+    "line": "PRICE CRASHES OUT",
+    "reveal_word": "out"
+   }
+  },
+  {
+   "text": "Gerwyn Price hit a massive 167 checkout, but Raymond Smith dragged the contest into a deciding set.",
+   "spoken": "Gerwyn Price hit a massive one hundred and sixty-seven checkout, but Raymond Smith dragged the contest into a deciding set.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 1",
+    "p1": {
+     "name": "Gerwyn Price",
+     "country": "WAL",
+     "avg": "90.11"
+    },
+    "p2": {
+     "name": "Raymond Smith",
+     "country": "AUS",
+     "avg": "92.52"
+    },
+    "score": "2:3",
+    "winner": "2",
+    "decider": true,
+    "result_word": "deciding"
+   }
+  },
+  {
+   "text": "Averaging 92.52, the Australian took the final set to dump out the 2021 champion 3-2!",
+   "spoken": "Averaging ninety-two point five two, the Australian took the final set to dump out the twenty twenty-one champion three sets to two!",
+   "scene": {
+    "type": "stat",
+    "top": "MATCH AVERAGE",
+    "big": "92.52",
+    "small": "RAYMOND SMITH"
+   }
+  },
+  {
+   "text": "Huge upset or completely deserved? Comment 1 or 2!",
+   "spoken": "Huge upset or completely deserved? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Upset or deserved?",
+    "options": [
+     "Huge upset",
+     "Deserved"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

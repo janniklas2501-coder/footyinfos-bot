@@ -1,0 +1,35 @@
+{
+ "topic": "Eric Bristow: The Crafty Cockney",
+ "mode": "preview",
+ "title": "He funded a young talent… who beat him in a World Final 🤯",
+ "caption": "A pub shirt gave this darts legend his nickname 🎯\nEric Bristow won 5 BDO world titles, then lost the 1990 final to Phil Taylor, the man he sponsored.\nComment 1 for Bristow or 2 for Taylor 👇",
+ "hashtags": "#ericbristow #philtaylor #craftycockney #darts #worlddarts",
+ "segments": [
+  {"text": "A pub shirt gave this darts legend his nickname!", "spoken": null,
+   "scene": {"type": "hook", "top": "ERIC BRISTOW", "big": "5x", "line": "BDO World Champion", "reveal_word": "legend"}},
+  {"text": "Eric Bristow wore the shirt of a California pub: the Crafty Cockney.", "spoken": null,
+   "scene": {"type": "facts", "title": "THE NICKNAME", "items": [
+     {"big": "The pub", "sub": "Santa Monica, California", "cue": "California"},
+     {"big": "The shirt", "sub": "It said \"Crafty Cockney\"", "cue": "Cockney"}]}},
+  {"text": "Then came 5 BDO world titles. The 1986 final? Won 6-0!", "spoken": "Then came five BDO world titles. The nineteen eighty-six final? Won six nil!",
+   "scene": {"type": "facts", "title": "WORLD CHAMPION", "items": [
+     {"big": "5 titles", "sub": "BDO World Championship", "cue": "titles"},
+     {"big": "6-0", "sub": "1986 final vs Dave Whitcombe", "cue": "Won"}]}},
+  {"text": "He sponsored a raw young talent with about £10,000. His name? Phil Taylor.", "spoken": "He sponsored a raw young talent with about ten thousand pounds. His name? Phil Taylor.",
+   "scene": {"type": "stat", "top": "SPONSORED BY BRISTOW", "big": "£10,000", "small": "for young Phil Taylor"}},
+  {"text": "In the 1990 World Championship final, Taylor beat his mentor 6-1!", "spoken": "In the nineteen ninety World Championship final, Taylor beat his mentor six sets to one!",
+   "scene": {"type": "stat", "top": "1990 WORLD FINAL", "big": "6-1", "small": "Taylor beats Bristow"}},
+  {"text": "Who's the bigger darts icon: Bristow or Taylor? Comment 1 or 2!", "spoken": "Who's the bigger darts icon: Bristow or Taylor? Comment one or two!",
+   "scene": {"type": "outro", "question": "The bigger icon?", "options": ["Bristow", "Taylor"]}}
+ ],
+ "factcheck": [
+  {"claim": "A pub shirt gave Bristow his nickname, the Crafty Cockney", "quote": "Bristow began wearing a shirt he received from the same pub depicting a uniformed British policeman, a Union Flag and the title \"Crafty Cockney,\" which became his nickname.", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "The pub was in Santa Monica, California and called the Crafty Cockney", "quote": "Bristow visited an English pub in Santa Monica, California called the Crafty Cockney.", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "5 BDO world titles", "quote": "Bristow was a five-time BDO World Darts Champion, a five-time World Masters Champion", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "Won the 1986 final 6-0 against Dave Whitcombe", "quote": "1986: Winner (beat Dave Whitcombe 6–0)", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "Sponsored the raw young talent Phil Taylor with about £10,000", "quote": "Bristow came across Phil Taylor, then a raw young darts talent in Stoke-on-Trent, and he sponsored him with about £10,000 to fund his development in the game", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "Taylor beat Bristow 6-1 in the 1990 World Championship final", "quote": "1990: Runner-up (lost to Phil Taylor 1–6)", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "Bristow was Taylor's mentor", "quote": "Taylor went on to usurp his mentor as the greatest darts player ever.", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"},
+  {"claim": "Bristow is a darts legend/icon", "quote": "Bristow was one of the most iconic and successful players of the 1980s", "source": "https://en.wikipedia.org/wiki/Eric_Bristow"}
+ ]
+}

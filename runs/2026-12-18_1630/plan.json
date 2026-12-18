@@ -1,0 +1,275 @@
+{
+ "title": "Das Wunder von Dortmund: 2 Tore in 120 Sekunden! 🐝🔥",
+ "caption": "Dortmund gegen Málaga 2013: Das wohl verrückteste CL-Finish aller Zeiten! 😱\nZwei Tore in der Nachspielzeit drehen alles – und beide Teams trafen aus dem Abseits.\nWar das die krasseste Aufholjagd, die du je gesehen hast?",
+ "hashtags": "#bvb #malaga #championsleague #cl2013 #nachspielzeit #fussballwunder #reus",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2012/13",
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2013"
+ ],
+ "teams": {
+  "A": {
+   "short": "BVB",
+   "name": "Borussia Dortmund",
+   "color": "#FFFF00",
+   "color2": "#000000",
+   "shorts": "#000000",
+   "socks": "#FFFF00",
+   "keeper": "#FF8C00"
+  },
+  "B": {
+   "short": "MAL",
+   "name": "FC Málaga",
+   "color": "#87CEEB",
+   "color2": "#FFFFFF",
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#32CD32"
+  }
+ },
+ "segments": [
+  {
+   "text": "Zwei Tore in zwei Minuten? Das ist das Wunder von Dortmund!",
+   "spoken": "Zwei Tore in zwei Minuten? Das ist das Wunder von Dortmund!",
+   "scene": {
+    "type": "hook",
+    "label": "VIERTELFINALE",
+    "big": "3 : 2",
+    "line": "DAS WUNDER VOM BVB",
+    "reveal_word": "Wunder",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "April 2013. Champions-League-Viertelfinale. Borussia Dortmund trifft auf den mutigen Außenseiter FC Málaga.",
+   "spoken": "April zweitausenddreizehn. Schämpiens-Liek-Viertelfinale. Borussia Dortmund trifft auf den mutigen Außenseiter Ef-Cee Málaga.",
+   "scene": {
+    "type": "matchup",
+    "competition": "UEFA Champions League",
+    "headline": "DORTMUND 2013",
+    "place": "BVB Stadion Dortmund"
+   }
+  },
+  {
+   "text": "Nach dem 0:0 im Hinspiel brennt im Rückspiel die Hütte, doch die Gäste schocken den BVB eiskalt.",
+   "spoken": "Nach dem null zu null im Hinspiel brennt im Rückspiel die Hütte, doch die Gäste schocken den Be-Vau-Be eiskalt.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "ECHTE LIEBE",
+    "cue_word": "Hütte"
+   }
+  },
+  {
+   "text": "Die 90. Minute läuft. Es steht 1:2. Dortmund braucht zwei Tore, sonst ist der Traum vom Halbfinale vorbei.",
+   "spoken": "Die neunzigste Minute läuft. Es steht eins zu zwei. Dortmund braucht zwei Tore, sonst ist der Traum vom Halbfinale vorbei.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "90. MIN.",
+    "small": "STAND 1 : 2"
+   }
+  },
+  {
+   "text": "Jürgen Klopp steht an der Seitenlinie unter Strom, die Fans verzweifeln. Doch dann passiert das Unmögliche.",
+   "spoken": "Jürgen Klopp steht an der Seitenlinie unter Strom, die Fans verzweifeln. Doch dann passiert das Unmögliche.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sad",
+    "banner": "NICHT AUFGEBEN!",
+    "cue_word": "Strom"
+   }
+  },
+  {
+   "text": "91. Minute: Ein langer Ball, pures Chaos im Strafraum und Marco Reus drückt das Leder zum Ausgleich rein!",
+   "spoken": "Einundneunzigste Minute: Ein langer Ball, pures Chaos im Strafraum und Marco Reus drückt das Leder zum Ausgleich rein!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Marco Reus",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Willy Caballero",
+    "target": "bottom_right",
+    "minute": "91'",
+    "score_before": "1 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "rein",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "reus",
+       "team": "att",
+       "name": "Marco Reus",
+       "num": 11,
+       "role": "scorer",
+       "start": [
+        2,
+        7
+       ],
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "gk",
+       "team": "def",
+       "name": "Willy Caballero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "bald"
+      }
+     ],
+     "touches": [
+      {
+       "by": "reus",
+       "at": [
+        1,
+        4
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Nur noch 2:2. Aber das reicht nicht! In der 93. Minute wirft Dortmund alles nach vorne.",
+   "spoken": "Nur noch zwei zu zwei. Aber das reicht nicht! In der dreiundneunzigsten Minute wirft Dortmund alles nach vorne.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "NOCH 1 TOR",
+    "small": "ALLES ODER NICHTS"
+   }
+  },
+  {
+   "text": "Wieder flippert der Ball im Fünfer umher, bis Felipe Santana ihn irgendwie über die Linie stochert!",
+   "spoken": "Wieder flippert der Ball im Fünfer umher, bis Felipe Santana ihn irgendwie über die Linie stochert!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Felipe Santana",
+     "num": 27
+    },
+    "assist": null,
+    "keeper": "Willy Caballero",
+    "target": "center",
+    "minute": "93'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "stochert",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "santana",
+       "team": "att",
+       "name": "Felipe Santana",
+       "num": 27,
+       "role": "scorer",
+       "start": [
+        0.5,
+        3
+       ],
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "gk",
+       "team": "def",
+       "name": "Willy Caballero",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.5
+       ],
+       "skin": "light",
+       "hair": "bald"
+      }
+     ],
+     "touches": [
+      {
+       "by": "santana",
+       "at": [
+        0,
+        1
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "Das Stadion explodiert! Aber Achtung: Das Siegtor war klares Abseits. Málagas Führung übrigens auch.",
+   "spoken": "Das Stadion explodiert! Aber Achtung: Das Siegtor war klares Abseits. Málagas Führung übrigens auch.",
+   "scene": {
+    "type": "facts",
+    "title": "KONTROVERSE",
+    "items": [
+     {
+      "big": "ABSEITS",
+      "sub": "Siegtor war irregulär",
+      "cue": "Abseits"
+     },
+     {
+      "big": "AUSGLEICH",
+      "sub": "Auch das 1:2 war Abseits",
+      "cue": "Führung"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Der Schiri gibt den Treffer. In nur 120 Sekunden dreht Dortmund dieses verloren geglaubte Spiel.",
+   "spoken": "Der Schiri gibt den Treffer. In nur einhundertzwanzig Sekunden dreht Dortmund dieses verloren geglaubte Spiel.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "3 : 2",
+    "small": "ENDSTAND"
+   }
+  },
+  {
+   "text": "Málaga ist fassungslos, während der BVB den Einzug ins Halbfinale feiert. Was für ein Wahnsinn!",
+   "spoken": "Málaga ist fassungslos, während der Be-Vau-Be den Einzug ins Halbfinale feiert. Was für ein Wahnsinn!",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "HALBFINALE",
+    "sub": "Weg nach Wembley frei"
+   }
+  },
+  {
+   "text": "War das die krasseste Aufholjagd der CL-Geschichte? Schreib’s in die Kommentare!",
+   "spoken": "War das die krasseste Aufholjagd der Cee-Ell-Geschichte? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "UNGLAUBLICH",
+    "line2": "BVB WUNDER",
+    "question": "Beste Aufholjagd?"
+   }
+  }
+ ],
+ "topic": "CL-Viertelfinale 2013: Borussia Dortmund – FC Málaga 3:2 (zwei Tore in der Nachspielzeit)"
+}

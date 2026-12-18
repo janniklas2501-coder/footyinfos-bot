@@ -162,5 +162,14 @@
   "buffer_id": "6b24510b1944729d8889d6ff",
   "length": 74.7,
   "dry_run": false
+ },
+ "2026-12-18_1900": {
+  "topic": "CL-Viertelfinale 2013: Borussia Dortmund – FC Málaga 3:2 (zwei Tore in der Nachspielzeit)",
+  "title": "Das Wunder von Dortmund: 2 Tore in 120 Sekunden! 🐝🔥",
+  "slot": "2026-12-18T19:00:00+01:00",
+  "asset_id": "6b255f9b0ad5ef3f3d10911c",
+  "buffer_id": "6b255f9c968b653692b6d9b7",
+  "length": 78.3,
+  "dry_run": false
  }
 }

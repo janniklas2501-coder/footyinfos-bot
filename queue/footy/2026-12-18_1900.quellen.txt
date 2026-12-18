@@ -1,1486 +1,738 @@
-### 2012–13 UEFA Champions League knockout phase (en, Wikitext, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase
-
-Draw date
-!First leg
-!Second leg
-|-
-|Round of 16
-|20 December 2012, 11:30
-|12–13 & 19–20 February 2013
-|5–6 & 12–13 March 2013
-|-
-|Quarter-finals
-|15 March 2013, 12:00
-|2–3 April 2013
-|9–10 April 2013
-|-
-|Semi-finals
-|rowspan=2|12 April 2013, 12:00
-|23–24 April 2013
-|30 April – 1 May 2013
-|-
-|Final
-|colspan=2|25 May 2013 at [[Wembley Stadium]], [[London]]
-|}
-
-==Format==
-The knockout phase involved the sixteen teams who finished in the top two in each of their groups in the [[2012–13 UEFA Champions League group stage|group stage]].<ref name="regulations">{{cite web|url=https://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/79/68/69/1796869_DOWNLOAD.pdf|archive-url=https://web.archive.org/web/20120708134514/http://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/79/68/69/1796869_DOWNLOAD.pdf|url-status=dead|archive-date=July 8, 2012|title=Regulations of the UEFA Champions League 2012/13 |publisher=UEFA|location=Nyon|format=PDF|access-date=1 June 2012 |date=March 2012}}</ref>
-
-Each tie in the [[single-elimination tournament|knockout phase]], apart from the final, was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that had the higher aggregate score over the two legs progressed to the next round. In the event that aggregate scores finished level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs progressed. If away goals were also equal, then thirty minutes of [[Overtime (sports)#Association football|extra time]] were played, divided into two fifteen-minutes halves. The away goals rule was again applied after extra time, i.e. if there were goals scored during extra time and the aggregate score was still level, the visiting team qualified by virtue of more away goals scored. If no goals were scored during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, the tie was played as a single match. If scores were level at the end of normal time in the final, extra time was played, followed by penalties if scores remained tied.
-
-The mechanism of the draws for each round was as follows:
-*In the draw for the round of 16, the eight group winners were seeded, and the eight group runners-up were unseeded. A seeded team was drawn against an unseeded team, with the seeded team hosting the second leg. Teams from the same group or the same association cannot be drawn against each other.
-*In the draws for the quarter-finals onwards, there were no seedings, and teams from the same group or the same association could be drawn with each other.
-
-==Qualified teams==
-{| class="wikitable"
-|-
-!Key to colours
-|-bgcolor=#ccffcc
-|Seeded in round of 16 draw
-|-bgcolor=#ccccff
-|Unseeded in round of 16 draw
-|}
-
-{| class="wikitable"
-|-
-!Group
-!width=190|Winners
-!width=190|Runners-up
-|-
-![[2012–13 UEFA Champions League group stage#Group A|A]]
-|bgcolor=#ccffcc|{{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
-|bgcolor=#ccccff|{{fbaicon|POR}} [[FC Porto|Porto]]
-|-
-![[2012–13 UEFA Champions League group stage#Group B|B]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]
-|bgcolor=#ccccff|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
-|-
-![[2012–13 UEFA Champions League group stage#Group C|C]]
-|bgcolor=#ccffcc|{{fbaicon|ESP}} [[Málaga CF|Málaga]]
-|bgcolor=#ccccff|{{fbaicon|ITA}} [[AC Milan|Milan]]
-|-
-![[2012–13 UEFA Champions League group stage#Group D|D]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[Borussia Dortmund]]
-|bgcolor=#ccccff|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
-|-
-![[2012–13 UEFA Champions League group stage#Group E|E]]
-|bgcolor=#ccffcc|{{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|bgcolor=#ccccff|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
-|-
-![[2012–13 UEFA Champions League group stage#Group F|F]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
-|bgcolor=#ccccff|{{fbaicon|ESP}} [[Valencia CF|Valencia]]
-|-
-![[2012–13 UEFA Champions League group stage#Group G|G]]
-|bgcolor=#ccffcc|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|bgcolor=#ccccff|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
-|-
-![[2012–13 UEFA Champions League group stage#Group H|H]]
-|bgcolor=#ccffcc|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
-|bgcolor=#ccccff|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
-|}
-
-==Bracket==
-{{16TeamBracket-Info
-<!--Bracket settings-->
-|paramstyle=numbered
-|legs=2
-|RD4-legs=1
-|agg-width=40
-|score-width=20
-|aggregate=y
-|nowrap=y
-<!--Headings-->
-|RD1=[[#Round of 16|Round of 16]]
-|RD2=[[#Quarter-finals|Quarter-finals]]
-|RD3=[[#Semi-finals|Semi-finals]]
-|RD4=[[#Final|Final]]
-<!--Round of 16-->
-||{{fbaicon|POR}} [[FC Porto|Porto]]|1|0|'''1'''|{{fbaicon|ESP}} '''[[Málaga CF|Málaga]]'''|0|2|'''2'''
-||{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]|2|0|'''2'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|2|3|'''5'''
-||{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|1|2|'''3'''|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]|1|1|'''2'''
-||{{fbaicon|TUR}} '''[[Galatasaray S.K. (football)|Galatasaray]]'''|1|3|'''4'''|{{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]|1|2|'''3'''
-||{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]|1|2|'''3'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]''' ([[Away goals rule|a]])|3|0|'''3'''
-||{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]|0|0|'''0'''|{{fbaicon|ITA}} '''[[Juventus FC|Juventus]]'''|3|2|'''5'''
-||{{fbaicon|ESP}} [[Valencia CF|Valencia]]|1|1|'''2'''|{{fbaicon|FRA|1974}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|2|1|'''3'''
-||{{fbaicon|ITA}} [[AC Milan|Milan]]|2|0|'''2'''|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]'''|0|4|'''4'''
-<!--Quarter-finals-->
-||{{fbaicon|ESP}} [[Málaga CF|Málaga]]|0|2|'''2'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|0|3|'''3'''
-||{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|3|2|'''5'''|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]|0|3|'''3'''
-||{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|2|2|'''4'''|{{fbaicon|ITA}} [[Juventus FC|Juventus]]|0|0|'''0'''
-||{{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]|2|1|'''3'''|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]''' ([[Away goals rule|a]])|2|1|'''3'''
-<!--Semi-finals-->
-||'''{{fbaicon|GER}} [[Borussia Dortmund]]'''|4|0|'''4'''|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]|1|2|'''3'''
-||'''{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]'''|4|3|'''7'''|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]|0|0|'''0'''
-<!--Final-->
-|25 May – [[Wembley Stadium|London]]|{{fbaicon|GER}} [[Borussia Dortmund]]|'''1'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|'''2'''
-}}
-
-==Round of 16==
-<section begin=R16 />
-The draw for the round of 16 was held on 20 December 2012.<ref>{{cite news|title=Barcelona draw Milan, Ronaldo to face United|url=https://www.uefa.com/uefachampionsleague/news/025a-0ea95a528985-31bba74e3082-1000--barcelona-draw-milan-ronaldo-to-face-united/|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 December 2012|access-date=13 March 2013}}</ref><section end=R16 />
-
-===Summary===
-<section begin=R16 />
-The first legs were played on 12, 13, 19 and 20 February, and the second legs were played on 5, 6, 12 and 13 March 2013.
-
-A [[moment of silence]] was held before the Borussia Dortmund v Shakhtar Donetsk second leg to commemorate the victims of the crash of [[South Airlines Flight 8971]], which had been filled mostly with football fans heading for the match.<ref>{{cite web|url=https://www.theguardian.com/world/2013/feb/14/ukraine-plane-crash-champions-league|title=Ukraine plane crash kills Champions League fans|publisher=The Guardian|date=14 February 2013}}</ref>
-
-{{#invoke:Sports series|main|generate_links=y
-|[[Galatasaray S.K. (football)|Galatasaray]]|TUR|4–3|[[FC Schalke 04|Schalke 04]]|GER|1–1|3–2
-|[[Celtic F.C.|Celtic]]|SCO|0–5|[[Juventus FC|Juventus]]|ITA|0–3|0–2
-|[[Arsenal F.C.|Arsenal]]|ENG|3–3 (a)|[[FC Bayern Munich|Bayern Munich]]|GER|1–3|2–0
-|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|2–5|[[Borussia Dortmund]]|GER|2–2|0–3
-|[[AC Milan|Milan]]|ITA|2–4|[[FC Barcelona|Barcelona]]|ESP|2–0|0–4
-|[[Real Madrid CF|Real Madrid]]|ESP|3–2|[[Manchester United F.C.|Manchester United]]|ENG|1–1|2–1
-|[[Valencia CF|Valencia]]|ESP|2–3|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA+1974|1–2|1–1
-|[[FC Porto|Porto]]|POR|1–2|[[Málaga CF|Málaga]]|ESP|1–0|0–2
-}}<section end=R16 />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|2|20|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+02:00|UTC+2]])}}
-|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
-|score      = 1–1
-|team2      = {{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]
-|goals1     =
-*[[Burak Yılmaz|Yılmaz B.]] {{goal|12}}
-|goals2     =
-*[[Jermaine Jones|Jones]] {{goal|45}}
-|stadium    = [[Türk Telekom Arena]], [[Istanbul]]
-|attendance = 50,734<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009584_fr.pdf|archive-url=https://web.archive.org/web/20140506181941/http://www.uefa.com/newsfiles/ucl/2013/2009584_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Galatasaray – Schalke 04|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 February 2013|access-date=20 February 2013}}</ref>
-|referee    = [[Willie Collum|William Collum]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009584/
-}}
-{{Football box
-|date       = {{Start date|2013|3|12|df=y}}
-|time       = 20:45
-|team1      = Schalke 04 {{fbaicon|GER}}
-|score      = 2–3
-|team2      = {{fbaicon|TUR}} Galatasaray
-|goals1     =
-*[[Roman Neustädter|Neustädter]] {{goal|17}}
-*[[Michel Bastos]] {{goal|63}}
-|goals2     =
-*[[Hamit Altıntop|Altıntop]] {{goal|37}}
-*[[Burak Yılmaz|Yılmaz B.]] {{goal|42}}
-*[[Umut Bulut]] {{goal|90+5}}
-|stadium    = [[Veltins-Arena]], [[Gelsenkirchen]]
-|attendance = 54,142<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009594_fr.pdf|archive-url=https://web.archive.org/web/20140227072824/http://www.uefa.com/newsfiles/ucl/2013/2009594_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Schalke 04 – Galatasaray|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 March 2013|access-date=12 March 2013}}</ref>
-|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009594/
-}}
-''Galatasaray won 4–3 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|12|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
-|score      = 0–3
-|team2      = {{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|goals1     =
-|goals2     =
-*[[Alessandro Matri|Matri]] {{goal|3}}
-*[[Claudio Marchisio|Marchisio]] {{goal|77}}
-*[[Mirko Vučinić|Vučinić]] {{goal|83}}
-|stadium    = [[Celtic Park]], [[Glasgow]]
-|attendance = 57,917<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009585_fr.pdf|archive-url=https://web.archive.org/web/20130801094729/http://www.uefa.com/newsfiles/ucl/2013/2009585_fr.pdf|url-status=dead|archive-date=August 1, 2013|title=Full Time Report – Celtic – Juventus|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Alberto Undiano Mallenco]] ([[Royal Spanish Football Federation|Spain]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009585/
-}}
-{{Football box
-|date       = {{Start date|2013|3|6|df=y}}
-|time       = 20:45
-|team1      = Juventus {{fbaicon|ITA}}
-|score      = 2–0
-|team2      = {{fbaicon|SCO}} Celtic
-|goals1     =
-*[[Alessandro Matri|Matri]] {{goal|24}}
-*[[Fabio Quagliarella|Quagliarella]] {{goal|65}}
-|goals2     =
-|stadium    = [[Juventus Stadium]], [[Turin]]
-|attendance = 39,011<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009595_fr.pdf|archive-url=https://web.archive.org/web/20130703042740/http://www.uefa.com/newsfiles/ucl/2013/2009595_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Juventus – Celtic|work=[[UEFA]]|publisher=Union of European Football Associations|date=6 March 2013|access-date=6 March 2013}}</ref>
-|referee    = [[Fırat Aydınus]] ([[Turkish Football Federation|Turkey]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009595/
-}}
-''Juventus won 5–0 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|19|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
-|score      = 1–3
-|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
-|goals1     =
-*[[Lukas Podolski|Podolski]] {{goal|55}}
-|goals2     =
-*[[Toni Kroos|Kroos]] {{goal|7}}
-*[[Thomas Müller|Müller]] {{goal|21}}
-*[[Mario Mandžukić|Mandžukić]] {{goal|77}}
-|stadium    = [[Emirates Stadium]], [[London]]
-|attendance = 59,974<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009588_fr.pdf|archive-url=https://web.archive.org/web/20140506182359/http://www.uefa.com/newsfiles/ucl/2013/2009588_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Arsenal – Bayern Munich|work=[[UEFA]]|publisher=Union of European Football Associations|date=19 February 2013|access-date=19 February 2013}}</ref>
-|referee    = [[Svein Oddvar Moen]] ([[Football Association of Norway|Norway]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009588/
-}}
-{{Football box
-|date       = {{Start date|2013|3|13|df=y}}
-|time       = 20:45
-|team1      = Bayern Munich {{fbaicon|GER}}
-|score      = 0–2
-|team2      = {{fbaicon|ENG}} Arsenal
-|goals1     =
-|goals2     =
-*[[Olivier Giroud|Giroud]] {{goal|3}}
-*[[Laurent Koscielny|Koscielny]] {{goal|86}}
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009598_fr.pdf|archive-url=https://web.archive.org/web/20130703052454/http://www.uefa.com/newsfiles/ucl/2013/2009598_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Bayern Munich – Arsenal|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 March 2013|access-date=13 March 2013}}</ref>
-|referee    = [[Pavel Královec]] ([[Football Association of the Czech Republic|Czech Republic]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009598/
-}}
-''3–3 on aggregate; Bayern Munich won on away goals.''
-----
-{{Football box
-|date       = {{Start date|2013|2|13|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+02:00|UTC+2]])}}
-|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
-|score      = 2–2
-|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
-|goals1     =
-*[[Darijo Srna|Srna]] {{goal|31}}
-*[[Douglas Costa]] {{goal|68}}
-|goals2     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|41}}
-*[[Mats Hummels|Hummels]] {{goal|87}}
-|stadium    = [[Donbas Arena]], [[Donetsk]]
-|attendance = 49,050<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009589_fr.pdf|archive-url=https://web.archive.org/web/20130703085138/http://www.uefa.com/newsfiles/ucl/2013/2009589_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Shakhtar Donetsk – Borussia Dortmund|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Howard Webb]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009589/
-}}
-{{Football box
-|date       = {{Start date|2013|3|5|df=y}}
-|time       = 20:45
-|team1      = Borussia Dortmund {{fbaicon|GER}}
-|score      = 3–0
-|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
-|goals1     =
-*[[Felipe Santana|Santana]] {{goal|31}}
-*[[Mario Götze|Götze]] {{goal|37}}
-*[[Jakub Błaszczykowski|Błaszczykowski]] {{goal|59}}
-|goals2     =
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,413<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009599_fr.pdf|archive-url=https://web.archive.org/web/20130627144821/http://www.uefa.com/newsfiles/ucl/2013/2009599_fr.pdf|url-status=dead|archive-date=June 27, 2013|title=Full Time Report – Borussia Dortmund – Shakhtar Donetsk|work=[[UEFA]]|publisher=Union of European Football Associations|date=5 March 2013|access-date=5 March 2013}}</ref>
-|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009599/
-}}
-''Borussia Dortmund won 5–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|20|df=y}}
-|time       = 20:45
-|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
-|score      = 2–0
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Kevin-Prince Boateng|Boateng]] {{goal|56}}
-*[[Sulley Muntari|Muntari]] {{goal|81}}
-|goals2     =
-|stadium    = [[San Siro]], [[Milan]]
-|attendance = 79,532<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009590_fr.pdf|title=Full Time Report – Milan – Barcelona|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 February 2013|access-date=20 February 2013}}{{dead link|date=March 2025|bot=medic}}{{cbignore|bot=medic}}</ref>
-|referee    = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009590/
-}}
-{{Football box
-|date       = {{Start date|2013|3|12|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 4–0
-|team2      = {{fbaicon|ITA}} Milan
-|goals1     =
-*[[Lionel Messi|Messi]] {{goal|5||39}}
-*[[David Villa|Villa]] {{goal|55}}
-*[[Jordi Alba|Alba]] {{goal|90+2}}
-|goals2     =
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 94,944<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009596_fr.pdf|archive-url=https://web.archive.org/web/20140227071754/http://www.uefa.com/newsfiles/ucl/2013/2009596_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Barcelona – Milan|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 March 2013|access-date=12 March 2013}}</ref>
-|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009596/
-}}
-''Barcelona won 4–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|13|df=y}}
-|time       = 20:45
-|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
-|score      = 1–1
-|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
-|goals1     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|30}}
-|goals2     =
-*[[Danny Welbeck|Welbeck]] {{goal|20}}
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 79,429<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009591_fr.pdf|archive-url=https://web.archive.org/web/20140506182411/http://www.uefa.com/newsfiles/ucl/2013/2009591_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Real Madrid – Manchester Uniteds|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Felix Brych]] ([[German Football Association|Germany]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009591/
-}}
-{{Football box
-|date       = {{Start date|2013|3|5|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = Manchester United {{fbaicon|ENG}}
-|score      = 1–2
-|team2      = {{fbaicon|ESP}} Real Madrid
-|goals1     =
-*[[Sergio Ramos|Ramos]] {{goal|48|o.g.}}
-|goals2     =
-*[[Luka Modrić|Modrić]] {{goal|66}}
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|69}}
-|stadium    = [[Old Trafford]], [[Manchester]]
-|attendance = 74,959<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009597_fr.pdf|archive-url=https://web.archive.org/web/20130729235918/http://www.uefa.com/newsfiles/ucl/2013/2009597_fr.pdf|url-status=dead|archive-date=July 29, 2013|title=Full Time Report – Manchester United – Real Madrid|work=[[UEFA]]|publisher=Union of European Football Associations|date=5 March 2013|access-date=5 March 2013}}</ref>
-|referee    = [[Cüneyt Çakır]] ([[Turkish Football Federation|Turkey]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009597/
-}}
-''Real Madrid won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|12|df=y}}
-|time       = 20:45
-|team1      = [[Valencia CF|Valencia]] {{fbaicon|ESP}}
-|score      = 1–2
-|team2      = {{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
-|goals1     =
-*[[Adil Rami|Rami]] {{goal|90}}
-|goals2     =
-*[[Ezequiel Lavezzi|Lavezzi]] {{goal|10}}
-*[[Javier Pastore|Pastore]] {{goal|43}}
-|stadium    = [[Mestalla Stadium|Mestalla]], [[Valencia]]
-|attendance = 36,000<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009586_fr.pdf|archive-url=https://web.archive.org/web/20130731100135/http://www.uefa.com/newsfiles/ucl/2013/2009586_fr.pdf|url-status=dead|archive-date=July 31, 2013|title=Full Time Report – Valencia – Paris Saint-Germain|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Paolo Tagliavento]] ([[Italian Football Federation|Italy]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009586/
-}}
-{{Football box
-|date       = {{Start date|2013|3|6|df=y}}
-|time       = 20:45
-|team1      = Paris Saint-Germain {{fbaicon|FRA|1974}}
-|score      = 1–1
-|team2      = {{fbaicon|ESP}} Valencia
-|goals1     =
-*[[Ezequiel Lavezzi|Lavezzi]] {{goal|66}}
-|goals2     =
-*[[Jonas (footballer, born 1984)|Jonas]] {{goal|55}}
-|stadium    = [[Parc des Princes]], [[Paris]]
-|attendance = 44,867<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009592_fr.pdf|archive-url=https://web.archive.org/web/20130625055244/http://www.uefa.com/newsfiles/ucl/2013/2009592_fr.pdf|url-status=dead|archive-date=June 25, 2013|title=Full Time Report – Paris Saint-Germain – Valencia|work=[[UEFA]]|publisher=Union of European Football Associations|date=6 March 2013|access-date=6 March 2013}}</ref>
-|referee    = [[Milorad Mažić]] ([[Football Association of Serbia|Serbia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009592/
-}}
-''Paris Saint-Germain won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|19|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
-|score      = 1–0
-|team2      = {{fbaicon|ESP}} [[Málaga CF|Málaga]]
-|goals1     =
-*[[João Moutinho|Moutinho]] {{goal|56}}
-|goals2     =
-|stadium    = [[Estádio do Dragão]], [[Porto]]
-|attendance = 42,209<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009587_fr.pdf|archive-url=https://web.archive.org/web/20140506181743/http://www.uefa.com/newsfiles/ucl/2013/2009587_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Porto – Málaga|work=[[UEFA]]|publisher=Union of European Football Associations|date=19 February 2013|access-date=19 February 2013}}</ref>
-|referee    = [[Mark Clattenburg]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009587/
-}}
-{{Football box
-|date       = {{Start date|2013|3|13|df=y}}
-|time       = 20:45
-|team1      = Málaga {{fbaicon|ESP}}
-|score      = 2–0
-|team2      = {{fbaicon|POR}} Porto
-|goals1     =
-*[[Isco]] {{goal|43}}
-*[[Roque Santa Cruz|Santa Cruz]] {{goal|77}}
-|goals2     =
-|stadium    = [[La Rosaleda Stadium|La Rosaleda]], [[Málaga]]
-|attendance = 27,451<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009593_fr.pdf|archive-url=https://web.archive.org/web/20140227073724/http://www.uefa.com/newsfiles/ucl/2013/2009593_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Málaga – Porto|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 March 2013|access-date=13 March 2013}}</ref>
-|referee    = [[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009593/
-}}
-''Málaga won 2–1 on aggregate.''
-
-==Quarter-finals==
-<section begin=QF />
-The draw for the quarter-finals was held on 15 March 2013.<ref>{{cite web|url=https://www.uefa.com/uefachampionsleague/news/0207-0e9f088f60b3-51e6908e2a43-1000--barcelona-tackle-psg-bayern-meet-juventus/|title=Barcelona tackle PSG, Bayern meet Juventus|publisher=UEFA|date=15 March 2013}}</ref><section end=QF />
-
-===Summary===
-<section begin=QF />
-The first legs were played on 2 and 3 April, and the second legs were played on 9 and 10 April 2013.
-
-{{#invoke:Sports series|main|generate_links=y
-|[[Málaga CF|Málaga]]|ESP|2–3|[[Borussia Dortmund]]|GER|0–0|2–3
-|[[Real Madrid CF|Real Madrid]]|ESP|5–3|[[Galatasaray S.K. (football)|Galatasaray]]|TUR|3–0|2–3
-|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA+1974|3–3 (a)|[[FC Barcelona|Barcelona]]|ESP|2–2|1–1
-|[[FC Bayern Munich|Bayern Munich]]|GER|4–0|[[Juventus FC|Juventus]]|ITA|2–0|2–0
-}}<section end=QF />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|4|3|df=y}}
-|time       = 20:45
-|team1      = [[Málaga CF|Málaga]] {{fbaicon|ESP}}
-|score      = 0–0
-|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
-|goals1     =
-|goals2     =
-|stadium    = [[La Rosaleda Stadium|La Rosaleda]], [[Málaga]]
-|attendance = 28,548<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009600_fr.pdf |archive-url=https://web.archive.org/web/20130731091222/http://www.uefa.com/newsfiles/ucl/2013/2009600_fr.pdf |url-status=dead |archive-date=July 31, 2013 |title=Full Time Report – Málaga – Borussia Dortmund |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=3 April 2013 |access-date=3 April 2013}}</ref>
-|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009600/
-}}
-{{Football box
-|date       = {{Start date|2013|4|9|df=y}}
-|time       = 20:45
-|team1      = Borussia Dortmund {{fbaicon|GER}}
-|score      = 3–2
-|team2      = {{fbaicon|ESP}} Málaga
-|goals1     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|40}}
-*[[Marco Reus|Reus]] {{goal|90+1}}
-*[[Felipe Santana|Santana]] {{goal|90+3}}
-|goals2     =
-*[[Joaquín (footballer, born 1981)|Joaquín]] {{goal|25}}
-*[[Eliseu]] {{goal|82}}
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,829<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009606_fr.pdf |archive-url=https://web.archive.org/web/20130624080303/http://www.uefa.com/newsfiles/ucl/2013/2009606_fr.pdf |url-status=dead |archive-date=June 24, 2013 |title=Full Time Report – Borussia Dortmund – Málaga |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=9 April 2013 |access-date=9 April 2013}}</ref>
-|referee    = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009606/
-}}
-''Borussia Dortmund won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|3|df=y}}
-|time       = 20:45
-|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
-|score      = 3–0
-|team2      = {{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
-|goals1     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|9}}
-*[[Karim Benzema|Benzema]] {{goal|29}}
-*[[Gonzalo Higuaín|Higuaín]] {{goal|73}}
-|goals2     =
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 76,462<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009601_fr.pdf |archive-url=https://web.archive.org/web/20130729233259/http://www.uefa.com/newsfiles/ucl/2013/2009601_fr.pdf |url-status=dead |archive-date=July 29, 2013 |title=Full Time Report – Real Madrid – Galatasaray |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=3 April 2013 |access-date=3 April 2013}}</ref>
-|referee    = [[Svein Oddvar Moen]] ([[Football Association of Norway|Norway]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009601/
-}}
-{{Football box
-|date       = {{Start date|2013|4|9|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+03:00|UTC+3]])}}
-|team1      = Galatasaray {{fbaicon|TUR}}
-|score      = 3–2
-|team2      = {{fbaicon|ESP}} Real Madrid
-|goals1     =
-*[[Emmanuel Eboué|Eboué]] {{goal|57}}
-*[[Wesley Sneijder|Sneijder]] {{goal|70}}
-*[[Didier Drogba|Drogba]] {{goal|72}}
-|goals2     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|7||90+2}}
-|stadium    = [[Türk Telekom Arena]], [[Istanbul]]
-|attendance = 49,975<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009607_fr.pdf |archive-url=https://web.archive.org/web/20130730110311/http://www.uefa.com/newsfiles/ucl/2013/2009607_fr.pdf |url-status=dead |archive-date=July 30, 2013 |title=Full Time Report – Galatasaray – Real Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=9 April 2013 |access-date=9 April 2013}}</ref>
-|referee    = [[Stéphane Lannoy]] ([[French Football Federation|France]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009607/
-}}
-''Real Madrid won 5–3 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|2|df=y}}
-|time       = 20:45
-|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA|1974}}
-|score      = 2–2
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Zlatan Ibrahimović|Ibrahimović]] {{goal|79}}
-*[[Blaise Matuidi|Matuidi]] {{goal|90+4}}
-|goals2     =
-*[[Lionel Messi|Messi]] {{goal|38}}
-*[[Xavi (footballer, born 1980)|Xavi]] {{goal|89|pen.}}
-|stadium    = [[Parc des Princes]], [[Paris]]
-|attendance = 45,336<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009602_fr.pdf |archive-url=https://web.archive.org/web/20130729235529/http://www.uefa.com/newsfiles/ucl/2013/2009602_fr.pdf |url-status=dead |archive-date=July 29, 2013 |title=Full Time Report – Paris Saint-Germain – Barcelona |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=2 April 2013 |access-date=2 April 2013}}</ref>
-|referee    = [[Wolfgang Stark]] ([[German Football Association|Germany]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009602/
-}}
-{{Football box
-|date       = {{Start date|2013|4|10|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 1–1
-|team2      = {{fbaicon|FRA|1974}} Paris Saint-Germain
-|goals1     =
-*[[Pedro (footballer, born July 1987)|Pedro]] {{goal|71}}
-|goals2     =
-*[[Javier Pastore|Pastore]] {{goal|50}}
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 96,022<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009604_fr.pdf |archive-url=https://web.archive.org/web/20130627111336/http://www.uefa.com/newsfiles/ucl/2013/2009604_fr.pdf |url-status=dead |archive-date=June 27, 2013 |title=Full Time Report – Barcelona – Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=10 April 2013 |access-date=10 April 2013}}</ref>
-|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009604/
-}}
-''3–3 on aggregate; Barcelona won on away goals.''
-----
-{{Football box
-|date       = {{Start date|2013|4|2|df=y}}
-|time       = 20:45
-|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
-|score      = 2–0
-|team2      = {{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|goals1     =
-*[[David Alaba|Alaba]] {{goal|1}}
-*[[Thomas Müller|Müller]] {{goal|63}}
-|goals2     =
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009603_fr.pdf |archive-url=https://web.archive.org/web/20130702084300/http://www.uefa.com/newsfiles/ucl/2013/2009603_fr.pdf |url-status=dead |archive-date=July 2, 2013 |title=Full Time Report – Bayern Munich – Juventus |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=2 April 2013 |access-date=2 April 2013}}</ref>
-|referee    = [[Mark Clattenburg]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009603/
-}}
-{{Football box
-|date       = {{Start date|2013|4|10|df=y}}
-|time       = 20:45
-|team1      = Juventus {{fbaicon|ITA}}
-|score      = 0–2
-|team2      = {{fbaicon|GER}} Bayern Munich
-|goals1     =
-|goals2     =
-*[[Mario Mandžukić|Mandžukić]] {{goal|64}}
-*[[Claudio Pizarro|Pizarro]] {{goal|90+1}}
-|stadium    = [[Juventus Stadium]], [[Turin]]
-|attendance = 40,823<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009605_fr.pdf |archive-url=https://web.archive.org/web/20130626123311/http://www.uefa.com/newsfiles/ucl/2013/2009605_fr.pdf |url-status=dead |archive-date=June 26, 2013 |title=Full Time Report – Juventus – Bayern Munich |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=10 April 2013 |access-date=10 April 2013}}</ref>
-|referee    = [[Carlos Velasco Carballo]] ([[Royal Spanish Football Federation|Spain]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009605/
-}}
-''Bayern Munich won 4–0 on aggregate.''
-
-==Semi-finals==
-<section begin=SF />
-The draw for the semi-finals was held on 12 April 2013.<ref name="SF-F draw">{{cite web|url=https://www.uefa.com/uefachampionsleague/news/0208-0e9f4df5d7a3-6b609eec6dd7-1000--uefa-champions-league-semi-final-draw/|title=UEFA Champions League semi-final draw|publisher=UEFA|date=12 April 2013}}</ref><section end=SF />
-
-===Summary===
-<section begin=SF />
-The first legs were played on 23 and 24 April, and the second legs were played on 30 April and 1 May 2013.
-
-{{#invoke:Sports series|main|generate_links=y
-|[[FC Bayern Munich|Bayern Munich]]|GER|7–0|[[FC Barcelona|Barcelona]]|ESP|4–0|3–0
-|[[Borussia Dortmund]]|GER|4–3|[[Real Madrid CF|Real Madrid]]|ESP|4–1|0–2
-}}<section end=SF />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|4|23|df=y}}
-|time       = 20:45
-|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
-|score      = 4–0
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Thomas Müller|Müller]] {{goal|25||82}}
-*[[Mario Gómez|Gómez]] {{goal|49}}
-*[[Arjen Robben|Robben]] {{goal|73}}
-|goals2     =
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009609_fr.pdf |archive-url=https://web.archive.org/web/20130629203625/http://www.uefa.com/newsfiles/ucl/2013/2009609_fr.pdf |url-status=dead |archive-date=June 29, 2013 |title=Full Time Report – Bayern Munich – Barcelona |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=23 April 2013 |access-date=23 April 2013}}</ref>
-|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009609/
-}}
-{{Football box
-|date       = {{Start date|2013|5|1|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 0–3
-|team2      = {{fbaicon|GER}} Bayern Munich
-|goals1     =
-|goals2     =
-*[[Arjen Robben|Robben]] {{goal|48}}
-*[[Gerard Piqué|Piqué]] {{goal|72|o.g.}}
-*[[Thomas Müller|Müller]] {{goal|76}}
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 95,877<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009610_fr.pdf |archive-url=https://web.archive.org/web/20130521071118/http://www.uefa.com/newsfiles/ucl/2013/2009610_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Barcelona – Bayern Munich |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=1 May 2013 |access-date=1 May 2013}}</ref>
-|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009610/
-}}
-''Bayern Munich won 7–0 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|24|df=y}}
-|time       = 20:45
-|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
-|score      = 4–1
-|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
-|goals1     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|8||50||55||66|pen.}}
-|goals2     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|43}}
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,829<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009608_fr.pdf |archive-url=https://web.archive.org/web/20130521075052/http://www.uefa.com/newsfiles/ucl/2013/2009608_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Borussia Dortmund – Real Madrid |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=24 April 2013 |access-date=24 April 2013}}</ref>
-|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009608/
-}}
-{{Football box
-|date       = {{Start date|2013|4|30|df=y}}
-|time       = 20:45
-|team1      = Real Madrid {{fbaicon|ESP}}
-|score      = 2–0
-|team2      = {{fbaicon|GER}} Borussia Dortmund
-|goals1     =
-*[[Karim Benzema|Benzema]] {{goal|83}}
-*[[Sergio Ramos|Ramos]] {{goal|88}}
-|goals2     =
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 69,429<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009611_fr.pdf |archive-url=https://web.archive.org/web/20130521102142/http://www.uefa.com/newsfiles/ucl/2013/2009611_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Real Madrid – Borussia Dortmund |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=30 April 2013 |access-date=30 April 2013}}</ref>
-|referee    = [[Howard Webb]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009611/
-}}
-''Borussia Dortmund won 4–3 on aggregate.''
-
-==Final==
-<section begin=F />
-{{main|2013 UEFA Champions League final}}
-
-The final was played on 25 May 2013 at [[Wembley Stadium]] in [[London]], England. A draw was held on 12 April 2013, after the semi-final draw, to determine the "home" team for administrative purposes.<ref name="SF-F draw"/>
-{{:2013 UEFA Champions League final}}<section end=F />
-
-==Notes==
-{{reflist|group=note}}
-
-==References==
-{{reflist}}
-
-==External links==
-*[https://web.archive.org/web/20120528191346/http://www.uefa.com/uefachampionsleague/season=2013/index.html 2012–13 UEFA Champions League], UEFA.com
-
-{{UEFA Champions League phases}}
-{{2012–13 in European football (UEFA)}}
-
-{{DEFAULTSORT:2012-13 Uefa Champions League Knockout Phase}}
-[[Category:2012–13 UEFA Champions League|*3]]
-[[Category:UEFA Champions League knockout phases|2012-13]]
-
-### 2012–13 UEFA Champions League knockout phase (en, Wikitext, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase
-
-Draw date
-!First leg
-!Second leg
-|-
-|Round of 16
-|20 December 2012, 11:30
-|12–13 & 19–20 February 2013
-|5–6 & 12–13 March 2013
-|-
-|Quarter-finals
-|15 March 2013, 12:00
-|2–3 April 2013
-|9–10 April 2013
-|-
-|Semi-finals
-|rowspan=2|12 April 2013, 12:00
-|23–24 April 2013
-|30 April – 1 May 2013
-|-
-|Final
-|colspan=2|25 May 2013 at [[Wembley Stadium]], [[London]]
-|}
-
-==Format==
-The knockout phase involved the sixteen teams who finished in the top two in each of their groups in the [[2012–13 UEFA Champions League group stage|group stage]].<ref name="regulations">{{cite web|url=https://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/79/68/69/1796869_DOWNLOAD.pdf|archive-url=https://web.archive.org/web/20120708134514/http://www.uefa.com/MultimediaFiles/Download/Regulations/competitions/Regulations/01/79/68/69/1796869_DOWNLOAD.pdf|url-status=dead|archive-date=July 8, 2012|title=Regulations of the UEFA Champions League 2012/13 |publisher=UEFA|location=Nyon|format=PDF|access-date=1 June 2012 |date=March 2012}}</ref>
-
-Each tie in the [[single-elimination tournament|knockout phase]], apart from the final, was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that had the higher aggregate score over the two legs progressed to the next round. In the event that aggregate scores finished level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs progressed. If away goals were also equal, then thirty minutes of [[Overtime (sports)#Association football|extra time]] were played, divided into two fifteen-minutes halves. The away goals rule was again applied after extra time, i.e. if there were goals scored during extra time and the aggregate score was still level, the visiting team qualified by virtue of more away goals scored. If no goals were scored during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, the tie was played as a single match. If scores were level at the end of normal time in the final, extra time was played, followed by penalties if scores remained tied.
-
-The mechanism of the draws for each round was as follows:
-*In the draw for the round of 16, the eight group winners were seeded, and the eight group runners-up were unseeded. A seeded team was drawn against an unseeded team, with the seeded team hosting the second leg. Teams from the same group or the same association cannot be drawn against each other.
-*In the draws for the quarter-finals onwards, there were no seedings, and teams from the same group or the same association could be drawn with each other.
-
-==Qualified teams==
-{| class="wikitable"
-|-
-!Key to colours
-|-bgcolor=#ccffcc
-|Seeded in round of 16 draw
-|-bgcolor=#ccccff
-|Unseeded in round of 16 draw
-|}
-
-{| class="wikitable"
-|-
-!Group
-!width=190|Winners
-!width=190|Runners-up
-|-
-![[2012–13 UEFA Champions League group stage#Group A|A]]
-|bgcolor=#ccffcc|{{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
-|bgcolor=#ccccff|{{fbaicon|POR}} [[FC Porto|Porto]]
-|-
-![[2012–13 UEFA Champions League group stage#Group B|B]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]
-|bgcolor=#ccccff|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
-|-
-![[2012–13 UEFA Champions League group stage#Group C|C]]
-|bgcolor=#ccffcc|{{fbaicon|ESP}} [[Málaga CF|Málaga]]
-|bgcolor=#ccccff|{{fbaicon|ITA}} [[AC Milan|Milan]]
-|-
-![[2012–13 UEFA Champions League group stage#Group D|D]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[Borussia Dortmund]]
-|bgcolor=#ccccff|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
-|-
-![[2012–13 UEFA Champions League group stage#Group E|E]]
-|bgcolor=#ccffcc|{{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|bgcolor=#ccccff|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
-|-
-![[2012–13 UEFA Champions League group stage#Group F|F]]
-|bgcolor=#ccffcc|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
-|bgcolor=#ccccff|{{fbaicon|ESP}} [[Valencia CF|Valencia]]
-|-
-![[2012–13 UEFA Champions League group stage#Group G|G]]
-|bgcolor=#ccffcc|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|bgcolor=#ccccff|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
-|-
-![[2012–13 UEFA Champions League group stage#Group H|H]]
-|bgcolor=#ccffcc|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
-|bgcolor=#ccccff|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
-|}
-
-==Bracket==
-{{16TeamBracket-Info
-<!--Bracket settings-->
-|paramstyle=numbered
-|legs=2
-|RD4-legs=1
-|agg-width=40
-|score-width=20
-|aggregate=y
-|nowrap=y
-<!--Headings-->
-|RD1=[[#Round of 16|Round of 16]]
-|RD2=[[#Quarter-finals|Quarter-finals]]
-|RD3=[[#Semi-finals|Semi-finals]]
-|RD4=[[#Final|Final]]
-<!--Round of 16-->
-||{{fbaicon|POR}} [[FC Porto|Porto]]|1|0|'''1'''|{{fbaicon|ESP}} '''[[Málaga CF|Málaga]]'''|0|2|'''2'''
-||{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]|2|0|'''2'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|2|3|'''5'''
-||{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|1|2|'''3'''|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]|1|1|'''2'''
-||{{fbaicon|TUR}} '''[[Galatasaray S.K. (football)|Galatasaray]]'''|1|3|'''4'''|{{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]|1|2|'''3'''
-||{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]|1|2|'''3'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]''' ([[Away goals rule|a]])|3|0|'''3'''
-||{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]|0|0|'''0'''|{{fbaicon|ITA}} '''[[Juventus FC|Juventus]]'''|3|2|'''5'''
-||{{fbaicon|ESP}} [[Valencia CF|Valencia]]|1|1|'''2'''|{{fbaicon|FRA|1974}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|2|1|'''3'''
-||{{fbaicon|ITA}} [[AC Milan|Milan]]|2|0|'''2'''|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]'''|0|4|'''4'''
-<!--Quarter-finals-->
-||{{fbaicon|ESP}} [[Málaga CF|Málaga]]|0|2|'''2'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|0|3|'''3'''
-||{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|3|2|'''5'''|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]|0|3|'''3'''
-||{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|2|2|'''4'''|{{fbaicon|ITA}} [[Juventus FC|Juventus]]|0|0|'''0'''
-||{{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]|2|1|'''3'''|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]''' ([[Away goals rule|a]])|2|1|'''3'''
-<!--Semi-finals-->
-||'''{{fbaicon|GER}} [[Borussia Dortmund]]'''|4|0|'''4'''|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]|1|2|'''3'''
-||'''{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]'''|4|3|'''7'''|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]|0|0|'''0'''
-<!--Final-->
-|25 May – [[Wembley Stadium|London]]|{{fbaicon|GER}} [[Borussia Dortmund]]|'''1'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|'''2'''
-}}
-
-==Round of 16==
-<section begin=R16 />
-The draw for the round of 16 was held on 20 December 2012.<ref>{{cite news|title=Barcelona draw Milan, Ronaldo to face United|url=https://www.uefa.com/uefachampionsleague/news/025a-0ea95a528985-31bba74e3082-1000--barcelona-draw-milan-ronaldo-to-face-united/|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 December 2012|access-date=13 March 2013}}</ref><section end=R16 />
-
-===Summary===
-<section begin=R16 />
-The first legs were played on 12, 13, 19 and 20 February, and the second legs were played on 5, 6, 12 and 13 March 2013.
-
-A [[moment of silence]] was held before the Borussia Dortmund v Shakhtar Donetsk second leg to commemorate the victims of the crash of [[South Airlines Flight 8971]], which had been filled mostly with football fans heading for the match.<ref>{{cite web|url=https://www.theguardian.com/world/2013/feb/14/ukraine-plane-crash-champions-league|title=Ukraine plane crash kills Champions League fans|publisher=The Guardian|date=14 February 2013}}</ref>
-
-{{#invoke:Sports series|main|generate_links=y
-|[[Galatasaray S.K. (football)|Galatasaray]]|TUR|4–3|[[FC Schalke 04|Schalke 04]]|GER|1–1|3–2
-|[[Celtic F.C.|Celtic]]|SCO|0–5|[[Juventus FC|Juventus]]|ITA|0–3|0–2
-|[[Arsenal F.C.|Arsenal]]|ENG|3–3 (a)|[[FC Bayern Munich|Bayern Munich]]|GER|1–3|2–0
-|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|2–5|[[Borussia Dortmund]]|GER|2–2|0–3
-|[[AC Milan|Milan]]|ITA|2–4|[[FC Barcelona|Barcelona]]|ESP|2–0|0–4
-|[[Real Madrid CF|Real Madrid]]|ESP|3–2|[[Manchester United F.C.|Manchester United]]|ENG|1–1|2–1
-|[[Valencia CF|Valencia]]|ESP|2–3|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA+1974|1–2|1–1
-|[[FC Porto|Porto]]|POR|1–2|[[Málaga CF|Málaga]]|ESP|1–0|0–2
-}}<section end=R16 />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|2|20|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+02:00|UTC+2]])}}
-|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
-|score      = 1–1
-|team2      = {{fbaicon|GER}} [[FC Schalke 04|Schalke 04]]
-|goals1     =
-*[[Burak Yılmaz|Yılmaz B.]] {{goal|12}}
-|goals2     =
-*[[Jermaine Jones|Jones]] {{goal|45}}
-|stadium    = [[Türk Telekom Arena]], [[Istanbul]]
-|attendance = 50,734<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009584_fr.pdf|archive-url=https://web.archive.org/web/20140506181941/http://www.uefa.com/newsfiles/ucl/2013/2009584_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Galatasaray – Schalke 04|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 February 2013|access-date=20 February 2013}}</ref>
-|referee    = [[Willie Collum|William Collum]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009584/
-}}
-{{Football box
-|date       = {{Start date|2013|3|12|df=y}}
-|time       = 20:45
-|team1      = Schalke 04 {{fbaicon|GER}}
-|score      = 2–3
-|team2      = {{fbaicon|TUR}} Galatasaray
-|goals1     =
-*[[Roman Neustädter|Neustädter]] {{goal|17}}
-*[[Michel Bastos]] {{goal|63}}
-|goals2     =
-*[[Hamit Altıntop|Altıntop]] {{goal|37}}
-*[[Burak Yılmaz|Yılmaz B.]] {{goal|42}}
-*[[Umut Bulut]] {{goal|90+5}}
-|stadium    = [[Veltins-Arena]], [[Gelsenkirchen]]
-|attendance = 54,142<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009594_fr.pdf|archive-url=https://web.archive.org/web/20140227072824/http://www.uefa.com/newsfiles/ucl/2013/2009594_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Schalke 04 – Galatasaray|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 March 2013|access-date=12 March 2013}}</ref>
-|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009594/
-}}
-''Galatasaray won 4–3 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|12|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
-|score      = 0–3
-|team2      = {{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|goals1     =
-|goals2     =
-*[[Alessandro Matri|Matri]] {{goal|3}}
-*[[Claudio Marchisio|Marchisio]] {{goal|77}}
-*[[Mirko Vučinić|Vučinić]] {{goal|83}}
-|stadium    = [[Celtic Park]], [[Glasgow]]
-|attendance = 57,917<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009585_fr.pdf|archive-url=https://web.archive.org/web/20130801094729/http://www.uefa.com/newsfiles/ucl/2013/2009585_fr.pdf|url-status=dead|archive-date=August 1, 2013|title=Full Time Report – Celtic – Juventus|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Alberto Undiano Mallenco]] ([[Royal Spanish Football Federation|Spain]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009585/
-}}
-{{Football box
-|date       = {{Start date|2013|3|6|df=y}}
-|time       = 20:45
-|team1      = Juventus {{fbaicon|ITA}}
-|score      = 2–0
-|team2      = {{fbaicon|SCO}} Celtic
-|goals1     =
-*[[Alessandro Matri|Matri]] {{goal|24}}
-*[[Fabio Quagliarella|Quagliarella]] {{goal|65}}
-|goals2     =
-|stadium    = [[Juventus Stadium]], [[Turin]]
-|attendance = 39,011<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009595_fr.pdf|archive-url=https://web.archive.org/web/20130703042740/http://www.uefa.com/newsfiles/ucl/2013/2009595_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Juventus – Celtic|work=[[UEFA]]|publisher=Union of European Football Associations|date=6 March 2013|access-date=6 March 2013}}</ref>
-|referee    = [[Fırat Aydınus]] ([[Turkish Football Federation|Turkey]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009595/
-}}
-''Juventus won 5–0 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|19|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
-|score      = 1–3
-|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
-|goals1     =
-*[[Lukas Podolski|Podolski]] {{goal|55}}
-|goals2     =
-*[[Toni Kroos|Kroos]] {{goal|7}}
-*[[Thomas Müller|Müller]] {{goal|21}}
-*[[Mario Mandžukić|Mandžukić]] {{goal|77}}
-|stadium    = [[Emirates Stadium]], [[London]]
-|attendance = 59,974<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009588_fr.pdf|archive-url=https://web.archive.org/web/20140506182359/http://www.uefa.com/newsfiles/ucl/2013/2009588_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Arsenal – Bayern Munich|work=[[UEFA]]|publisher=Union of European Football Associations|date=19 February 2013|access-date=19 February 2013}}</ref>
-|referee    = [[Svein Oddvar Moen]] ([[Football Association of Norway|Norway]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009588/
-}}
-{{Football box
-|date       = {{Start date|2013|3|13|df=y}}
-|time       = 20:45
-|team1      = Bayern Munich {{fbaicon|GER}}
-|score      = 0–2
-|team2      = {{fbaicon|ENG}} Arsenal
-|goals1     =
-|goals2     =
-*[[Olivier Giroud|Giroud]] {{goal|3}}
-*[[Laurent Koscielny|Koscielny]] {{goal|86}}
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009598_fr.pdf|archive-url=https://web.archive.org/web/20130703052454/http://www.uefa.com/newsfiles/ucl/2013/2009598_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Bayern Munich – Arsenal|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 March 2013|access-date=13 March 2013}}</ref>
-|referee    = [[Pavel Královec]] ([[Football Association of the Czech Republic|Czech Republic]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009598/
-}}
-''3–3 on aggregate; Bayern Munich won on away goals.''
-----
-{{Football box
-|date       = {{Start date|2013|2|13|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+02:00|UTC+2]])}}
-|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
-|score      = 2–2
-|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
-|goals1     =
-*[[Darijo Srna|Srna]] {{goal|31}}
-*[[Douglas Costa]] {{goal|68}}
-|goals2     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|41}}
-*[[Mats Hummels|Hummels]] {{goal|87}}
-|stadium    = [[Donbas Arena]], [[Donetsk]]
-|attendance = 49,050<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009589_fr.pdf|archive-url=https://web.archive.org/web/20130703085138/http://www.uefa.com/newsfiles/ucl/2013/2009589_fr.pdf|url-status=dead|archive-date=July 3, 2013|title=Full Time Report – Shakhtar Donetsk – Borussia Dortmund|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Howard Webb]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009589/
-}}
-{{Football box
-|date       = {{Start date|2013|3|5|df=y}}
-|time       = 20:45
-|team1      = Borussia Dortmund {{fbaicon|GER}}
-|score      = 3–0
-|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
-|goals1     =
-*[[Felipe Santana|Santana]] {{goal|31}}
-*[[Mario Götze|Götze]] {{goal|37}}
-*[[Jakub Błaszczykowski|Błaszczykowski]] {{goal|59}}
-|goals2     =
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,413<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009599_fr.pdf|archive-url=https://web.archive.org/web/20130627144821/http://www.uefa.com/newsfiles/ucl/2013/2009599_fr.pdf|url-status=dead|archive-date=June 27, 2013|title=Full Time Report – Borussia Dortmund – Shakhtar Donetsk|work=[[UEFA]]|publisher=Union of European Football Associations|date=5 March 2013|access-date=5 March 2013}}</ref>
-|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009599/
-}}
-''Borussia Dortmund won 5–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|20|df=y}}
-|time       = 20:45
-|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
-|score      = 2–0
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Kevin-Prince Boateng|Boateng]] {{goal|56}}
-*[[Sulley Muntari|Muntari]] {{goal|81}}
-|goals2     =
-|stadium    = [[San Siro]], [[Milan]]
-|attendance = 79,532<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009590_fr.pdf|title=Full Time Report – Milan – Barcelona|work=[[UEFA]]|publisher=Union of European Football Associations|date=20 February 2013|access-date=20 February 2013}}{{dead link|date=March 2025|bot=medic}}{{cbignore|bot=medic}}</ref>
-|referee    = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009590/
-}}
-{{Football box
-|date       = {{Start date|2013|3|12|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 4–0
-|team2      = {{fbaicon|ITA}} Milan
-|goals1     =
-*[[Lionel Messi|Messi]] {{goal|5||39}}
-*[[David Villa|Villa]] {{goal|55}}
-*[[Jordi Alba|Alba]] {{goal|90+2}}
-|goals2     =
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 94,944<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009596_fr.pdf|archive-url=https://web.archive.org/web/20140227071754/http://www.uefa.com/newsfiles/ucl/2013/2009596_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Barcelona – Milan|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 March 2013|access-date=12 March 2013}}</ref>
-|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009596/
-}}
-''Barcelona won 4–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|13|df=y}}
-|time       = 20:45
-|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
-|score      = 1–1
-|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
-|goals1     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|30}}
-|goals2     =
-*[[Danny Welbeck|Welbeck]] {{goal|20}}
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 79,429<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009591_fr.pdf|archive-url=https://web.archive.org/web/20140506182411/http://www.uefa.com/newsfiles/ucl/2013/2009591_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Real Madrid – Manchester Uniteds|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Felix Brych]] ([[German Football Association|Germany]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009591/
-}}
-{{Football box
-|date       = {{Start date|2013|3|5|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = Manchester United {{fbaicon|ENG}}
-|score      = 1–2
-|team2      = {{fbaicon|ESP}} Real Madrid
-|goals1     =
-*[[Sergio Ramos|Ramos]] {{goal|48|o.g.}}
-|goals2     =
-*[[Luka Modrić|Modrić]] {{goal|66}}
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|69}}
-|stadium    = [[Old Trafford]], [[Manchester]]
-|attendance = 74,959<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009597_fr.pdf|archive-url=https://web.archive.org/web/20130729235918/http://www.uefa.com/newsfiles/ucl/2013/2009597_fr.pdf|url-status=dead|archive-date=July 29, 2013|title=Full Time Report – Manchester United – Real Madrid|work=[[UEFA]]|publisher=Union of European Football Associations|date=5 March 2013|access-date=5 March 2013}}</ref>
-|referee    = [[Cüneyt Çakır]] ([[Turkish Football Federation|Turkey]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009597/
-}}
-''Real Madrid won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|12|df=y}}
-|time       = 20:45
-|team1      = [[Valencia CF|Valencia]] {{fbaicon|ESP}}
-|score      = 1–2
-|team2      = {{fbaicon|FRA|1974}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
-|goals1     =
-*[[Adil Rami|Rami]] {{goal|90}}
-|goals2     =
-*[[Ezequiel Lavezzi|Lavezzi]] {{goal|10}}
-*[[Javier Pastore|Pastore]] {{goal|43}}
-|stadium    = [[Mestalla Stadium|Mestalla]], [[Valencia]]
-|attendance = 36,000<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009586_fr.pdf|archive-url=https://web.archive.org/web/20130731100135/http://www.uefa.com/newsfiles/ucl/2013/2009586_fr.pdf|url-status=dead|archive-date=July 31, 2013|title=Full Time Report – Valencia – Paris Saint-Germain|work=[[UEFA]]|publisher=Union of European Football Associations|date=12 February 2013|access-date=13 February 2013}}</ref>
-|referee    = [[Paolo Tagliavento]] ([[Italian Football Federation|Italy]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009586/
-}}
-{{Football box
-|date       = {{Start date|2013|3|6|df=y}}
-|time       = 20:45
-|team1      = Paris Saint-Germain {{fbaicon|FRA|1974}}
-|score      = 1–1
-|team2      = {{fbaicon|ESP}} Valencia
-|goals1     =
-*[[Ezequiel Lavezzi|Lavezzi]] {{goal|66}}
-|goals2     =
-*[[Jonas (footballer, born 1984)|Jonas]] {{goal|55}}
-|stadium    = [[Parc des Princes]], [[Paris]]
-|attendance = 44,867<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009592_fr.pdf|archive-url=https://web.archive.org/web/20130625055244/http://www.uefa.com/newsfiles/ucl/2013/2009592_fr.pdf|url-status=dead|archive-date=June 25, 2013|title=Full Time Report – Paris Saint-Germain – Valencia|work=[[UEFA]]|publisher=Union of European Football Associations|date=6 March 2013|access-date=6 March 2013}}</ref>
-|referee    = [[Milorad Mažić]] ([[Football Association of Serbia|Serbia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009592/
-}}
-''Paris Saint-Germain won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|2|19|df=y}}
-|time       = 20:45 {{small|(19:45 [[UTC+00:00|UTC+0]])}}
-|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
-|score      = 1–0
-|team2      = {{fbaicon|ESP}} [[Málaga CF|Málaga]]
-|goals1     =
-*[[João Moutinho|Moutinho]] {{goal|56}}
-|goals2     =
-|stadium    = [[Estádio do Dragão]], [[Porto]]
-|attendance = 42,209<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009587_fr.pdf|archive-url=https://web.archive.org/web/20140506181743/http://www.uefa.com/newsfiles/ucl/2013/2009587_fr.pdf|url-status=dead|archive-date=May 6, 2014|title=Full Time Report – Porto – Málaga|work=[[UEFA]]|publisher=Union of European Football Associations|date=19 February 2013|access-date=19 February 2013}}</ref>
-|referee    = [[Mark Clattenburg]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009587/
-}}
-{{Football box
-|date       = {{Start date|2013|3|13|df=y}}
-|time       = 20:45
-|team1      = Málaga {{fbaicon|ESP}}
-|score      = 2–0
-|team2      = {{fbaicon|POR}} Porto
-|goals1     =
-*[[Isco]] {{goal|43}}
-*[[Roque Santa Cruz|Santa Cruz]] {{goal|77}}
-|goals2     =
-|stadium    = [[La Rosaleda Stadium|La Rosaleda]], [[Málaga]]
-|attendance = 27,451<ref>{{cite web|url=http://www.uefa.com/newsfiles/ucl/2013/2009593_fr.pdf|archive-url=https://web.archive.org/web/20140227073724/http://www.uefa.com/newsfiles/ucl/2013/2009593_fr.pdf|url-status=dead|archive-date=February 27, 2014|title=Full Time Report – Málaga – Porto|work=[[UEFA]]|publisher=Union of European Football Associations|date=13 March 2013|access-date=13 March 2013}}</ref>
-|referee    = [[Nicola Rizzoli]] ([[Italian Football Federation|Italy]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009593/
-}}
-''Málaga won 2–1 on aggregate.''
-
-==Quarter-finals==
-<section begin=QF />
-The draw for the quarter-finals was held on 15 March 2013.<ref>{{cite web|url=https://www.uefa.com/uefachampionsleague/news/0207-0e9f088f60b3-51e6908e2a43-1000--barcelona-tackle-psg-bayern-meet-juventus/|title=Barcelona tackle PSG, Bayern meet Juventus|publisher=UEFA|date=15 March 2013}}</ref><section end=QF />
-
-===Summary===
-<section begin=QF />
-The first legs were played on 2 and 3 April, and the second legs were played on 9 and 10 April 2013.
-
-{{#invoke:Sports series|main|generate_links=y
-|[[Málaga CF|Málaga]]|ESP|2–3|[[Borussia Dortmund]]|GER|0–0|2–3
-|[[Real Madrid CF|Real Madrid]]|ESP|5–3|[[Galatasaray S.K. (football)|Galatasaray]]|TUR|3–0|2–3
-|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA+1974|3–3 (a)|[[FC Barcelona|Barcelona]]|ESP|2–2|1–1
-|[[FC Bayern Munich|Bayern Munich]]|GER|4–0|[[Juventus FC|Juventus]]|ITA|2–0|2–0
-}}<section end=QF />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|4|3|df=y}}
-|time       = 20:45
-|team1      = [[Málaga CF|Málaga]] {{fbaicon|ESP}}
-|score      = 0–0
-|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
-|goals1     =
-|goals2     =
-|stadium    = [[La Rosaleda Stadium|La Rosaleda]], [[Málaga]]
-|attendance = 28,548<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009600_fr.pdf |archive-url=https://web.archive.org/web/20130731091222/http://www.uefa.com/newsfiles/ucl/2013/2009600_fr.pdf |url-status=dead |archive-date=July 31, 2013 |title=Full Time Report – Málaga – Borussia Dortmund |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=3 April 2013 |access-date=3 April 2013}}</ref>
-|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009600/
-}}
-{{Football box
-|date       = {{Start date|2013|4|9|df=y}}
-|time       = 20:45
-|team1      = Borussia Dortmund {{fbaicon|GER}}
-|score      = 3–2
-|team2      = {{fbaicon|ESP}} Málaga
-|goals1     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|40}}
-*[[Marco Reus|Reus]] {{goal|90+1}}
-*[[Felipe Santana|Santana]] {{goal|90+3}}
-|goals2     =
-*[[Joaquín (footballer, born 1981)|Joaquín]] {{goal|25}}
-*[[Eliseu]] {{goal|82}}
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,829<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009606_fr.pdf |archive-url=https://web.archive.org/web/20130624080303/http://www.uefa.com/newsfiles/ucl/2013/2009606_fr.pdf |url-status=dead |archive-date=June 24, 2013 |title=Full Time Report – Borussia Dortmund – Málaga |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=9 April 2013 |access-date=9 April 2013}}</ref>
-|referee    = [[Craig Thomson (referee)|Craig Thomson]] ([[Scottish Football Association|Scotland]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009606/
-}}
-''Borussia Dortmund won 3–2 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|3|df=y}}
-|time       = 20:45
-|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
-|score      = 3–0
-|team2      = {{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
-|goals1     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|9}}
-*[[Karim Benzema|Benzema]] {{goal|29}}
-*[[Gonzalo Higuaín|Higuaín]] {{goal|73}}
-|goals2     =
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 76,462<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009601_fr.pdf |archive-url=https://web.archive.org/web/20130729233259/http://www.uefa.com/newsfiles/ucl/2013/2009601_fr.pdf |url-status=dead |archive-date=July 29, 2013 |title=Full Time Report – Real Madrid – Galatasaray |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=3 April 2013 |access-date=3 April 2013}}</ref>
-|referee    = [[Svein Oddvar Moen]] ([[Football Association of Norway|Norway]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009601/
-}}
-{{Football box
-|date       = {{Start date|2013|4|9|df=y}}
-|time       = 20:45 {{small|(21:45 [[UTC+03:00|UTC+3]])}}
-|team1      = Galatasaray {{fbaicon|TUR}}
-|score      = 3–2
-|team2      = {{fbaicon|ESP}} Real Madrid
-|goals1     =
-*[[Emmanuel Eboué|Eboué]] {{goal|57}}
-*[[Wesley Sneijder|Sneijder]] {{goal|70}}
-*[[Didier Drogba|Drogba]] {{goal|72}}
-|goals2     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|7||90+2}}
-|stadium    = [[Türk Telekom Arena]], [[Istanbul]]
-|attendance = 49,975<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009607_fr.pdf |archive-url=https://web.archive.org/web/20130730110311/http://www.uefa.com/newsfiles/ucl/2013/2009607_fr.pdf |url-status=dead |archive-date=July 30, 2013 |title=Full Time Report – Galatasaray – Real Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=9 April 2013 |access-date=9 April 2013}}</ref>
-|referee    = [[Stéphane Lannoy]] ([[French Football Federation|France]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009607/
-}}
-''Real Madrid won 5–3 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|2|df=y}}
-|time       = 20:45
-|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA|1974}}
-|score      = 2–2
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Zlatan Ibrahimović|Ibrahimović]] {{goal|79}}
-*[[Blaise Matuidi|Matuidi]] {{goal|90+4}}
-|goals2     =
-*[[Lionel Messi|Messi]] {{goal|38}}
-*[[Xavi (footballer, born 1980)|Xavi]] {{goal|89|pen.}}
-|stadium    = [[Parc des Princes]], [[Paris]]
-|attendance = 45,336<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009602_fr.pdf |archive-url=https://web.archive.org/web/20130729235529/http://www.uefa.com/newsfiles/ucl/2013/2009602_fr.pdf |url-status=dead |archive-date=July 29, 2013 |title=Full Time Report – Paris Saint-Germain – Barcelona |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=2 April 2013 |access-date=2 April 2013}}</ref>
-|referee    = [[Wolfgang Stark]] ([[German Football Association|Germany]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009602/
-}}
-{{Football box
-|date       = {{Start date|2013|4|10|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 1–1
-|team2      = {{fbaicon|FRA|1974}} Paris Saint-Germain
-|goals1     =
-*[[Pedro (footballer, born July 1987)|Pedro]] {{goal|71}}
-|goals2     =
-*[[Javier Pastore|Pastore]] {{goal|50}}
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 96,022<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009604_fr.pdf |archive-url=https://web.archive.org/web/20130627111336/http://www.uefa.com/newsfiles/ucl/2013/2009604_fr.pdf |url-status=dead |archive-date=June 27, 2013 |title=Full Time Report – Barcelona – Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=10 April 2013 |access-date=10 April 2013}}</ref>
-|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009604/
-}}
-''3–3 on aggregate; Barcelona won on away goals.''
-----
-{{Football box
-|date       = {{Start date|2013|4|2|df=y}}
-|time       = 20:45
-|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
-|score      = 2–0
-|team2      = {{fbaicon|ITA}} [[Juventus FC|Juventus]]
-|goals1     =
-*[[David Alaba|Alaba]] {{goal|1}}
-*[[Thomas Müller|Müller]] {{goal|63}}
-|goals2     =
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009603_fr.pdf |archive-url=https://web.archive.org/web/20130702084300/http://www.uefa.com/newsfiles/ucl/2013/2009603_fr.pdf |url-status=dead |archive-date=July 2, 2013 |title=Full Time Report – Bayern Munich – Juventus |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=2 April 2013 |access-date=2 April 2013}}</ref>
-|referee    = [[Mark Clattenburg]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009603/
-}}
-{{Football box
-|date       = {{Start date|2013|4|10|df=y}}
-|time       = 20:45
-|team1      = Juventus {{fbaicon|ITA}}
-|score      = 0–2
-|team2      = {{fbaicon|GER}} Bayern Munich
-|goals1     =
-|goals2     =
-*[[Mario Mandžukić|Mandžukić]] {{goal|64}}
-*[[Claudio Pizarro|Pizarro]] {{goal|90+1}}
-|stadium    = [[Juventus Stadium]], [[Turin]]
-|attendance = 40,823<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009605_fr.pdf |archive-url=https://web.archive.org/web/20130626123311/http://www.uefa.com/newsfiles/ucl/2013/2009605_fr.pdf |url-status=dead |archive-date=June 26, 2013 |title=Full Time Report – Juventus – Bayern Munich |work=[[UEFA]] |publisher=Union of European Football Associations |format=PDF |date=10 April 2013 |access-date=10 April 2013}}</ref>
-|referee    = [[Carlos Velasco Carballo]] ([[Royal Spanish Football Federation|Spain]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009605/
-}}
-''Bayern Munich won 4–0 on aggregate.''
-
-==Semi-finals==
-<section begin=SF />
-The draw for the semi-finals was held on 12 April 2013.<ref name="SF-F draw">{{cite web|url=https://www.uefa.com/uefachampionsleague/news/0208-0e9f4df5d7a3-6b609eec6dd7-1000--uefa-champions-league-semi-final-draw/|title=UEFA Champions League semi-final draw|publisher=UEFA|date=12 April 2013}}</ref><section end=SF />
-
-===Summary===
-<section begin=SF />
-The first legs were played on 23 and 24 April, and the second legs were played on 30 April and 1 May 2013.
-
-{{#invoke:Sports series|main|generate_links=y
-|[[FC Bayern Munich|Bayern Munich]]|GER|7–0|[[FC Barcelona|Barcelona]]|ESP|4–0|3–0
-|[[Borussia Dortmund]]|GER|4–3|[[Real Madrid CF|Real Madrid]]|ESP|4–1|0–2
-}}<section end=SF />
-
-===Matches===
-{{Football box
-|date       = {{Start date|2013|4|23|df=y}}
-|time       = 20:45
-|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
-|score      = 4–0
-|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
-|goals1     =
-*[[Thomas Müller|Müller]] {{goal|25||82}}
-*[[Mario Gómez|Gómez]] {{goal|49}}
-*[[Arjen Robben|Robben]] {{goal|73}}
-|goals2     =
-|stadium    = [[Allianz Arena]], [[Munich]]
-|attendance = 68,000<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009609_fr.pdf |archive-url=https://web.archive.org/web/20130629203625/http://www.uefa.com/newsfiles/ucl/2013/2009609_fr.pdf |url-status=dead |archive-date=June 29, 2013 |title=Full Time Report – Bayern Munich – Barcelona |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=23 April 2013 |access-date=23 April 2013}}</ref>
-|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009609/
-}}
-{{Football box
-|date       = {{Start date|2013|5|1|df=y}}
-|time       = 20:45
-|team1      = Barcelona {{fbaicon|ESP}}
-|score      = 0–3
-|team2      = {{fbaicon|GER}} Bayern Munich
-|goals1     =
-|goals2     =
-*[[Arjen Robben|Robben]] {{goal|48}}
-*[[Gerard Piqué|Piqué]] {{goal|72|o.g.}}
-*[[Thomas Müller|Müller]] {{goal|76}}
-|stadium    = [[Camp Nou]], [[Barcelona]]
-|attendance = 95,877<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009610_fr.pdf |archive-url=https://web.archive.org/web/20130521071118/http://www.uefa.com/newsfiles/ucl/2013/2009610_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Barcelona – Bayern Munich |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=1 May 2013 |access-date=1 May 2013}}</ref>
-|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009610/
-}}
-''Bayern Munich won 7–0 on aggregate.''
-----
-{{Football box
-|date       = {{Start date|2013|4|24|df=y}}
-|time       = 20:45
-|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
-|score      = 4–1
-|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
-|goals1     =
-*[[Robert Lewandowski|Lewandowski]] {{goal|8||50||55||66|pen.}}
-|goals2     =
-*[[Cristiano Ronaldo|Ronaldo]] {{goal|43}}
-|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
-|attendance = 65,829<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009608_fr.pdf |archive-url=https://web.archive.org/web/20130521075052/http://www.uefa.com/newsfiles/ucl/2013/2009608_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Borussia Dortmund – Real Madrid |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=24 April 2013 |access-date=24 April 2013}}</ref>
-|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009608/
-}}
-{{Football box
-|date       = {{Start date|2013|4|30|df=y}}
-|time       = 20:45
-|team1      = Real Madrid {{fbaicon|ESP}}
-|score      = 2–0
-|team2      = {{fbaicon|GER}} Borussia Dortmund
-|goals1     =
-*[[Karim Benzema|Benzema]] {{goal|83}}
-*[[Sergio Ramos|Ramos]] {{goal|88}}
-|goals2     =
-|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
-|attendance = 69,429<ref>{{cite web |url=http://www.uefa.com/newsfiles/ucl/2013/2009611_fr.pdf |archive-url=https://web.archive.org/web/20130521102142/http://www.uefa.com/newsfiles/ucl/2013/2009611_fr.pdf |url-status=dead |archive-date=May 21, 2013 |title=Full Time Report – Real Madrid – Borussia Dortmund |work=[[UEFA]] |format=PDF |publisher=Union of European Football Associations |date=30 April 2013 |access-date=30 April 2013}}</ref>
-|referee    = [[Howard Webb]] ([[The Football Association|England]])
-|report     = https://www.uefa.com/uefachampionsleague/match/2009611/
-}}
-''Borussia Dortmund won 4–3 on aggregate.''
-
-==Final==
-<section begin=F />
-{{main|2013 UEFA Champions League final}}
-
-The final was played on 25 May 2013 at [[Wembley Stadium]] in [[London]], England. A draw was held on 12 April 2013, after the semi-final draw, to determine the "home" team for administrative purposes.<ref name="SF-F draw"/>
-{{:2013 UEFA Champions League final}}<section end=F />
-
-==Notes==
-{{reflist|group=note}}
-
-==References==
-{{reflist}}
-
-==External links==
-*[https://web.archive.org/web/20120528191346/http://www.uefa.com/uefachampionsleague/season=2013/index.html 2012–13 UEFA Champions League], UEFA.com
-
-{{UEFA Champions League phases}}
-{{2012–13 in European football (UEFA)}}
-
-{{DEFAULTSORT:2012-13 Uefa Champions League Knockout Phase}}
-[[Category:2012–13 UEFA Champions League|*3]]
-[[Category:UEFA Champions League knockout phases|2012-13]]
-
-### 2012–13 UEFA Champions League knockout phase (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_UEFA_Champions_League_knockout_phase
-
- away goals.
-
-Borussia Dortmund won 5–2 on aggregate.
-
-Barcelona won 4–2 on aggregate.
-
-Real Madrid won 3–2 on aggregate.
-
-Paris Saint-Germain won 3–2 on aggregate.
-
-Málaga won 2–1 on aggregate.
-
-
-== Quarter-finals ==
-The draw for the quarter-finals was held on 15 March 2013.
-
-
-=== Summary ===
-The first legs were played on 2 and 3 April, and the second legs were played on 9 and 10 April 2013.
-
-
-=== Matches ===
-
-Borussia Dortmund won 3–2 on aggregate.
-
-Real Madrid won 5–3 on aggregate.
-
-3–3 on aggregate; Barcelona won on away goals.
-
-Bayern Munich won 4–0 on aggregate.
-
-
-== Semi-finals ==
-The draw for the semi-finals was held on 12 April 2013.
-
-
-=== Summary ===
-The first legs were played on 23 and 24 April, and the second legs were played on 30 April and 1 May 2013.
-
-
-=== Matches ===
-
-Bayern Munich won 7–0 on aggregate.
-
-Borussia Dortmund won 4–3 on aggregate.
-
-
-== Final ==
-
-The final was played on 25 May 2013 at Wembley Stadium in London, England. A draw was held on 12 April 2013, after the semi-final draw, to determine the "home" team for administrative purposes.
-
-
-== Notes ==
+### Felipe Santana (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Felipe_Santana
+
+Felipe Augusto Santana (Brazilian Portuguese pronunciation: [feˈlipi awˈɡustu sɐ̃ˈtɐnɐ, fiˈ-]; born 17 March 1986) is a Brazilian former professional footballer who played as a centre-back. During a 17-year career, he also played abroad for football clubs in Germany, Greece and Russia.
+
+
+== Club career ==
+
+
+=== Figueirense ===
+Having started his football career at Figueirense since 1996 and progressed through the club's youth system, Santana made his professional football debut for Figueirense, starting the whole game, in a 1–0 win against Paraná on 24 September 2006. On 18 November 2006, he made his second appearance of the season, in a 2–0 win against Flamengo. At the end of the 2006 season, Santana made two appearances in all competitions.
+At the start of the 2007 season, Santana began to establish himself in the first team place, playing in the centre–back position. On 3 July 2007, he scored his first goal of his professional career, in a 2–1 win over Cruzeiro. Two weeks later on 14 July 2007, Santana scored his second goal of the season, in a 2–1 win over Paraná. Twelve days later on 26 July 2007, he scored his third goal of the season, in a 2–2 draw against Corinthians. Santana helped the club keep four consecutive clean sheets between 4 October 2007 and 21 October 2007. At the end of the 2007 season, he went on to make thirty–six appearances and scoring three times in all competitions.
+In the opening game of the 2008 season, Santana scored a brace, in a 5–5 draw against Portuguesa, in what turned out to be his only appearance of the season.
+
+
+=== Borussia Dortmund ===
+On 16 May 2008, Santana joined Bundesliga club Borussia Dortmund, with a fee in the region of €2,000,000 and signed a five-year deal. Upon joining the club, Borussia Dortmund's sports manager Michael Zorc said about the match: "It doesn't cost one, but also not three million euros. He's a player like Werder Bremen's Naldo. Maybe even a little more aggressive."
+Having appeared in the substitute bench in the first two months of the 2008–09 season, Santana made his debut for the club, starting a match and played 67 minutes before being substituted, in a 2–0 loss against Udinese in the first leg of the UEFA Cup first round. However, Borussia Dortmund were eliminated from the tournament after losing on penalties in the return despite coming back from 2–0 down to equalise. Three days later after making his debut for the club, he made his league debut against Hoffenheim on 21 September 2008 and scored his first goal in a 4–1 loss. This was followed up by scoring his second goal for Borussia Dortmund, in a 3–0 win over Stuttgart. After missing the next six matches due to injury, Santana returned to the starting line–up against Eintracht Frankfurt on 15 November 2008 and scored his third goal for the club, in a 4–0 win. Following this, he regained his first team place, forming a centre–back partnership with Neven Subotić for the rest of the 2008–09 season. Santana then helped Borussia Dortmund keep four consecutive clean sheets between 18 April 2009 and 9 May 2009. During which, he scored his fourth goal for the club, in a 4–0 win against Karlsruher SC. In his first season at Borussia Dortmund, Santana made twenty-three appearances and scoring four times in all competitions.
+At the start of the 2009–10 season, Santana continued to regain his first team place, forming a centre–back partnership with Subotić. In a match against Bayern Munich on 12 September 2009, he was at fault when his mistakes led Thomas Müller scoring Bayern Munich's fourth goal of the game, as the club lost 5–1 on 12 September 2009. As a result, Santana was dropped to the substitute bench between 19 September 2009 and 31 October 2009, though he started two times for Borussia Dortmund. He returned to the starting line–up against Werder Bremen on 8 November 2009 and helped Borussia Dortmund draw 1–1. Following this, Santana found himself in and out of the starting line–up, competing in a centre–back position with Mats Hummels and Subotić throughout the 2009–10 season. At times, he rotated into the starting line–up when either of Hummels and Subotić were absent from the squad. At the end of the 2009–10 season, Santana went on to make twenty–seven appearances in all competitions.
+At the start of the 2010–11 season, Santana found himself placed on the substitute bench, as Mats Hummels and Subotić were continued to be Borussia Dortmund's first choice centre–backs by Manager Jürgen Klopp. On 22 September 2010, he made his first appearance of the season against Kaiserslautern, coming on as a 78th-minute substitute, in a 5–0 win. As a result, Santana found his playing time, mostly coming from the substitute bench. He made his first start of the season, starting the whole game, in a 0–0 draw against rivals, Schalke 04 on 4 February 2011. Santana later made four more starts for the club later in the 2010–11 season. His contributions to the club saw them win the league for the first time since 2002 after they beat Nürnberg 2–0 on 30 April 2011. At the end of the 2010–11 season, he went on to make thirteen appearances in all competitions.
+Ahead of the 2011–12 season, Santana said in an interview that he wanted to leave Borussia Dortmund and doesn't want to stay at the club to be on the substitute bench. But Borussia Dortmund's sport manager Zorc said the player will not be leaving the club. At the start of the 2011–12 season, Santana formed a centre–back partnership with Hummels against rivals, Schalke 04 in the DFL-Supercup and played 120 minutes in a 0–0 draw, as Borussia Dortmund lost 4–3 in the penalty shootout. He then started with Hummels in the first two league matches against Hamburger SV and Hoffenheim. However, Santana suffered ankle injury that saw him recovered, but saw him placed on the substitute bench, with Hummels and Subotić continued to be the club's first choice centre–backs. He made his UEFA Champions League debut against Olympiacos on 1 November 2011 and came on as an 86th-minute substitute, in a 1–0 win. Three weeks later on 23 November 2011, Santana made his first UEFA Champions League start, in a 2–1 loss against Arsenal. Three days later on 26 November 2011, he scored his first goal of the season, in a 2–0 win against rivals, Schalke 04. Following Subotić's injury, Santana started in the next five matches by the end of the year until he suffered an injury during a match against SC Freiburg on 17 December 2011 and was substituted in the 71st minute, as Borussia Dortmund won 4–1. After the match, it was announced that Santana was out for one month with the injury. After returning from injury, Santana continued to remain on the substitute bench, as he continuously found it hard to dispatch Hummels and Subotić, as well as, another injury. Despite this, Santana's contributions at the club win a double: the league, and DFB-Pokal. At the end of the 2011–12 season, he went on to make seventeen appearances and scoring once in all competitions. Following this, Santana had his contract extended with Borussia Dortmund, keeping him until 2014.
+Prior to signing a new contract ahead of the 2012–13 season, Santana said that he had thought about leaving Borussia Dortmund, due to continuously being on the substitute bench. Santana was linked a move to Bayer Leverkusen, but his advisor Volker Struth denied the move from happening. At the start of the 2012–13 season, he continued to be placed on the substitute bench. Santana made his first appearance of the season, starting the whole game, in a 3–0 win against FC Oberneuland in the first round of the DFB–Pokal. As part of Klopp's rotation plan, he was given an opportunity to get more playing time, making a number of starts in the absence of first choice centre–backs, Hummels and Subotić, However, this left Santana unsatisfied with the role, due to his hopes of playing in the FIFA World Cup in his homeland country, Brazil. He scored his first Bundesliga goal in three years, in a 5–0 win over Werder Bremen on 19 January 2013. The second half of the season saw Santana receiving a handful of first team opportunities and formed a centre–back partnership with either Hummels and Subotić. On 3 March 2013, he scored the first UEFA Champions League goal in a 3–0 victory over Shakhtar Donetsk in the second leg of the last 16 with a header directly from a corner to advance to the next round. After the match, Manager Klopp praised Santana's performance. A month later on 9 April 2013, he scored a goal in the last minute against Málaga on 9 April 2013 to win the tie with Borussia Dortmund progressing to the semi-finals. They went on to reach the final of the UEFA Champions League to face Bayern Munich, but lost 2–1. After the match, Santana said the club should not have been disappointed with their progression, but he stated his desire to leave the club in order to get first team football. At the end of the 2012–13 season, Santana went on to make thirty–one appearances and scoring three times in all competitions.
+Since leaving Borussia Dortmund, Santana has been critical of Jürgen Klopp, describing him as "stupid". In response, the club's CEO Hans-Joachim Watzke expressed anger towards him, calling him unprofessional. Despite being critical towards Klopp, Santana described leaving Dortmund for Schalke as a "hard decision", due to the rivalry between two clubs.
+
+
+=== Schalke 04 ===
+
+On 28 May 2013, FC Schalke 04 confirmed that Felipe Santana had signed a contract with them until 30 June 2016, with the transfer fee was reported by media as €1,000,000 at the time. Upon joining the club, he was assigned the number 5 shirt, previously worn by Marcelo Bordon. Schalke 04 were monitoring Santana's situation three months before making a move.
+He made his debut for the club, playing the whole game, in a 4–0 loss against Wolfsburg on 17 August 2013. In a match against PAOK in the second leg of the UEFA Champions League play–off round, Santana started the whole game and helped Schalke 04 beat the opposition team 3–2 to advance to the group stage. Since joining the club, he found himself in and out of the first team, competing a place in the centre–back position. Santana then helped Schalke 04 keep three consecutive clean sheets between 15 December 2013 and 26 January 2014. This was followed up when he scored his first goal for the club, in a 2–1 win over Wolfsburg on 1 February 2014. However, Santana suffered a torn muscle fibre while training and this sidelined him out a month. He didn't make his return to the first team against Eintracht Frankfurt on 11 April 2014, coming on as an 82nd-minute substitute, in a 2–0 win. However, in a match against Freiburg on 3 May 2014, Santana was sent–off for a second bookable offence, as Schalke 04 won 2–0 to qualify for the UEFA Champions League next season. At the end of the 2013–14 season, he went on to make twenty–six appearances and scoring once in all competitions.
+At the start of the 2014–15 season, Santana's first appearance of the season came on 18 August 2014 against Dynamo Dresden in the first round of the DFB–Pokal and set up Schalke 04's first goal of the game, as the club lost 2–1. However, during a 1–1 draw against Bayern Munich on 30 August 2014, he suffered a tore his muscle bundle in the 81st minute and was substituted as a result. After the match, it was announced that Santana would be sidelined for weeks. It wasn't until on 22 November 2014 when he made his return to the starting line–up against Wolfsburg and helped Schalke 04 win 3–2. However, his return was short–lived when Santana suffered a thigh injury that kept him out for weeks. But he made his return to the first team, coming on as a second-half substitute, in a 2–1 win against SC Paderborn on 17 December 2014. By the time Santana was loaned out for the rest of the 2014–15 season, he went on to make six appearances in all competitions.
+Ahead of the 2015–16 season, Santana was linked with a move to Köln and agreed with a move. However, the move failed after he failed a medical and stayed at Schalke 04 without making an appearance. Following this, Santana was told by the club's management that he can leave Schalke 04, as they have no future for him.
+
+
+==== Olympiacos (loan) ====
+
+It was announced on 30 January 2015 that Santana left Schalke 04 to sign for Super League Greece side Olympiacos on loan for the rest of the 2014–15 season. It was previously hinted that he could be leaving the club with a suitable offer.
+He made his debut for the club, starting the whole game, in a 2–1 win over Atromitos on 4 February 2015. This was followed up by helping Olympiacos keeping two clean sheets in the next two league matches against PAOK and Ergotelis. However, Santana found himself placed on the substitute bench for the rest of the 2014–15 season. Despite this, his appearances for Olympiacos saw the club win the league. Having made eight appearances in all competitions, he returned to his parent club after Olympiacos did not opt to sign him on a permanent basis.
+
+
+=== Kuban Krasnodar ===
+On 11 January 2016, Santana signed a contract with the Russian Premier League side FC Kuban Krasnodar. The contract was due to expire in the summer of 2018. Upon joining Kuban Krasnodar, Santana revealed that Ari and Kevin Kurányi played a role when they persuaded him to play in Russia.
+Santana made his Kuban Krasnodar debut on 5 March 2016, in a 1–0 loss against Rubin Kazan. Having played in the centre–back position, he began to play in the defensive midfield position. However, Santana was unable to help the club survive relegation in the Russian Premier League. At the end of the 2015–16 season, he went on to make twelve appearances in all competitions. Following this, Santana left Kuban Krasnodar in the summer after his contract expired. He acknowledged his struggle to settle in Russia, having to fail to understood the language.
+
+
+=== Atlético Mineiro ===
+On 21 December 2016, Brazilian club Atlético Mineiro confirmed the signing of Santana for two seasons. He was previously linked with a move to Primeira Liga side Braga but the move was broken down. Santana also went on trial at his former club, Figueirense.
+He made his debut for the club, starting the whole game, in a 1–1 draw against Flamengo in the opening game of the season. Santana has been involved in a number of first team matches for the next two months, playing in the centre–back position. He scored his first goal for Atlético Mineiro, in a 2–2 draw against Sport Recife on 22 June 2017. However, Santana was plagued with injuries that affected his season. At the end of the 2017 season, he went on to make fourteen appearances in all competitions.
+Ahead of the 2018 season, Santana said he's prepared to face new competitions in the defence. However, his contract was mutually rescinded on 25 April 2018. During his one year and four months at the club, Santana made 29 appearances and scored one goal.
+
+
+=== Chapecoense ===
+On 10 July 2020, it was announced that Chapecoense signed Santana until on 30 December 2020, ending his two years spell as a free agent.
+Having not appeared in the first team for the next three months, he made his debut for the club, starting the whole game, in a 3–1 win against Sampaio Corrêa on 20 November 2020. His involvement in the first team since December saw Chapecoense promoted to the Série A after a 2–1 win against Figueirense on 12 January 2021. At the end of the 2020 season, Santana went on to make nine appearances in all competitions.
+Following this, he reflected on winning the promotion to Série A, saying: "I opted for Chapecoense, for the affection shown, first, and for the time they would give me. I didn't know that we would achieve goals as we did. Not only access, but the Santa Catarina title, too. When I signed with Chapecoense, they were very bad in Santa Catarina, in the sticking zone, and a rebirth of eighth started, playing against the first and becoming champion. It gave us fuel to start the Brazilian on the right foot. I played two games, but in the first one I didn't know how I would react, since I had not played for two years, only training very hard. Everything went well, then the defender came back, respecting the hierarchy, I went back to the bench and, when the injury came, I started to have a sequence that only put me on the launch pad. And the more games I received, the more I improved. I hope to continue this." After weeks of speculation over his future at the club, Santana signed a contract extension with Chapecoense for another season.
+
+
+=== Atlético Catarinense ===
+Being for a year without a team, on January 1, 2023, Santana signed a contract with Atlético Catarinense.
+
+
+=== Retirement ===
+On January 16, 2023, after just 15 days with Catarinense, Santana announced on Instagram that he would retire at the end of his contract. He later confirmed his retirement after his departure from Catarinense on February 5, 2023.
+
+
+== Playing style ==
+Santana is known for his strength, agility and aerial ability in defence. Santana was described in his early 20s by Brazilian experts as a "rising star". His defensive skills and his understanding of the game on the football pitch led to comparisons with defenders Lilian Thuram, Lúcio, and Naldo.
+
+
+== Personal life ==
+Santana has stated that his mother is the "most important person" and support in his life. Though born in Brazil, Santana said he has settled in Germany, and applied for a German passport. In addition to speaking Portuguese, Santana speaks German, having learnt the language during his time in the country. Santana speaks a total of 8 languages (Portuguese, Spanish, German, Japanese, Lithuanian, Latvian, Russian and English).
+In November 2009, Santana and his teammate Lucas Barrios were diagnosed with H1N1 (Swine flu) virus that saw the pair being quickly vaccinated. In April 2014, Santana and his then teammate Sead Kolašinac were reprimanded and fined by Jens Keller and manager Horst Heldt after they were caught attending a nightclub at 3am.
+Santana is a motorcycle enthusiastic, saying: "Motorcycling is therapy for me. Out and about for hours, with friends, recently we were in a beautiful corner in the Sauerland. Splendid. This is my world. I can laugh and cry under the helmet." He also said about representing the Brazil national team, but acknowledged that due to the strong competitions in the national team squad, it was unlikely to happen. His performance at Schalke 04 led Der Westen to question his performance and wondered why Santana would recommend himself to be in the squad for the FIFA World Cup.
+
+
+== Career statistics ==
+As of 25 October 2021
+
+
+== Honours ==
+Borussia Dortmund
+
+Bundesliga: 2010–11, 2011–12
+DFB-Pokal: 2011–12
+UEFA Champions League runner-up: 2012–13
+Olympiacos
+
+Super League Greece: 2014–15
+Greek Football Cup: 2014–15
+Atlético Mineiro
+
+Campeonato Mineiro: 2017
+Chapecoense
+
+Campeonato Brasileiro Série B: 2020
 
 
 == References ==
 
 
 == External links ==
-2012–13 UEFA Champions League, UEFA.com
+Guardian Stats Centre at the Wayback Machine (archived 28 January 2012)
+Felipe Santana at fussballdaten.de (in German)
 
-### UEFA Champions League 2012/13 (de, abgerufen 2026-12-18)
-URL: https://de.wikipedia.org/wiki/UEFA_Champions_League_2012/13
+### Felipe Santana (de, abgerufen 2026-12-18)
+URL: https://de.wikipedia.org/wiki/Felipe_Santana
 
-inalpaarungen fand am 20. Dezember 2012 in Nyon, Schweiz statt. Die Hinspiele fanden am 12./13. und 19./20. Februar 2013 statt. Die Rückspiele wurden am 5./6. und 12./13. März 2013 ausgetragen.
-
-
-=== Viertelfinale ===
-Die Auslosung für das Viertelfinale fand am 15. März in Nyon, Schweiz, statt. Die Hinspiele fanden am 2. und 3. April 2013 statt. Die Rückspiele wurden am 9. und 10. April 2013 ausgetragen.
+Felipe Augusto Santana (* 17. März 1986 in Rio Claro) ist ein ehemaliger brasilianischer Fußballspieler.
 
 
-=== Halbfinale ===
-Die Auslosung für die Halbfinalspiele fand am 12. April im schweizerischen Nyon statt. Die Hinspiele fanden am 23. und 24. April 2013 statt, die Rückspiele am 30. April und 1. Mai 2013.
+== Karriere ==
+Felipe Santana wechselte zur Saison 2008/09 vom brasilianischen Erstligisten Figueirense FC zu Borussia Dortmund und erhielt dort einen bis zum 30. Juni 2013 gültigen Fünfjahresvertrag. Am 21. September 2008 gab er im Spiel gegen 1899 Hoffenheim sein Debüt, als er von Trainer Jürgen Klopp in die Startelf gestellt wurde und ein Tor erzielte. Er wurde 2011 und  2012 Deutscher Meister mit dem BVB. Anfang Juni 2012 verlängerte Santana seinen Vertrag beim BVB vorzeitig um ein Jahr bis zum 30. Juni 2014. Am 9. April 2013 erzielte er in der 92. Minute des Viertelfinal-Rückspieles der UEFA Champions League 2012/13 gegen den FC Málaga den Siegtreffer zum 3:2.
+Zur Saison 2013/14 wechselte Santana zum Erzrivalen FC Schalke 04. Er trug die Rückennummer 5. In der Hinrunde der Saison 2013/14 konnte er sich im Kampf um einen Stammplatz nicht durchsetzen; er spielte lediglich in den letzten Partien des Jahres 2013 regelmäßig nach Verletzungen seiner Mitspieler. Ende Januar 2015 wurde er bis zum Saisonende nach Griechenland zu Olympiakos Piräus verliehen und wurde mit der Mannschaft griechischer Meister und Pokalsieger. Vor der Saison 2015/16 scheiterte ein Transfer Santanas zum 1. FC Köln wegen eines Muskelfaserrisses in der Wade.
+Im Januar 2016 wechselte Santana zum russischen Erstligisten FK Kuban Krasnodar. Nach einem halben Jahr in Krasnodar war Santana ab dem 1. Juli 2016 vereinslos.
+Nach einem halben Jahr ohne Verein unterschrieb Santana am 21. Dezember 2016 einen Zweijahresvertrag beim brasilianischen Erstligisten Atlético Mineiro.
+Zwei Jahre musste Felipe Santana aufgrund einer Verletzung pausieren. Santana hat beim brasilianischen Zweitligisten Chapecoense am 11. Juni 2020 einen Vertrag bis zum Jahresende unterschrieben. Ende Januar 2021 konnte Ribeiro mit dem Klub die Série B 2020 gewinnen. Nachdem er 2022 ohne Anstellung war, spielt er seit 2023 beim CA Catarinense.
 
 
-=== Finale ===
-
-Das Endspiel der UEFA Champions League 2012/13 fand am Samstag, dem 25. Mai 2013, im Wembley-Stadion in London statt. Die Begegnung zwischen Borussia Dortmund und Bayern München war das erste Aufeinandertreffen zweier deutscher Mannschaften in einem Champions-League-Finale und nach dem Finale des UEFA-Pokals 1980 das zweite Europapokalfinale mit ausschließlich deutscher Beteiligung.
-Aufgrund von Verletzungen fehlten Mario Götze bei Borussia Dortmund und Toni Kroos bei Bayern München.
+== Spielweise ==
+Er gilt als sprungstarker und sprintstarker Manndecker und wurde mit Anfang 20 von brasilianischen Experten als „aufgehender Stern“ beschrieben. Von Fachleuten wurde er aufgrund seiner Fähigkeiten und seines Spielverständnisses mit Naldo verglichen.
 
 
-== Beste Torschützen ==
+== Erfolge ==
+Figueirense FC
 
-Nachfolgend sind die besten Torschützen der Champions-League-Saison (ohne die Qualifikationsrunden) aufgeführt. Die Sortierung erfolgt analog zur UEFA-Torschützenliste nach Anzahl der Tore und bei gleicher Trefferzahl anhand der Spielminuten.
+Staatsmeister von Santa Catarina (2): 2006, 2008
+Borussia Dortmund
+
+Deutscher Meister (2): 2011, 2012
+DFB-Pokal-Sieger (1): 2012
+Champions-League-Finalist: 2013
+Olympiakos Piräus
+
+Griechischer Meister: 2015
+Griechischer Pokalsieger: 2015
+Atlético Mineiro
+
+Staatsmeister von Minas Gerais: 2017
+Chapecoense
+
+Série B: 2020
 
 
-== Eingesetzte Spieler des FC Bayern München ==
-
-
-== Schiedsrichter ==
-Die 125 Partien wurden von Referees aus 21 UEFA-Mitgliedsverbänden geleitet. Das Finale pfiff der Italiener Nicola Rizzoli.
+=== Auszeichnungen ===
+Mannschaft des Jahres (1): 2011 (als Mitglied von Borussia Dortmund)
 
 
 == Weblinks ==
-
-Offizielle Webseite zur UEFA Champions League 2012/13
+Felipe Santana in der Datenbank von fussballzz.de
+Felipe Santana in der Datenbank von scorebar.com
+Felipe Santana in der Datenbank von transfermarkt.de
+Felipe Santana in der Datenbank von weltfussball.de
 
 
 == Einzelnachweise ==
 
-### 2012–13 Borussia Dortmund season (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_Borussia_Dortmund_season
+### Eliseu (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Eliseu
 
-he 2. Bundesliga in 1976.
-
-
-== Review and events ==
-
-The 2012–13 Borussia Dortmund season started on 18 August 2012 with a win against FC Oberneuland. Borussia Dortmund qualified for the 2012–13 UEFA Champions League and were tied in a group with Ajax, Manchester City and Real Madrid; despite being labelled the "group of death", they topped the group by three points. The club's opening league match was against Werder Bremen on 25 August and their opening Champions League match was against Ajax on 18 September. Hamburger SV end the club's 31-match unbeaten streak on 22 September. On 30 April, Borussia Dortmund reached the  Champions League Final after defeating group stage opponents Real Madrid 4–3 on aggregate. However, Real Madrid manager José Mourinho was critical of referee Howard Webb not giving Mats Hummels a red card after handling the ball, claiming that he spared Hummels for the Final. On 25 May, in the first all-German Champions League Final, Dortmund lost 2–1 to Bayern Munich.
+ronunciation: [eliˈzew]), is a Portuguese former professional footballer who played either as a left-back or left winger.
+After starting out at Belenenses, he went on to spend most of his career with Málaga after signing in 2007, appearing in 214 official games and scoring 27 goals in two separate spells. In 2014 he signed with Benfica, with whom he won three consecutive Primeira Liga titles among other major trophies over four seasons.
+A full international since 2009, Eliseu was part of the Portugal national squad that won Euro 2016.
 
 
-== Competitions ==
+== Early life ==
+Eliseu was born in Angra do Heroísmo, Azores to a Cape Verdean mother, Inês Furtado (a restaurant owner), and a Portuguese father, José (an ambulance driver). The couple divorced when he was a teenager.
 
 
-=== Overall ===
-
-Updated to match played 25 May 2013Source: Competitions
+== Club career ==
 
 
-=== Friendlies ===
+=== Belenenses ===
+Eliseu moved to Portugal's mainland in 2002, moving from Sport Clube Marítimo de Angra do Heroísmo to C.F. Os Belenenses. He gradually broke into the Lisbon-based club's first team, appearing in 24 Primeira Liga games in his second season and scoring in a 4–0 home win against C.F. Estrela da Amadora on 7 September 2003; his first had come in his only appearance of 2002–03, to close the 1–1 draw with Vitória de Setúbal after just one minute on the pitch.
+After a loan with Varzim S.C. in the Segunda Liga, where he was banned for eight months after a positive doping test, Eliseu continued to be a relatively important attacking player for Belenenses, but was used mainly as a substitute.
 
 
-==== Pre-season ====
+=== Málaga ===
+
+For 2007–08, Eliseu and his compatriots Hélder Rosário and Paulo Jorge moved to Málaga CF, helping the Andalusians to return to La Liga after a two-year absence, with the trio combining for 108 matches and six goals (three from Eliseu). The following campaign, he continued to be first-choice, scoring his first Spanish top flight goal(s) in a 4–0 away victory over neighbours Recreativo de Huelva on 5 October 2008. He also found the net the following month, but in a 4–3 loss at Real Madrid.
+On 25 June 2009, Eliseu joined S.S. Lazio in Italy for exactly €1 million. However, after receiving few opportunities, he moved to Real Zaragoza on 7 January of the following year, on loan until the end of the season. He scored in only his second match for the Aragonese, who lost 4–2 at Villarreal CF.
+After contributing to Zaragoza avoiding relegation – he also scored in the last fixture, a 35-yard free kick against the same opponents, in a 3–3 home draw– Eliseu returned to La Rosaleda Stadium. Subsequently, he became teammate of fellow Portuguese Duda.
+Eliseu started 2010–11 firmly established in the starting XI. On 27 September 2010, he scored from 25 meters against Villarreal to open the score but, minutes later, he headbutted Carlos Marchena and was sent off in an eventual 2–3 home loss; as his suspension was lifted, he was able to appear in the next fixture at UD Almería, but he again received his marching orders after elbowing Juan Manuel Ortiz in the 1–1 draw.
+Eliseu was a regular starter when available, netting in a 4–1 home win over Racing de Santander on 5 December 2010 from a volley and also providing two assists to Salomón Rondón. Following the arrival of Manuel Pellegrini, who replaced the dismissed Jesualdo Ferreira, he was mostly used as a left-back.
+After the signing of Nacho Monreal, Eliseu played in the midfield more often than not. On 3 October 2012, he scored a brace in a 3–0 away victory against Anderlecht in the group stage of the UEFA Champions League, the first coming from 20 meters and the second through a lob over the goalkeeper.
 
 
-===== Liga-total-Cup =====
+=== Benfica ===
+
+On 24 July 2014, Eliseu signed for Portuguese champions S.L. Benfica for an undisclosed fee rumoured to be around €1.5 million, on a two-year deal with the option for a further one. He was reunited at the club with former Belenenses coach Jorge Jesus, who had previously tried to acquire his services.
+Eliseu made his official debut on 10 August 2014, playing the full 120 minutes as a left-back in a penalty shootout win against Rio Ave F.C. in the Supertaça Cândido de Oliveira (0–0 draw). He scored his first goal for his new team with a strike from outside the box, which ended up being the winner at Boavista FC's artificial turf. His second came on 21 September also in the league, striking from 30 meters in a 3–1 home defeat of Moreirense FC.
+On 21 February 2015, Eliseu also scored from long range against Moreirense in the league (3–1 away win). He ended the campaign with 33 games in all competitions, as Benfica won the national championship for the second time in a row.
+It was reported by Portuguese press in December 2017 that Eliseu had been told by manager Rui Vitória that he would be released at the turn of the year. This did not happen, but in March it was confirmed that his contract would not be renewed once it expired at the end of the campaign.
+Already retired, Eliseu returned to the Estádio da Luz in May 2019 to celebrate the team's league win by driving around the pitch on his scooter, wearing sunglasses at night; he had marked the victory two years prior in the same way.
 
 
-==== Mid-season friendlies ====
+== International career ==
+
+Courtesy of his Málaga performances, Eliseu was first called to the Portugal national team for an exhibition game with Finland on 11 February 2009, but did not leave the bench. He finally made his debut on 10 June, in a 0–0 friendly against Estonia.
+Although not part of the provisional 24-player list for the 2010 FIFA World Cup in South Africa, Eliseu was named in a backup list of six players. He scored his first international goal on 7 October 2011, in a 5–3 home win over Iceland for the UEFA Euro 2012 qualifiers where he featured as a left-back and also made two assists.
+Eliseu did not make any appearances for his country in 2012 and 2013. He was selected by manager Fernando Santos for his Euro 2016 squad, featuring against Hungary in the group stage (3–3) and Poland in the quarter-finals (1–1, win on penalties) as the tournament ended in victory.
 
 
-=== Bundesliga ===
+== Career statistics ==
 
 
-==== League table ====
+=== Club ===
 
 
-==== Results summary ====
+=== International ===
 
 
-==== Results by round ====
+== Honours ==
+Lazio
+
+Supercoppa Italiana: 2009
+Benfica
+
+Primeira Liga: 2014–15, 2015–16, 2016–17
+Taça de Portugal: 2016–17
+Taça da Liga: 2014–15, 2015–16
+Supertaça Cândido de Oliveira: 2014, 2016, 2017
+Portugal
+
+UEFA European Championship: 2016
+FIFA Confederations Cup third place: 2017
+Orders
+
+ Commander of the Order of Merit
 
 
-==== Matches ====
+== References ==
 
 
-=== DFB-Pokal ===
+== External links ==
+
+Eliseu at ForaDeJogo (archived) 
+Eliseu at BDFutbol 
+National team data (in Portuguese)
+Eliseu at National-Football-Teams.com 
+Eliseu – UEFA competition record (archive)
+
+### Joaquín (footballer, born 1981) (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Joaqu%C3%ADn_%28footballer%2C_born_1981%29
+
+Joaquín Sánchez Rodríguez (Spanish pronunciation: [xoaˈkin ˈsantʃeθ roˈðɾiɣeθ]; born 21 July 1981), known mononymously as Joaquín, is a Spanish former professional footballer who played as a right winger.
+He was best known for his pace and acceleration, as well as excellent dribbling and crossing ability. During his career, he was mainly associated with Betis and Valencia, appearing in a joint-record 622 La Liga matches over 20 seasons and scoring 77 goals while winning the Copa del Rey with both clubs (twice with the former). He also represented Málaga in the competition, signing with Fiorentina from Italy in 2013.
+Joaquín was capped for Spain on 51 occasions, representing the nation in two World Cups and Euro 2004.
 
 
-=== DFL-Supercup ===
+== Club career ==
+
+
+=== Betis ===
+Joaquín was born in El Puerto de Santa María, Province of Cádiz. In 1999–2000 he started his senior career, appearing regularly for Real Betis B (after spending two years in the youth ranks) as it was eventually relegated from the Segunda División B. He moved to the first team the following season, making his professional debut on 3 September 2000 and having an immediate impact – 38 matches and three goals – as the Andalusians returned to La Liga after one year out.
+Subsequently, Joaquín collected well over 200 official appearances for Betis in the next five years, assisting and scoring alike. During 2004–05 he played all the games, scoring five times, and added three goals in the campaign's Copa del Rey; as the final of the latter was played at the Vicente Calderón Stadium on 11 June 2005, he featured the full 90 minutes plus extra time of the 2–1 win against CA Osasuna.
+Joaquín appeared in all six group-stage matches in the following season's UEFA Champions League, including the 1–0 victory over Chelsea on 1 November 2005 and a 0–0 draw against Liverpool at Anfield late in the same month (third-place finish, UEFA Cup relegation). On the domestic front, he scored three goals from 35 appearances for the 14th-placed side.
+In late July 2006, following a conversation with Joaquín, Betis chairman Pepe León stated that the player had convinced him that he would stay at the club for another year. "It has surprised me a lot,” he admitted. “I came to convince him and on the contrary, he has convinced me", he further added. In mid-August, the player caused shock at the club by declaring in a press conference his intentions to leave.
+
+
+=== Valencia ===
+
+Joaquín was meant to join Valencia CF in early August 2006 for €18 million, in a swap deal that also included Mario Regueiro. However, some difficulties in the payment appeared, along with the Uruguayan's insistence in remaining at Valencia, with the transfer thus being delayed.
+Joaquín was loaned to Albacete Balompié as punishment by Betis owner Manuel Ruiz de Lopera, due to the player taking a certain percentage of the transfer fee. Lopera used a clause in his contract whereby he could be loaned to any club if it was decided by Betis (Joaquín travelled to his new club's facilities using his own transport and, to prove that he did so, had himself photographed by operatives working nearby. The switch was subsequently cancelled).
+In late August 2006, Joaquín officially moved to Valencia for €25 million, making him the club's most expensive signing to that date as the player penned a five-year contract, with the choice of a further one-year extension. In his first year, he played 35 matches and scored five goals as the Che made it to the Champions League's qualifying rounds.
+Joaquín began facing stiff competition for a starting berth in 2009–10, being challenged by younger Pablo Hernández. During the course of the campaign – they also played in the UEFA Europa League – both players received roughly the same number of minutes and scored a similar total of goals.
+With the departure of David Villa to FC Barcelona, Joaquín was given the No. 7 shirt for 2010–11. He led the scoring charts after the first round, netting twice in a 3–1 win at Málaga CF. On 12 February 2011 he scored another brace, helping Valencia come from behind at Atlético Madrid to win 2–1, eventually finishing third and qualifying for the Champions League.
+
+
+=== Málaga ===
+
+On 24 June 2011, Joaquín signed with Málaga for three years, for a fee of €4 million. He made his debut for the club on 28 August in a 2–1 away loss against Sevilla FC, and opened his scoring account by netting twice in another local derby, a 4–0 home defeat of Granada CF.
+In two home games in October 2012 separated by only four days, Joaquín scored to give his team the final win, on both occasions after having missed a penalty: he started against Real Valladolid (2–1), then netted the match's only against AC Milan in the Champions League group stage.
+
+
+=== Fiorentina ===
+On 13 June 2013, aged nearly 32, Joaquín moved abroad for the first time, agreeing a three-year deal with Italy's ACF Fiorentina. He made his competitive debut for his new team on 29 August, starting in a 1–0 home loss against Grasshopper Club Zürich in the Europa League playoff round.
+Joaquín's first goal for the Viola came as a substitute on 20 October 2013, in a 4–2 home win over Serie A champions Juventus FC, and his second of the league season was the only one in a victory at SSC Napoli the following 23 March. He also played a part in the team's run to the final of the Coppa Italia, netting in a 2–0 home win over AC ChievoVerona in the last 16.
+
+
+=== Return to Betis ===
+On 31 August 2015, Joaquín returned to Betis by signing a three-year contract. In 2017, he acquired a 2% share in his first club.
+
+Joaquín found the net in a 1–1 draw against Getafe CF on 15 September 2019, marking his 400th appearance for the green-and-whites – he also drew level with Julio Cardeñosa as the player with most Spanish top-tier appearances for Betis with 307. On 8 December, he scored an 18-minute hat-trick (the first of his long career) in a 3–2 home win over Athletic Bilbao, becoming the oldest player ever to achieve the feat in La Liga at the age of 38 years and 140 days, breaking the previous record of 37 years set by Alfredo Di Stéfano in 1964. At the end of the year, he agreed to an extension until 2021.
+On 16 July 2020, in a 2–1 home loss to Deportivo Alavés, Joaquín made his 551st Spanish top-division appearance, thereby surpassing Raúl as the outfield player with the most games in the competition; only goalkeeper Andoni Zubizarreta remained ahead of him, on 622. On 15 September 2022, after scoring in the 3–2 defeat of PFC Ludogorets Razgrad in the group stage, he became the oldest player to achieve the feat in the history of the Europa League at 41 years and 56 days.
+On 19 April 2023, Joaquín announced that he would retire at the end of the season. He eventually equalled Zubizarreta's record, and helped Betis to qualify for the Europa League after a sixth-place finish.
+
+
+== International career ==
+Joaquín made his debut for the Spain national team on 13 February 2002 against Portugal, in a 1–1 friendly played in Barcelona. Brilliant club form for Betis saw him get called up for that year's FIFA World Cup, where he appeared twice: in his second match, the quarter-finals against co-hosts South Korea, he was involved in a couple of debatable decisions, including one incident where the linesman raised his flag for a goal kick as Joaquín was crossing a ball to Fernando Morientes, who was denied a golden goal – the argument was that the ball had crossed the line. However, replays showed that it did not; the game then went to penalties, and he was chosen to take his team's fourth attempt – despite carrying an injury – which was blocked by Lee Woon-jae.
+Joaquín played again for the nation through their premature exit at UEFA Euro 2004, also being selected for the 2006 World Cup. He totalled five appearances, but was not first-choice at either competition, only starting twice overall.
+During the early stages of the Euro 2008 qualification campaign, Spain lost 3–2 against Northern Ireland. After the match, Joaquín said in a Spanish radio interview: "Right now, the national team is a mess, chaos and Luis doesn't know how to handle it in these difficult moments. I know that what I'm saying is not going to help me get back into the national team, but it's what I feel." He later commented, "The only thing I wanted to say is that these are not clear times for the national squad after losing to Northern Ireland .... but it was not my intention to attack the team or Luis Aragonés". Subsequently, he failed to be selected again as the national side went on to record 35 consecutive games without defeat, winning a record 15 consecutive times and lifting the Euro 2008, 2010 World Cup and Euro 2012 trophies.
+
+
+== Personal life ==
+Joaquín grew up in a big family, with eight brothers and sisters in total. As the third child, he had two elder brothers. Three of the eight children in this family are or have been engaged in football: besides Joaquín, his elder brother Lucas played for Cádiz CF, and his brother Ricardo also played in Betis' youth ranks.
+Growing up, Joaquín wanted to be a bullfighter. Joaquín's uncle, nicknamed "El Chino", firmly believed in Joaquín's talent and paid for his daily round trip between Cádiz and Seville when Joaquín was in Betis' youth system. El Chino died in 2002, and since then Joaquín has dedicated most of his achievements to him, remembering him as his mentor.
+After the 2005 domestic cup conquest, Joaquín married Susana Saborido on 8 July. The trophy was present at the ceremony, as was the entire Betis squad.
+In October 2022, after a long and successful presence on television and social media, he made his debut as a TV host in prime time, with El novato, an interview program with popular personalities with a wide audience since its inception. One year later, he appeared in the Kings League cup finals held at the La Rosaleda Stadium, home of his former club Málaga; he chose to represent Los Troncos FC, playing in the semi-final and contributing an assist on the opening goal as his team went on to beat Aniquiladores FC 2–0 and advance to the decisive match against Ultimate Móstoles later that day.
+
+
+== Career statistics ==
+
+
+=== Club ===
+
+
+=== International ===
+
+Scores and results list Spain's goal tally first, score column indicates score after each Joaquín goal.
+
+
+== Honours ==
+Betis
+
+Copa del Rey: 2004–05, 2021–22
+Valencia
+
+Copa del Rey: 2007–08
+Fiorentina
+
+Coppa Italia runner-up: 2013–14
+Individual
+
+La Liga Breakthrough Player of the Year: 2002
+FIFA World Cup All-Star Team: 2002 (reserve)
+
+
+== See also ==
+List of La Liga players (400+ appearances)
+List of Real Betis players (100+ appearances)
+List of Valencia CF players (100+ appearances)
+
+
+== References ==
+
+
+== External links ==
+
+Joaquín at BDFutbol
+CiberChe stats and bio (in Spanish)
+Joaquín at National-Football-Teams.com
+Joaquín – FIFA competition record (archived)
+
+### Manuel Pellegrini (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Manuel_Pellegrini
+
+t. The club progressed to the knockout stage unbeaten, winning three and drawing three in the group stage. Málaga then beat Porto 2–1 on aggregate in the round-of-16. They were eliminated by Borussia Dortmund after conceding two stoppage time goals which cost them a semi-final place.
+On 22 May 2013, at Málaga's end-of-season award ceremony, Pellegrini announced he would leave the club at the end of the season, with Málaga finishing sixth and excluded from Europe due to Financial Fair Play. In October 2018, a roundabout in Malaga was named in his honour.
+
+
+=== Manchester City ===
+
+On 30 May 2013, Pellegrini stated he had a verbal agreement to become the new manager of Premier League club Manchester City. On 14 June 2013, Manchester City confirmed Pellegrini's appointment as their new first-team manager on a three-year contract. Pellegrini was quoted saying he was "delighted to accept this hugely exciting opportunity." Upon joining Manchester City, Pellegrini became only the fifth coach from outside of Europe to manage in the Premier League, and the first Chilean.
+Pellegrini initially made a shaky start, with four league losses by the end of November, but big wins against Newcastle United, Manchester United and Norwich City showed the team's potential. After their fourth league loss against Sunderland on 10 November 2013, City went on a 20-match unbeaten streak (in all competitions), which included a 6–0 win over Tottenham Hotspur, a 3–2 away win at European champions Bayern Munich, and a 6–3 win over league leaders Arsenal.
+After a hectic Christmas period, City's form showed no signs of abating. A 9–0 aggregate win over West Ham United in the Football League Cup semi-final (a competition record) and a 5–1 humbling of Tottenham Hotspur at White Hart Lane maintained City's average of more than three goals a game. Of the 20 matches, only two were draws, against Southampton and Blackburn Rovers, in the FA Cup – both of which ended 1–1. Some opponents openly described City as the best team in the world, and talk about an unprecedented quadruple soon arose in the media.
+Pellegrini won the Premier League Manager of the Month award for December 2013 and on 18 January 2014, City surpassed 100 goals for the season, in all competitions, in just 34 games – the quickest century in the Premier League era, beating Chelsea's 2012–13 record by eight matches. By the end of January 2014, they had scored 115 goals in all competitions – the most goals scored by any club in Europe. Maintaining such a scoring rate would see them surpass the 143 scored by Manchester United's Busby Babes in the 1957–58 season.
+On 2 March 2014, Pellegrini's Manchester City defeated Sunderland 3–1 at Wembley in the 2014 Football League Cup Final, giving him his first major trophy in European football. On 11 May, Manchester City became Premier League champions, after beating West Ham United 2–0, with goals from Samir Nasri and Vincent Kompany at the City of Manchester Stadium, making Pellegrini the first coach from outside of Europe to win the English league title.
+
+On 29 October 2014, City were defeated 2–0 by Newcastle United in the League Cup, thus failing to defend their title. On 24 January 2015, Pellegrini's men were knocked out of the FA Cup, after a 2–0 loss to Championship team Middlesbrough.
+Despite sharing the top spot in the Premier League on New Year's Day, Manchester City suffered a dip in form in the second half of the season and claimed just 18 points from a possible 36. City were also knocked out of the Champions League in the round of the last 16 for a successive season, following a 3–1 aggregate defeat to Barcelona.
+On 7 August 2015, Manchester City announced that Pellegrini had signed a one-year contract extension, which would keep him with the club until June 2017. Pellegrini commented: "I am proud to manage Manchester City and am therefore very pleased to have agreed to this contract.
+On 1 February 2016, Manchester City confirmed Pellegrini would be leaving in June, at the end of his original contract, and that Pep Guardiola would be taking over for the 2016–17 season. Pellegrini left Manchester City with the fifth-highest win percentage in Premier League history.
+
+
+=== Hebei China Fortune ===
+On 27 August 2016, Pellegrini was named manager of Chinese Super League club Hebei China Fortune, replacing Li Tie. He took charge of his first match on 10 September 2016 in a home game against Guangzhou Evergrande, which Hebei lost 3–0.
+On 19 May 2018, Hebei China Fortune confirmed Pellegrini had left the club. Pellegrini's last match in charge of Hebei was a 2–1 win over Chongqing Dangdai Lifan.
+
+
+=== West Ham United ===
+
+On 22 May 2018, Premier League club West Ham United appointed Pellegrini as their new manager on a three-year contract. In his first game as West Ham manager, on 12 August, the team lost 4–0 away to Liverpool. His first win with the club came in an EFL Cup match against AFC Wimbledon on 28 August. In the Premier League, having presided over four defeats at the start of the 2018–19 season, Pellegrini oversaw his first win on 16 September with a 3–1 win over Everton. In January 2019, West Ham were knocked out of the FA Cup in the fourth round by Wimbledon, losing 4–2. At the time Wimbledon were five points adrift at the bottom of League One and playing in the fourth round for the first time in the club’s history. West Ham finished in 10th position in the Premier League in Pellegrini's first season in charge; their first top-ten finish since 2016.
+West Ham broke their transfer record twice under Pellegrini, paying £36 million for Felipe Anderson in 2018 and £45 million for striker Sebastien Haller in 2019. They spent £155 million in transfer fees while he was in charge, including £71 million in the summer before the 2019-20 season. However, in the first Premier League game of the season, Pellegrini suffered a heavy 5–0 defeat against his former club, Manchester City. In September 2019, they were knocked out from the EFL Cup, losing 4–0 to Oxford United of League One. He was sacked by the club on 28 December 2019 after a 2–1 home loss to Leicester City, their fourth-straight home defeat, with the club in 17th place and having won only five league games all season. His time at West Ham saw a win rate of 38.98% of all games played.
+
+
+=== Real Betis ===
+On 9 July 2020, it was announced that Pellegrini would become the manager of Real Betis in La Liga ahead of the 2020–21 season, replacing Alexis Trujillo who had served as an interim coach following the dismissal of Rubi the previous month. 
+Under Pellegrini, Real Betis has achieved historic records for the club. They have qualified for European competition five seasons in a row, four for the UEFA Europa League and one for the UEFA Conference League, in which they reached a European final for the first time in Betis history in 2025. Betis secured their first trophy in 17 years after beating Valencia on penalties in the 2022 Copa del Rey final, this was also Pellegrini's first major trophy in Spain after 13 years of managing in the country.
+On 27 November 2025, Pellegrini extended his contract with Real Betis until 2028, with an exit clause allowing him to leave to manage the Chilean national team. In the 2025–26 season, he guided the club to a fifth-place finish in La Liga, securing qualification for the Champions League for only the second time in their history, following the 2005–06 season.
+
+
+== Style of management ==
+Pellegrini has been roundly praised throughout his career for his attacking managerial style, calm demeanor and excellent man management. Such was Manchester City's ruthlessness in front of goal from all angles – intricate passing moves, crosses, solo-runs and set pieces – The Daily Telegraph likened City's style to "death by beautiful geometry".
+
+
+== Personal life ==
+His son, Manuel Pellegrini Pucci, is a traumatologist who works in the medical staff of Audax Italiano since 2022. As of 26 September 2022, he was under investigation by HMRC for tax evasion. The amount claimed by HMRC is £816,579.80.
+
+
+== Managerial statistics ==
+As of match played 15 December 2026
+
+
+== Honours ==
+
+
+=== Player ===
+Universidad de Chile
+
+Copa Chile: 1979
+
+
+=== Manager ===
+
+Universidad Católica
+
+Copa Chile: 1995
+Copa Interamericana: 1993
+LDU Quito
+
+Serie A: 1999
+San Lorenzo
+
+Primera División: 2000–01
+Copa Mercosur: 2001
+River Plate
+
+Primera División: 2002–03
+Villarreal
+
+UEFA Intertoto Cup: 2004
+Manchester City
+
+Premier League: 2013–14
+Football League Cup: 2013–14, 2015–16
+Real Betis
+
+Copa del Rey: 2021–22
+UEFA Conference League runner-up: 2024–25
+Individual
+
+Miguel Muñoz Trophy: 2007–08, 2021–22
+Premier League Manager of the Month: December 2013, January 2014, December 2014, August 2015
+La Liga Manager of the Month: March 2025, February 2026
+Málaga Provincial Council: Gold Shield
+
+
+== See also ==
+List of English football championship winning managers
+List of football managers with the most matches
+List of one-club men
+
+
+== References ==
+
+
+== External links ==
+
+Manuel Pellegrini manager profile at BDFutbol
+
+### Málaga CF (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/M%C3%A1laga_CF
+
+ División in the 2025–26 season.
+They won the UEFA Intertoto Cup in 2002 and qualified for the following season's UEFA Cup, reaching the quarter-final stages. They also qualified for the 2012–13 UEFA Champions League, where they were quarter-finalists. Since June 2010, the owner of the club has been Qatari investor Abdullah bin Nasser Al Thani, who since July 2026 has been wanted under an international arrest warrant for charges including misappropriation of club funds. Jose Maria Muñoz became the court-appointed administrator of the club in 2020.
+
+
+== History ==
+
+
+=== Club Atlético Malagueño ===
+
+Málaga's history traces back to CD Málaga, a club founded in 1904. Club Atlético Malagueño was founded on 25 May 1948 as a former reserve team of CD Málaga, after the club absorbed CD Santo Tomás with the purpose of establishing a reserve team, it took over as Málaga's main team.
+Club Atlético Malagueño and CD Málaga had found themselves together in the 1959–60 Tercera División after CD Málaga was relegated at the end of the 1958–59 Segunda División. As a reserve team, the former should have been relegated to regional competition. To avoid this, they separated from their parent club and registered as an independent club within the Royal Spanish Football Federation. That move made it possible for CA Malagueño to survive after CD Málaga suspended operations.
+The 1992–93 season saw CA Malagueño playing in Tercera División Group 9. After a successful campaign, the club was promoted to the Segunda División B. The following season, however, the club was relegated again and, were in danger of folding due to financial struggles.
+
+
+=== Name change to Málaga CF ===
+On 19 December 1993, in a referendum, the club's members voted in favour of changing names and, on 29 June 1994, CA Malagueño changed their name to Málaga Club de Fútbol S.A.D.
+In the early 2000s, Málaga had a roster of talented young players and a modern stadium. Although they never pushed for a Champions League place, under manager Joaquín Peiro the club won trophies and was promoted to a higher division.
+They made a solitary appearance in the UEFA Intertoto Cup in 2002, clinching their only official trophy by beating Gent, Willem II and Villarreal. Málaga's run in the UEFA Cup was something of an overachievement, and ended in a defeat on penalties in the quarter-finals to Boavista, after beating Željezničar Sarajevo (who had been eliminated from the Champions League by Newcastle United), Amica Wronki, Leeds United (after a 2–1 win at Elland Road, courtesy of two Julio Dely Valdés goals) and AEK Athens.
+After Peiró's retirement, a mass exodus slowly started. Darío Silva, Kiki Musampa, Dely Valdés and Pedro Contreras all left the club. Juande Ramos took over as coach and oversaw a 5–1 home thrashing of Barcelona, the club's biggest victory against the Catalan giants, with a hat-trick from loanee Salva Ballesta, who would end up missing out on the Pichichi Trophy by just two goals. Ramos, however, left for the Sevilla and Gregorio Manzano took charge.
+
+
+=== Slow decline and financial issues ===
+
+Despite steering Málaga to their second consecutive tenth-placed finish, Manzano could not prevent a lackluster side from being relegated, and they finished at the bottom of the league with a paltry 24 points to their name.
+Málaga began the new second division season well. However, their form dipped dramatically and for two of the remaining six weeks were in the relegation zone. Málaga managed to address this situation and survived their first Segunda season.
+The 2007–08 Segunda División also began impressively, with seven straight victories. Málaga seemed to be on track for promotion but, after another slump in form, they were overtaken as leaders by Numancia. They needed a victory in their final game, at home to Tenerife, to assure promotion. Two goals from Antonio Hidalgo secured a 2–1 triumph and Málaga returned to the top flight as runners-up.
+
+
+=== Abdullah Al Thani era (2010–2020) ===
+
+Due to the club's economic problems, then-president Fernando Sanz entered conversations with sheikh Abdullah ben Nasser Al Thani to launch an ambitious project. On 11 June 2010, after a week of negotiations, Al Thani became the entity's new owner, being named president on 28 July in the members' meeting.
+On 28 June 2010, Jesualdo Ferreira was appointed as coach and Moayad Shatat was appointed as vice president and general manager. Following this prominent players like Salomón Rondón and Eliseu were signed. In November, however, Jesualdo was fired because he had not obtained the desired performance, leaving the club in the relegation zone. Later, Shatat confirmed Manuel Pellegrini as coach.
+With "The Caretaker" in charge, it was decided to discard players of the squad and strengthen with players like centre back Martín Demichelis and midfielder Júlio Baptista. A record five consecutive La Liga wins, alongside a draw against Athletic Bilbao at San Mamés at the start of January 2011, helped the team maintain momentum in the league, finishing the 2010–11 season in 11th place.
+In preparation for the 2011–12 season, the club signed with Nike as supplier of the club's kits. Málaga also reached a collaboration agreement with UNESCO, which became the principal sponsor of the club's kit. The more prominent signings of that season were the Dutchman Ruud van Nistelrooy, the ex-Lyon French midfielder, Jérémy Toulalan, and the most expensive signing in the club's history, Santi Cazorla, who arrived from Villarreal in a €21 million deal. Other less prominent players like Isco, former Spanish international midfielder Joaquín and left back Nacho Monreal, were key in the successful season which followed. For the first time in its history, the club qualified for the Champions League after finishing the 2011–12 La Liga campaign in fourth.
+In the Champions League, Málaga were paired with Italian giants Milan and reigning Belgian and Russian champions Anderlecht and Zenit Saint Petersburg, respectively. Málaga made it out of the group stage unbeaten, winning their matches against all three clubs. In the round of 16, the team drew Portuguese champions Porto, losing the first away game 1–0 while winning at home 2–0, advancing to the quarter-finals. In a highly anticipated tie against German champions Borussia Dortmund, the home game ended 0–0, leaving Malagauistas with a reasonable chance to advance on the back of a draw in the away fixture. In a second leg marked by controversial referee decisions, the scoreboard showed 1–2 at the 90 minute mark, seemingly ensuring Málaga's place in the semi-finals, but two late goals by Marco Reus (90+1st minute) and Felipe Santana (90+3rd minute) turned the table in favour of the home team. Immediately after the elimination, club president Abdullah ben Nasser Al Thani announced a formal complaint would be filed with UEFA and FIFA.
+The following season, Málaga was banned by UEFA, along with other clubs for its debts.  In a statement the agency declared that the club would be excluded from a subsequent competition, for which it would otherwise qualify, in the next four seasons. However, the ban was eventually downgraded to one season and the club was excluded from the 2013–14 Europa League.
+
+In the summer of 2013, Isco was sold to Real Madrid, Joaquín to Fiorentina and midfielder Jérémy Toulalan to Monaco. The manager also changed, with Bernd Schuster taking over from Manuel Pellegrini.
+
+Following 2013, Málaga encountered a steady decline that would result in them finishing in a lower position in the league each year.  On 19 April 2018, Málaga faced Levante U.D. hoping to end their run of ten consecutive defeats that left them placed 20th in LaLiga. However, fate took a turn for the worse and Málaga conceded a goal to Levante's Emmanuel Boateng in stoppage time to see the final score at 0–1. This loss meant that Málaga would be relegated to the Segunda División, ending a run of ten consecutive seasons in the top flight.
+In 2019, Málaga came close to being promoted to La Liga, finishing third in the Segunda División, but was eliminated in the first round of the play-offs by Deportivo de La Coruña. For the 2019–20 Segunda División season, Víctor Sánchez del Amo continued as coach.
+In February 2020, a Spanish judge ruled that Abdullah Al Thani was to be excluded from management and control of Málaga, citing irregularities, and Jose Maria Muñoz became the court-appointed administrator of the club. In the following years, Al Thani failed to appear in court, and investigations stalled. Eventually, in April 2026, the Provincial Court of Málaga issued an arrest warrant for Abdullah and a few other members of the Qatari royal family, with charges including misappropriation of funds and imposing abusive agreements. Club funds were allegedly used by the family as "a personal piggy bank", siphoned off "to finance an incredibly lavish lifestyle". After continued non-compliance, a Spanish judge upgraded the judicial pressure to an international arrest warrant which spans 29 European countries within the Schengen Area and can also be executed in countries that hold extradition treaties with Spain, being a
+
+### Marco Reus (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Marco_Reus
+
+ly had a buy-out clause of €18 million. Reus mentioned that his role model was Tomáš Rosický, who played for Borussia Dortmund, Reus' city of birth and former club.
+
+
+=== Borussia Dortmund ===
+
+
+==== 2012–13 season ====
+On 4 January 2012, Reus signed with his former club Borussia Dortmund for a €17.1 million transfer fee on a five-year deal. He spoke about his transfer saying, "I've made the decision to take the next step forward in the coming season. I'd like to play for a club who can challenge for the league title and guarantee me Champions League football. I see this chance in Dortmund." Reus officially re-joined Dortmund on 1 July, keeping his shirt number 11 from Gladbach days.
+In his league debut with Dortmund on 24 August, he scored a goal as his new side completed a 2–1 win over Werder Bremen. On 29 September, Reus scored two goals for Dortmund in a 5–0 rout of his former club Mönchengladbach, pushing the champions to the top of the Bundesliga table through six games.
+On 3 October, in Reus' second ever Champions League appearance, he opened the scoring as Dortmund earned a 1–1 draw away to Manchester City. He then opened the scoring for the German champions in their 2–2 draw with Real Madrid at the Santiago Bernabéu Stadium on 6 November, netting on a spectacular volley against Iker Casillas, after a kick-down from teammate Robert Lewandowski. In Dortmund's following Champions League match, on 21 November, Reus scored Dortmund's first goal in a 4–1 victory over Ajax at the Amsterdam Arena, securing qualification for the Round of 16 as Group D winners.
+On 16 February 2013, Reus scored a hat-trick, netting all the goals in Dortmund's thumping of Hessian side Eintracht Frankfurt.  On 9 April 2013, Reus scored an injury time goal which was a vital one in the stunning injury time comeback against Malaga in the quarter-final second leg of the UEFA Champions League. Dortmund won the match by 3–2 and progressed on to the next round where they defeated Real Madrid 4–3 on aggregate to reach the final. On 11 May, Reus scored a late brace against VfL Wolfsburg to help Dortmund draw the match after being two goals down. In the final against Bayern Munich at Wembley Stadium, he managed to earn a penalty for Dortmund after he was fouled by Dante, which İlkay Gündoğan managed to score from the penalty, but Bayern went to win the trophy due to a late goal by Arjen Robben.
+
+
+==== 2013–14 season ====
+
+On 27 July 2013, in the 2013 DFL-Supercup against Bayern Munich, Reus netted the game's opening goal and later rounded off the scoring, as Borussia Dortmund claimed a 4–2 victory to lift the trophy. On 18 August, Reus converted a penalty kick which rounded off the scoring as Dortmund defeated Eintracht Braunschweig 2–1 at the Signal Iduna Park in the second game of Dortmund's 2013–14 league campaign. He then scored a brace against SC Freiburg, one from the penalty spot, and started the season hitting impressive form. Reus had confirmed he would be Dortmund's penalty taker for the season, though despite winning a penalty against 1860 Munich in the DFB Pokal, he allowed teammate Pierre-Emerick Aubameyang in taking the penalty which propelled the Borussia-based club into the next round of the competition. On 1 November, Reus scored a goal for Dortmund in a 6–1 league win against VfB Stuttgart.
+On 25 February 2014, Reus scored a goal in a 4–2 win for Dortmund against Zenit Saint Petersburg in the first leg of the round of 16 in the UEFA Champions League. On 29 March, he then scored a hat-trick in a 3–2 win for Dortmund against Stuttgart in the Bundesliga. On 8 April, Reus scored twice in Dortmund's second leg 2–0 win against Real Madrid, though Dortmund were eventually knocked out of the competition after losing 3–2 on aggregate. Reus finished the season with 23 goals and 18 assists in all competitions.
+
+
+==== 2014–15 season ====
+
+At the beginning of the season, Reus was not part of the squad that won the 2014 DFL-Supercup with 2–0 over Bayern Munich, due to the lack of fitness after having returned from a partial tear of the syndesmosis.
+In the second match of the 2014–15 Bundesliga against FC Augsburg, Reus scored one goal and helped set up another. Dortmund went to win the match by 3–2. In September 2014, he was diagnosed with an ankle injury. On 22 October, having returned from injury, Reus contributed a goal and assist in their 4–0 Champions League group stage away win against Galatasaray. On 1 November, he scored the only goal for Dortmund in their 2–1 away loss against their rivals Bayern Munich.
+Despite prior injury concerns, Reus started Dortmund's match away to SC Paderborn on 22 November and scored to put them 2–0 up. He was stretchered off in the second half, however, after which Paderborn equalised for a final score of 2–2. The injury ruled him out until January 2015. On 10 February, Reus signed a contract extension with Dortmund, keeping him at the club until 2019. With Dortmund he would reach the DFB-Pokal final, after a victory on penalties against Bayern in the semis. Reus and his team would lose 3–1 against league runner-up Wolfsburg at Olympiastadion, failing to win his third final with the club and thus his first major trophy. 
+
+
+==== 2015–16 season ====
+On 5 August 2015, Reus scored a goal in Borussia Dortmund's 5–0 win against Wolfsberger AC to advance into the 2015–16 Europa League play-off round. On 15 August, he then opened the 2015–16 league campaign with a goal and an assist in a 4–0 home win against his former club Borussia Mönchengladbach. On 28 August, he scored a hat-trick in their 7–2 home win against Odds BK to qualify for the 2015–16 UEFA Europa League. Reus and Dortmund would be knocked out of the Europa League in April 2016 by Liverpool in the quarterfinals, in a late 4–3 loss (5–4 on aggregate) at Anfield, in which he scored in the 57th minute to make it 3–1 (4–2 on aggregate), after leading the second leg match twice by a two goal difference, failing to qualify for the semi-final of the competition. 
+On 20 April 2016, Reus was one of three goalscorers as Borussia won 3–0 away at Hertha BSC in the semi-final of the DFB-Pokal. He finished the 2015–16 season with total of 23 goals and 8 assists in 43 appearances. Around this time, Reus became part of a collaboration between the German Football Association and The LEGO Group, who in May 2016 released a Europe-exclusive collectible minifigure series, with Reus featured as the thirteenth of sixteen minifigures in the collection.
+
+
+==== 2016–17 season ====
+After being sidelined due to injury, Reus made his return on 22 November 2016. He scored twice and assisted once in a historic 8–4 Champions league group stage win against Legia Warsaw. Reus took the game ball for it was originally a hat-trick game by him, as he also assisted an own-goal deflected by Warsaw player Jakub Rzeźniczak, which was supposed to be a shot on the goal. On 3 December, he assisted three goals in their 4–1 win against his former club Borussia Mönchengladbach. Four days later, Reus scored the late equaliser in a 2–2 draw against Real Madrid; Dortmund subsequently advanced to the round 16 as the winners of Group F, ahead of Madrid. On 19 April 2017, Reus scored in the delayed second leg Champions League quarterfinals match in a 3–1 (6–3 on aggregate) loss against AS Monaco, failing to qualify for the final four of the competition, after having been attacked in a team bus assassination a week prior.
+During the 2017 DFB-Pokal Final, Reus suffered a partial cruciate ligament tear and was substituted at halftime. Dortmund went on to win the match, giving Reus his first major trophy. The initial prognosis suggested that he would miss "several" months.
+
+
+==== 2017–18 season ====
+
+On 10 February 2018, Reus recovered from the ligament damage and made his return against Hamburg in the Bundesliga. Reus scored his first goal since his return from injury and the only goal in the match against his former club Borussia Mönchengladbach in a 1–0 victory. Reus scored Dortmund's only goal in two consecutive matches against Augsburg and RB Leipzig in which both the matches ended in a 1–1 draw. On 9 March, Reus extended his contract with the club until 30 June 2023. On 21 April, Reus scored twice in a 4–0 win over Bayer Leverkusen, where he also missed a penalty. On 29 April, Reus scored a 19th-minute goal in Dortmund's 1–1 draw with Werder Bremen. On 12 May, Reus scored the only goal for the team in Dortmund's 3–1 loss to Hoffenheim. Reus finished the season with 7 goals in 15 appearances in all competitions.
+
+
+==== 2018–19 season ====
+Prior to the start of the 2018–19 season, Reus was made club captain by incoming coach Lucien Favre, who also used to be his coach during his time at Mönchengladbach. On 21 August 2018, Reus scored the winning goal in extra time to help his side earn a 2–1 victory over SpVgg Greuther Fürth in the DFB-Pokal first round match. Reus scored a 90th-minute goal which was his 100th Bundesliga goal as Dortmund defeated RB Leipzig with a 4–1 victory. On 27 September, he scored two goals including his 100th goal for Borussia Dortmund across all competitions in a 7–0 victory over 1. FC Nü
+
+### Robert Lewandowski (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/Robert_Lewandowski
+
+wski finished as the DFB-Pokal's top goalscorer, with seven goals from six games.
+
+
+==== 2012–2014: Champions League runner-up and league top goalscorer ====
+
+On 12 August 2012, Lewandowski began the 2012–13 season by scoring in the 1–2 2012 DFL-Supercup defeat to Bayern Munich. He made his first appearance of the 2012–13 Bundesliga campaign in Dortmund's 2–1 victory over Werder Bremen on the opening day of the season.
+He netted his first goal in a 3–0 victory over Bayer Leverkusen on 15 September 2012, extending Dortmund's run to 31 games unbeaten and moved the club into third in the Bundesliga. Three days later, in the club's first Champions League game of the season, Lewandowski scored an 87th-minute winner to defeat Ajax, 1–0. He set club's new record of the longest scoring streak, having scored in 12 consecutive league games, surpassing Friedhelm Konietzka's record from 1964–65 season.
+On 9 February 2013, he opened the scoring in a home match against Hamburg, but was sent off in the 31st minute for a foul on Per Ciljan Skjelbred and Dortmund lost 4–1. According to Borussia Dortmund director Michael Zorc, speaking in February 2013, Lewandowski would not be renewing his contract with the club, and would leave either in the summer of 2013 or after the 2013–14 season. On 27 February, Lewandowski played in his side's 1–0 defeat to Bayern Munich in the 2012–13 DFB-Pokal quarter final. On 24 April, Lewandowski became the first player to score four goals in a Champions League semi-final as Borussia Dortmund defeated Spanish champions Real Madrid 4–1 in the first leg at Dortmund's Signal Iduna Park. On 25 May, he played in the 2013 UEFA Champions League Final in which Borussia Dortmund were defeated 1–2 by Bayern Munich. He finished the 2012–13 season with 24 league goals, one goal short of the Bundesliga's top scorer, Bayer Leverkusen's Stefan Kießling.
+
+On 27 July 2013, Lewandowski won the 2013 DFL-Supercup with Dortmund, 4–2, against Bayern Munich. He scored his first goal of the season in Dortmund's 4–0 win over Augsburg in the club's opening Bundesliga match on 10 August. On 1 November, he scored his only hat-trick of the season in a 6–1 Bundesliga win against Stuttgart.
+On 25 February 2014, Lewandowski scored twice in the Champions League round of 16 first leg against Zenit Saint Petersburg, becoming Dortmund's overall top scorer in European competition, surpassing Stéphane Chapuisat's 16 goals.
+He scored his 100th goal for the club on his 182nd appearance, as Dortmund defeated VfL Wolfsburg 2–0 in the semi-finals of the 2013–14 DFB-Pokal on 15 April, and revealed a shirt with the number 100 during celebration.
+Lewandowski ended the 2013–14 season as the top goalscorer in the Bundesliga with 20 goals, which earned him the Torjägerkanone. He also scored six goals in the Champions League, as Dortmund reached the quarter-finals. During the second leg of the round of 16 match between Borussia Dortmund and Zenit, Lewandowski received a second yellow card, which resulted in his suspension for the first leg of the quarter-final against Real Madrid.
+Lewandowski played his final match for Dortmund in the 2014 DFB-Pokal Final against Bayern Munich on 17 May. Head coach Jürgen Klopp had excused him from some training ahead of the final due to injury concerns; although Lewandowski played all 120 minutes of the final, Dortmund lost, 0–2. He finished the season with 28 goals in 48 matches.
+
+
+=== Bayern Munich ===
+In November 2013, Lewandowski confirmed he would sign a pre-contractual agreement for Borussia Dortmund's rivals Bayern Munich, which officially happened on 4 January 2014, when he signed a five-year contract beginning at the start of the 2014–15 season. Lewandowski was officially presented as a Bayern Munich player on 9 July 2014.
+
+
+==== 2014–2015: Third Bundesliga title ====
+
+Pre-season started on 9 July 2014 at which time he was presented. He made his pre–season debut against MSV Duisburg on 21 July, scoring a goal in the process. On 6 August, he opened the scoring as Bayern contested the 2014 MLS All-Star Game at the Providence Park in Portland, Oregon, eventually losing 1–2.
+He made his competitive debut for his new club in a 0–2 loss to Borussia Dortmund in the 2014 DFL-Supercup on 13 August 2014, and scored his first goal in a 1–1 draw against Schalke 04 in his second league match on 30 August. On 21 October, Lewandowski scored his first Champions League goal for Bayern Munich in a 7–1 away win against Roma. On 1 November, in his first league match against Dortmund, Lewandowski scored in a 2–1 win which put Bayern four points clear at the top of the table while leaving his former club in a relegation play-off place. In his third match of the season against Dortmund on 4 April 2015, Lewandowski scored in the 36th minute in a 1–0 win, after Dortmund's goalkeeper Roman Weidenfeller "parried" Thomas Müller's shot.
+On 21 February 2015, Lewandowski scored twice in Bayern's 6–0 win away at Paderborn, his second goal of the game was his 10th of the league season. He scored twice in the first half on 21 April as Bayern overturned a deficit from the first leg to defeat Porto 7–4 on aggregate and advance to the semi-finals of the Champions League. Five days later, after VfL Wolfsburg lost to Borussia Mönchengladbach, Bayern won the Bundesliga title. He scored again on 28 April, opening a 1–1 draw in the DFB-Pokal semi-final against Dortmund, but was later involved in a mid-air collision with Mitchell Langerak in the 116th minute of extra time. The game ended in Bayern's elimination via a penalty shoot-out (0–2), and, unusually, none of the four attempts were converted by the Munich side, at their own stadium. Although Lewandowski stayed until the end of the match, he didn't participate in the shootout; and tests later confirmed that he had fractured jaw and nose bone, and had a concussion, ruling him out for approximately one week. On 12 May, playing in a protective mask, he curled in at the 59th minute in his team's 3–2 home victory against eventual winners Barcelona in the Champions League semifinal second leg, albeit they were eliminated by an aggregate score of 3–5. With 17 goals in 31 games, Lewandowski was joint-second highest scorer of the Bundesliga season alongside teammate Arjen Robben, behind Eintracht Frankfurt's Alexander Meier. He finished the season with 25 goals in 49 appearances.
+
+
+==== 2015–2017: Domestic success, Torjägerkanone, and 100 Bayern goals ====
+
+Lewandowski's second season began with the 2015 DFL-Supercup on 1 August, with Bayern losing in a penalty shootout away to VfL Wolfsburg; he had been substituted in the 72nd minute for Rafinha. Eight days later in the DFB-Pokal first round match, he scored the last goal in a 3–1 win against Oberliga Baden-Württemberg club Nöttingen. On 14 August, in the opening match of the new Bundesliga season, he scored the second goal of a 5–0 win over Hamburg.
+On 22 September 2015, Lewandowski set a Bundesliga record by coming on as a substitute with Bayern trailing 0–1 to Wolfsburg and scoring five goals in 8 minutes and 59 seconds, the fastest by any player in Bundesliga history, to take a 5–1 lead. He also set Bundesliga records for the fastest hat-trick (three goals in four minutes), and most goals scored by a substitute (five). Lewandowski's five goals in nine minutes was also the fastest in any major European football league since Opta began keeping records, and it ended Wolfsburg's 14-match unbeaten run. He was awarded four certificates by Guinness World Records for this feat.
+Four days later, he scored twice in a 3–0 win at Mainz, the first goal being his 100th Bundesliga goal on his 168th appearance, a league record for a foreign player. He also reached 10 goals in the opening 7 matches with this brace, a feat only achieved before by Gerd Müller. On 29 September, he scored a Champions League hat-trick in a 5–0 win over Dinamo Zagreb, putting him on ten goals in three games in a week. He added two in a 5–1 rout of Dortmund five days later, to total 12 goals in his last four appearances. On 24 October, Lewandowski scored in a 4–0 home win over Köln, a result which made Bayern the first Bundesliga team ever to win all 10 of their opening games of a season. The victory in Cologne was also Bayern's 1,000th win in the Bundesliga. On 11 January 2016, he achieved fourth place at the 2015 FIFA Ballon d'Or awards.
+On 19 March 2016, Lewandowski scored the only goal in a 1–0 win against Köln to bring his league total up to 25 goals; a new personal best. He had scored 24 goals for Borussia Dortmund during the 2012–13 season. He also started Bayern's comeback with a 73rd-minute header in the second leg of the round of 16 on 16 March, after trailing 0–2 home to Juventus, which Munich eventually won 4–2 after extra time, and 6–4 on aggregate. His goal against Atlético Madrid on 3 May in the second leg of Bayern's Champions League semifinal exit saw him end the season's competition with nine goals.
+On 7 May 2016, Lewandowski scored both goals for Bayern in a 2–1 win at Ingolstadt to confirm the Bavarian club as champions of Germany for the fourth consecutive season. A week later, h
+
+### Roman Weidenfeller (de, abgerufen 2026-12-18)
+URL: https://de.wikipedia.org/wiki/Roman_Weidenfeller
+
+ller mit Borussia Dortmund zum zweiten Mal in seiner Karriere Deutscher Meister, am 12. Mai 2012 außerdem DFB-Pokalsieger. Die Mannschaft schlug den FC Bayern München im Finale mit 5:2.
+In der Saison 2012/13 wurde Weidenfeller besonders in der Champions League für seine Leistungen gelobt, die dazu beigetragen hatten, dass Borussia Dortmund ins Finale eingezogen war. Am 25. Mai 2013 unterlag er mit seiner Mannschaft im Finale dem nationalen Konkurrenten FC Bayern München im ersten rein deutschen Finale dieses Wettbewerbs mit 1:2.
+Weidenfeller bestritt am 1. November 2013 beim 6:1-Sieg im Heimspiel gegen den VfB Stuttgart sein 300. Bundesligaspiel.
+
+In der Saison 2014/15 zeigte Weidenfeller schwankende Leistungen, während die Borussia erstmals seit Jahren aus der Bundesligaspitze und sogar bis in den Abstiegskampf abrutschte. Gegen Ende der Hinrunde verlor er zwischenzeitlich seinen Stammplatz an den Australier Mitchell Langerak. Zur Rückrunde wurde er wieder konstant im Tor aufgeboten, u. a. da Langerak an der im Frühjahr stattfindenden Asienmeisterschaft teilnahm. Im Saisonendspurt musste er, während der BVB eine Aufholjagd bis auf einen Europa-League-Startplatz vollendete, wiederum auf der Bank Platz nehmen. Nach einem Einsatz im letzten Saisonspiel gegen Werder Bremen wurde ihm, wie erwartet, im DFB-Pokal-Finale, das 1:3 gegen den VfL Wolfsburg verloren ging, Langerak vorgezogen.
+Nachdem zunächst über eine Etablierung Langeraks und einen Zweikampf mit Weidenfeller spekuliert worden war, verpflichtete Borussia Dortmund unter dem neuen Trainer Thomas Tuchel den Schweizer Torhüter Roman Bürki vom abgestiegenen SC Freiburg. Kurz danach wechselte Langerak zum VfB Stuttgart, und es kam zu einem Duell zwischen Weidenfeller und Bürki. In der Vorbereitungsphase war lange unklar, wen Tuchel im Tor aufbieten würde. In der Qualifikation zur Europa League bekamen beide je einen Einsatz. Schließlich musste Weidenfeller das erste Bundesligaspiel der neuen Saison gegen Borussia Mönchengladbach von der Ersatzbank aus verfolgen. Tuchel erklärte, dass Weidenfeller dafür die internationalen Pokalspiele spielen werde. Seinen ersten Bundesligaeinsatz in der Saison 2015/16 absolvierte Weidenfeller beim 2:0-Auswärtssieg am 24. Spieltag gegen SV Darmstadt 98, als er den erkrankten Bürki vertrat. Am 27. Mai 2017 gewann Weidenfeller mit dem BVB zum zweiten Mal in seiner Karriere den DFB-Pokal. Im Finale gegen Eintracht Frankfurt (2:1) war er Ersatztorwart, zuvor hatte Weidenfeller in den ersten beiden Runden des Wettbewerbs gegen Eintracht Trier (3:0) und den 1. FC Union Berlin (4:1 n. E.) zwischen den Pfosten gestanden.
+Am 9. Mai 2017 verlängerte er seine Vertragslaufzeit beim BVB bis zum 30. Juni 2018. Zum Ende der Saison 2017/18 beendete er nach seiner Einwechslung für Stammtorhüter Bürki am 34. Spieltag seine aktive Karriere, wird aber in anderer Funktion weiterhin beim BVB tätig sein.
+Sein Abschiedsspiel fand am 7. September 2018 vor über 70.000 Zuschauern im Westfalenstadion statt.
+
+
+=== Nationalmannschaft ===
+Sein Debüt in einer DFB-Auswahl gab Weidenfeller am 3. April 1997 in Weinheim bei der 0:1-Niederlage der U-16-Nationalmannschaft gegen die Auswahl der Türkei. Vier Monate darauf absolvierte er am 10. August in Oberhaching, beim 5:1-Sieg gegen die Auswahl des Omans, und am 22. August in Hard, beim 5:2-Sieg gegen die Auswahl Österreichs, seine ersten zwei Länderspiele für die U-17-Nationalmannschaft.
+Im gleichen Jahr bestritt Weidenfeller fünf von sechs Turnierspielen bei der U-17-Weltmeisterschaft in Ägypten und belegte mit der deutschen Mannschaft den vierten Platz. Er wurde dabei als bester Torhüter des Turniers in das All-Star-Team berufen. Sein letztes Länderspiel für diese Auswahlmannschaft bestritt er am 25. November 1997 in Gera beim 1:1-Unentschieden gegen die Auswahl Frankreichs. Ferner kam er zwischen 1999 und 2001 zu drei Länderspielen für die U-21-Nationalmannschaft und im Jahr 2005, seit kurzem Stammtorhüter bei Borussia Dortmund, im Alter von 25 Jahren zu einem Länderspiel für die Perspektivmannschaft Team 2006.
+
+In den folgenden Jahren blieb eine Nominierung für die A-Nationalmannschaft lange aus, bis Bundestrainer Joachim Löw Weidenfeller am 8. November 2013, infolge seiner starken Leistungen auf internationaler Ebene in der Champions League, mittlerweile 33-jährig, kurz vor der anstehenden WM erstmals für die deutsche Nationalmannschaft nominierte. Nach einer Partie auf der Bank gegen Italien kam er am 19. November 2013 beim 1:0-Sieg gegen die Auswahl Englands im Wembley-Stadion über die volle Spielzeit zu seinem Debüt. Mit 33 Jahren und 105 Tagen löste er Toni Turek als ältesten Torhüter beim Debüt ab und ist insgesamt der sechstälteste Nationalspieler beim Debüt. Danach nahm er mit der Nationalelf an der Weltmeisterschaft 2014 teil und absolvierte in der Vorbereitung zwei Partien. Bei dem Turnier in Brasilien fungierte er neben Ron-Robert Zieler als nicht eingesetzter Ersatztorwart hinter Manuel Neuer und wurde mit der Mannschaft Weltmeister. Sein fünfter und letzter Länderspieleinsatz datiert vom Juni 2015 aus einem EM-Qualifikationsmatch gegen Gibraltar, seinem einzigen Pflichtspieleinsatz für die DFB-Elf.
+
+
+== Nach der Karriere ==
+Seit 2018 ist er Experte für RTL bei den Spielen der UEFA Europa League.
+Am 1. Januar 2020 hatte er einen Gastauftritt in der Fernsehsendung Das Traumschiff, in der er einen Torwart bei einem Benefiztorschießen spielte.
+Weidenfeller ist CDU-Mitglied. Am dritten Triell zur Bundestagswahl 2021 nahm er als Mitglied des Unterstützerteams von Armin Laschet, des Kanzlerkandidaten der CDU/CSU, teil. Auch bei der Bundestagswahl 2025 unterstützte er öffentlich die CDU.
+Weiterhin ist er als Markenbotschafter für den BVB tätig, betreut nationale und internationale Sponsoren und war Botschafter der Stadt Dortmund während der Fußball-Europameisterschaft 2024. Außerdem ist er für den Fernsehsender Sky und den Sportartikelhersteller Puma tätig. Daneben absolviert er ein Management-Studium beim DFB und der DFL.
+
+
+== Titel und Auszeichnungen ==
+
+Nationalmannschaft
+Weltmeister: 2014 (ohne Einsatz)
+Borussia Dortmund
+Deutscher Meister (2): 2011, 2012
+Deutscher Pokalsieger (2): 2012, 2017
+Deutscher Supercupsieger: 2013, 2014
+
+
+=== Auszeichnungen ===
+Die weiße Weste: 2009, 2011
+Fußballer des Monats: 03/2005, 05/2005
+Fußballspruch des Jahres: 2011 ( „I think we have a grandios Saison gespielt!“)
+Bester Bundesliga-Torwart laut Kicker-Sportmagazin: 2005 (Note 2,58), 2006 (Note 2,65)
+Kicker-Torwart des Jahres: 2005, 2013
+Mannschaft des Jahres: 2011 (als Mitglied von Borussia Dortmund)
+Einstufung als Weltklasse in der Rangliste des deutschen Fußballs: Sommer 2013
+
+
+== Literatur ==
+Interview: Unsere Weltmeister: Roman! und Kevin!, in: Borussia – Dein Mitgliedermagazin, Ausgabe 199 von Dezember 2022, S. 114 ff.
+
+
+== Weblinks ==
+
+Offizielle Internetpräsenz
+Roman Weidenfeller in der Datenbank von weltfussball.de
+Roman Weidenfeller in der Datenbank von fussballdaten.de
+Roman Weidenfeller in der Datenbank von transfermarkt.de
+Roman Weidenfeller in der Datenbank von National-Football-Teams.com (englisch)
+Roman Weidenfeller bei IMDb
+Interview, Focus, 23. März 2013
+
+
+== Einzelnachweise ==
+
+### 2012–13 in German football (en, abgerufen 2026-12-18)
+URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_in_German_football
+
+The 2012–13 season is the 103rd season of competitive football in Germany.
+
+
+== Promotion and relegation ==
+
+
+=== Pre Season ===
+
+
+=== Post Season ===
+
+
+== Retirements ==
+
+
+== National teams ==
+
+
+=== Germany national football team ===
+
+
+==== 2014 FIFA World Cup qualification ====
+
+
+==== Friendlies ====
+
+
+=== Germany women's national football team ===
+
+
+==== UEFA Women's Euro 2013 qualifying ====
+
+
+==== 2013 Algarve Cup ====
+
+
+==== Friendlies ====
+
+
+== League standings ==
+
+
+=== Men ===
+
+
+==== Bundesliga ====
+
+
+==== 2. Bundesliga ====
+
+
+==== 3. Liga ====
+
+
+=== Women ===
+
+
+==== Bundesliga ====
+
+
+==== 2. Bundesliga ====
+
+
+===== North =====
+
+
+===== South =====
+
+
+== German clubs in Europe ==
 
 
 === UEFA Champions League ===
 
 
+==== Play-off round ====
+
+
 ==== Group stage ====
+
+
+===== Group B =====
+
+
+===== Group D =====
+
+
+===== Group F =====
 
 
 ==== Knockout phase ====
@@ -1498,94 +750,40 @@ Updated to match played 25 May 2013Source: Competitions
 ===== Final =====
 
 
-== Squad information ==
+=== UEFA Europa League ===
 
 
-=== Squad and statistics ===
-
-As of 25 May 2013
+==== Third qualifying round ====
 
 
-=== Goal scorers ===
+==== Play-off Round ====
 
 
-=== Transfers ===
+==== Group stage ====
 
 
-==== On loan ====
-
-Note: Flags indicate national team as defined under FIFA eligibility rules; some limited exceptions apply. Players may hold more than one non-FIFA nationality.
-
-For recent transfers, see List of German football transfers summer 2012 and List of German football transfers winter 2011–12.
+===== Group C =====
 
 
-=== Winter transfers ===
+===== Group E =====
 
 
-== Borussia Dortmund II ==
+===== Group K =====
 
 
-== References ==
+===== Group L =====
 
 
-== External links ==
-2012–13 Borussia Dortmund season at Weltfussball.de (in German)
-2012–13 Borussia Dortmund season at kicker.de (in German)
-2012–13 Borussia Dortmund season at Fussballdaten.de (in German)
-
-### 2012–13 Málaga CF season (en, abgerufen 2026-12-18)
-URL: https://en.wikipedia.org/wiki/2012%E2%80%9313_M%C3%A1laga_CF_season
-
-The 2012–13 season was the 81st season in Málaga CF's history and their 32nd season in La Liga, the top division of Spanish football. It covers a period from 1 July 2012 to 30 June 2013.
-During the season, Málaga competed in the UEFA Champions League for the first time in their history.
+==== Knockout phase ====
 
 
-== Players ==
+===== Round of 32 =====
 
 
-=== Squad information ===
-The numbers are established according to the official website:www.malagacf.es and www.lfp.es
-Updated 2 June 2013
+===== Round of 16 =====
 
 
-=== Transfers ===
-
-
-==== In ====
-
-Total expenditure:  €800,000
-
-
-==== Out ====
-
-Total income:  €45,700,000
-
-
-== Club ==
-
-
-=== Coaching staff ===
-
-
-== Competitions ==
-
-
-=== La Liga ===
-
-
-==== League table ====
-
-
-==== Results summary ====
-
-
-==== Results by round ====
-
-
-==== Matches ====
-
-
-=== Copa del Rey ===
+=== UEFA Women's Champions League ===
 
 
 ==== Round of 32 ====
@@ -1597,82 +795,30 @@ Total income:  €45,700,000
 ==== Quarter-finals ====
 
 
-=== UEFA Champions League ===
+==== Semi-finals ====
 
 
-==== Play-off round ====
+==== Final ====
 
 
-==== Group stage ====
+== Managerial changes ==
 
 
-==== Knockout phase ====
+=== Managerial changes ===
 
 
-===== Round of 16 =====
+== Transfers ==
+List of German football transfers summer 2012
 
 
-===== Quarter-finals =====
+== Deaths ==
+19 July 2012 – Hans Nowak, 74, defender for FC Schalke 04, FC Bayern Munich, and Kickers Offenbach and member of the 1962 West Germany World Cup squad.
+11 October 2012 – Helmut Haller, 73, midfielder for FC Augsburg. A German international, Haller played 3 World Cups. Outside Germany, he won almost 200 Serie A caps in Italy.
+22 November 2012 – Raimund Krauth, 59, striker for Karlsruher SC, Eintracht Frankfurt, and FK Pirmasens.
+28 March 2013 – Heinz Patzig, 83, midfielder for Eintracht Braunschweig and others. After his playing career, he worked as Braunschweig's assistant manager for 27 straight seasons.
+7 April 2013 – Hans Jäcker, 80, goalkeeper for Eintracht Braunschweig.
+15 June 2013 – Heinz Flohe, 65, midfielder for 1. FC Köln and TSV 1860 Munich. He was a member of the 1974 World Cup champion West Germany squad as well as the 1976 Euro and 1978 World Cup squads.
+16 June 2013 – Ottmar Walter, 89, forward for 1. FC Kaiserslautern and others. He was a member of the 1954 World Cup champion West Germany squad.
 
 
-== Statistics ==
-
-
-=== Goals ===
-
-Last updated: 2 June 2013
-Source: Match reports in Competitive matches
-
-
-== Pre-season and friendlies ==
-
-
-== See also ==
-2012–13 Copa del Rey
-2012–13 La Liga
-
-
-== References ==
-
-
-== External links ==
-Official website (in English and Spanish)
-
-### Borussia Dortmund (de, abgerufen 2026-12-18)
-URL: https://de.wikipedia.org/wiki/Borussia_Dortmund
-
-erein Richtung Manchester United. Dieser wurde durch Marco Reus von Borussia Mönchengladbach ersetzt, der bereits von 1995 bis 2005 im Nachwuchs der Dortmunder gespielt hatte. In der Champions League 2012/13 überstand der BVB die „Meister- und Todesgruppe“ mit Ajax Amsterdam, Manchester City und Real Madrid und erreichte bereits am vorletzten Spieltag als Gruppensieger das Achtelfinale. Durch Heimsiege gegen Schachtar Donezk, den FC Málaga und Real Madrid erreichte Dortmund nach 16 Jahren wieder das Finale, wobei es gegen Málaga zu einem Herzschlagfinale mit zwei Toren in der Nachspielzeit gekommen war. Das Endspiel verlor die Borussia mit 1:2 gegen den FC Bayern München. Die Bayern waren in den beiden anderen Wettbewerben dafür verantwortlich, dass Borussia Dortmund zum ersten Mal seit drei Jahren ohne Titel blieb: In der Bundesliga reichte es nur zur Vizemeisterschaft, während im Viertelfinale des DFB-Pokals durch ein 0:1 in München ebenfalls Endstation für den BVB war. Als Vizemeister trat der Verein am 27. Juli 2013 im DFL-Supercup gegen den FC Bayern an und sicherte sich mit einem 4:2-Sieg dessen ersten Gewinn seit 1996 und wurde zusammen mit dem FC Bayern wieder Rekordsieger. Außerdem war die Borussia dadurch die einzige Mannschaft, die den Bayern auf nationaler Ebene im Jahr 2013 eine Niederlage beibringen konnte. In der Saison 2013/14 gewannen die Dortmunder zum ersten Mal in ihrer Bundesliga-Geschichte jedes der ersten fünf Spiele. Außerdem wurde am 3. November 2013 mit dem sechsten Heimsieg in Folge ein Rekord aus der Saison 2003/04 eingestellt. Trotz des starken Auftakts mit der Tabellenführung über einige Spieltage, belegten die Dortmunder zur Winterpause den vierten Platz. In der Rückrunde steigerte sich die Mannschaft und wurde letztlich wieder Vizemeister.
-
-In der Jahreshauptversammlung 2013 meldete der BVB, dass sowohl der Verein als auch die KGaA schuldenfrei sind. Die börsennotierte Gesellschaft hatte im Geschäftsjahr 2012/13 einen Gewinn von 53,3 Millionen Euro gemacht, sodass seitdem die Guthaben die Verbindlichkeiten übersteigen.
-Dank der Vizemeisterschaft qualifizierte sich der Verein für den DFL-Supercup 2014 gegen den FC Bayern. Durch den 2:0-Sieg im eigenen Stadion wurde der BVB zum alleinigen Rekordsieger des Wettbewerbs.
-
-Die Saison 2014/15 lief für den BVB – nach vier Jahren als Meister oder Vizemeister – weniger erfolgreich. Am ersten Spieltag kassierte der BVB bei der 0:2-Heimpleite gegen Bayer 04 Leverkusen bereits nach neun Sekunden von Karim Bellarabi das bis dahin schnellste Tor der Bundesligageschichte. Die Hinrunde schloss das Team nach zehn Niederlagen mit 15 Punkten auf dem 17. Tabellenplatz ab. In der Gruppenphase der Champions League überzeugten die Dortmunder allerdings weitgehend und zogen als Gruppensieger vor dem FC Arsenal, dem RSC Anderlecht und Galatasaray Istanbul in das Achtelfinale ein, in dem der Verein gegen Juventus Turin ausschied. In der Rückrunde konnte sich der BVB schnell von den unteren Plätzen absetzen. Sechs Spieltage vor Saisonende gab Jürgen Klopp nach sieben Jahren seinen Rücktritt zum Saisonende bekannt. Im Saisonendspurt zog die Mannschaft nach einem 2:0-Auswärtssieg im Elfmeterschießen gegen den FC Bayern München ins DFB-Pokal-Finale ein und erreichte in der Liga noch den 7. Tabellenplatz. In Klopps letztem Spiel verlor der BVB das 72. DFB-Pokalfinale gegen den Vizemeister VfL Wolfsburg mit 1:3, zog dennoch über die Liga in die 3. Qualifikationsrunde der Europa League ein.
-
-
-==== Seit 2015 – Gegenwart ====
-
-Zur Saison 2015/16 verließen neben Trainer Jürgen Klopp altgediente Spieler wie Jakub Błaszczykowski, Kevin Großkreutz und Sebastian Kehl den Verein. Das Traineramt übernahm Thomas Tuchel. Neu verpflichtet wurden unter anderem Gonzalo Castro und Julian Weigl sowie Torwart Roman Bürki, der den langjährigen Stammtorwart Roman Weidenfeller in der Liga und im Pokal ablöste. Unter Tuchel konnte der BVB in der Hinrunde an alte Leistungen anknüpfen und überwinterte schließlich mit 12 Siegen und 38 Punkten auf dem zweiten Tabellenplatz. Die Rückrunde verlief für den BVB in der Liga erfolgreich: Mit 78 Punkten belegte er am Saisonende als bis dahin bester Vizemeister den zweiten Tabellenplatz hinter dem FC Bayern München. International zog die Borussia über den Wolfsberger AC und den Odds BK in die Gruppenphase der UEFA Europa League ein, in der sie hinter dem FK Krasnodar und vor PAOK Thessaloniki und dem FK Qəbələ den zweiten Platz belegte. Über den FC Porto und Tottenham Hotspur zog der BVB ins Viertelfinale ein und schied gegen den vom Ex-Trainer Jürgen Klopp trainierten FC Liverpool aus. Im DFB-Pokal zog die Mannschaft über den Drittligisten Chemnitzer FC und den Zweitligisten SC Paderborn 07 sowie über die Erstligisten FC Augsburg, VfB Stuttgart und Hertha BSC ins Pokalfinale ein, in dem sie dem FC Bayern München mit 3:4 im Elfmeterschießen unterlag, nachdem das Spiel zuvor torlos geblieben war.
-
-Die Saison 2016/17 war durch einen personellen Umbruch im Kader gekennzeichnet. Leistungsträger wie Mats Hummels (zum FC Bayern München), İlkay Gündoğan (Manchester City) und Henrich Mchitarjan (Manchester United) verließen den Verein. Neu verpflichtet wurden vermehrt junge Spieler wie der 18-jährige Emre Mor (vom FC Nordsjælland), der 19-jährige Ousmane Dembélé (Stade Rennes), der 22-jährige Europameister Raphaël Guerreiro (FC Lorient) oder – zur Rückrunde – der 17-jährige Alexander Isak (AIK Solna). Außerdem verstärkte der Verein sich mit André Schürrle (VfL Wolfsburg), Marc Bartra (FC Barcelona) und Mario Götze, der nach drei Jahren beim FC Bayern München nach Dortmund zurückkehrte. In der Hinrunde konnte die umgebaute Mannschaft nicht an die Leistungen der Vorsaison anknüpfen und stand nach dem 17. Spieltag mit 30 Punkten auf dem vierten Tabellenplatz. Die Rückrunde lief mit einer Punktausbeute von 34 Punkten etwas besser. Mit insgesamt 64 Punkten konnte der BVB die Saison hinter dem FC Bayern München und RB Leipzig auf dem dritten Tabellenplatz abschließen und sich direkt für die Champions-League-Gruppenphase qualifizieren. In der Champions League zog der BVB als Gruppensieger vor Real Madrid, Sporting Lissabon und Legia Warschau in das Achtelfinale ein. Der 8:4-Sieg am fünften Gruppenspieltag gegen Legia Warschau stellt das bis dahin torreichste Spiel der Geschichte des Wettbewerbs dar. Über Benfica Lissabon im Achtelfinale erreichte der BVB das Viertelfinale, in dem er auf die AS Monaco traf. Das Hinspiel in Dortmund, das mit 2:3 verloren wurde, wurde von einem Anschlag auf den Mannschaftsbus, bei dem Marc Bartra und ein Polizist verletzt wurden, überschattet und um 22 Stunden verschoben. Das Rückspiel in Monaco verlor der BVB mit 1:3 und schied aus dem Wettbewerb aus. Im DFB-Pokal zog der BVB nach Siegen über den Regionalligisten Eintracht Trier, den Zweitligisten Union Berlin, Hertha BSC, den Drittligisten Sportfreunde Lotte und den FC Bayern München in das Pokalfinale ein, in dem er Eintracht Frankfurt mit 2:1 besiegen und den vierten Pokalsieg der Vereinsgeschichte feiern konnte. Drei Tage nach dem Pokalfinale trennte sich der Verein aufgrund von Differenzen von Thomas Tuchel.
-
-Zur Saison 2017/18 übernahm Peter Bosz die Mannschaft. In der Sommertransferperiode sorgte der Transfer von Ousmane Dembélé für Aufsehen, der für eine garantierte Ablösesumme in Höhe von 105 Mio. Euro zum FC Barcelona wechselte und zum bis dahin zweitteuersten Spieler der Fußballgeschichte wurde. Ebenso verließen unter anderem der Weltmeister Matthias Ginter (Borussia Mönchengladbach) und der langjährige Spieler Sven Bender (Bayer 04 Leverkusen) den BVB. Neuzugänge waren unter anderem Maximilian Philipp (SC Freiburg), Ömer Toprak (Bayer 04 Leverkusen), Mahmoud Dahoud (Borussia Mönchengladbach) oder der zu diesem Zeitpunkt noch unbekannte Jadon Sancho (A-Jugend Manchester City). Unter Bosz stand der BVB nach sieben Spieltagen mit 19 von 21 möglichen Punkten fünf Punkte vor dem FC Bayern München an der Tabellenspitze. In den folgenden acht Spielen holte die Mannschaft nur noch drei Punkte und rutschte auf den siebten Tabellenplatz ab. Dazu schied sie aus der Champions League mit zwei gewonnenen Punkten hinter Tottenham Hotspur und Real Madrid und vor APOEL Nikosia aus. Nach insgesamt neun Pflichtspielen in Folge ohne Sieg, darunter ein 4:4 im Revierderby gegen den FC Schalke 04 nach einer 4:0-Führung, wurde Bosz nach dem 15. Spieltag durch den eine Woche zuvor beim 1. FC Köln freigestellten Peter Stöger ersetzt. Unter Stöger gewann der BVB die letzten beiden Ligaspiele vor der Winterpause und beendete die Hinrunde mit 28 Punkten auf dem dritten Tabellenplatz. Im DFB-Pokal schied er nach Siegen gegen den Sechstligisten 1. FC Rielasingen-Arlen und den Drittligisten 1. FC Magdeburg nach einer 1:2-Niederlage beim FC Bayern München im Achtelfinale aus. In der Wintertransferperiode verließen unter anderem Pierre-Emerick Aubameyang (FC Arsenal), Marc Bartra (Betis Sevilla) und der langjährige Spieler Neven Subotić (AS Saint-Étienne) den Verein. Verstärkt wurde der Kader mit Manuel Akanji (FC Basel) und Michy Batshuayi, der bis zum Saisonende vom FC Chelsea ausgeliehen wurde und fortan Aubame
-
-### FC Málaga (de, abgerufen 2026-12-18)
-URL: https://de.wikipedia.org/wiki/FC_M%C3%A1laga
-
-Málaga Club de Fútbol, kurz Málaga CF und im deutschen Sprachraum allgemein bekannt als FC Malaga, ist ein Fußballverein aus dem spanischen Málaga. Die erste Mannschaft spielt in der Primera División und trägt ihre Heimspiele im Estadio La Rosaleda aus.
-
-
-== Geschichte ==
-Der Verein ist aus dem 1904 gegründeten Verein Club Deportivo Málaga entstanden, welcher sich im Jahre 1948 zusätzlich die Rechte am Vereinsnamen Atlético Malagueño sicherte, um unter diesem Titel seine zweite Mannschaft in den Wettbewerb zu schicken. Atlético Malagueño ist auch heute die Bezeichnung der B-Mannschaft des FC Málaga.
-1992 ging CD Málaga in Konkurs, konnte jedoch unter dem Namen Atlético Malagueño weiterspielen, da für diesen eine eigenständige Lizenznummer beim spanischen Fußballverband bestand. Da die finanziellen Probleme damit jedoch nicht gelöst werden konnten, beschloss man zwei Jahre später auf einer Mitgliederversammlung, den Verein Atlético Malagueño in eine der erst zwei Jahre zuvor eingeführten Sport-Kapitalgesellschaften umzuwandeln und ihm den Namen Málaga Club de Fútbol S.A.D. zu geben.
-Unter dem neuen Namen stieg die Mannschaft 1995 in die Segunda División und vier Jahre später in die Primera División auf. In der Saison 2002/03 erreichte der Verein nach Erfolgen über FK Željezničar Sarajevo, Amica Wronki, Leeds United und AEK Athen das Viertelfinale des UEFA-Pokals. Dort scheiterten die Andalusier erst im Elfmeterschießen an Boavista Porto. Bis zum Abstieg Ende der Saison 2005/06 spielte der FC Málaga in der obersten Liga Spaniens, die zweite Mannschaft des Vereins in der Segunda División. Beide stiegen zum Saisonende in die Segunda División bzw. die Segunda División B ab. 2007/08 gelang der Wiederaufstieg in die Primera División.
-Am 28. Mai 2010 wurde bekanntgegeben, dass der FC Málaga von Scheich Abdullah Bin Nasser Al Thani aus Katar für 25 Millionen Euro aufgekauft wurde. Außerdem kam der neue Eigentümer auch für Málagas Verbindlichkeiten in Höhe von ca. 70 Millionen Euro auf. In der Winterpause 2010/11 wurden mit Martín Demichelis und Júlio Baptista die ersten namhaften Verstärkungen unter der neuen Clubführung verpflichtet. In der Folgezeit bekam der Verein professionellere Strukturen – vor allem durch die Verpflichtung des Generalmanagers Fernando Hierro und des niederländischen Nationalspielers Ruud van Nistelrooy. Das hatte Signalwirkung und so wechselten zur Saison 2011/12 weitere Topspieler wie Santi Cazorla, Jérémy Toulalan oder Joaquín nach Málaga. Geplant war auch der Bau der größten Nachwuchsakademie Spaniens und ein neues Stadion mit einem Fassungsvermögen zwischen 60.000 und 70.000 Zuschauern, dessen Name – im Rahmen einer Promotion für die WM in Katar – Qatar Stadium lauten sollte.
-Die Saison 2011/12 schloss das Team auf dem vierten Tabellenplatz ab, welcher zur Teilnahme an der Qualifikation zur UEFA Champions League 2012/13 berechtigt. In den Play-offs konnte man sich souverän gegen Panathinaikos Athen durchsetzen und zog in die Gruppenphase ein. In dieser setzte man sich als Gruppensieger gegen den AC Mailand, Zenit St. Petersburg und den RSC Anderlecht durch und besiegte im Achtelfinale den FC Porto. Im Viertelfinale unterlag das Team Borussia Dortmund. Das Hinspiel in Andalusien hatte torlos geendet, im Rückspiel in der Heimstätte des BVB hatte Malaga bis in die 91. Minute das Ticket fürs Halbfinale fest in der Hand. Die Dortmunder erzielten in der Nachspielzeit jedoch zwei Tore und gewannen schließlich mit 3:2.
-Im August 2012 wurde bekannt gegeben, dass Klubeigentümer Al Thani den Verein zum Verkauf freigegeben hatte. Nach den erheblichen Investitionen in den Vorjahren blieben plötzlich die Gelder aus, die zuvor regelmäßig in die Vereinskasse geflossen waren. Al Thani dementierte diese Meldungen nicht. Kurze Zeit später trat Manager Fernando Hierro von seinem Amt zurück. Al Thani investierte seit seiner Übernahme etwa 150 Millionen Euro in den Verein.
-Es folgten Zwangsverkäufe von Spielern, weil deren Gehälter nicht mehr finanzierbar waren. Santi Cazorla war der erste Spieler, der den Verein verließ und ihm folgten unter anderem Salomón Rondón und Joris Mathijsen. Durch die Transfererlöse konnte der Verein die Zahlungen der noch ausstehenden Gehälter für die übrigen Spieler sicherstellen.
-Im Zuge der genannten wirtschaftlichen Probleme sperrte die UEFA am 21. Dezember 2012 im Rahmen des Financial Fair Play den FC Málaga für die Teilnahme an der Europapokalsaison 2013/14. Die Sperre galt für die nächstfolgende Qualifikation innerhalb von vier Jahren.
-Zur Saison 2013/14 trat Bernd Schuster die Nachfolge von Manuel Pellegrini als Cheftrainer an. Im Sommer 2014 folgte ihm Javi Gracia.
-2018 stieg der Verein in die Segunda División ab. 2019 wurde Málaga Dritter in der Zweiten Liga und stand kurz vor dem Aufstieg in die Primera División. In der ersten Runde der Play-offs gegen Deportivo de La Coruña schied der FC Málaga jedoch aus. Finanzielle Unregelmäßigkeiten in der Vereinsleitung führten 2020 dazu, dass der gesamte Leitungskader ausgetauscht wurde.
-Im Sommer 2023 stieg der Verein nach einer desaströsen Saison mit nur 10 Siegen in die Primera Federación ab, die seit 2022 die dritthöchste Spielklasse bildet. In der darauffolgenden Spielzeit 2023/2024 gelang ihm der direkte Wiederaufstieg in die Segunda División.
-Im Juni 2026 gelang dem FC Málaga nach achtjähriger Abwesenheit aus der Primera División durch einen 2:1-Auswärtssieg gegen UD Almería im Play-off-Fina
+== Sources ==

@@ -1,0 +1,86 @@
+{
+ "topic": "Jonny Clayton: The Ferret",
+ "title": "Jonny Clayton: The council plasterer who ruled darts! 🎯",
+ "caption": "From council plasterer to PDC champion! 🎯\nJonny Clayton won 4 major singles titles in 2021.\nComment 1 for Clayton or 2 for Price 👇",
+ "hashtags": "#darts #jonnyclayton #gerwynprice #premierleague",
+ "segments": [
+  {
+   "text": "Jonny Clayton conquered world darts in 2021!",
+   "spoken": "Jonny Clayton conquered world darts in twenty twenty-one!",
+   "scene": {
+    "type": "hook",
+    "top": "PDC DARTS",
+    "big": "4",
+    "line": "Majors in 2021",
+    "reveal_word": "darts"
+   }
+  },
+  {
+   "text": "The Welshman worked as a plasterer for Carmarthenshire County Council.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "THE FERRET",
+    "items": [
+     {
+      "big": "Plasterer",
+      "sub": "Carmarthenshire Council",
+      "cue": "plasterer"
+     },
+     {
+      "big": "Quit 2022",
+      "sub": "Focus on darts",
+      "cue": "Council"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In 2021, he lifted the Masters, the Premier League, and the World Grand Prix.",
+   "spoken": "In twenty twenty-one, he lifted the Masters, the Premier League, and the World Grand Prix.",
+   "scene": {
+    "type": "stat",
+    "top": "DREAM YEAR",
+    "big": "2021",
+    "small": "4 major singles titles"
+   }
+  },
+  {
+   "text": "Clayton also won two World Cups for Wales alongside Gerwyn Price.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "WORLD CUP",
+    "items": [
+     {
+      "big": "2 Titles",
+      "sub": "2020 and 2023 winner",
+      "cue": "won"
+     },
+     {
+      "big": "Team Wales",
+      "sub": "Partnered Gerwyn Price",
+      "cue": "Price"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Who is the better Welsh star: Clayton or Price? Comment 1 or 2!",
+   "spoken": "Who is the better Welsh star: Clayton or Price? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Better Welsh star?",
+    "options": [
+     "Clayton",
+     "Price"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "preview",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jonny_Clayton"
+ ]
+}

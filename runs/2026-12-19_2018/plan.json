@@ -1,0 +1,272 @@
+{
+ "title": "Das legendäre Golden Goal von 1996! 🏆⚽",
+ "caption": "Plötzlicher Tod im EM-Finale 1996! 😱\nOliver Bierhoff schreibt mit dem ersten Golden Goal Geschichte.\nFandest du die Regel damals genial oder grausam? 👇",
+ "hashtags": "#em1996 #dfbteam #bierhoff #goldengoal #fussballgeschichte #euro96",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1996",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_1996_final",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_1996",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1996/Tschechien",
+  "https://de.wikipedia.org/wiki/Fußball-Europameisterschaft_1996"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#ffffff",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#ffffff",
+   "keeper": "#cc1111"
+  },
+  "B": {
+   "short": "CZE",
+   "name": "Tschechien",
+   "color": "#d21034",
+   "color2": null,
+   "shorts": "#ffffff",
+   "socks": "#11457e",
+   "keeper": "#2e7d32"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein einziges Tor entscheidet auf einen Schlag das EM-Finale 1996!",
+   "spoken": "Ein einziges Tor entscheidet auf einen Schlag das E-M-Finale neunzehnhundertsechsundneunzig!",
+   "scene": {
+    "type": "hook",
+    "label": "EM-FINALE 1996",
+    "big": "2 : 1",
+    "line": "DAS GOLDEN GOAL",
+    "reveal_word": "entscheidet",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "30. Juni 1996: 73.611 Zuschauer füllen das Londoner Wembley-Stadion.",
+   "spoken": "Dreißigster Juni neunzehnhundertsechsundneunzig: Dreiundsiebzigtausendsechshundertelf Zuschauer füllen das Londoner Wembley-Stadion.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM 1996 • FINALE",
+    "headline": "LONDON 1996",
+    "place": "Wembley Stadium"
+   }
+  },
+  {
+   "text": "Deutschland trifft auf Tschechien – ein Duell, das es schon in der Vorrunde gab.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "GRUPPE C",
+    "items": [
+     {
+      "big": "2 : 0",
+      "sub": "Sieg in der Vorrunde",
+      "cue": "Vorrunde"
+     },
+     {
+      "big": "FINAL-DUELL",
+      "sub": "Zweites Aufeinandertreffen",
+      "cue": "Tschechien"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Damals siegte Deutschland souverän, doch im Endspiel liefern die Tschechen einen harten Fight.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "cheer",
+    "banner": "CZECH REPUBLIC",
+    "cue": "Endspiel"
+   }
+  },
+  {
+   "text": "Nach 90 Minuten steht es 1:1. Oliver Bierhoff hat für Deutschland ausgeglichen.",
+   "spoken": "Nach neunzig Minuten steht es eins zu eins. Oliver Bierhoff hat für Deutschland ausgeglichen.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 1",
+    "small": "NACH 90 MINUTEN"
+   }
+  },
+  {
+   "text": "Doch dann beginnt die Verlängerung – und mit ihr die gnadenlose Golden-Goal-Regel!",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "DEUTSCHLAND",
+    "cue": "Golden-Goal-Regel"
+   }
+  },
+  {
+   "text": "Die Regel bedeutet plötzlichen Tod: Wer jetzt das nächste Tor erzielt, gewinnt sofort!",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "EXTRATIME",
+    "items": [
+     {
+      "big": "NEXT GOAL",
+      "sub": "Beendet das Finale sofort",
+      "cue": "Regel"
+     },
+     {
+      "big": "ALLES ODER NICHTS",
+      "sub": "Keine Chance zum Ausgleich",
+      "cue": "gewinnt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "95. Minute: Oliver Bierhoff behauptet den Ball, dreht sich blitzschnell um die Abwehr und schließt ab!",
+   "spoken": "Fünfundneunzigste Minute: Oliver Bierhoff behauptet den Ball, dreht sich blitzschnell um die Abwehr und schließt ab!",
+   "scene": {
+    "type": "goal_replay",
+    "key": true,
+    "pattern": "solo_run",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Oliver Bierhoff",
+     "num": 20
+    },
+    "assist": null,
+    "keeper": "Petr Kouba",
+    "target": "bottom_right",
+    "minute": "95'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "schließt",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "bierhoff",
+       "team": "att",
+       "name": "Oliver Bierhoff",
+       "num": 20,
+       "role": "scorer",
+       "start": [
+        -2,
+        16
+       ],
+       "moves": [
+        [
+         -1,
+         14,
+         1.2
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": "Miroslav Kadlec",
+       "num": 3,
+       "role": null,
+       "start": [
+        1,
+        14
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "kouba",
+       "team": "def",
+       "name": "Petr Kouba",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "bierhoff",
+       "at": [
+        -2,
+        16
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "bierhoff",
+       "at": [
+        -1,
+        14
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": "GOLDEN GOAL!"
+    }
+   }
+  },
+  {
+   "text": "Der Ball rutscht Kouba durch die Hände und zappelt im Netz – Abpfiff, Schluss, Deutschland ist Europameister!",
+   "spoken": "Der Ball rutscht Kouba durch die Hände und zappelt im Netz – Abpfiff, Schluss, Deutschland ist Europameister!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "SIEG!",
+    "cue": "Europameister"
+   }
+  },
+  {
+   "text": "Es ist das allererste Golden Goal der Herren bei einem großen Turnier.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1. GOLDEN",
+    "small": "GOAL DER GESCHICHTE"
+   }
+  },
+  {
+   "text": "Deutschland feiert den dritten EM-Titel und zugleich den ersten großen Triumph als wiedervereinte Nation.",
+   "spoken": "Deutschland feiert den dritten E-M-Titel und zugleich den ersten großen Triumph als wiedervereinte Nation.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "CHAMPIONS",
+    "sub": "3. EM-Titel für Deutschland"
+   }
+  },
+  {
+   "text": "War die Golden-Goal-Regel genial oder einfach brutal unfair? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "GOLDEN GOAL",
+    "line2": "WEMBLEY 1996",
+    "question": "Genial oder unfair?"
+   }
+  }
+ ],
+ "topic": "EM-Finale 1996: Deutschland – Tschechien 2:1 (Bierhoffs Golden Goal)"
+}

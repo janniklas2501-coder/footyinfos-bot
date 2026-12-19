@@ -1,0 +1,94 @@
+{
+ "topic": "Match: Chris Dobey – Cor Dekker (round 1)",
+ "title": "Cor Dekker makes World Championship history! 🇳🇴",
+ "caption": "Cor Dekker stuns Ally Pally! 🇳🇴\nHe defeats 16th seed Chris Dobey 3-2 to make history for Norway.\nComment 1 for Dekker or 2 for White 👇",
+ "hashtags": "#cordekker #chrisdobey #worlddartschampionship #darts #allypally",
+ "segments": [
+  {
+   "text": "Norway made World Championship history at Ally Pally!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "3-2",
+    "line": "NORWEGIAN HISTORY",
+    "reveal_word": "history"
+   }
+  },
+  {
+   "text": "Sixteenth seed Chris Dobey battled Cor Dekker in round 1.",
+   "spoken": "Sixteenth seed Chris Dobey battled Cor Dekker in round one.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 1",
+    "p1": {
+     "name": "Chris Dobey",
+     "country": "ENG",
+     "avg": "96.58"
+    },
+    "p2": {
+     "name": "Cor Dekker",
+     "country": "NOR",
+     "avg": "91.98"
+    },
+    "score": "2-3",
+    "winner": "2",
+    "decider": true,
+    "result_word": "Dekker"
+   }
+  },
+  {
+   "text": "Dobey landed a 170 checkout, but Dekker forced a deciding set.",
+   "spoken": "Dobey landed a one hundred and seventy checkout, but Dekker forced a deciding set.",
+   "scene": {
+    "type": "stat",
+    "top": "BIG CHECKOUT",
+    "big": "170",
+    "small": "Dobey's maximum checkout"
+   }
+  },
+  {
+   "text": "Dekker sealed the decider 4-2 to become the first Norwegian match winner.",
+   "spoken": "Dekker sealed the decider four legs to two to become the first Norwegian match winner.",
+   "scene": {
+    "type": "facts",
+    "title": "DECIDING SET",
+    "items": [
+     {
+      "big": "4-2",
+      "sub": "Tie-break legs",
+      "cue": "sealed"
+     },
+     {
+      "big": "3-2",
+      "sub": "Sets victory",
+      "cue": "decider"
+     },
+     {
+      "big": "1st",
+      "sub": "Norwegian winner",
+      "cue": "winner"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dekker faces Ian White in round 2. Who wins: Dekker or White? Comment 1 or 2!",
+   "spoken": "Dekker faces Ian White in round two. Who wins: Dekker or White? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins round 2?",
+    "options": [
+     "Dekker",
+     "White"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "title": "Die Nacht von Sevilla 1982: Das dramatischste WM-Spiel aller Zeiten! 🤯",
+ "caption": "3:1-Rückstand in der Verlängerung und das erste Elferschießen der WM-Geschichte! 🤯\nKlaus Fischer rettete Deutschland per Fallrückzieher.\nWar das das größte Spiel aller Zeiten?",
+ "hashtags": "#wm1982 #deutschland #frankreich #fussballgeschichte #platini #rummenigge",
+ "sources": [
+  "https://en.wikipedia.org/wiki/West_Germany_v_France_%281982_FIFA_World_Cup%29",
+  "https://en.wikipedia.org/wiki/West_Germany_v_France_(1982_FIFA_World_Cup)"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#ffffff",
+   "color2": "#111111",
+   "shorts": "#111111",
+   "socks": "#ffffff",
+   "keeper": "#f1c40f"
+  },
+  "B": {
+   "short": "FRA",
+   "name": "Frankreich",
+   "color": "#18459b",
+   "color2": null,
+   "shorts": "#ffffff",
+   "socks": "#d63031",
+   "keeper": "#2ecc71"
+  }
+ },
+ "segments": [
+  {
+   "text": "Das dramatischste WM-Spiel aller Zeiten: Willkommen in der Nacht von Sevilla!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-HALBFINALE 1982",
+    "big": "3 : 3",
+    "line": "Nacht von Sevilla",
+    "reveal_word": "Sevilla",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "WM-Halbfinale 1982 bei 32 Grad Hitze: Deutschland fordert Frankreich in Sevilla.",
+   "spoken": "WM-Halbfinale neunzehnhundertzweiundachtzig bei zweiunddreißig Grad Hitze: Deutschland fordert Frankreich in Sevilla.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 1982 · HALBFINALE",
+    "headline": "SEVILLA 1982",
+    "place": "Ramón Sánchez-Pizjuán"
+   }
+  },
+  {
+   "text": "Pierre Littbarski staubt zum 1:0 ab, doch Michel Platini gleicht per Elfmeter aus.",
+   "spoken": "Pjerr Littbarski staubt zum eins zu null ab, doch Michel Platini gleicht per Elfmeter aus.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "17'",
+      "scorer": "Pierre Littbarski",
+      "team": "A"
+     },
+     {
+      "minute": "27'",
+      "scorer": "Michel Platini",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Nach der Pause der Schock: Toni Schumacher räumt Patrick Battiston brutal ab. Bewusstlos ausgewechselt – aber kein Foulpfiff!",
+   "spoken": "Nach der Pause der Schock: Toni Schumacher räumt Patrick Battistong brutal ab. Bewusstlos ausgewechselt – aber kein Foulpfiff!",
+   "scene": {
+    "type": "facts",
+    "title": "SKANDAL-SZENE",
+    "items": [
+     {
+      "big": "BATTISTON",
+      "sub": "Schwer verletzt vom Feld",
+      "cue": "Battiston"
+     },
+     {
+      "big": "KEIN FOUL",
+      "sub": "Schiedsrichter lässt weiterspielen",
+      "cue": "Foulpfiff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der Verlängerung schockt Marius Trésor Deutschland mit einem Volley zum 2:1.",
+   "spoken": "In der Verlängerung schockt Marius Tressor Deutschland mit einem Wolley zum zwei zu eins.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Marius Trésor",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Harald Schumacher",
+    "target": "top_left",
+    "minute": "92'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 2",
+    "goal_word": "2:1",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "tre",
+       "team": "att",
+       "name": "Marius Trésor",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        -2,
+        10
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "sch",
+       "team": "def",
+       "name": "Harald Schumacher",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "khe",
+       "team": "def",
+       "name": "Karlheinz Förster",
+       "num": 4,
+       "role": null,
+       "start": [
+        1,
+        9
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "tre",
+       "at": [
+        -1.5,
+        10
+       ],
+       "kind": "volley",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -2.5,
+      "h": 1.8
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Nur sechs Minuten später erhöht Alain Giresse auf 3:1. Frankreich wähnt sich schon im Endspiel.",
+   "spoken": "Nur sechs Minuten später erhöht Aläng Dschiress auf drei zu eins. Frankreich wähnt sich schon im Endspiel.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "center",
+    "scorer": {
+     "name": "Alain Giresse",
+     "num": 12
+    },
+    "assist": null,
+    "keeper": "Harald Schumacher",
+    "target": "bottom_right",
+    "minute": "98'",
+    "score_before": "1 : 2",
+    "score_after": "1 : 3",
+    "goal_word": "3:1",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "gir",
+       "team": "att",
+       "name": "Alain Giresse",
+       "num": 12,
+       "role": "scorer",
+       "start": [
+        1,
+        18
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "sch",
+       "team": "def",
+       "name": "Harald Schumacher",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "bfo",
+       "team": "def",
+       "name": "Bernd Förster",
+       "num": 15,
+       "role": null,
+       "start": [
+        3,
+        14
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "gir",
+       "at": [
+        1,
+        16.5
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 3.2,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Doch dann die Wende: Der verletzte Karl-Heinz Rummenigge verkürzt per Außenrist auf 2:3.",
+   "spoken": "Doch dann die Wende: Der verletzte Karl-Heinz Rummenigge verkürzt per Außenrist auf zwei zu drei.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Karl-Heinz Rummenigge",
+     "num": 11
+    },
+    "assist": null,
+    "keeper": "Jean-Luc Ettori",
+    "target": "bottom_left",
+    "minute": "102'",
+    "score_before": "1 : 3",
+    "score_after": "2 : 3",
+    "goal_word": "2:3",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "rum",
+       "team": "att",
+       "name": "Karl-Heinz Rummenigge",
+       "num": 11,
+       "role": "scorer",
+       "start": [
+        -2,
+        6
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "ett",
+       "team": "def",
+       "name": "Jean-Luc Ettori",
+       "num": 22,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "jan",
+       "team": "def",
+       "name": "Gérard Janvion",
+       "num": 4,
+       "role": null,
+       "start": [
+        1,
+        5.5
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "rum",
+       "at": [
+        -1.5,
+        5.5
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.8,
+      "h": 0.5
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "108. Minute: Klaus Fischer hämmert den Ball per Fallrückzieher zum 3:3 rein!",
+   "spoken": "Hundertachte Minute: Klaus Fischer hämmert den Ball per Fallrückzieher zum drei zu drei rein!",
+   "scene": {
+    "type": "goal_replay",
+    "key": true,
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "center",
+    "scorer": {
+     "name": "Klaus Fischer",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Jean-Luc Ettori",
+    "target": "top_right",
+    "minute": "108'",
+    "score_before": "2 : 3",
+    "score_after": "3 : 3",
+    "goal_word": "3:3",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "fis",
+       "team": "att",
+       "name": "Klaus Fischer",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        0,
+        6
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "ett",
+       "team": "def",
+       "name": "Jean-Luc Ettori",
+       "num": 22,
+       "role": "keeper",
+       "start": [
+        0,
+        2
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "bos",
+       "team": "def",
+       "name": "Maxime Bossis",
+       "num": 5,
+       "role": null,
+       "start": [
+        2,
+        5.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "fis",
+       "at": [
+        0,
+        5.5
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.5,
+      "h": 1.9
+     },
+     "result": "goal",
+     "banner": "FALLRÜCKZIEHER!"
+    }
+   }
+  },
+  {
+   "text": "Erstes Elferschießen der WM-Geschichte: Uli Stielike scheitert, doch Schumacher hält gegen Didier Six.",
+   "spoken": "Erstes Elferschießen der WM-Geschichte: Uli Stielike scheitert, doch Schumacher hält gegen Didier Sihks.",
+   "scene": {
+    "type": "shootout",
+    "from": 5,
+    "to": 7,
+    "kicks": [
+     {
+      "name": "Alain Giresse",
+      "num": 12,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Manfred Kaltz",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Manuel Amoros",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Paul Breitner",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Dominique Rocheteau",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Uli Stielike",
+      "num": 15,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Didier Six",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Pierre Littbarski",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Michel Platini",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Karl-Heinz Rummenigge",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxime Bossis",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Horst Hrubesch",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Im Sudden Death pariert Schumacher gegen Maxime Bossis! Jetzt hat Deutschland Matchball.",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "from": 10,
+    "to": 11,
+    "kicks": [
+     {
+      "name": "Alain Giresse",
+      "num": 12,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Manfred Kaltz",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Manuel Amoros",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Paul Breitner",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Dominique Rocheteau",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Uli Stielike",
+      "num": 15,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Didier Six",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Pierre Littbarski",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Michel Platini",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Karl-Heinz Rummenigge",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxime Bossis",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Horst Hrubesch",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Horst Hrubesch läuft an, verwandelt eiskalt – Deutschland steht im Finale!",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "from": 11,
+    "to": 12,
+    "kicks": [
+     {
+      "name": "Alain Giresse",
+      "num": 12,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Manfred Kaltz",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Manuel Amoros",
+      "num": 2,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Paul Breitner",
+      "num": 3,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Dominique Rocheteau",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Uli Stielike",
+      "num": 15,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Didier Six",
+      "num": 19,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Pierre Littbarski",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Michel Platini",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Karl-Heinz Rummenigge",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxime Bossis",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Horst Hrubesch",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     }
+    ]
+   }
+  },
+  {
+   "text": "War das für dich das größte WM-Spiel aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "NACHT VON",
+    "line2": "SEVILLA 1982",
+    "question": "Größtes WM-Spiel?"
+   }
+  }
+ ],
+ "topic": "WM-Halbfinale 1982: Deutschland – Frankreich 3:3, Sieg im Elfmeterschießen (Nacht von Sevilla)"
+}

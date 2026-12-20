@@ -1,0 +1,69 @@
+{
+ "topic": "Match: Cor Dekker – Ian White",
+ "title": "Cor Dekker battles past Ian White! 🎯",
+ "caption": "Cor Dekker beats Ian White 3-1 at Alexandra Palace! 💥\nRelive the drama from the World Darts Championship.\nComment 1 for Dekker or 2 for White 👇",
+ "hashtags": "#darts #cordekker #ianwhite #worlddartschampionship #allypally",
+ "segments": [
+  {
+   "text": "Dekker storms into round 2!",
+   "spoken": "Dekker storms into round two!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "3-1",
+    "line": "Dekker vs White",
+    "reveal_word": "round"
+   }
+  },
+  {
+   "text": "Cor Dekker defeated Ian White 3 sets to 1.",
+   "spoken": "Cor Dekker defeated Ian White three sets to one.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds",
+    "p1": {
+     "name": "Cor Dekker",
+     "country": "NOR",
+     "avg": "88.08"
+    },
+    "p2": {
+     "name": "Ian White",
+     "country": "ENG",
+     "avg": "88.76"
+    },
+    "score": "3:1",
+    "winner": "1",
+    "decider": false,
+    "result_word": "1"
+   }
+  },
+  {
+   "text": "Dekker posted an 88.08 average.",
+   "spoken": "Dekker posted an eighty eight point zero eight average.",
+   "scene": {
+    "type": "stat",
+    "top": "MATCH STAT",
+    "big": "88.08",
+    "small": "Three-dart average"
+   }
+  },
+  {
+   "text": "Who's better: Dekker or White? Comment 1 or 2!",
+   "spoken": "Who's better: Dekker or White? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Cor Dekker",
+     "Ian White"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

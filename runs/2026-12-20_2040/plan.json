@@ -1,0 +1,237 @@
+{
+ "title": "Drama 2009: Iniesta schockt Chelsea in der 93. Minute! 😱",
+ "caption": "Die dramatische 93. Minute an der Stamford Bridge! ⚡\nBarcelona schlug danach Manchester United im Finale von Rom mit 2:0.\nWar dieses Halbfinale das verrückteste Königsklassen-Spiel aller Zeiten?",
+ "hashtags": "#chelsea #barcelona #championsleague #iniesta #messi #ucl2009",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2008/09"
+ ],
+ "teams": {
+  "A": {
+   "short": "CHE",
+   "name": "FC Chelsea",
+   "color": "#034694",
+   "color2": null,
+   "shorts": "#034694",
+   "socks": "#ffffff",
+   "keeper": "#1c1c1c"
+  },
+  "B": {
+   "short": "BAR",
+   "name": "FC Barcelona",
+   "color": "#ffee00",
+   "color2": "#002d72",
+   "shorts": "#002d72",
+   "socks": "#ffee00",
+   "keeper": "#4a777a"
+  }
+ },
+ "segments": [
+  {
+   "text": "Die 93. Minute im Halbfinale 2009 verändert die Fußballgeschichte für immer!",
+   "spoken": "Die dreiundneunzigste Minute im Halbfinale zweitausendneun verändert die Fußballgeschichte für immer!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-HALBFINALE",
+    "big": "1 : 1",
+    "line": "INIESTA IN DER 93. MINUTE",
+    "reveal_word": "verändert",
+    "icon": null
+   }
+  },
+  {
+   "text": "Im Mai 2009 stehen gleich drei englische Vereine im Halbfinale der Champions League.",
+   "spoken": "Im Mai zweitausendneun stehen gleich drei englische Vereine im Halbfinale der Schampions Lieg.",
+   "scene": {
+    "type": "facts",
+    "title": "HALBFINALE 2009",
+    "items": [
+     {
+      "big": "3 ENGLÄNDER",
+      "sub": "im Halbfinale 2009",
+      "cue": "drei"
+     }
+    ]
+   }
+  },
+  {
+   "text": "An der Stamford Bridge will der FC Chelsea den FC Barcelona endgültig aus dem Wettbewerb werfen.",
+   "spoken": "An der Stämford Bridsch will der Ef Zeh Tschelssi den Ef Zeh Barselona endgültig aus dem Wettbewerb werfen.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "LONDON 2009",
+    "place": "Stamford Bridge"
+   }
+  },
+  {
+   "text": "Die Londoner führen früh mit 1:0 und verteidigen ihren kostbaren Vorsprung mit aller Härte.",
+   "spoken": "Die Londoner führen früh mit eins zu null und verteidigen ihren kostbaren Vorsprung mit aller Härte.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 0",
+    "small": "CHELSEA FÜHRT"
+   }
+  },
+  {
+   "text": "Barcelona rennt unermüdlich an, doch die Zeit verstreicht und das Finalticket scheint verloren.",
+   "spoken": "Barselona rennt unermüdlich an, doch die Zeit verstreicht und das Finalticket scheint verloren.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sad",
+    "banner": "BARCA KÄMPFT",
+    "cue_word": "verloren"
+   }
+  },
+  {
+   "text": "Doch dann bricht die dramatische 93. Minute an.",
+   "spoken": "Doch dann bricht die dramatische dreiundneunzigste Minute an.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "FINALE IN ROM?",
+    "cue_word": "dramatische"
+   }
+  },
+  {
+   "text": "Ein letzter Verzweiflungsangriff der Katalanen bringt den Ball an die Strafraumgrenze direkt zu Iniesta.",
+   "spoken": "Ein letzter Verzweiflungsangriff der Katalanen bringt den Ball an die Strafraumgrenze direkt zu Inijesta.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "93. MINUTE",
+    "place": "Stamford Bridge"
+   }
+  },
+  {
+   "text": "Iniesta fackelt nicht lange, zieht mit vollem Risiko ab und nagelt den Ball zum 1:1 ins Tor!",
+   "spoken": "Inijesta fackelt nicht lange, zieht mit vollem Risiko ab und nagelt den Ball zum eins zu eins ins Tor!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Andrés Iniesta",
+     "num": 8
+    },
+    "assist": null,
+    "keeper": "Petr Cech",
+    "target": "top_right",
+    "minute": "93'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "Tor",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "iniesta",
+       "team": "att",
+       "name": "Andrés Iniesta",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        -4,
+        19
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "cech",
+       "team": "def",
+       "name": "Petr Cech",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "terry",
+       "team": "def",
+       "name": "John Terry",
+       "num": 26,
+       "role": null,
+       "start": [
+        -1,
+        12
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "iniesta",
+       "at": [
+        -4,
+        18
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.8,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Riesenjubel bei Barcelona, Schockstarre bei Chelsea: Mit diesem 1:1 bucht Barcelona das große Finale.",
+   "spoken": "Riesenjubel bei Barselona, Schockstarre bei Tschelssi: Mit diesem eins zu eins bucht Barselona das große Finale.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sing",
+    "banner": "FINALE!",
+    "cue_word": "Riesenjubel"
+   }
+  },
+  {
+   "text": "Im Olympiastadion Rom schlagen die Spanier dann Manchester United souverän mit 2:0.",
+   "spoken": "Im Olympiastadion Rom schlagen die Spanier dann Mentschester Juneitid souverän mit zwei zu null.",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "CHAMPIONS",
+    "sub": "2:0 GEGEN MAN UNITED"
+   }
+  },
+  {
+   "text": "Mit unglaublichen neun Toren wird Lionel Messi am Ende sogar der Torschützenkönig dieses Wettbewerbs.",
+   "spoken": "Mit unglaublichen neun Toren wird Lijonel Messi am Ende sogar der Torschützenkönig dieses Wettbewerbs.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "9 TORE",
+    "small": "MESSI WIRD TORJÄGER"
+   }
+  },
+  {
+   "text": "War dieses Drama an der Bridge das verrückteste Halbfinale der Geschichte? Schreib’s in die Kommentare!",
+   "spoken": "War dieses Drama an der Bridsch das verrückteste Halbfinale der Geschichte? Schreib’s in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "DRAMA AN DER",
+    "line2": "STAMFORD BRIDGE",
+    "question": "Verrücktestes Halbfinale?"
+   }
+  }
+ ],
+ "topic": "CL-Halbfinale 2009: FC Chelsea – FC Barcelona 1:1 (Iniesta in der 93. Minute)"
+}

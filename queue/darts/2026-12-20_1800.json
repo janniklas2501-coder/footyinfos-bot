@@ -1,0 +1,124 @@
+{
+ "topic": "Nathan Aspinall: The Asp",
+ "mode": "preview",
+ "title": "Nathan Aspinall: from 500/1 outsider to major champion! 🐍",
+ "caption": "He was a 500/1 outsider at the 2019 Worlds 🐍\nHe reached the semi-finals – and won the UK Open with a 170 checkout.\nComment 1 for the UK Open or 2 for the Matchplay 👇",
+ "hashtags": "#nathanaspinall #theasp #ukopen #worldmatchplay #darts",
+ "segments": [
+  {
+   "text": "500/1 outsider. World Championship semi-finalist!",
+   "spoken": "Five hundred to one outsider. World Championship semi-finalist!",
+   "scene": {
+    "type": "hook",
+    "top": "THE ASP",
+    "big": "500/1",
+    "line": "Outsider to semi-finalist",
+    "reveal_word": "semi-finalist"
+   }
+  },
+  {
+   "text": "Nathan Aspinall, a former trainee accountant, made his Worlds debut in 2019.",
+   "spoken": "Nathan Aspinall, a former trainee accountant, made his Worlds debut in twenty nineteen.",
+   "scene": {
+    "type": "facts",
+    "title": "NATHAN ASPINALL",
+    "items": [
+     {
+      "big": "Accountant",
+      "sub": "Trainee before darts",
+      "cue": "accountant"
+     },
+     {
+      "big": "2019",
+      "sub": "World Championship debut",
+      "cue": "debut"
+     }
+    ]
+   }
+  },
+  {
+   "text": "He stunned 6th seed Gerwyn Price in a deciding set!",
+   "spoken": "He stunned sixth seed Gerwyn Price in a deciding set!",
+   "scene": {
+    "type": "stat",
+    "top": "WORLDS 2019 · R2",
+    "big": "3-2",
+    "small": "Win over Gerwyn Price"
+   }
+  },
+  {
+   "text": "Then he won the 2019 UK Open with a 170 checkout!",
+   "spoken": "Then he won the twenty nineteen UK Open with a one hundred and seventy checkout!",
+   "scene": {
+    "type": "stat",
+    "top": "UK OPEN 2019",
+    "big": "170",
+    "small": "Checkout to win the title"
+   }
+  },
+  {
+   "text": "And the 2023 World Matchplay? 18-6 in the final!",
+   "spoken": "And the twenty twenty-three World Matchplay? Eighteen six in the final!",
+   "scene": {
+    "type": "stat",
+    "top": "MATCHPLAY 2023",
+    "big": "18-6",
+    "small": "Final vs Jonny Clayton"
+   }
+  },
+  {
+   "text": "Which title was bigger? Comment 1 or 2!",
+   "spoken": "Which title was bigger? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Which was bigger?",
+    "options": [
+     "UK Open",
+     "Matchplay"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "claim": "500/1 outsider at the 2019 World Championship",
+   "quote": "He was made a 500/1 outsider before the tournament.",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Reached the 2019 semi-finals",
+   "quote": "on his way to the semi-finals, where he lost to Michael Smith 6–3",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Nickname the Asp, English, major titles UK Open 2019 and World Matchplay 2023",
+   "quote": "Nicknamed \"the Asp\", he has won two PDC major televised titles: the UK Open in 2019 and the World Matchplay in 2023",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Former trainee accountant",
+   "quote": "He worked as a trainee accountant before quitting to become a professional darts player.",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "World Championship debut in 2019",
+   "quote": "At the 2019 World Championship, Aspinall made his debut as a ProTour Order of Merit qualifier.",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Beat 6th seed Gerwyn Price 3-2 in a deciding set in round 2",
+   "quote": "defeating the 6th seed Gerwyn Price 3–2 in a deciding set in the second round",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Won the 2019 UK Open with a 170 checkout",
+   "quote": "he defeated Rob Cross 11–5 to take the title, winning the final leg with a 170 checkout",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  },
+  {
+   "claim": "Won the 2023 World Matchplay final 18-6 against Jonny Clayton",
+   "quote": "In the final, he won 13 of the last 14 legs to defeat Jonny Clayton 18–6.",
+   "source": "https://en.wikipedia.org/wiki/Nathan_Aspinall"
+  }
+ ]
+}

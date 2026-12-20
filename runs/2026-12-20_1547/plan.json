@@ -1,0 +1,440 @@
+{
+ "title": "Das Wunder von Rom: AS Rom schockt Barcelona! 🤯",
+ "caption": "Ein 1:4 im Hinspiel aufgeholt gegen Messi und Barca! 🤯\nRom schlägt Barcelona 3:0 und zieht dank Auswärtstorregel ins CL-Halbfinale ein.\nWar das die größte Aufholjagd der Champions-League-Geschichte?",
+ "hashtags": "#asroma #fcbarcelona #ucl #championsleague #dzeko #messi",
+ "sources": [
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2017/18",
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2018/19"
+ ],
+ "teams": {
+  "A": {
+   "short": "ASR",
+   "name": "AS Rom",
+   "color": "#8E1F2F",
+   "color2": null,
+   "shorts": "#8E1F2F",
+   "socks": "#F4A100",
+   "keeper": "#222222"
+  },
+  "B": {
+   "short": "FCB",
+   "name": "FC Barcelona",
+   "color": "#5BC0EB",
+   "color2": null,
+   "shorts": "#5BC0EB",
+   "socks": "#5BC0EB",
+   "keeper": "#2E7D32"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein 1:4 aufholen gegen Messi und Barca? Völlig unmöglich!",
+   "spoken": "Ein eins zu vier aufholen gegen Messi und Barka? Völlig unmöglich!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-VIERTELFINALE",
+    "big": "3 : 0",
+    "line": "Das Wunder von Rom",
+    "reveal_word": "unmöglich",
+    "icon": null
+   }
+  },
+  {
+   "text": "Im Champions-League-Viertelfinale 2018 reist Barcelona nach einem 4:1-Hinspielsieg siegessicher nach Rom.",
+   "spoken": "Im Tschämpions-Lieg-Viertelfinale zweitausendachtzehn reist Barcelona nach einem vier zu eins Hinspielsieg siegessicher nach Rom.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Rom 2018",
+    "place": "Stadio Olimpico"
+   }
+  },
+  {
+   "text": "Niemand gibt den Römern auch nur den Hauch einer Chance. Doch das Olimpico brennt ab Minute eins.",
+   "spoken": "Niemand gibt den Römern auch nur den Hauch einer Chance. Doch das Olimpiko brennt ab Minute eins.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "FORZA ROMA",
+    "cue_word": "brennt"
+   }
+  },
+  {
+   "text": "6. Minute: Edin Džeko pflückt einen langen Ball herunter und schiebt eiskalt zum 1:0 ein!",
+   "spoken": "Sechste Minute: Ähdin Dscheko pflückt einen langen Ball herunter und schiebt eiskalt zum eins zu null ein!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Edin Džeko",
+     "num": 9
+    },
+    "assist": {
+     "name": "Daniele De Rossi",
+     "num": 16
+    },
+    "keeper": "Marc-André ter Stegen",
+    "target": "bottom_left",
+    "minute": "6'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "eiskalt",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "derossi",
+       "team": "att",
+       "name": "Daniele De Rossi",
+       "num": 16,
+       "role": "assist",
+       "start": [
+        -4,
+        38
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "dzeko",
+       "team": "att",
+       "name": "Edin Džeko",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        -3,
+        14
+       ],
+       "moves": [
+        [
+         -2,
+         8,
+         1.5
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "umtiti",
+       "team": "def",
+       "name": "Samuel Umtiti",
+       "num": 23,
+       "role": null,
+       "start": [
+        -1,
+        10
+       ],
+       "foot": "left",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "terstegen",
+       "team": "def",
+       "name": "Marc-André ter Stegen",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -1,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "derossi",
+       "at": [
+        -4,
+        38
+       ],
+       "kind": "long_ball",
+       "height": "high"
+      },
+      {
+       "by": "dzeko",
+       "at": [
+        -2.5,
+        11
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "dzeko",
+       "at": [
+        -2,
+        8
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.8,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Rom presst unfassbar aggressiv weiter, während die Katalanen um Superstar Messi überhaupt keinen Zugriff finden.",
+   "spoken": "Rom presst unfassbar aggressiv weiter, während die Katalanen um Superstar Messi überhaupt keinen Zugriff finden.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "POWER",
+    "small": "Rom dominiert Barca"
+   }
+  },
+  {
+   "text": "Doch dann der Schock für Barca: Piqué reißt Džeko im Sechzehner um!",
+   "spoken": "Doch dann der Schock für Barka: Pikee reißt Dscheko im Sechzehner um!",
+   "scene": {
+    "type": "facts",
+    "title": "STRAFRAUM",
+    "items": [
+     {
+      "big": "ELFMETER",
+      "sub": "Foul an Džeko",
+      "cue": "Schock"
+     }
+    ]
+   }
+  },
+  {
+   "text": "58. Minute: Daniele De Rossi übernimmt die Verantwortung und nagelt den Elfmeter zum 2:0 rein.",
+   "spoken": "Achtundfünfzigste Minute: Daniele De Rossi übernimmt die Verantwortung und nagelt den Elfmeter zum zwei zu null rein.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Daniele De Rossi",
+     "num": 16
+    },
+    "assist": null,
+    "keeper": "Marc-André ter Stegen",
+    "target": "top_right",
+    "minute": "58'",
+    "score_before": "1 : 0",
+    "score_after": "2 : 0",
+    "goal_word": "nagelt",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "derossi",
+       "team": "att",
+       "name": "Daniele De Rossi",
+       "num": 16,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "terstegen",
+       "team": "def",
+       "name": "Marc-André ter Stegen",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "derossi",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 2.5,
+      "h": 1.8
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Das Stadion kocht. Nur noch ein einziges Tor fehlt den Römern jetzt für die Sensation.",
+   "spoken": null,
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "CREDIAMOCI!",
+    "cue_word": "Sensation"
+   }
+  },
+  {
+   "text": "82. Minute: Ecke von rechts, Kostas Manolas steigt hoch und köpft das 3:0!",
+   "spoken": "Zweiundachtzigste Minute: Ecke von rechts, Kostas Manolas steigt hoch und köpft das drei zu null!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Kostas Manolas",
+     "num": 44
+    },
+    "assist": {
+     "name": "Cengiz Ünder",
+     "num": 17
+    },
+    "keeper": "Marc-André ter Stegen",
+    "target": "bottom_left",
+    "minute": "82'",
+    "score_before": "2 : 0",
+    "score_after": "3 : 0",
+    "goal_word": "köpft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "under",
+       "team": "att",
+       "name": "Cengiz Ünder",
+       "num": 17,
+       "role": "assist",
+       "start": [
+        32,
+        1
+       ],
+       "foot": "left",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "manolas",
+       "team": "att",
+       "name": "Kostas Manolas",
+       "num": 44,
+       "role": "scorer",
+       "start": [
+        6,
+        11
+       ],
+       "moves": [
+        [
+         3.5,
+         6.5,
+         1.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "pique",
+       "team": "def",
+       "name": "Gerard Piqué",
+       "num": 3,
+       "role": null,
+       "start": [
+        2.5,
+        6
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "terstegen",
+       "team": "def",
+       "name": "Marc-André ter Stegen",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "under",
+       "at": [
+        32,
+        1
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "manolas",
+       "at": [
+        3.5,
+        6.5
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -2.6,
+      "h": 1.2
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Das Stadion explodiert komplett. Durch die Auswärtstorregel wirft Rom das Starensemble aus Barcelona raus.",
+   "spoken": "Das Stadion explodiert komplett. Durch die Auswärtstorregel wirft Rom das Starensemble aus Barcelona raus.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "HALBFINALE",
+    "small": "Rom wirft Barca raus"
+   }
+  },
+  {
+   "text": "War das die größte Aufholjagd aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "DAS WUNDER",
+    "line2": "VON ROM",
+    "question": "Größtes Comeback?"
+   }
+  }
+ ],
+ "topic": "CL-Viertelfinale 2018: AS Rom – FC Barcelona 3:0 nach 1:4 im Hinspiel"
+}

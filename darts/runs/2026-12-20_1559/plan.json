@@ -1,0 +1,63 @@
+{
+ "topic": "Guess: Josh Rock: Rocky",
+ "title": "Only real darts fans get this one 🤔",
+ "caption": "Think you know your darts? 🎯\nHe hit a 9-darter against MVG in 2022.\nComment your guess 👇",
+ "hashtags": "#darts #guesstheplayer #pdc #worldcupofdarts #9darter",
+ "segments": [
+  {
+   "text": "Can you guess this player in 3 clues?",
+   "spoken": "Can you guess this player in three clues?",
+   "scene": {
+    "type": "hook",
+    "top": "GUESS WHO?",
+    "big": "?",
+    "line": "Guess in 3 clues!",
+    "reveal_word": "clues"
+   }
+  },
+  {
+   "text": "He played right back for Antrim Rovers before turning professional. He left school at 16.",
+   "spoken": "He played right back for Antrim Rovers before turning professional. He left school at sixteen.",
+   "scene": {
+    "type": "clue",
+    "n": 1,
+    "clue": "Right-back for Antrim Rovers",
+    "countdown": false
+   }
+  },
+  {
+   "text": "In 2025, he smashed the record for most 180s in a World Cup final, hitting 9.",
+   "spoken": "In twenty twenty-five, he smashed the record for most one hundred and eighties in a World Cup final, hitting nine.",
+   "scene": {
+    "type": "clue",
+    "n": 2,
+    "clue": "9x 180s in World Cup final",
+    "countdown": false
+   }
+  },
+  {
+   "text": "He hit a sensational televised 9-darter against Michael van Gerwen at the 2022 Grand Slam.",
+   "spoken": "He hit a sensational televised nine-darter against Michael van Gerwen at the twenty twenty-two Grand Slam.",
+   "scene": {
+    "type": "clue",
+    "n": 3,
+    "clue": "9-darter vs Michael van Gerwen in 2022",
+    "countdown": true
+   }
+  },
+  {
+   "text": "Who is it? Drop your guess below!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "question": "Who is it?",
+    "options": []
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "guess",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Josh_Rock"
+ ]
+}

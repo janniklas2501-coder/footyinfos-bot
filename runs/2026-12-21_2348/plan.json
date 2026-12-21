@@ -1,0 +1,512 @@
+{
+ "title": "Drama in Wembley: Das EM-Finale 2020 🇮🇹🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+ "caption": "Wembley bebt, doch Italien feiert! 🏆\nEngland führt nach 2 Minuten, doch am Ende entscheidet das Elfmeterschießen über den EM-Titel.\nWar das Englands bitterste Niederlage? 👇",
+ "hashtags": "#euro2020 #italien #england #fussball #wembley #donnarumma",
+ "sources": [],
+ "teams": {
+  "A": {
+   "short": "ITA",
+   "name": "Italien",
+   "color": "#004D98",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#004D98",
+   "keeper": "#FFFF00"
+  },
+  "B": {
+   "short": "ENG",
+   "name": "England",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000040",
+   "socks": "#FFFFFF",
+   "keeper": "#00FF00"
+  }
+ },
+ "segments": [
+  {
+   "text": "Wembley bebt, England führt, doch am Ende weint das ganze Land.",
+   "spoken": "Wembley bebt, England führt, doch am Ende weint das ganze Land.",
+   "scene": {
+    "type": "hook",
+    "label": "EM-FINALE",
+    "big": "1 : 1",
+    "line": "Trauma in Wembley",
+    "reveal_word": "weint",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "EM-Finale 2021. England will den Titel seit 1966 – und das zu Hause in London.",
+   "spoken": "E-M Finale zwei-tausend-ein-und-zwanzig. England will den Titel seit neun-zehn-hundert-sechs-und-sechzig – und das zu Hause in London.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EURO 2020",
+    "headline": "London 2021",
+    "place": "Wembley Stadium"
+   }
+  },
+  {
+   "text": "Traumstart! Schon in der 2. Minute flankt Trippier auf Luke Shaw, der volley reinhaut.",
+   "spoken": "Traumstart! Schon in der zweiten Minute flankt Trip-pi-eh auf Luke Schoh, der volley reinhaut.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Luke Shaw",
+     "num": 3
+    },
+    "assist": {
+     "name": "Kieran Trippier",
+     "num": 12
+    },
+    "keeper": "Don-na-rum-ma",
+    "target": "bottom_left",
+    "minute": "2'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "reinhaut",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "trippier",
+       "team": "att",
+       "name": "Kieran Trippier",
+       "num": 12,
+       "role": "assist",
+       "start": [
+        28,
+        20
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "shaw",
+       "team": "att",
+       "name": "Luke Shaw",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        -10,
+        6
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "donnarumma",
+       "team": "def",
+       "name": "Gianluigi Donnarumma",
+       "num": 21,
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "trippier",
+       "at": [
+        28,
+        20
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "shaw",
+       "at": [
+        -10,
+        6
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -3.2,
+      "h": 0.5
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "1:0! Wembley explodiert. Die Three Lions stürmen, Italien bekommt kaum Luft.",
+   "spoken": "Eins zu null! Wembley explodiert. Die Thrie Lei-ons stürmen, Italien bekommt kaum Luft.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "cheer",
+    "banner": "IT'S COMING HOME",
+    "cue_word": "explodiert"
+   }
+  },
+  {
+   "text": "Doch dann dreht sich der Wind. Italien übernimmt das Kommando und drückt England tief rein.",
+   "spoken": "Doch dann dreht sich der Wind. Italien übernimmt das Kommando und drückt England tief rein.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "DRUCK",
+    "small": "Italien dominiert"
+   }
+  },
+  {
+   "text": "67. Minute. Nach einer Ecke herrscht Chaos. Leonardo Bonucci schaltet am schnellsten und trifft.",
+   "spoken": "sieben-und-sechzigste Minute. Nach einer Ecke herrscht Chaos. Le-o-nar-do Bo-nut-schi schaltet am schnellsten und trifft.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "rebound",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Leonardo Bonucci",
+     "num": 19
+    },
+    "assist": {
+     "name": "Marco Verratti",
+     "num": 6
+    },
+    "keeper": "Pick-ford",
+    "target": "center",
+    "minute": "67'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "trifft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "verratti",
+       "team": "att",
+       "name": "Marco Verratti",
+       "num": 6,
+       "role": "assist",
+       "start": [
+        2,
+        5.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "bonucci",
+       "team": "att",
+       "name": "Leonardo Bonucci",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        1,
+        3
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "pickford",
+       "team": "def",
+       "name": "Jordan Pickford",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "verratti",
+       "at": [
+        2,
+        5.5
+       ],
+       "kind": "header",
+       "height": "low"
+      },
+      {
+       "by": "bonucci",
+       "at": [
+        1,
+        3
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 0.5,
+      "h": 0.2
+     },
+     "result": "goal"
+    }
+   }
+  },
+  {
+   "text": "1:1! Italien dominiert, aber es geht ohne weiteres Tor bis ins Elfmeterschießen.",
+   "spoken": "Eins zu eins! Italien dominiert, aber es geht ohne weiteres Tor bis ins Elf-meter-schießen.",
+   "scene": {
+    "type": "facts",
+    "title": "Match Stats",
+    "items": [
+     {
+      "big": "120 MIN",
+      "sub": "Keine Entscheidung",
+      "cue": "Tor"
+     },
+     {
+      "big": "ELFMETER",
+      "sub": "Showdown",
+      "cue": "Elfmeterschießen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Berardi, Kane und Maguire treffen, doch dann scheitern Belotti und Rashford. Pures Drama!",
+   "spoken": "Be-rar-di, Kane und Mä-guai-er treffen, doch dann scheitern Be-lot-ti und Räsch-ford. Pures Drama!",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Berardi",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Kane",
+      "num": 9,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Belotti",
+      "num": 9,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Maguire",
+      "num": 6,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Rashford",
+      "num": 11,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Bernardeschi",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Sancho",
+      "num": 17,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jorginho",
+      "num": 8,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Saka",
+      "num": 25,
+      "team": "B",
+      "result": "saved"
+     }
+    ],
+    "from": 0,
+    "to": 5
+   }
+  },
+  {
+   "text": "Bernardeschi trifft, Sancho verschießt! Jorginho hat den Sieg auf dem Fuß, doch Pickford hält sensationell.",
+   "spoken": "Ber-nar-des-ki trifft, Sän-tscho verschießt! Schor-schi-njo hat den Sieg auf dem Fuß, doch Pick-ford hält sensationell.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Berardi",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Kane",
+      "num": 9,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Belotti",
+      "num": 9,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Maguire",
+      "num": 6,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Rashford",
+      "num": 11,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Bernardeschi",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Sancho",
+      "num": 17,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Jorginho",
+      "num": 8,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Saka",
+      "num": 25,
+      "team": "B",
+      "result": "saved"
+     }
+    ],
+    "from": 5,
+    "to": 8
+   }
+  },
+  {
+   "text": "Jetzt muss Bukayo Saka treffen, um England im Spiel zu halten. Er läuft an...",
+   "spoken": "Jetzt muss Bu-ka-yo Sa-ka treffen, um England im Spiel zu halten. Er läuft an...",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sad",
+    "banner": "PLEASE NO",
+    "cue_word": "an"
+   }
+  },
+  {
+   "text": "Gehalten! Donnarumma pariert und Italien ist Europameister. England versinkt in Tränen.",
+   "spoken": "Gehalten! Don-na-rum-ma pariert und Italien ist Europameister. England versinkt in Tränen.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "save",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Bukayo Saka",
+     "num": 25
+    },
+    "keeper": "Don-na-rum-ma",
+    "target": "bottom_right",
+    "minute": "120'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "pariert",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "saka",
+       "team": "att",
+       "name": "Bukayo Saka",
+       "num": 25,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "left",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "donnarumma",
+       "team": "def",
+       "name": "Gianluigi Donnarumma",
+       "num": 21,
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "saka",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      },
+      {
+       "by": "donnarumma",
+       "at": [
+        2.5,
+        0.5
+       ],
+       "kind": "save",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.8,
+      "h": 0.4
+     },
+     "result": "saved"
+    }
+   }
+  },
+  {
+   "text": "War das Englands bitterste Niederlage aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": "War das Englands bitterste Niederlage aller Zeiten? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "ITALIEN IST",
+    "line2": "CHAMPION!",
+    "question": "Englands Trauma?"
+   }
+  }
+ ],
+ "topic": "EM-Finale 2020: Italien – England 1:1, Italien gewinnt im Elfmeterschießen in Wembley"
+}

@@ -1,0 +1,539 @@
+{
+ "topic": "WM 2018: Deutschland – Südkorea 0:2 (Aus in der Vorrunde)",
+ "title": "Als der Weltmeister in der Vorrunde rausflog: Deutschland – Südkorea 2018 😱",
+ "caption": "Diese Nachspielzeit in Kasan vergisst kein deutscher Fan! 😳\nSüdkoreas Chance aufs Weiterkommen vor dem Spiel: 1 Prozent.\nWas tat mehr weh: 2018 oder 2022?",
+ "hashtags": "#deutschland #südkorea #wm2018 #neuer #son #dfb",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F",
+  "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#008B9F",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#008B9F",
+   "keeper": "#3A3F47"
+  },
+  "B": {
+   "short": "KOR",
+   "name": "Südkorea",
+   "color": "#DF1330",
+   "color2": null,
+   "shorts": "#2A2A2A",
+   "socks": "#DF1330",
+   "keeper": "#E8C93A"
+  }
+ },
+ "segments": [
+  {
+   "text": "Juni 2018: Der Weltmeister fliegt raus – als Gruppenletzter!",
+   "spoken": "Juni zweitausendachtzehn: Der Weltmeister fliegt raus – als Gruppenletzter!",
+   "scene": {
+    "type": "hook",
+    "label": "WM 2018 · GRUPPE F",
+    "big": "0 : 2",
+    "line": "DER WELTMEISTER IST RAUS",
+    "reveal_word": "fliegt",
+    "icon": null
+   }
+  },
+  {
+   "text": "Letzter Gruppenspieltag in Kasan: Deutschland gegen Südkorea.",
+   "spoken": null,
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2018 · Gruppe F",
+    "headline": "KASAN 2018",
+    "place": "Kasan-Arena"
+   }
+  },
+  {
+   "text": "Südkorea hat beide Spiele verloren. Die Chance aufs Weiterkommen laut eigenem Lager: 1 Prozent!",
+   "spoken": "Südkorea hat beide Spiele verloren. Die Chance aufs Weiterkommen laut eigenem Lager: ein Prozent!",
+   "scene": {
+    "type": "facts",
+    "title": "SÜDKOREA",
+    "items": [
+     {
+      "big": "2 PLEITEN",
+      "sub": "aus 2 Spielen",
+      "cue": "verloren"
+     },
+     {
+      "big": "1 PROZENT",
+      "sub": "Chance aufs Weiterkommen",
+      "cue": "Prozent"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Nötig ist ein Sieg mit 2 Toren Unterschied – und Mexiko muss Schweden schlagen.",
+   "spoken": "Nötig ist ein Sieg mit zwei Toren Unterschied – und Mexiko muss Schweden schlagen.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "+2 TORE",
+    "small": "BRAUCHT SÜDKOREA"
+   }
+  },
+  {
+   "text": "Deutschlands große Chance: Goretzka köpft, doch Torwart Cho kratzt den Ball mit einer Hand weg!",
+   "spoken": null,
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "save",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Leon Goretzka",
+     "num": 14
+    },
+    "assist": null,
+    "keeper": "Cho",
+    "target": null,
+    "minute": "",
+    "score_before": "0 : 0",
+    "score_after": "0 : 0",
+    "goal_word": "kratzt",
+    "goal_text": "TOR!",
+    "key": false,
+    "play": {
+     "actors": [
+      {
+       "id": "gor",
+       "team": "att",
+       "name": "Leon Goretzka",
+       "num": 14,
+       "role": "scorer",
+       "start": [
+        2,
+        15
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "cho",
+       "team": "def",
+       "name": "Cho",
+       "num": 23,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": 19,
+       "role": null,
+       "start": [
+        4.5,
+        12
+       ]
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": 5,
+       "role": null,
+       "start": [
+        -5,
+        10
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "gor",
+       "at": [
+        0.5,
+        10.5
+       ],
+       "kind": "header",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.6,
+      "h": 1.2
+     },
+     "result": "saved",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Löw bringt Gómez, Müller und Brandt. Trotzdem 0:0 – bis zur Nachspielzeit.",
+   "spoken": "Löw bringt Gomess, Müller und Brandt. Trotzdem null zu null – bis zur Nachspielzeit.",
+   "scene": {
+    "type": "facts",
+    "title": "LÖW WECHSELT",
+    "items": [
+     {
+      "big": "GÓMEZ",
+      "sub": "58. Minute",
+      "cue": "Gómez"
+     },
+     {
+      "big": "MÜLLER",
+      "sub": "63. Minute",
+      "cue": "Müller"
+     },
+     {
+      "big": "BRANDT",
+      "sub": "78. Minute",
+      "cue": "Brandt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann: Ecke Son, am langen Pfosten steht Kim Young-gwon und trifft mit links ins Tor!",
+   "spoken": "Doch dann: Ecke Sonn, am langen Pfosten steht Kim Jong-gwon und trifft mit links ins Tor!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Kim",
+     "num": 19
+    },
+    "assist": {
+     "name": "Son",
+     "num": 7
+    },
+    "keeper": "Manuel Neuer",
+    "target": "bottom_right",
+    "minute": "90+3'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "Tor",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "son",
+       "team": "att",
+       "name": "Son",
+       "num": 7,
+       "role": "assist",
+       "start": [
+        -33.5,
+        0.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "kim",
+       "team": "att",
+       "name": "Kim",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        6,
+        10
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "neu",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": 15,
+       "role": null,
+       "start": [
+        -2,
+        7
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": 5,
+       "role": null,
+       "start": [
+        0.5,
+        10
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "son",
+       "at": [
+        -33,
+        0.8
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "kim",
+       "at": [
+        3.8,
+        5.5
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.6,
+      "h": 0.7
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Moment: Abseits? Nein! Der Videobeweis dreht die Entscheidung: Treffer!",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "VIDEOBEWEIS",
+    "items": [
+     {
+      "big": "ABSEITS?",
+      "sub": "erste Entscheidung",
+      "cue": "Abseits"
+     },
+     {
+      "big": "TOR ZÄHLT!",
+      "sub": "nach Videobeweis",
+      "cue": "Treffer"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Jetzt stürmt sogar Torwart Neuer mit. Sein Tor steht leer!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "NEUER",
+    "small": "STÜRMT MIT"
+   }
+  },
+  {
+   "text": "Ju Se-jong klaut ihm den Ball und schlägt ihn lang. Son läuft hinterher und schiebt ein: 0:2!",
+   "spoken": "Dschu Se-dschong klaut ihm den Ball und schlägt ihn lang. Sonn läuft hinterher und schiebt ein: null zu zwei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:1",
+    "goals": [
+     {
+      "minute": "90+6'",
+      "scorer": "Son",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Es ist Deutschlands erste WM-Niederlage gegen ein Team aus Asien. Und zum ersten Mal wird es Gruppenletzter.",
+   "spoken": "Es ist Deutschlands erste WM-Niederlage gegen ein Team aus Asien. Und zum ersten Mal wird es Gruppenletzter.",
+   "scene": {
+    "type": "facts",
+    "title": "HISTORISCH",
+    "items": [
+     {
+      "big": "1. WM-PLEITE",
+      "sub": "gegen ein Team aus Asien",
+      "cue": "Niederlage"
+     },
+     {
+      "big": "LETZTER",
+      "sub": "erstmals in einer WM-Gruppe",
+      "cue": "Gruppenletzter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bitter: Schweden schlägt Mexiko 3:0, also ist auch Südkorea raus.",
+   "spoken": "Bitter: Schweden schlägt Mexiko drei zu null, also ist auch Südkorea raus.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sad",
+    "banner": "AUCH RAUS",
+    "cue_word": "Südkorea"
+   }
+  },
+  {
+   "text": "Was tat mehr weh: 2018 oder das Vorrunden-Aus 2022? Schreib's in die Kommentare!",
+   "spoken": "Was tat mehr weh: zweitausendachtzehn oder das Vorrunden-Aus zweitausendzweiundzwanzig? Schreib's in die Kommentare!",
+   "scene": {
+    "type": "outro",
+    "line1": "2018 ODER",
+    "line2": "2022?",
+    "question": "Was tat mehr weh?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "claim": "Titelverteidiger Deutschland scheidet in der Vorrunde aus",
+   "quote": "Germany were the fourth defending champions to be eliminated from the group stage at the World Cup in the last five tournaments",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Deutschland wird Gruppenletzter, erstmals in einer WM-Gruppe",
+   "quote": "This was also the first time Germany finished bottom in the World Cup's group stage, one of the worst performances in their history",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Letzter (3.) Spieltag in Kasan, Kasan-Arena, 27. Juni 2018",
+   "quote": "SPIELTAG       = 3. Spieltag | ORT            = [[Kasan]] ([[Kasan-Arena]]) | DATUM          = 27. Juni 2018",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Endstand: Südkorea – Deutschland 2:0, also Deutschland – Südkorea 0:2",
+   "quote": "Südkorea – Deutschland 2:0 (0:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Neuer steht im Tor und ist Kapitän",
+   "quote": "GAST SPIELER   = [[Manuel Neuer]] {{Kapitän}} – [[Joshua Kimmich]], [[Niklas Süle]], [[Mats Hummels]], [[Jonas Hector]]",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Südkorea hat beide vorherigen Spiele verloren",
+   "quote": "despite South Korea's two previous losses, they were not eliminated just yet",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Südkorea verlor gegen Schweden 0:1 und gegen Mexiko 1:2",
+   "quote": "Schweden – Südkorea 1:0 (0:0) == == Südkorea – Mexiko 1:2 (0:1)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "1 Prozent Chance, Aussage aus dem südkoreanischen Lager vor dem Spiel",
+   "quote": "with the South Korean coach before the game predicting that it had a \"one percent\" chance of happening",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Nötig: Sieg mit 2 Toren Unterschied und Mexiko schlägt Schweden",
+   "quote": "Mexico would have to defeat Sweden in their match that same day, and South Korea would then have to defeat Germany by at least two goals",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Goretzkas Kopfball aus der Strafraummitte, Cho hält mit einer Hand",
+   "quote": "Leon Goretzka drew a one-handed save from Jo Hyeon-woo with a header from the middle of the penalty area",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Cho fliegt (nach rechts) und lenkt den Ball weg",
+   "quote": "the South Korean goalkeeper diving to his right and pushing the ball away at full stretch",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Löw wechselt Gómez (58.), Müller (63.) und Brandt (78.) ein",
+   "quote": "[[Jonas Hector]] (78. [[Julian Brandt]]) – [[Sami Khedira]] (58. [[Mario Gómez]]), [[Toni Kroos]] – [[Leon Goretzka]] (63. [[Thomas Müller]])",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Trainer Joachim Löw",
+   "quote": "GAST TRAINER   = [[Joachim Löw]] | HEIM TORE",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Es steht bis zur Nachspielzeit 0:0; Tore in der 90.+3 und 90.+6",
+   "quote": "1:0 Kim Young-gwon (90.+3′)<br>{{Tor}} 2:0 Son Heung-min (90.+6′)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2018/Gruppe_F"
+  },
+  {
+   "claim": "Ecke Son von links, Kim am langen Pfosten, mit links ins rechte Eck aus rund 5,5 Metern",
+   "quote": "Son's corner from the left reached Kim Young-gwon at the far post who scored into the right corner from six yards out with his left foot",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Abseitsentscheidung durch Videobeweis aufgehoben",
+   "quote": "the offside decision that followed was overruled by a VAR decision",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Neuer stürmt mit nach vorne, das Tor ist leer; Ju Se-jong nimmt ihm den Ball ab",
+   "quote": "Ju Se-jong won the ball off Manuel Neuer who had been at the other end of the pitch in order to join the German attack, thus leaving the goal undefended",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Langer Ball von Ju, Son läuft hinterher und trifft ins leere Tor",
+   "quote": "hit a long ball to Son, who ran onto the ball and tapped into an empty net from close range to score the second",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Erste deutsche WM-Niederlage gegen ein asiatisches Team",
+   "quote": "This was Germany's first ever defeat against an Asian nation in a World Cup match in what was their sixth such match",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Schweden schlägt Mexiko 3:0, Südkorea scheidet trotz Sieg aus",
+   "quote": "since Sweden defeated Mexico 3–0, the South Koreans were eliminated despite their 2–0 victory over Germany",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Auch 2022 scheidet Deutschland in der Gruppenphase aus",
+   "quote": "Germany would also suffer the same fate again 4 years later in 2022, this time finishing 3rd of their group stage",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Rückennummern Südkorea: Cho 23, Kim 19, Yun 5",
+   "quote": "|GK ||'''23'''||[[Jo Hyeon-woo]] |- |RB ||'''2''' ||[[Lee Yong]] |- |CB ||'''5''' ||[[Yun Young-sun]] |- |CB ||'''19'''||[[Kim Young-gwon]]",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Rückennummer Son 7",
+   "quote": "|CF ||'''7''' ||[[Son Heung-min]] ([[Captain (association football)|c]])",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Rückennummern Deutschland: Neuer 1, Hummels 5, Süle 15",
+   "quote": "|GK ||'''1''' ||[[Manuel Neuer]] |RB ||'''18'''||[[Joshua Kimmich]] |CB ||'''5''' ||[[Mats Hummels]] |CB ||'''15'''||[[Niklas Süle]]",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  },
+  {
+   "claim": "Rückennummer Goretzka 14",
+   "quote": "|RW ||'''14'''||[[Leon Goretzka]] || || {{suboff|63}}",
+   "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_Group_F"
+  }
+ ],
+ "script_by": "claude"
+}

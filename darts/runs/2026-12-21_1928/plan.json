@@ -1,0 +1,84 @@
+{
+ "topic": "Match: Beau Greaves – Gabriel Clemens (round 2)",
+ "title": "Beau Greaves Produces EPIC Ally Pally Comeback! 🎯",
+ "caption": "9 legs in a row from 2-0 down! 🎯\nBeau Greaves averaged 97.88 to beat Gabriel Clemens 3-2.\nComment 1 for Greaves or 2 for Sherrock 👇",
+ "hashtags": "beaugreaves gabrielclemens worlddartschampionship darts allypally",
+ "segments": [
+  {
+   "text": "9 legs in a row from 2-0 down!",
+   "spoken": "Nine legs in a row from two sets down!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "9 LEGS",
+    "line": "EPIC COMEBACK",
+    "reveal_word": "down"
+   }
+  },
+  {
+   "text": "Clemens leads 2-0 in sets.",
+   "spoken": "Gabriel Clemens leads two sets to nil and you see him in total control.",
+   "scene": {
+    "type": "facts",
+    "title": "ROUND 2 DRAMA",
+    "items": [
+     {
+      "big": "2-0",
+      "sub": "Clemens set lead",
+      "cue": "control"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Greaves wins 9 legs to win 3-2!",
+   "spoken": "But then, you see Beau Greaves produce magic. She wins nine successive legs to complete a stunning three sets to two comeback!",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 2",
+    "p1": {
+     "name": "Beau Greaves",
+     "country": "ENG",
+     "avg": "97.88"
+    },
+    "p2": {
+     "name": "Gabriel Clemens",
+     "country": "GER",
+     "avg": "89.59"
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "comeback"
+   }
+  },
+  {
+   "text": "97.88 match average.",
+   "spoken": "Greaves averages ninety-seven point eight eight to reach the third round in style.",
+   "scene": {
+    "type": "stat",
+    "top": "MATCH AVERAGE",
+    "big": "97.88",
+    "small": "BEAU GREAVES"
+   }
+  },
+  {
+   "text": "Greaves or Sherrock? Comment 1 or 2!",
+   "spoken": "Who's better: Greaves or Sherrock? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who's better?",
+    "options": [
+     "Greaves",
+     "Sherrock"
+    ]
+   }
+  }
+ ],
+ "factcheck": "passed",
+ "mode": "drama",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ]
+}

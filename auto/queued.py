@@ -62,7 +62,7 @@ def cleanup():
     p = posted()
     for f in glob.glob(f"{QDIR}/*"):
         key = os.path.basename(f).split(".")[0]
-        if key < now or key in p:
+        if key < now or (key in p and os.environ.get("REPLACE") != "1"):
             os.remove(f)
             print("Warteschlange aufgeräumt:", os.path.basename(f))
 

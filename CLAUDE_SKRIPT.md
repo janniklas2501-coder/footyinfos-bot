@@ -60,7 +60,8 @@ Repo: `janniklas2501-coder/footyinfos-bot`, Branch `main`. Alles auf Deutsch mel
    - Jede Zahl ab 2 Ziffern in Titel, Caption und `text` muss so in den Quellen stehen.
    - **Länge (footy):** Das Video darf höchstens 80 s lang sein. Animationen kosten zusätzlich Zeit: mit Elfmeterschießen
      oder vielen `goal_replay`-Szenen nur ca. 145–155 Wörter und höchstens ~7 animierte Elfmeter. (EM 2016 DEU–ITA:
-     175 Wörter + 10 animierte Elfmeter = 89 s → abgelehnt; 146 Wörter + 7 = 75 s → ok.)
+     175 Wörter + 10 animierte Elfmeter = 89 s → abgelehnt; 146 Wörter + 7 = 75 s → ok.
+     Faustregel: 0,42 s pro Wort + 0,45 s pro Segment + 1,6 s je Elfmeter-Szene, Ziel ≤ 76 s.)
 6. **Prüfen:** `python3 auto/queued.py <ch> --check queue/<ch>/<key>.json` – Fehler beheben, bis „OK“. Eine Regel nie durch
    passend gemachte Einträge austricksen: fehlt der Beleg, fliegt der Fakt raus.
    Danach **zweiter Durchgang mit frischem Blick**: Skript Satz für Satz lesen, als wolltest du einen Fehler finden, und jede Aussage

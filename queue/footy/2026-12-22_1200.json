@@ -38,8 +38,8 @@
    }
   },
   {
-   "text": "Juli 2021, Wembley: Italien gegen England, 67.173 Zuschauer.",
-   "spoken": "Juli zweitausendeinundzwanzig, Wembley: Italien gegen England, siebenundsechzigtausend Zuschauer.",
+   "text": "Juli 2021, Wembley: Italien gegen England.",
+   "spoken": "Juli zweitausendeinundzwanzig, Wembley: Italien gegen England.",
    "scene": {
     "type": "matchup",
     "competition": "EM 2020",
@@ -157,8 +157,8 @@
    }
   },
   {
-   "text": "Nach 1 Minute und 56 Sekunden! Rekord für ein EM-Finale.",
-   "spoken": "Nach einer Minute und sechsundfünfzig Sekunden! Rekord für ein EM-Finale.",
+   "text": "Nach 1 Minute und 56 Sekunden! Rekord!",
+   "spoken": "Nach einer Minute und sechsundfünfzig Sekunden! Rekord!",
    "scene": {
     "type": "big_stat",
     "team": "B",
@@ -167,7 +167,7 @@
    }
   },
   {
-   "text": "Doch dann übernimmt Italien den Ball. Insigne schießt, Chiesa schießt – Jordan Pickford hält beide!",
+   "text": "Doch dann übernimmt Italien den Ball. Insigne schießt, Chiesa schießt – Pickford hält beide!",
    "spoken": null,
    "scene": {
     "type": "fans",
@@ -178,8 +178,8 @@
    }
   },
   {
-   "text": "67. Minute, Ecke Italien: Verratti köpft, Pickford lenkt den Ball an den Pfosten – und Bonucci staubt ab! 1:1!",
-   "spoken": "Siebenundsechzigste Minute, Ecke Italien: Verratti köpft, Pickford lenkt den Ball an den Pfosten – und Bonucci staubt ab! Eins zu eins!",
+   "text": "67. Minute, Ecke Italien: Verratti köpft, Pickford lenkt an den Pfosten – Bonucci staubt ab! 1:1!",
+   "spoken": "Siebenundsechzigste Minute, Ecke Italien: Verratti köpft, Pickford lenkt an den Pfosten – Bonucci staubt ab! Eins zu eins!",
    "scene": {
     "type": "goal_replay",
     "pattern": "rebound",
@@ -290,27 +290,27 @@
    }
   },
   {
-   "text": "Mit 34 ist Bonucci der älteste Torschütze eines EM-Finals. Dann: Elfmeterschießen!",
-   "spoken": "Mit vierunddreißig ist Bonucci der älteste Torschütze eines EM-Finals. Dann: Elfmeterschießen!",
+   "text": "Dabei bleibt es: Elfmeterschießen!",
+   "spoken": null,
    "scene": {
     "type": "facts",
-    "title": "BONUCCI",
+    "title": "NACH 120 MINUTEN",
     "items": [
      {
-      "big": "34 JAHRE",
-      "sub": "Ältester Final-Torschütze",
-      "cue": "älteste"
+      "big": "1 : 1",
+      "sub": "Keine Entscheidung",
+      "cue": "bleibt"
      },
      {
-      "big": "1:1 N.V.",
-      "sub": "Elfmeterschießen",
+      "big": "ELFMETER",
+      "sub": "Italien beginnt",
       "cue": "Elfmeterschießen"
      }
     ]
    }
   },
   {
-   "text": "Berardi und Kane treffen. Dann hält Pickford gegen Belotti! Maguire verwandelt: Vorteil England.",
+   "text": "Berardi und Kane treffen. Dann hält Pickford gegen Belotti! Maguire verwandelt.",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -381,7 +381,7 @@
    }
   },
   {
-   "text": "Bonucci gleicht aus. Jetzt Rashford – an den Pfosten! Bernardeschi trifft: Italien vorn!",
+   "text": "Bonucci gleicht aus. Rashford – an den Pfosten! Bernardeschi trifft: Italien vorn!",
    "spoken": null,
    "scene": {
     "type": "shootout",
@@ -523,7 +523,7 @@
    }
   },
   {
-   "text": "Bukayo Saka muss treffen, sonst ist Italien Europameister. Er legt sich den Ball hin …",
+   "text": "Bukayo Saka muss treffen – sonst ist Italien Europameister!",
    "spoken": null,
    "scene": {
     "type": "fans",
@@ -602,16 +602,6 @@
     ],
     "from": 9,
     "to": 10
-   }
-  },
-  {
-   "text": "Italiens zweiter EM-Titel, 53 Jahre nach dem ersten!",
-   "spoken": "Italiens zweiter EM-Titel, dreiundfünfzig Jahre nach dem ersten!",
-   "scene": {
-    "type": "trophy",
-    "team": "A",
-    "title": "ITALIEN",
-    "sub": "Zweiter EM-Titel"
    }
   },
   {
@@ -695,12 +685,6 @@
   },
   {
    "seg": 7,
-   "claim": "Bonucci ältester Final-Torschütze, 34 Jahre",
-   "quote": "At the age of 34 years and 71 days, Bonucci became the oldest scorer in the final of a European Championship.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 7,
    "claim": "1:1 nach Verlängerung",
    "quote": "the game finished 1–1 after extra time and went to a penalty shoot-out",
    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
@@ -756,9 +740,9 @@
    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
   },
   {
-   "seg": 13,
-   "claim": "Zweiter Titel, 53 Jahre nach 1968",
-   "quote": "secured Italy's second UEFA European Championship title, 53 years after their first title in 1968",
+   "seg": 7,
+   "claim": "Italien schießt zuerst",
+   "quote": "which was won by Italy, and they chose to kick first",
    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
   }
  ],
@@ -777,11 +761,6 @@
    "claim": "Tor nach 1:56, frühestes EM-Final-Tor",
    "url": "https://www.uefa.com/uefaeuro/match/2024491/postmatch/report/",
    "found": "Shaws Tor bei 1:56 gemessen, schnellstes Tor eines EM-Finals"
-  },
-  {
-   "claim": "Bonucci 34 Jahre, ältester Final-Torschütze",
-   "url": "https://www.uefa.com/uefaeuro/history/news/026b-12bba5b7b7a1-5519282c3d1a-1000--italy-11-england-aet-32-on-pens-donnarumma-the-hero-as-azzurri-win-uefaeuro2020/",
-   "found": "34 Jahre und 71 Tage, ältester Torschütze eines EM-Finals"
   }
  ]
 }

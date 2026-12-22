@@ -379,6 +379,8 @@ def main():
     TIMELINE, total = build_timeline(clips, EP.SEGMENTS, wts)
     set_wt(EP, TIMELINE)
     print(f"Länge: {total:.1f} s")
+    if validation is not None and total > 80 and not a.frames:      # gleich abbrechen statt erst nach dem Rendern
+        raise SystemExit(f"::error::Video wäre {total:.0f} s lang (max. 80) – Text um ca. {int((total - 76) / 0.42) + 1} Wörter kürzen.")
     frames = [int(x) for x in a.frames.split(",")] if a.frames else list(range(int(total * FPS)))
     with Pool(a.workers, initializer=_init, initargs=(a.episode, TIMELINE)) as pool:
         for _ in pool.imap_unordered(render_frame, [(f, a.out) for f in frames], chunksize=6):

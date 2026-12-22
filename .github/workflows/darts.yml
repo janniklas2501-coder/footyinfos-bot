@@ -1,13 +1,8 @@
 name: Daily Checkout 180 (Darts)
 on:
   schedule:
-    # Hauptstart ist Claudes geplante Aufgabe (09:17 / 16:17 Uhr Berlin): Claude schreibt das Skript (queue/darts/), startet dann diesen Lauf.
-    # Diese Zeiten sind nur Ersatz, falls das nicht klappt (dann schreibt Gemini). Winterzeit (UTC+1);
-    # doppelte Posts verhindert darts/state/posted.json.
-    - cron: "5 9 * * *"     # 10:05 -> Post 11:00
-    - cron: "20 9 * * *"
-    - cron: "5 16 * * *"    # 17:05 -> Post 18:00
-    - cron: "20 16 * * *"
+    # Normale Termine startet NUR Claudes geplante Aufgabe (09:17 / 16:17 Uhr Berlin).
+    # Die früheren Ersatz-Zeitpläne kamen Stunden zu spät und belegten den nächsten Termin mit Gemini-Skripten.
     # Herzschlag für den Nonstop-Modus (darts/state/nonstop.json); ohne Nonstop endet er nach Sekunden
     - cron: "10,40 * * * *"
   push:
@@ -27,6 +22,17 @@ on:
         default: ""
       slot:
         description: "Termin erzwingen, z. B. 2026-12-06 18:30 (Berliner Zeit; leer = nächster Standardtermin)"
+        default: ""
+      replace:
+        description: "Schon geplantes Video für den nächsten Termin ersetzen"
+        type: boolean
+        default: false
+      review:
+        description: "Video bauen und zur Endkontrolle in review/ ablegen (postet NICHT)"
+        type: boolean
+        default: false
+      publish_run:
+        description: "Lauf-ID eines geprüften review-Laufs: genau dieses Video einplanen"
         default: ""
 permissions:
   contents: write
@@ -55,8 +61,18 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python3 darts/nonstop.py pick
+      - name: Geprüftes Video holen
+        if: github.event.inputs.publish_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.inputs.publish_run }}
+        run: |
+          [ "$(cat review/darts/run_id.txt)" = "$RUN" ] || { echo "::error::Lauf $RUN ist nicht der zuletzt geprüfte"; exit 1; }
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n review -D out
+          cmp out/plan.json review/darts/plan.json
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Pakete
-        if: steps.pick.outputs.skip != '1'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.publish_run == ''
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
@@ -64,8 +80,9 @@ jobs:
           pip install -q numpy scipy faster-whisper pillow
       - name: Thema + Skript
         id: plan
-        if: steps.pick.outputs.skip != '1'
+        if: steps.pick.outputs.skip != '1' && github.event.inputs.publish_run == ''
         env:
+          REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
           SLOT: ${{ env.NS_SLOT || github.event.inputs.slot }}
@@ -73,15 +90,14 @@ jobs:
           MODE="${{ github.event.inputs.mode }}"
           [ -z "$MODE" ] && MODE="$NONSTOP_MODE"
           if [ "$POST_NOW" = "1" ]; then MODE=$(head -1 darts/now.txt | awk '{print $1}'); fi
-          # Zuerst das von Claude vorbereitete Skript (queue/darts/<termin>.json), sonst schreibt Gemini
+          # Nur geprüfte Skripte von Claude (queue/darts/<termin>.json). Ohne Skript kein Video.
+          # Gemini schreibt nur noch bei Handstart mit Modus/Thema, Sofort-Test oder Nonstop.
           if [ -z "${{ github.event.inputs.mode }}${{ github.event.inputs.topic }}" ] && [ "$POST_NOW" != "1" ] && [ "$NONSTOP" != "1" ]; then
-            rc=0; python auto/queued.py darts out/plan.json || rc=$?
-            if [ $rc -eq 0 ]; then exit 0; fi
-            if [ $rc -ne 3 ]; then echo "::warning::Warteschlange: Fehler $rc – Gemini übernimmt"; fi
+            python auto/queued.py darts out/plan.json; exit 0
           fi
           python darts/darts_plan.py out/plan.json --mode "$MODE" --topic "${{ github.event.inputs.topic }}"
       - name: Video rendern
-        if: steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
+        if: github.event.inputs.publish_run == '' && steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_VOICE: Sadaltager
@@ -89,15 +105,34 @@ jobs:
           VOICE_MAX: "24"
           TTS_STYLE: "Read the following English text aloud as an energetic British darts TV commentator at the Ally Pally (Sky Sports style): punchy, excited, fast-paced but clear, short dramatic pauses before big moments, natural British English, English, Dutch and German player names pronounced naturally. Do not read this instruction.\n\n"
         run: cd render && python build.py episode_darts ../out --tts gemini
+      - name: Zur Endkontrolle ablegen
+        if: github.event.inputs.review == 'true' && steps.plan.outputs.skip != '1' && steps.pick.outputs.skip != '1'
+        run: |
+          rm -rf review/darts && mkdir -p review/darts && cp out/pruefbogen_*.jpg out/pruefung.txt out/plan.json out/meta.json review/darts/
+          echo "$GITHUB_RUN_ID" > review/darts/run_id.txt
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add review && git commit -m "Endkontrolle darts $GITHUB_RUN_ID [skip ci]" && git pull --rebase && git push
+      - uses: actions/upload-artifact@v4
+        if: github.event.inputs.review == 'true' && steps.plan.outputs.skip != '1' && steps.pick.outputs.skip != '1'
+        with:
+          name: review
+          path: |
+            out/video.mp4
+            out/plan.json
+            out/meta.json
+            out/kontaktbogen.png
+          if-no-files-found: error
+          retention-days: 3
       - name: Veröffentlichen (Buffer)
-        if: steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
+        if: github.event.inputs.review != 'true' && steps.pick.outputs.skip != '1' && steps.plan.outputs.skip != '1'
         env:
           SLOT: ${{ env.NS_SLOT || github.event.inputs.slot }}
+          REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python auto/publish.py out
       - name: Ergebnis sichern
-        if: always() && steps.pick.outputs.skip != '1'
+        if: always() && steps.pick.outputs.skip != '1' && github.event.inputs.review != 'true'
         run: |
           D=darts/runs/$(date +%F_%H%M); mkdir -p $D && cp out/plan.json out/meta.json out/kontaktbogen.png $D/ 2>/dev/null || true
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 $D/ 2>/dev/null || true

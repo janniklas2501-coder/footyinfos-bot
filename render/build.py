@@ -17,6 +17,7 @@ SR = 24000
 EP = None
 TIMELINE = None
 ORIG = []
+HEARD = []     # was Whisper im fertigen Ton gehört hat (für die Endkontrolle)
 
 
 # ---------------- Stimme ----------------
@@ -141,6 +142,7 @@ def make_voice(segs, out, mode, model):
     audio = read_wav(full, trim=False)
     # Wortzeiten per Whisper und Zuordnung zum Skript
     ww = whisper_words(full)
+    HEARD.extend(w[2] for w in ww)
     import difflib
     script = [(si, w) for si, x in enumerate(texts) for w in x.split()]
     a = [norm(w) for _, w in script]
@@ -278,6 +280,44 @@ def render_frame(args):
     return fi
 
 
+# ---------------- Endkontrolle: Prüfbogen + gehörter Text ----------------
+def review_sheets(out, total):
+    """pruefbogen_1.jpg …: pro Segment mehrere Bilder (Elfmeter/Tore dichter), dazu pruefung.txt mit Soll-Text und gehörtem Ton."""
+    from PIL import Image, ImageDraw, ImageFont
+    try:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 20)
+    except OSError:
+        font = ImageFont.load_default()
+    types = [s.get("scene", {}).get("type", "") for s in getattr(EP, "PLAN", {}).get("segments", [])]
+    shots = []
+    for i, sc in enumerate(TIMELINE):
+        typ = types[sc["orig"]] if sc["orig"] < len(types) else ""
+        step = 1.0 if typ in ("shootout", "goal_replay") else 1.8
+        n = max(2, min(10, round(sc["length"] / step)))
+        for k in range(n):
+            shots.append((i + 1, typ, sc["start"] + 0.15 + (sc["length"] - TRANS - 0.2) * (k + 0.5) / n))
+        if typ in ("shootout", "goal_replay", "facts", "duel", "versus", "stat"):   # Endstand der Szene
+            shots.append((i + 1, typ, sc["start"] + sc["length"] - TRANS - 0.05))
+    w, h, cols, per = 300, 533, 6, 18
+    for pg in range(0, len(shots), per):
+        part = shots[pg: pg + per]
+        rows = (len(part) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * (w + 6), rows * (h + 32)), "#222222")
+        d = ImageDraw.Draw(sheet)
+        for k, (seg, typ, t) in enumerate(part):
+            x, y = (k % cols) * (w + 6) + 3, (k // cols) * (h + 32)
+            d.text((x + 2, y + 4), f"{seg} {typ} {t:.1f}s", fill="#ffffff", font=font)
+            fp = f"{out}/frames/{max(0, min(int(t * FPS), int(total * FPS) - 1)):05d}.png"
+            if os.path.exists(fp):
+                sheet.paste(Image.open(fp).convert("RGB").resize((w, h)), (x, y + 30))
+        sheet.save(f"{out}/pruefbogen_{pg // per + 1}.jpg", quality=86)
+    with open(f"{out}/pruefung.txt", "w", encoding="utf-8") as f:
+        f.write(f"Länge: {total:.1f} s\n\nSOLL (Segmente, Text im Bild | gesprochen):\n")
+        for i, (sub, sp) in enumerate(EP.SEGMENTS, 1):
+            f.write(f"{i}. {sub}" + (f" | {sp}" if sp and sp != sub else "") + "\n")
+        f.write("\nGEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):\n" + " ".join(HEARD) + "\n")
+
+
 # ---------------- Ton ----------------
 def lowpass(x, cutoff):
     from scipy.signal import butter, lfilter
@@ -370,6 +410,10 @@ def main():
         sheet.save(f"{a.out}/kontaktbogen.png")
     except Exception as e:
         print("Kontaktbogen fehlgeschlagen:", e)
+    try:
+        review_sheets(a.out, total)
+    except Exception as e:
+        print("::warning::Prüfbogen fehlgeschlagen:", e)
     json.dump(dict(length=total, title=EP.TITLE, hashtags=EP.HASHTAGS, sources=EP.SOURCES,
                    text=" ".join(s for s, _ in EP.SEGMENTS)), open(f"{a.out}/meta.json", "w"), ensure_ascii=False, indent=1)
     shutil.rmtree(f"{a.out}/frames")

@@ -1,4 +1,5 @@
-"""Von Claude vorbereitete Skripte (Warteschlange queue/<kanal>/<termin>.json) – Gemini macht dann nur noch die Stimme.
+"""Von Claude vorbereitete Skripte (Warteschlange queue/<kanal>/<termin>.json) – Gemini macht nur noch die Stimme.
+Ohne geprüftes Skript gibt es KEIN Video (kein ungeprüfter Ersatz durch Gemini).
 
 Kanal = footy (@footyinfos) oder darts (@dailycheckout180). Ablauf siehe CLAUDE_SKRIPT.md.
 
@@ -7,7 +8,7 @@ python auto/queued.py <kanal> --sources [REFS]    Wikipedia-Texte holen -> queue
                                                   REFS = "de:Titel|en:Title#Abschnitt|raw:en:Title" (leer = Verweise des Themas)
 python auto/queued.py <kanal> --check DATEI       Skript prüfen (Aufbau, Zahlen, jedes Beleg-Zitat wörtlich in den Quellen)
 python auto/queued.py <kanal> OUT.json            im Video-Lauf: vorbereitetes Skript für den nächsten Termin nehmen
-                                                  Exit 0 = genommen (oder Termin belegt -> skip=1), Exit 3 = keins da/unbrauchbar
+                                                  Exit 0 = genommen (oder Termin belegt -> skip=1), Exit 3 = keins da/unbrauchbar -> kein Video
 """
 import datetime as dt, glob, json, os, re, sys, urllib.parse
 
@@ -21,6 +22,7 @@ if CH == "darts":
 elif CH != "footy":
     raise SystemExit(__doc__)
 import plan as P  # noqa: E402
+import strict as S  # noqa: E402
 from publish import next_slot, STATE  # noqa: E402
 
 QDIR = f"{ROOT}/queue/{CH}"
@@ -133,7 +135,8 @@ def sources(refs=None):
                 page, sec = (title.split("#", 1) + [None])[:2]
                 txt = raw_wiki(lang, page)
                 if sec and sec in txt:     # Abschnitt samt Spielbox (Aufstellung, Tore, Elfmeterschießen)
-                    i = txt.index(sec)
+                    head = re.search(r"^=+\s*" + re.escape(sec) + r"\s*=+\s*$", txt, re.M)   # echte Überschrift vor bloßer Erwähnung
+                    i = head.start() if head else txt.index(sec)
                     real, ext = page, txt[max(0, i - 200): i + 20000]
                 else:
                     i = max(txt.find("Draw"), txt.find("Results"), txt.find("Turnierverlauf"), 0)
@@ -180,7 +183,7 @@ def check(plan, key):
     topic = plan.get("topic") or ""
     if not topic:
         errs.append('"topic" fehlt')
-    elif topic in done():
+    elif topic in done() and not (os.environ.get("REPLACE") == "1" and posted().get(key, {}).get("topic") == topic):
         errs.append(f"Thema schon gesendet: {topic}")
     # Faktenprüfung: jede Aussage mit wörtlichem Zitat, das wirklich in den Quellen steht
     fc = plan.get("factcheck")
@@ -192,7 +195,7 @@ def check(plan, key):
     for i, w in enumerate(toks):
         idx.setdefault(w, []).append(i)
     for c in fc:
-        if not isinstance(c, dict) or not D_quote_in(str(c.get("quote", "")), toks, idx):
+        if not isinstance(c, dict) or not S.quote_in_order(D_norm(str(c.get("quote", ""))), toks, idx):
             errs.append(f"Beleg nicht wörtlich in den Quellen: {str(c.get('claim') if isinstance(c, dict) else c)[:80]!r}")
     # Zahlen im sichtbaren/gesprochenen Text müssen in den Quellen stehen
     s = src.replace(",", ".")
@@ -202,7 +205,10 @@ def check(plan, key):
                   if len(n.replace(",", "").replace(".", "")) >= 2 and n.replace(",", ".") not in s and n not in {"180", "170", "501"}})
     if bad:
         errs.append(f"Zahlen nicht in den Quellen: {bad}")
+    skip = (lambda sg: False) if CH == "footy" else D.quiz_lie
+    errs += S.coverage_errors(plan, skip) + S.score_errors(plan, src, skip) + S.second_source_errors(plan, CH)
     if CH == "footy":
+        errs += S.scene_errors(plan, src)
         e2, words = P.check(plan, topic)
         errs += [e for e in e2 if not e.startswith("kein Moment mit key")]
     else:
@@ -225,25 +231,12 @@ def D_norm(s):
     return re.findall(r"[a-z0-9äöüßéèëïáíóúñçãõâêôàìòùšžčćđłńśźżőű]+(?:\.[0-9]+)?", s)
 
 
-def D_quote_in(quote, src_tokens, src_index):
-    """Wie darts_plan.quote_in: Zitat muss (fast) wörtlich in einem kurzen Fenster der Quellen stehen."""
-    q = [w for w in D_norm(quote) if len(w) > 1 or w.isdigit()]
-    if len(q) < 3:
-        return False
-    rare = min(q, key=lambda w: len(src_index.get(w, ())) or 10**9)
-    win = max(40, 3 * len(q))
-    for pos in src_index.get(rare, ()):
-        window = set(src_tokens[max(0, pos - win): pos + win])
-        if sum(w in window for w in q) >= 0.9 * len(q):
-            return True
-    return False
-
-
 def finish(plan, key):
     """Wie im Gemini-Weg: Quellen-URLs, Tor-Texte, Nahaufnahme, spoken-Felder."""
     urls = re.findall(r"^URL: (\S+)", source_text(key), re.M)
     plan["sources"] = list(dict.fromkeys(urls + [u for u in plan.get("sources", []) if isinstance(u, str) and u.startswith("http")]))[:6]
     plan["script_by"] = "claude"
+    plan["slot_key"] = key        # publish.py postet nur für genau diesen Termin
     for sg in plan["segments"]:
         sg.setdefault("spoken", None)
         if CH == "footy" and sg["scene"].get("type") == "goal_replay":
@@ -260,22 +253,22 @@ def use(outp):
     cleanup()
     slot = next_slot()
     key = slot.strftime("%Y-%m-%d_%H%M")
-    if os.environ.get("DRY_RUN") != "1" and key in posted():
+    if os.environ.get("DRY_RUN") != "1" and os.environ.get("REPLACE") != "1" and key in posted():
         print("Termin schon belegt – nichts zu tun.")
         out("skip=1")
         return 0
     path = f"{QDIR}/{key}.json"
     if not os.path.exists(path):
-        print(f"Kein vorbereitetes Skript für {key} – Gemini übernimmt.")
+        print(f"::error::Kein geprüftes Skript für {key} – kein Video.")
         return 3
     try:
         plan = json.load(open(path, encoding="utf-8"))
     except Exception as e:
-        print(f"::warning::Vorbereitetes Skript {key} ist kein gültiges JSON ({e}) – Gemini übernimmt.")
+        print(f"::error::Skript {key} ist kein gültiges JSON ({e}) – kein Video.")
         return 3
     errs = check(plan, key)
     if errs:
-        print(f"::warning::Vorbereitetes Skript {key} unbrauchbar – Gemini übernimmt:\n- " + "\n- ".join(errs))
+        print(f"::error::Skript {key} besteht die Prüfung nicht – kein Video:\n- " + "\n- ".join(errs))
         return 3
     os.makedirs(os.path.dirname(outp) or ".", exist_ok=True)
     json.dump(finish(plan, key), open(outp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

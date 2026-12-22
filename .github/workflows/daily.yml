@@ -1,13 +1,7 @@
 name: Tägliches Video
 on:
-  schedule:
-    # Hauptstart ist Claudes geplante Aufgabe (10:17 / 17:17 Uhr Berlin): Claude schreibt das Skript (queue/footy/), startet dann diesen Lauf.
-    # Diese Zeiten sind nur Ersatz, falls das nicht klappt (dann schreibt Gemini das Skript). Winterzeit (UTC+1).
-    # Doppelte Posts verhindert state/posted.json (Termin schon belegt -> Lauf beendet sich).
-    - cron: "5 10 * * *"    # 11:05 Uhr -> Post 12:00
-    - cron: "20 10 * * *"
-    - cron: "5 17 * * *"    # 18:05 Uhr -> Post 19:00
-    - cron: "20 17 * * *"
+  # KEIN Zeitplan mehr: Claudes geplante Aufgabe (10:17 / 17:17 Uhr Berlin) startet diesen Lauf.
+  # Die früheren Ersatz-Zeitpläne kamen Stunden zu spät und belegten den nächsten Termin mit ungeprüften Gemini-Skripten.
   workflow_dispatch:
     inputs:
       dry_run:
@@ -24,8 +18,16 @@ on:
         description: "Schon geplantes Video für den nächsten Termin ersetzen"
         type: boolean
         default: false
+      review:
+        description: "Video bauen und zur Endkontrolle in review/ ablegen (postet NICHT)"
+        type: boolean
+        default: false
+      publish_run:
+        description: "Lauf-ID eines geprüften review-Laufs: genau dieses Video einplanen"
+        default: ""
 permissions:
   contents: write
+  actions: read
 concurrency: daily
 env:
   SLOT: ${{ github.event.inputs.slot }}
@@ -36,7 +38,18 @@ jobs:
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
+      - name: Geprüftes Video holen
+        if: github.event.inputs.publish_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.inputs.publish_run }}
+        run: |
+          [ "$(cat review/footy/run_id.txt)" = "$RUN" ] || { echo "::error::Lauf $RUN ist nicht der zuletzt geprüfte"; exit 1; }
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n review -D out
+          cmp out/plan.json review/footy/plan.json
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Pakete
+        if: github.event.inputs.publish_run == ''
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q librsvg2-bin ffmpeg fonts-noto-color-emoji fonts-dejavu-core
@@ -47,6 +60,7 @@ jobs:
           curl -sfL -o render/voices/de_DE-thorsten-high.onnx.json $B/de_DE-thorsten-high.onnx.json || true
       - name: Skript schreiben (Gemini + Wikipedia)
         id: plan
+        if: github.event.inputs.publish_run == ''
         timeout-minutes: 20
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -54,28 +68,43 @@ jobs:
           REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: |
-          # Zuerst das von Claude vorbereitete Skript (queue/footy/<termin>.json), sonst schreibt Gemini
-          if [ -z "${{ github.event.inputs.topic }}" ] && [ "$REPLACE" != "1" ]; then
-            rc=0; python auto/queued.py footy out/plan.json || rc=$?
-            if [ $rc -eq 0 ]; then exit 0; fi
-            if [ $rc -ne 3 ]; then echo "::warning::Warteschlange: Fehler $rc – Gemini übernimmt"; fi
-          fi
-          if [ -n "${{ github.event.inputs.topic }}" ]; then python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; else python auto/plan.py out/plan.json; fi
+          # Nur geprüfte Skripte von Claude (queue/footy/<termin>.json). Ohne Skript kein Video.
+          # Gemini schreibt nur noch, wenn jemand von Hand ein Thema vorgibt.
+          if [ -z "${{ github.event.inputs.topic }}" ]; then python auto/queued.py footy out/plan.json; else python auto/plan.py out/plan.json --topic "${{ github.event.inputs.topic }}"; fi
       - name: Video rendern
-        if: steps.plan.outputs.skip != '1'
+        if: github.event.inputs.publish_run == '' && steps.plan.outputs.skip != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE || 'Orus' }}
           PLAN: ${{ github.workspace }}/out/plan.json
         run: cd render && python build.py episode_auto ../out --tts gemini --model voices/de_DE-thorsten-high.onnx
+      - name: Zur Endkontrolle ablegen
+        if: github.event.inputs.review == 'true' && steps.plan.outputs.skip != '1'
+        run: |
+          rm -rf review/footy && mkdir -p review/footy && cp out/pruefbogen_*.jpg out/pruefung.txt out/plan.json out/meta.json review/footy/
+          echo "$GITHUB_RUN_ID" > review/footy/run_id.txt
+          git config user.name "footyinfos-bot" && git config user.email "bot@users.noreply.github.com"
+          git add review && git commit -m "Endkontrolle footy $GITHUB_RUN_ID [skip ci]" && git pull --rebase && git push
+      - uses: actions/upload-artifact@v4
+        if: github.event.inputs.review == 'true' && steps.plan.outputs.skip != '1'
+        with:
+          name: review
+          path: |
+            out/video.mp4
+            out/plan.json
+            out/meta.json
+            out/kontaktbogen.png
+          if-no-files-found: error
+          retention-days: 3
       - name: Veröffentlichen (Buffer)
-        if: steps.plan.outputs.skip != '1'
+        if: github.event.inputs.review != 'true' && steps.plan.outputs.skip != '1'
         env:
+          REPLACE: ${{ github.event.inputs.replace == 'true' && '1' || '0' }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: python auto/publish.py out
       - name: Ergebnis sichern
-        if: always()
+        if: always() && github.event.inputs.review != 'true'
         run: |
           mkdir -p runs/$(date +%F_%H%M) && cp out/plan.json out/meta.json out/kontaktbogen.png runs/$(date +%F_%H%M)/ 2>/dev/null || true
           [ "${{ github.event.inputs.dry_run }}" = "true" ] && cp out/video.mp4 runs/$(date +%F_%H%M)/ 2>/dev/null || true

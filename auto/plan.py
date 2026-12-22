@@ -153,6 +153,8 @@ def check(plan, topic=""):
         so = [s for s in segs if s.get("scene", {}).get("type") == "shootout"]
         if len(so) < 2:
             errs.append("Elfmeterschießen muss auf mind. 2 shootout-Segmente verteilt sein (Spannung, entscheidender Schuss eigenes Segment)")
+    from strict import shootout_errors
+    errs.extend('Logik: ' + e for e in shootout_errors(plan))
     from validate_scores import validate_scores
     errs.extend('Logik: ' + e for e in validate_scores(plan, trusted_topic=topic or None))
     return errs, words
@@ -170,7 +172,8 @@ def wiki_get(lang, title):
     ext = pg.get("extract", "")
     sec = title.split("#")[1] if "#" in title else None
     if sec and sec in ext:          # bei Abschnitt nur diesen Teil (mit etwas Kontext)
-        i = ext.index(sec)
+        heads = [m.start() for m in re.finditer(r"^=*\s*" + re.escape(sec) + r"\s*=*\s*$", ext, re.M)]
+        i = heads[0] if heads else ext.index(sec)     # echte Überschrift vor bloßer Erwähnung
         ext = ext[max(0, i - 200): i + 9000]
     return pg.get("title", title), ext
 
@@ -270,6 +273,8 @@ def main():
     print("Thema:", topic)
     key = os.environ["GEMINI_API_KEY"]
     src_txt, src_urls = wiki_sources(topic)
+    if len(src_txt) < 1500:
+        raise SystemExit("Keine brauchbaren Quellen gefunden – ohne Belege wird kein Video gebaut.")
     prompt = PROMPT.format(topic=topic, patterns=", ".join(sorted(PATTERNS)), sources=src_txt or "(keine gefunden)")
     plan, errs, last = None, ["noch nicht erzeugt"], None
     for attempt in range(5):

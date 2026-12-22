@@ -121,8 +121,11 @@ def main():
     if os.environ.get("POST_NOW") == "1":   # Sofort-Test: in ~10 Minuten posten, keinen Termin belegen
         slot = dt.datetime.now(TZ) + dt.timedelta(minutes=10)
         key = "now_" + slot.strftime("%Y-%m-%d_%H%M")
+    if plan.get("slot_key") and os.environ.get("POST_NOW") != "1" and plan["slot_key"] != key:
+        raise SystemExit(f"Video ist für {plan['slot_key']} geprüft, nächster Termin ist {key} – nichts gepostet.")
     posted = json.load(open(f"{STATE}/posted.json"))
-    if key in posted:
+    old = posted.get(key) if os.environ.get("REPLACE") == "1" else None    # geplantes Video gegen das geprüfte tauschen
+    if key in posted and not old:
         print("Für diesen Termin ist schon ein Video geplant:", posted[key]); return
     caption = f"{plan.get('caption') or plan['title']}\n\n{hashtags(plan)}".strip()[:2150]
     dry = os.environ.get("DRY_RUN") == "1"
@@ -143,6 +146,11 @@ def main():
              "dueAt: %s, assets: [{ video: { %s, metadata: { thumbnailOffset: 1500 } } }] }) { "
              "... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"
              % (json.dumps(caption), json.dumps(ch["id"]), json.dumps(due.strftime("%Y-%m-%dT%H:%M:%S.000Z")), video))
+        if old and old.get("buffer_id"):       # erst löschen, wenn das neue Video schon bei Buffer liegt
+            r = gql("mutation { deletePost(input: { id: %s }) { __typename ... on MutationError { message } } }" % json.dumps(old["buffer_id"]))
+            if "message" in (r.get("deletePost") or {}):
+                raise RuntimeError("Altes Video ließ sich nicht löschen, neues nicht geplant: " + r["deletePost"]["message"])
+            print("Alter Post gelöscht:", old["title"])
         res = gql(q)["createPost"]
         if "message" in res:
             raise RuntimeError("Buffer: " + res["message"])
@@ -153,8 +161,9 @@ def main():
     if not dry:
         posted[key] = rec
         json.dump(posted, open(f"{STATE}/posted.json", "w"), ensure_ascii=False, indent=1)
-        with open(f"{STATE}/done.txt", "a", encoding="utf-8") as f:
-            f.write(plan["topic"] + "\n")
+        if not (old and old.get("topic") == plan["topic"]):
+            with open(f"{STATE}/done.txt", "a", encoding="utf-8") as f:
+                f.write(plan["topic"] + "\n")
     summ = os.environ.get("GITHUB_STEP_SUMMARY")
     if summ:
         with open(summ, "a") as f:

@@ -174,13 +174,13 @@
        "num": 2,
        "role": null,
        "start": [
-        -20,
-        17
+        -17,
+        14
        ],
        "moves": [
         [
-         -17,
-         15,
+         -15,
+         12,
          1.0
         ]
        ],
@@ -213,7 +213,6 @@
        "id": "terstegen",
        "team": "def",
        "name": "Marc-André ter Stegen",
-       "num": null,
        "role": "keeper",
        "start": [
         -1,
@@ -521,6 +520,14 @@
    ],
    "claim": "Davies 19, Semedo 2",
    "quote": "LB 19 Alphonso Davies",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Torwart ter Stegen trägt die 1 (Renderer setzt 1 für Torwart ohne Nummer)",
+   "quote": "GK 1 Marc-André ter Stegen RB 2 Nélson Semedo CB 3 Gerard Piqué",
    "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   }
  ],

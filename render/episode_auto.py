@@ -23,6 +23,12 @@ SEGMENTS = [(s["text"], s.get("spoken") or None) for s in PLAN["segments"]]
 WT = {}
 KEEPER = "#9ad14b"
 KEEPER2 = "#9aa3ad"
+KEEPER_NUM = {}      # Rückennummer der Torwarte aus den Spielszenen (unbekannt -> keine Nummer statt einer falschen)
+for _s in PLAN["segments"]:
+    _sc = _s["scene"]
+    for _a in (_sc.get("play") or {}).get("actors") or []:
+        if _a.get("role") == "keeper" and _a.get("num") is not None:
+            KEEPER_NUM["B" if _sc.get("team") == "A" else "A"] = _a["num"]
 
 
 def wt(p, key, default, nth=1):
@@ -475,7 +481,7 @@ def s_shootout(t, d, p, P):
     out = defs_common(p)
     scene = goal_front(t)
     if cur < 0:
-        scene += keeper_front(540 + math.sin(t * 2.0) * 110, 700, 0, t, 22, p, KEEPER)
+        scene += keeper_front(540 + math.sin(t * 2.0) * 110, 700, 0, t, 22, p, KEEPER, num="")
         top = pop(540, 1250, 0.3, t, otxt(0, 0, "ELFMETERSCHIESSEN", 64, GOLD, sw=10))
         zoom = 1.0
     else:
@@ -488,7 +494,8 @@ def s_shootout(t, d, p, P):
         tx, ty = {"goal": (540 + dirn * 230, 560 + (i % 2) * 180), "saved": (540 + dirn * 180, 620),
                   "over": (600, 300), "post": (160 if dirn < 0 else 920, 600)}.get(res, (700, 600))
         kt = k.get("team", "A")
-        kcol = KEEPER if kt == "B" else KEEPER2
+        kteam = "A" if kt == "B" else "B"
+        kcol = T[kteam].get("keeper") or (KEEPER if kt == "B" else KEEPER2)
         # Spannung: Torwart wippt, Kamera fährt langsam ran
         pre = clamp((t - (tk - (2.2 if slow else 1.5))) / (2.2 if slow else 1.5))
         zoom = 1 + (0.14 if slow else 0.07) * ease_in_out(pre) - (0.14 if slow else 0.07) * ease_out((t - tk - fl - 0.4) / 0.6) * (t > tk + fl + 0.4)
@@ -497,7 +504,7 @@ def s_shootout(t, d, p, P):
         kx = 540 + side * 200 * dive + (math.sin(t * 6) * 25 * (1 - dive) if pre > 0.3 else 0)
         flip = -1 if side > 0 else 1
         scene += (f'<g transform="translate({kx:.0f} 700) scale({flip} 1) translate({-kx:.0f} -700)">'
-                  + keeper_front(kx, 700, dive, t, 16 + 14 * pre, p, kcol) + '</g>')
+                  + keeper_front(kx, 700, dive, t, 16 + 14 * pre, p, kcol, num=KEEPER_NUM.get(kteam, ""), mirror=flip) + '</g>')
         u = clamp((t - tk) / fl)
         if res == "saved" and t > tk + fl:
             v = clamp((t - tk - fl) / 0.9)

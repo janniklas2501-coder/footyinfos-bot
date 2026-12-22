@@ -50,6 +50,10 @@ def shootout_errors(plan):
     for i in range(1, len(k)):
         if k[i]["team"] == k[i - 1]["team"]:
             errs.append(f"Elfmeterschießen: nach {k[i-1].get('name')} fehlt ein Schütze (zweimal Team {k[i]['team']} hintereinander)")
+    for i, s in enumerate(plan.get("segments", []), 1):
+        sc = s.get("scene") or {}
+        if sc.get("type") == "shootout" and int(sc.get("to", len(k))) - int(sc.get("from", 0)) > 3:
+            errs.append(f"Segment {i}: mehr als 3 Elfmeter in einer Szene – die letzten Schüsse wären im Video nicht zu sehen")
     if not errs:
         if not _decided(k):
             errs.append("Elfmeterschießen: nach dem letzten Schuss der Liste steht noch kein Sieger fest – Liste unvollständig oder Ergebnis falsch")
@@ -119,7 +123,7 @@ def scene_errors(plan, src):
             continue
         if fold(surname(name)) not in s:
             errs.append(f"Segment {i}: Name {name!r} steht nicht (so) in den Quellen – echte Schreibweise verwenden oder weglassen")
-        elif num is not None and not _near(s, name, rf"(?<!\d){re.escape(str(num))}(?!\d)", 70, 25):
+        elif num is not None and not _near(s, name, rf"(?<!\d){re.escape(str(num))}(?!\d)", 40, 25):
             errs.append(f"Segment {i}: Rückennummer {num} für {name} nicht belegt – Spielbox (raw:) holen oder den Spieler ohne Nummer nur im Text nennen")
     for i, name, minute in goals:
         base = re.match(r"\d+", str(minute or ""))

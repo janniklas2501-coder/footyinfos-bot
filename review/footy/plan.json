@@ -1,255 +1,223 @@
 {
- "topic": "EM-Finale 2020: Italien – England 1:1, Italien gewinnt im Elfmeterschießen in Wembley",
- "title": "Elfmeterkrimi in Wembley: Italien gegen England im EM-Finale 🏆",
- "caption": "So früh fiel in einem EM-Finale noch nie ein Tor 😱\nAm Ende entscheidet Donnarumma das Elfmeterschießen.\nHättest du Saka den letzten Elfmeter gegeben? 👇",
- "hashtags": "#em2020 #italien #england #donnarumma #saka #wembley",
+ "topic": "CL-Viertelfinale 2020: FC Barcelona – FC Bayern 2:8 (Lissabon)",
+ "title": "8 Gegentore! Barças Albtraum gegen Bayern im CL-Viertelfinale 😱",
+ "caption": "Barça gegen Bayern in Lissabon – und dann bricht alles zusammen 😱\nZwei Bayern-Tore schoss ausgerechnet eine Leihgabe aus Barcelona.\nWelches der zehn Tore war dein Highlight? 👇",
+ "hashtags": "#championsleague #fcbayern #fcbarcelona #müller #coutinho #lewandowski",
  "sources": [
-  "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2021/Finalrunde"
+  "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020",
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2019/20"
  ],
  "teams": {
   "A": {
-   "short": "ITA",
-   "name": "Italien",
-   "color": "#113ED7",
+   "short": "BAR",
+   "name": "FC Barcelona",
+   "color": "#000080",
    "color2": null,
-   "shorts": "#000054",
-   "socks": "#113ED7",
-   "keeper": "#9aa3ad"
+   "shorts": "#000080",
+   "socks": "#000080",
+   "keeper": "#F2D21B"
   },
   "B": {
-   "short": "ENG",
-   "name": "England",
-   "color": "#FFFFFF",
+   "short": "FCB",
+   "name": "FC Bayern",
+   "color": "#E5E5E5",
    "color2": null,
    "shorts": "#FFFFFF",
    "socks": "#FFFFFF",
-   "keeper": "#9ad14b"
+   "keeper": "#2E8B57"
   }
  },
  "segments": [
   {
-   "text": "Noch nie fiel in einem EM-Finale ein Tor so früh!",
-   "spoken": null,
+   "text": "Acht Gegentore für Barça – in einem einzigen Spiel!",
+   "spoken": "Acht Gegentore für Barsa – in einem einzigen Spiel!",
    "scene": {
     "type": "hook",
-    "label": "EM-FINALE",
-    "big": "1 : 1",
-    "line": "Und dann: Elfmeter!",
-    "reveal_word": "früh",
-    "icon": "trophy"
+    "label": "CL-VIERTELFINALE",
+    "big": "2 : 8",
+    "line": "Barça gegen Bayern",
+    "reveal_word": "Spiel",
+    "icon": null
    }
   },
   {
-   "text": "Juli 2021, Wembley: Italien gegen England.",
-   "spoken": "Juli zweitausendeinundzwanzig, Wembley: Italien gegen England.",
+   "text": "14. August 2020, Lissabon: Barcelona gegen Bayern – ohne Zuschauer, nur ein Spiel.",
+   "spoken": "Vierzehnter August zweitausendzwanzig, Lissabon: Barcelona gegen Bayern – ohne Zuschauer, nur ein Spiel.",
    "scene": {
     "type": "matchup",
-    "competition": "EM 2020",
-    "headline": "London 2021",
-    "place": "Wembley-Stadion"
+    "competition": "Champions League",
+    "headline": "Lissabon 2020",
+    "place": "Estádio da Luz"
    }
   },
   {
-   "text": "Trippier flankt von rechts quer durch den Strafraum. Luke Shaw zieht flach ab – drin! England führt!",
-   "spoken": null,
+   "text": "4. Minute: Doppelpass mit Lewandowski, Müller trifft. Bayern führt 1:0!",
+   "spoken": "Vierte Minute: Doppelpass mit Lewandowski, Müller trifft. Bayern führt eins zu null!",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0 : 1",
+    "small": "MÜLLER, 4. MINUTE"
+   }
+  },
+  {
+   "text": "Kurz darauf lenkt Alaba eine Flanke von Jordi Alba ins eigene Netz – 1:1.",
+   "spoken": "Kurz darauf lenkt Alaba eine Flanke von Jordi Alba ins eigene Netz – eins zu eins.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 1",
+    "small": "EIGENTOR ALABA"
+   }
+  },
+  {
+   "text": "Messi trifft nur den Pfosten, Neuer hält gegen Suárez.",
+   "spoken": "Messi trifft nur den Pfosten, Neuer hält gegen Suarez.",
+   "scene": {
+    "type": "facts",
+    "title": "BARÇA-CHANCEN",
+    "items": [
+     {
+      "big": "PFOSTEN",
+      "sub": "Lionel Messi",
+      "cue": "Pfosten"
+     },
+     {
+      "big": "PARADE",
+      "sub": "Neuer gegen Suárez",
+      "cue": "Neuer"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dann läuft das Spiel Barcelona davon: Perišić, Gnabry, wieder Müller. Nach 31 Minuten steht es 1:4.",
+   "spoken": "Dann läuft das Spiel Barcelona davon: Perischitsch, Gnabry, wieder Müller. Nach einunddreißig Minuten steht es eins zu vier.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "1 : 4",
+    "small": "NACH 31 MINUTEN"
+   }
+  },
+  {
+   "text": "Doch dann: Suárez dreht sich im Strafraum und verkürzt in der 57. Minute auf 2:4. Kommt Barça zurück?",
+   "spoken": "Doch dann: Suarez dreht sich im Strafraum und verkürzt in der siebenundfünfzigsten Minute auf zwei zu vier. Kommt Barsa zurück?",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:4",
+    "goals": [
+     {
+      "minute": "57'",
+      "scorer": "Luis Suárez",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Nein! Davies lässt Semedo stehen, bringt den Ball, Kimmich schiebt ein. Bayern führt 5:2.",
+   "spoken": "Nein! Davies lässt Semedo stehen, bringt den Ball, Kimmich schiebt ein. Bayern führt fünf zu zwei.",
    "scene": {
     "type": "goal_replay",
     "pattern": "tap_in",
     "team": "B",
-    "side": "right",
+    "side": "left",
     "scorer": {
-     "name": "Luke Shaw",
-     "num": 3
+     "name": "Joshua Kimmich",
+     "num": 32
     },
     "assist": {
-     "name": "Kieran Trippier",
-     "num": 12
-    },
-    "keeper": "Gianluigi Donnarumma",
-    "target": "bottom_left",
-    "minute": "2'",
-    "score_before": "0 : 0",
-    "score_after": "0 : 1",
-    "goal_word": "drin",
-    "play": {
-     "actors": [
-      {
-       "id": "trippier",
-       "team": "att",
-       "name": "Kieran Trippier",
-       "num": 12,
-       "role": "assist",
-       "start": [
-        27,
-        32
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown",
-       "moves": [
-        [
-         26,
-         20,
-         1.0
-        ]
-       ]
-      },
-      {
-       "id": "shaw",
-       "team": "att",
-       "name": "Luke Shaw",
-       "num": 3,
-       "role": "scorer",
-       "start": [
-        -18,
-        22
-       ],
-       "foot": "left",
-       "skin": "light",
-       "hair": "brown",
-       "moves": [
-        [
-         -9,
-         7,
-         1.6
-        ]
-       ]
-      },
-      {
-       "id": "donnarumma",
-       "team": "def",
-       "name": "Gianluigi Donnarumma",
-       "num": 21,
-       "role": "keeper",
-       "start": [
-        0,
-        1
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      }
-     ],
-     "touches": [
-      {
-       "by": "trippier",
-       "at": [
-        26,
-        20
-       ],
-       "kind": "cross",
-       "height": "high"
-      },
-      {
-       "by": "shaw",
-       "at": [
-        -9,
-        7
-       ],
-       "kind": "volley",
-       "height": "low"
-      }
-     ],
-     "goal": {
-      "x": -3.3,
-      "h": 0.5
-     },
-     "result": "goal"
-    },
-    "goal_text": "TOR!"
-   }
-  },
-  {
-   "text": "Nach 1 Minute und 56 Sekunden! Rekord!",
-   "spoken": "Nach einer Minute und sechsundfünfzig Sekunden! Rekord!",
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "1:56 MIN",
-    "small": "FRÜHESTES FINAL-TOR"
-   }
-  },
-  {
-   "text": "Doch dann übernimmt Italien den Ball. Insigne schießt, Chiesa schießt – Pickford hält beide!",
-   "spoken": null,
-   "scene": {
-    "type": "fans",
-    "team": "A",
-    "mood": "sing",
-    "banner": "FORZA AZZURRI",
-    "cue_word": "Italien"
-   }
-  },
-  {
-   "text": "67. Minute, Ecke Italien: Verratti köpft, Pickford lenkt an den Pfosten – Bonucci staubt ab! 1:1!",
-   "spoken": "Siebenundsechzigste Minute, Ecke Italien: Verratti köpft, Pickford lenkt an den Pfosten – Bonucci staubt ab! Eins zu eins!",
-   "scene": {
-    "type": "goal_replay",
-    "pattern": "rebound",
-    "team": "A",
-    "side": "right",
-    "scorer": {
-     "name": "Leonardo Bonucci",
+     "name": "Alphonso Davies",
      "num": 19
     },
-    "assist": {
-     "name": "Marco Verratti",
-     "num": 6
-    },
-    "keeper": "Jordan Pickford",
-    "target": "center",
-    "minute": "67'",
-    "score_before": "0 : 1",
-    "score_after": "1 : 1",
-    "goal_word": "staubt",
-    "key": true,
+    "keeper": "Marc-André ter Stegen",
+    "target": null,
+    "minute": "63'",
+    "score_before": "2 : 4",
+    "score_after": "2 : 5",
+    "goal_word": "ein",
+    "goal_text": "TOR!",
     "play": {
      "actors": [
       {
-       "id": "verratti",
+       "id": "davies",
        "team": "att",
-       "name": "Marco Verratti",
-       "num": 6,
+       "name": "Alphonso Davies",
+       "num": 19,
        "role": "assist",
        "start": [
-        -3,
-        6
+        -24,
+        20
+       ],
+       "moves": [
+        [
+         -16,
+         14,
+         1.0
+        ],
+        [
+         -12,
+         6,
+         1.6
+        ]
+       ],
+       "foot": "left",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "semedo",
+       "team": "def",
+       "name": "Nélson Semedo",
+       "num": 2,
+       "role": null,
+       "start": [
+        -20,
+        17
+       ],
+       "moves": [
+        [
+         -17,
+         15,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "kimmich",
+       "team": "att",
+       "name": "Joshua Kimmich",
+       "num": 32,
+       "role": "scorer",
+       "start": [
+        6,
+        16
+       ],
+       "moves": [
+        [
+         3,
+         8,
+         1.6
+        ]
        ],
        "foot": "right",
        "skin": "light",
        "hair": "brown"
       },
       {
-       "id": "bonucci",
-       "team": "att",
-       "name": "Leonardo Bonucci",
-       "num": 19,
-       "role": "scorer",
-       "start": [
-        3,
-        7
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown",
-       "moves": [
-        [
-         1.5,
-         2.5,
-         1.6
-        ]
-       ]
-      },
-      {
-       "id": "pickford",
+       "id": "terstegen",
        "team": "def",
-       "name": "Jordan Pickford",
-       "num": 1,
+       "name": "Marc-André ter Stegen",
+       "num": null,
        "role": "keeper",
        "start": [
-        0,
-        0.6
+        -1,
+        1
        ],
        "foot": "right",
        "skin": "light",
@@ -258,516 +226,324 @@
      ],
      "touches": [
       {
-       "by": "verratti",
+       "by": "davies",
        "at": [
-        -3,
+        -17,
+        15
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "davies",
+       "at": [
+        -12,
         6
        ],
-       "kind": "header",
+       "kind": "pass",
        "height": "low"
       },
       {
-       "by": "pickford",
+       "by": "kimmich",
        "at": [
-        -2.5,
-        0.6
+        3,
+        8
        ],
-       "kind": "save",
-       "height": "low"
-      },
-      {
-       "by": "bonucci",
-       "at": [
-        1.5,
-        2.5
-       ],
-       "kind": "rebound",
+       "kind": "shot",
        "height": "low"
       }
      ],
      "goal": {
-      "x": 0.6,
+      "x": 1.5,
       "h": 0.3
      },
-     "result": "goal"
+     "result": "goal",
+     "banner": null
     },
-    "goal_text": "TOR!"
+    "key": true
    }
   },
   {
-   "text": "Dabei bleibt es: Elfmeterschießen!",
-   "spoken": null,
+   "text": "Dann Lewandowski per Kopf und zweimal Coutinho – ausgerechnet eine Leihgabe aus Barcelona!",
+   "spoken": "Dann Lewandowski per Kopf und zweimal Kutinjo – ausgerechnet eine Leihgabe aus Barcelona!",
    "scene": {
-    "type": "facts",
-    "title": "NACH 120 MINUTEN",
-    "items": [
+    "type": "goals_list",
+    "score_from": "2:5",
+    "goals": [
      {
-      "big": "1 : 1",
-      "sub": "Keine Entscheidung",
-      "cue": "bleibt"
+      "minute": "82'",
+      "scorer": "Robert Lewandowski",
+      "team": "B"
      },
      {
-      "big": "ELFMETER",
-      "sub": "Italien beginnt",
-      "cue": "Elfmeterschießen"
+      "minute": "85'",
+      "scorer": "Philippe Coutinho",
+      "team": "B"
+     },
+     {
+      "minute": "89'",
+      "scorer": "Philippe Coutinho",
+      "team": "B"
      }
     ]
    }
   },
   {
-   "text": "Berardi und Kane treffen. Dann hält Pickford gegen Belotti! Maguire verwandelt.",
-   "spoken": null,
+   "text": "8 Tore in einem K.-o.-Spiel der Champions League – das schaffte vorher kein Team.",
+   "spoken": "Acht Tore in einem K.-o.-Spiel der Champions League – das schaffte vorher kein Team.",
    "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Domenico Berardi",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Harry Kane",
-      "num": 9,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Andrea Belotti",
-      "num": 9,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Harry Maguire",
-      "num": 6,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Leonardo Bonucci",
-      "num": 19,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Marcus Rashford",
-      "num": 11,
-      "team": "B",
-      "result": "post"
-     },
-     {
-      "name": "Federico Bernardeschi",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Jadon Sancho",
-      "num": 17,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Jorginho",
-      "num": 8,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Bukayo Saka",
-      "num": 25,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 2,
-    "to": 4
-   }
-  },
-  {
-   "text": "Bonucci gleicht aus. Rashford – an den Pfosten! Bernardeschi trifft: Italien vorn!",
-   "spoken": null,
-   "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Domenico Berardi",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Harry Kane",
-      "num": 9,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Andrea Belotti",
-      "num": 9,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Harry Maguire",
-      "num": 6,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Leonardo Bonucci",
-      "num": 19,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Marcus Rashford",
-      "num": 11,
-      "team": "B",
-      "result": "post"
-     },
-     {
-      "name": "Federico Bernardeschi",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Jadon Sancho",
-      "num": 17,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Jorginho",
-      "num": 8,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Bukayo Saka",
-      "num": 25,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 5,
-    "to": 7
-   }
-  },
-  {
-   "text": "Donnarumma pariert gegen Sancho. Jorginho kann alles entscheiden – aber Pickford hält!",
-   "spoken": null,
-   "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Domenico Berardi",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Harry Kane",
-      "num": 9,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Andrea Belotti",
-      "num": 9,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Harry Maguire",
-      "num": 6,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Leonardo Bonucci",
-      "num": 19,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Marcus Rashford",
-      "num": 11,
-      "team": "B",
-      "result": "post"
-     },
-     {
-      "name": "Federico Bernardeschi",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Jadon Sancho",
-      "num": 17,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Jorginho",
-      "num": 8,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Bukayo Saka",
-      "num": 25,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 7,
-    "to": 9
-   }
-  },
-  {
-   "text": "Bukayo Saka muss treffen – sonst ist Italien Europameister!",
-   "spoken": null,
-   "scene": {
-    "type": "fans",
+    "type": "big_stat",
     "team": "B",
-    "mood": "sing",
-    "banner": "COME ON ENGLAND",
-    "cue_word": "treffen"
+    "big": "8 TORE",
+    "small": "ERSTMALS IM CL-K.-O."
    }
   },
   {
-   "text": "Saka schießt – Donnarumma hält! Italien gewinnt das Elfmeterschießen mit 3:2!",
-   "spoken": "Saka schießt – Donnarumma hält! Italien gewinnt das Elfmeterschießen mit drei zu zwei!",
+   "text": "3 Tage später muss Trainer Setién gehen. Bayern holt am Ende den Titel.",
+   "spoken": "Drei Tage später muss Trainer Setjén gehen. Bayern holt am Ende den Titel.",
    "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Domenico Berardi",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Harry Kane",
-      "num": 9,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Andrea Belotti",
-      "num": 9,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Harry Maguire",
-      "num": 6,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Leonardo Bonucci",
-      "num": 19,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Marcus Rashford",
-      "num": 11,
-      "team": "B",
-      "result": "post"
-     },
-     {
-      "name": "Federico Bernardeschi",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Jadon Sancho",
-      "num": 17,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Jorginho",
-      "num": 8,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Bukayo Saka",
-      "num": 25,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 9,
-    "to": 10
+    "type": "trophy",
+    "team": "B",
+    "title": "CL-SIEGER",
+    "sub": "FC Bayern 2019/20"
    }
   },
   {
-   "text": "Hättest du Saka den letzten Elfmeter gegeben? Schreib's in die Kommentare!",
+   "text": "Welches der zehn Tore war das schönste? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "WER HÄTTE",
-    "line2": "GESCHOSSEN?",
-    "question": "Saka: ja oder nein?"
+    "line1": "BARÇA 2",
+    "line2": "BAYERN 8",
+    "question": "Welches Tor war top?"
    }
   }
  ],
  "factcheck": [
   {
    "seg": [
-    1,
-    4,
-    "caption"
+    "title",
+    "caption",
+    1
    ],
-   "claim": "Frühestes Tor eines EM-Finals, 1:56 Minuten",
-   "quote": "Timed at 1 minute and 56 seconds, this was the earliest goal ever in a European Championship final.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 2,
-   "claim": "67.173 Zuschauer, Italien blau, England weiß",
-   "quote": "in front of 67,173 spectators, with Italy playing in blue shirts, dark blue shorts and blue socks, and England playing in white shirts, white shorts and white socks",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "claim": "Endstand 2:8, Barcelona kassiert 8 Tore",
+   "quote": "Bayern Munich, who later went on to win the competition, defeated Barcelona 8–2",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   },
   {
    "seg": [
-    2,
-    "title"
+    2
    ],
-   "claim": "Finale im Wembley-Stadion, England gegen Italien",
-   "quote": "in cloudy and rainy conditions, in front of 67,173 spectators, with Italy playing in blue shirts",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 3,
-   "claim": "Trippier rechts, Flanke auf die andere Strafraumseite, Shaw flach",
-   "quote": "Trippier crossed the ball to the far side of the penalty area to Shaw, who scored his first goal for England with a low shot on the half-volley just inside the left post",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 3,
-   "claim": "Trippier läuft rechts",
-   "quote": "Kane passed the ball to Trippier, who ran down the right-hand side of the field",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 5,
-   "claim": "Italien mit mehr Ballbesitz",
-   "quote": "As they had in the first half, Italy began to dominate possession.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 5,
-   "claim": "Pickford hält gegen Insigne",
-   "quote": "deflected into the path of Insigne, who fired a powerful shot at goal, but Pickford saved it",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 5,
-   "claim": "Pickford hält gegen Chiesa",
-   "quote": "before getting space to fire a shot at goal, which was once again saved by Pickford",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 6,
-   "claim": "Ecke, Verratti Kopfball, Pickford an den Pfosten, Bonucci Abstauber",
-   "quote": "who headed the ball towards goal; it was turned onto the post by Pickford, but Bonucci was able to react quickest and hit the ball into the goal from close range",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 6,
-   "claim": "67. Minute",
-   "quote": "[[Leonardo Bonucci]] erzielte in der 67. Minute den Ausgleichstreffer",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2021/Finalrunde"
-  },
-  {
-   "seg": 7,
-   "claim": "1:1 nach Verlängerung",
-   "quote": "the game finished 1–1 after extra time and went to a penalty shoot-out",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 8,
-   "claim": "Berardi und Kane treffen",
-   "quote": "Both sides' first penalties (from Berardi and Kane) were successful.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 8,
-   "claim": "Pickford hält gegen Belotti, Maguire trifft",
-   "quote": "Pickford then saved from Belotti, before Maguire converted his kick to give England a 2–1 advantage",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 9,
-   "claim": "Bonucci trifft, Rashford Pfosten",
-   "quote": "Bonucci scored to level the shoot-out at 2–2, before late substitute Rashford hit the left-hand post with England's third penalty",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "claim": "14. August 2020, Estádio da Luz, Lissabon",
+   "quote": "a football match played on 14 August 2020 at the Estádio da Luz in Lisbon, Portugal",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   },
   {
    "seg": [
-    9,
+    2
+   ],
+   "claim": "Ohne Zuschauer",
+   "quote": "Due to the COVID-19 pandemic in Europe, the match was played behind closed doors.",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Nur ein Spiel statt Hin- und Rückspiel",
+   "quote": "Im August 2020 fand ab dem Viertelfinale ein Finalturnier in der portugiesischen Hauptstadt Lissabon mit nur je einem K.-o.-Spiel",
+   "source": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2019/20"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Müller trifft nach Doppelpass mit Lewandowski",
+   "quote": "In the opening 10 minutes, Thomas Müller fired Bayern Munich ahead following a one-two with Robert Lewandowski.",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Müller 4. Minute, 0:1",
+   "quote": "In der vierten Minute der ersten Halbzeit brachte Thomas Müller den FC Bayern München in Führung",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummern Kimmich 32, Davies 19, Semedo 2",
+   "quote": "RB 32 Joshua Kimmich",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Alaba Eigentor nach Flanke von Jordi Alba, 1:1",
+   "quote": "Alaba lenkte jedoch kurz darauf eine Flanke von Jordi Alba ins eigene Netz (7.).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Messi Pfosten, Neuer hält gegen Suárez",
+   "quote": "Barcelona themselves missed two opportunities: Luis Suárez was denied by Neuer and Lionel Messi hit the post with a curling cross-shot.",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Spiel läuft Barcelona davon, Tore Perišić und Gnabry",
+   "quote": "The following minutes took the match away from Barcelona, as Ivan Perišić kicked in a deflected shot",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Gnabry trifft, Müller das vierte Tor",
+   "quote": "Gnabry selbst traf in der 28. Minute nach einer Hereingabe von Leon Goretzka. Nur drei Minuten später erzielte Müller nach einer Flanke von Joshua Kimmich das vierte Tor",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "1:4 nach 31 Minuten",
+   "quote": "Es fielen die schnellsten vier Gegentore in der Geschichte des Wettbewerbs (in den ersten 31 Minuten).",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Suárez dreht sich und trifft in der 57. Minute",
+   "quote": "In the 57th minute, a neat turn and finish from the centre of the box to the bottom-right corner by Suárez gave the Spanish side a glimmer of hope",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Anschluss zum 2:4",
+   "quote": "Nach der Pause verkürzte Suarez in der 57. Minute auf 4:2.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Davies schlägt Semedo, Kimmich trifft zum 5:2 (63.)",
+   "quote": "Kimmich's side-footed finish in the 63rd minute, connecting with a delivery from Alphonso Davies – who had beaten his marker, Nélson Semedo, at the edge of the box – made the scoreline 5–2",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Lewandowski per Kopf nach Coutinho-Flanke (82.)",
+   "quote": "Robert Lewandowski erzielte in der 82. Minute seinen 14. Treffer in der laufenden Saison der Champions League mit einem Kopfball aus kurzer Distanz",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Coutinho von Barcelona ausgeliehen",
+   "quote": "Coutinho, der für die Saison 2019/20 vom FC Barcelona an den FC Bayern München ausgeliehen wurde",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Minuten 85 und 89",
+   "quote": "nach einem Pass von Müller in der 85. Minute und setzte in der 89. Minute nach einer Kopfballvorlage von Lucas Hernández",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
     10
    ],
-   "claim": "Bernardeschi trifft, Donnarumma hält gegen Sancho",
-   "quote": "Bernardeschi gave Italy the lead again with a low shot down the middle, before England's other late substitute Sancho had his shot to the right saved by Donnarumma",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
-  },
-  {
-   "seg": 10,
-   "claim": "Jorginho vergibt den möglichen Siegschuss",
-   "quote": "Jorginho stepped up to take the possible match-winning penalty for Italy",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "claim": "Erstes Team mit 8 Toren in CL-K.-o.-Spiel",
+   "quote": "Der FC Bayern München schoss als erste Mannschaft in einem K.-o.-Spiel der UEFA Champions League acht Tore.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
   },
   {
    "seg": [
-    11,
-    12,
+    11
+   ],
+   "claim": "Setién drei Tage später entlassen",
+   "quote": "Three days after the game, Barcelona sacked manager Quique Setién.",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Bayern gewinnt den Titel",
+   "quote": "Bayern Munich went on to win their sixth title in the competition, overtaking Barcelona's total",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+  },
+  {
+   "seg": [
     "title",
     "caption"
    ],
-   "claim": "Saka muss treffen, Donnarumma hält, Italien Europameister",
-   "quote": "Donnarumma dived to his left and saved it to secure Italy's second European Championship",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "claim": "Viertelfinale der Champions League in Lissabon",
+   "quote": "The 2019–20 UEFA Champions League quarter-final between Barcelona and Bayern Munich was a football match played on 14 August 2020",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   },
   {
-   "seg": 12,
-   "claim": "3:2 im Elfmeterschießen",
-   "quote": "With the score 3–2 to Italy, Saka took England's fifth penalty",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "seg": [
+    "caption"
+   ],
+   "claim": "Coutinho als Leihspieler aus Barcelona trifft doppelt",
+   "quote": "Then Coutinho, who was on loan to Bayern from Barcelona, made the scoreline 8–2 in the final moments of the match",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   },
   {
-   "seg": 7,
-   "claim": "Italien schießt zuerst",
-   "quote": "which was won by Italy, and they chose to kick first",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final"
+   "seg": [
+    12
+   ],
+   "claim": "zehn Tore im Spiel",
+   "quote": "Mit zehn Toren war es das bis dahin torreichste K.-o.-Spiel der UEFA Champions League.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Davies 19, Semedo 2",
+   "quote": "LB 19 Alphonso Davies",
+   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
   }
+ ],
+ "no_facts": [
+  12
  ],
  "crosscheck": [
   {
-   "claim": "1:1 n.V., 3:2 i.E.; Shaw 2., Bonucci 67.",
-   "url": "https://www.uefa.com/uefaeuro/history/news/026b-12bba5b7b7a1-5519282c3d1a-1000--spot-on-italy-win-euro-2020/",
-   "found": "UEFA nennt 1:1 nach Verlängerung, 3:2 im Elfmeterschießen, Tore Shaw 2' und Bonucci 67'"
+   "claim": "Endstand Barcelona 2:8 Bayern (Halbzeit 1:4)",
+   "url": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/viertelfinale/fc-barcelona-bayern-muenchen-2302469",
+   "found": "DFB-Datencenter: FC Barcelona – Bayern München 2:8 (1:4)"
   },
   {
-   "claim": "Fehlschützen: Belotti, Rashford (Pfosten), Sancho, Jorginho, Saka",
-   "url": "https://www.uefa.com/uefaeuro/history/news/026b-12bba5b7b7a1-5519282c3d1a-1000--spot-on-italy-win-euro-2020/",
-   "found": "Pickford wehrte Belotti und Jorginho ab, Rashford traf den Pfosten, Donnarumma hielt gegen Sancho und Saka"
+   "claim": "Alle Torschützen: Müller 4., Alaba ET 7., Perišić, Gnabry, Müller 31., Suárez 57., Kimmich 63., Lewandowski 82., Coutinho 85. und 89.",
+   "url": "https://www.skysports.com/football/news/11945/12049444/barcelona-2-8-bayern-munich-bayern-decimate-barca-to-reach-champions-league-semi-finals",
+   "found": "Sky Sports nennt dieselben Torschützen: Müller 4, Alaba Eigentor 7, Perisic 22, Gnabry 28, Müller 31, Suárez 57, Kimmich 63 (Vorlage Davies), Lewandowski 82 per Kopf (Vorlage Coutinho), Coutinho 85 und 89. Perišić/Gnabry-Minuten weichen zwischen Quellen ab (21/22, 27/28) – daher im Video nicht genannt."
   },
   {
-   "claim": "Tor nach 1:56, frühestes EM-Final-Tor",
-   "url": "https://www.uefa.com/uefaeuro/match/2024491/postmatch/report/",
-   "found": "Shaws Tor bei 1:56 gemessen, schnellstes Tor eines EM-Finals"
+   "claim": "Müller-Führung nach Doppelpass mit Lewandowski; Ausgleich durch Alaba-Eigentor nach Alba-Flanke",
+   "url": "https://www.skysports.com/football/news/11945/12049444/barcelona-2-8-bayern-munich-bayern-decimate-barca-to-reach-champions-league-semi-finals",
+   "found": "Sky: Give-and-go mit Lewandowski, Müller trifft; Albas Flanke lenkt Alaba ins eigene Tor"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-22_1200"
+ "slot_key": "2026-12-22_1900"
 }

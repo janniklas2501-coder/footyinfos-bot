@@ -1,0 +1,158 @@
+{
+ "topic": "Danny Noppert: The Freeze",
+ "mode": "preview",
+ "title": "7-0 down… and Danny Noppert still won 🧊",
+ "caption": "Why do they call Danny Noppert the Freeze? 🧊\nHe beat Michael Smith 11-10 in the 2022 UK Open final.\nComment 1 for UK Open title or 2 for 7-0 comeback 👇",
+ "hashtags": "#darts #dannynoppert #thefreeze #ukopen #pdc",
+ "segments": [
+  {
+   "text": "Danny Noppert, 7-0 down. Then this happened.",
+   "spoken": "Danny Noppert, seven-nil down. Then this happened.",
+   "scene": {
+    "type": "hook",
+    "top": "THE FREEZE",
+    "big": "7-0",
+    "line": "DANNY NOPPERT",
+    "reveal_word": "then"
+   }
+  },
+  {
+   "text": "2023 European Championship quarter-final: he beat Gerwyn Price 10-8.",
+   "spoken": "Twenty twenty-three, European Championship quarter-final: he beat Gerwyn Price ten-eight.",
+   "scene": {
+    "type": "facts",
+    "title": "EURO CHAMPS 2023",
+    "items": [
+     {
+      "big": "0-7",
+      "sub": "down vs Gerwyn Price (QF)",
+      "cue": "quarter"
+     },
+     {
+      "big": "10-8",
+      "sub": "Noppert wins",
+      "cue": "eight"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Why the Freeze? Calm on stage, and his home province, Friesland.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "THE FREEZE",
+    "items": [
+     {
+      "big": "CALM",
+      "sub": "on stage",
+      "cue": "calm"
+     },
+     {
+      "big": "FRIESLAND",
+      "sub": "his home province",
+      "cue": "friesland"
+     }
+    ]
+   }
+  },
+  {
+   "text": "2022 UK Open final: he beat Michael Smith 11-10, surviving a match dart.",
+   "spoken": "Twenty twenty-two UK Open final: he beat Michael Smith eleven-ten, surviving a match dart.",
+   "scene": {
+    "type": "stat",
+    "top": "UK OPEN 2022 FINAL",
+    "big": "11-10",
+    "small": "vs Michael Smith"
+   }
+  },
+  {
+   "text": "His first PDC major title. 6 PDC ranking titles in total.",
+   "spoken": "His first PDC major title. Six PDC ranking titles in total.",
+   "scene": {
+    "type": "stat",
+    "top": "PDC RANKING TITLES",
+    "big": "6",
+    "small": "1st major: 2022 UK Open"
+   }
+  },
+  {
+   "text": "Bigger Freeze moment: UK Open title or 7-0 comeback? Comment 1 or 2!",
+   "spoken": "Bigger Freeze moment: UK Open title or seven-nil comeback? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Biggest Freeze moment?",
+    "options": [
+     "UK Open title",
+     "7-0 comeback"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    2,
+    "title"
+   ],
+   "claim": "Noppert came back from 7-0 down to beat Gerwyn Price 10-8 in the quarter-finals",
+   "quote": "His run included a comeback victory against Gerwyn Price in the quarter-finals where he recovered from 7–0 down to win 10–8.",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  },
+  {
+   "seg": 2,
+   "claim": "This was at the 2023 European Championship (section 2023)",
+   "quote": "In October, Noppert was a semi-finalist at the European Championship. His run included a comeback victory against Gerwyn Price",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  },
+  {
+   "seg": [
+    3,
+    "caption"
+   ],
+   "claim": "Nickname the Freeze: calmness on stage, home province Friesland",
+   "quote": "Noppert is nicknamed \"the Freeze\" due to his calmness on stage and as a reference to his home province, Friesland.",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  },
+  {
+   "seg": [
+    4,
+    "caption"
+   ],
+   "claim": "2022 UK Open final: beat Michael Smith 11-10, survived a match dart",
+   "quote": "on his way to the final, where he beat Michael Smith 11–10 in a last-leg decider, surviving a match dart from Smith in the process.",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  },
+  {
+   "seg": 5,
+   "claim": "First PDC major title at the 2022 UK Open",
+   "quote": "winning his first PDC major title at the 2022 UK Open by defeating Michael Smith 11–10 in the final.",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  },
+  {
+   "seg": 5,
+   "claim": "6 PDC ranking titles in total",
+   "quote": "He has won a total 6 PDC ranking titles in his professional career.",
+   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "2022 UK Open final: Noppert beat Michael Smith 11-10 in a last-leg decider after Smith missed a match dart; first PDC major",
+   "url": "https://www.sportsmole.co.uk/darts/news/noppert-beats-smith-in-last-leg-decider-to-win-uk-open_480025.html",
+   "found": "Sports Mole: Noppert won the UK Open final 11-10 against Smith on the final leg; Smith missed the bull for a 124 checkout and the match in leg 20; both were chasing a first PDC major."
+  },
+  {
+   "claim": "2023 European Championship quarter-final: Noppert came from 7-0 down to beat Gerwyn Price 10-8",
+   "url": "https://dartsnews.com/pdc/danny-noppert-pulls-off-mind-blowing-comeback-from-7-0-down-to-defeat-gerwyn-price-and-reach-european-championship-semi-finals",
+   "found": "DartsNews: at the 2023 PDC European Championship in Dortmund Noppert beat Price 10-8 after trailing 7-0, reaching the semi-finals (so the match was the quarter-final)."
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danny_Noppert"
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-22_1800"
+}

@@ -1,0 +1,635 @@
+{
+ "topic": "EM-Halbfinale 2008: Deutschland – Türkei 3:2 (Lahm in der 90. Minute)",
+ "title": "2:2 in der 90. Minute – dann kommt Lahm! EM-Halbfinale 2008 ⚡",
+ "caption": "Deutschland gegen die Türkei – und das Bild fällt aus ⚡\nEin Gewitter über Wien stört die TV-Bilder aus Basel.\nWo hast du dieses Spiel geschaut? 👇",
+ "hashtags": "#em2008 #deutschland #türkei #lahm #klose #schweinsteiger",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008/Finalrunde",
+  "https://de.wikipedia.org/wiki/Philipp_Lahm"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#7F7F7F"
+  },
+  "B": {
+   "short": "TUR",
+   "name": "Türkei",
+   "color": "#DF0000",
+   "color2": null,
+   "shorts": "#DF0000",
+   "socks": "#DF0000",
+   "keeper": "#1E1E1E"
+  }
+ },
+ "segments": [
+  {
+   "text": "2:2 in der 90. Minute – und dann kommt Philipp Lahm.",
+   "spoken": "Zwei zu zwei in der neunzigsten Minute – und dann kommt Philipp Lahm.",
+   "scene": {
+    "type": "hook",
+    "label": "EM-HALBFINALE",
+    "big": "3 : 2",
+    "line": "Lahm in der 90. Minute",
+    "reveal_word": "Lahm",
+    "icon": null
+   }
+  },
+  {
+   "text": "25. Juni 2008, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
+   "spoken": "Fünfundzwanzigster Juni zweitausendacht, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM 2008 · Halbfinale",
+    "headline": "Basel 2008",
+    "place": "St. Jakob-Park"
+   }
+  },
+  {
+   "text": "Der Türkei fehlen viele Verletzte und Gesperrte.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "AUSFÄLLE",
+    "small": "VERLETZT & GESPERRT"
+   }
+  },
+  {
+   "text": "Trotzdem kommt die Türkei besser ins Spiel. 22. Minute: Boral trifft, die Türkei führt!",
+   "spoken": "Trotzdem kommt die Türkei besser ins Spiel. Zweiundzwanzigste Minute: Boral trifft, die Türkei führt!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "22'",
+      "scorer": "Uğur Boral",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Nur 4 Minuten später flankt Podolski von links, Schweinsteiger trifft aus kurzer Distanz. Ausgleich!",
+   "spoken": "Nur vier Minuten später flankt Podolski von links, Schweinsteiger trifft aus kurzer Distanz. Ausgleich!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Bastian Schweinsteiger",
+     "num": 7
+    },
+    "assist": {
+     "name": "Lukas Podolski",
+     "num": 20
+    },
+    "keeper": "Rüştü Reçber",
+    "target": null,
+    "minute": "26'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Distanz",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "podolski",
+       "team": "att",
+       "name": "Lukas Podolski",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        -26,
+        22
+       ],
+       "moves": [
+        [
+         -27,
+         14,
+         1.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "schweini",
+       "team": "att",
+       "name": "Bastian Schweinsteiger",
+       "num": 7,
+       "role": "scorer",
+       "start": [
+        4,
+        14
+       ],
+       "moves": [
+        [
+         2,
+         6,
+         1.4
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "topal",
+       "team": "def",
+       "name": "Mehmet Topal",
+       "num": 6,
+       "role": null,
+       "start": [
+        1,
+        8
+       ],
+       "moves": [
+        [
+         1.5,
+         6.5,
+         1.4
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "zan",
+       "team": "def",
+       "name": "Gökhan Zan",
+       "num": 4,
+       "role": null,
+       "start": [
+        -6,
+        9
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "rustu",
+       "team": "def",
+       "name": "Rüştü Reçber",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "podolski",
+       "at": [
+        -27,
+        14
+       ],
+       "kind": "cross",
+       "height": "low"
+      },
+      {
+       "by": "schweini",
+       "at": [
+        2,
+        6
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 2.6,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": null
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Nach der Pause wird es kurios: Ein Gewitter über Wien legt das TV-Zentrum lahm – weltweit fällt das Bild aus.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "BILDAUSFALL",
+    "items": [
+     {
+      "big": "GEWITTER",
+      "sub": "über Wien",
+      "cue": "Gewitter"
+     },
+     {
+      "big": "TV-SIGNAL",
+      "sub": "weltweit unterbrochen",
+      "cue": "Weltweit"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Auf dem Rasen wird es kampfbetont. Elf Minuten vor Schluss flankt Lahm, Klose köpft – Deutschland führt 2:1!",
+   "spoken": "Auf dem Rasen wird es kampfbetont. Elf Minuten vor Schluss flankt Lahm, Klose köpft – Deutschland führt zwei zu eins!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:1",
+    "goals": [
+     {
+      "minute": "79'",
+      "scorer": "Miroslav Klose",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann: 86. Minute, Semih Şentürk gleicht für die Türkei aus. 2:2!",
+   "spoken": "Doch dann: sechsundachtzigste Minute, Semih Schentürk gleicht für die Türkei aus. Zwei zu zwei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "2:1",
+    "goals": [
+     {
+      "minute": "86'",
+      "scorer": "Semih Şentürk",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "90. Minute: Lahm spielt Doppelpass mit Hitzlsperger, zieht ab – in die linke obere Ecke! 3:2!",
+   "spoken": "Neunzigste Minute: Lahm spielt Doppelpass mit Hitzlsperger, zieht ab – in die linke obere Ecke! Drei zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Philipp Lahm",
+     "num": 16
+    },
+    "assist": {
+     "name": "Thomas Hitzlsperger",
+     "num": 15
+    },
+    "keeper": "Rüştü Reçber",
+    "target": null,
+    "minute": "90'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "Ecke",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "lahm",
+       "team": "att",
+       "name": "Philipp Lahm",
+       "num": 16,
+       "role": "scorer",
+       "start": [
+        -22,
+        30
+       ],
+       "moves": [
+        [
+         -18,
+         24,
+         0.8
+        ],
+        [
+         -12,
+         13,
+         1.8
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "hitz",
+       "team": "att",
+       "name": "Thomas Hitzlsperger",
+       "num": 15,
+       "role": "assist",
+       "start": [
+        -10,
+        26
+       ],
+       "moves": [
+        [
+         -9,
+         22,
+         1.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "sabri",
+       "team": "def",
+       "name": "Sabri Sarıoğlu",
+       "num": 20,
+       "role": null,
+       "start": [
+        -16,
+        22
+       ],
+       "moves": [
+        [
+         -14,
+         17,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "topal",
+       "team": "def",
+       "name": "Mehmet Topal",
+       "num": 6,
+       "role": null,
+       "start": [
+        -4,
+        12
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "rustu",
+       "team": "def",
+       "name": "Rüştü Reçber",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -1,
+        1
+       ],
+       "moves": [
+        [
+         -1.8,
+         1,
+         1.8
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "lahm",
+       "at": [
+        -18,
+        24
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "hitz",
+       "at": [
+        -9,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "lahm",
+       "at": [
+        -12,
+        13
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -3.0,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Lahm wird zum Man of the Match gewählt.",
+   "spoken": "Lahm wird zum Män of se Mätsch gewählt.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "3 : 2",
+    "small": "MAN OF THE MATCH: LAHM"
+   }
+  },
+  {
+   "text": "Im Finale in Wien ist dann Schluss: 0:1 gegen Spanien.",
+   "spoken": "Im Finale in Wien ist dann Schluss: null zu eins gegen Spanien.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "0 : 1",
+    "small": "FINALE GEGEN SPANIEN"
+   }
+  },
+  {
+   "text": "Hast du dieses Spiel damals gesehen? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "DEUTSCHLAND 3",
+    "line2": "TÜRKEI 2",
+    "question": "Live gesehen?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1
+   ],
+   "claim": "Lahm trifft in der 90. Minute zum 3:2 im Halbfinale",
+   "quote": "Im Halbfinale schoss er in der 90. Minute gegen die Türkei den Siegtreffer zum 3:2.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
+  },
+  {
+   "seg": [
+    1,
+    8
+   ],
+   "claim": "Şentürk gleicht in der 86. Minute zum 2:2 aus",
+   "quote": "In der Schlussphase glich die Türkei durch ein Tor von Semih Şentürk in der 86. Minute zunächst aus.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "25. Juni 2008, Basel, St. Jakob-Park, Halbfinale",
+   "quote": "DATUM = Mittwoch, 25. Juni 2008 um 20:45 Uhr | ORT = Basel (St. Jakob-Park)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008/Finalrunde"
+  },
+  {
+   "seg": [
+    "caption",
+    3
+   ],
+   "claim": "Türkei mit vielen Verletzten und Gesperrten",
+   "quote": "Turkey entered the game with nine of their squad members missing due to injury or suspension, but still scored the first goal.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Türkei kommt besser ins Spiel, Boral 22. Minute Führung",
+   "quote": "Die Türken kamen zunächst besser ins Spiel, und daraus resultierte in der 22. Minute der Führungstreffer durch Uğur Boral.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "4 Minuten später: Podolski flankt von links, Schweinsteiger trifft aus kurzer Distanz",
+   "quote": "Vier Minuten später glich Deutschland aus, als Lukas Podolski von der linken Seite auf Bastian Schweinsteiger flankte, der aus kurzer Distanz traf.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Schweinsteiger 26. Minute, Rückennummern 7 und 20",
+   "quote": "Schweinsteiger {{goal|26}}",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  },
+  {
+   "seg": [
+    "caption",
+    6
+   ],
+   "claim": "Gewitter über Wien, TV-Signal weltweit unterbrochen, Spiel in Basel",
+   "quote": "A thunderstorm over Vienna caused technical difficulties in the International Broadcast Centre (IBC), which relayed the television feed from the match in Basel, Switzerland",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Signal in der 2. Halbzeit weltweit unterbrochen",
+   "quote": "Three times in the second half of the semi-final between Germany and Turkey, nearly the entire global television coverage of the game was interrupted.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Zweite Halbzeit kampfbetont; 11 Min vor Ende Klose Kopfball nach Lahm-Flanke 2:1",
+   "quote": "In der zweiten Halbzeit wurde das Spiel kampfbetonter, klare Torchancen blieben aber aus. Elf Minuten vor Spielende gelang Miroslav Klose durch einen Kopfball nach Flanke von Philipp Lahm das 2:1.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Klose 79. Minute",
+   "quote": "Klose {{goal|79}}",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Lahm 90. nach Doppelpass mit Hitzlsperger in die linke obere Ecke, 3:2",
+   "quote": "Den 3:2-Endstand stellte Philipp Lahm in der 90. Minute nach Doppelpass mit Thomas Hitzlsperger durch einen Treffer in die linke obere Ecke des Tors her.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Lahm Man of the Match",
+   "quote": "Nach dem Spiel wurde er als „Man of the Match“ ausgezeichnet.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Finale in Wien 0:1 gegen Spanien",
+   "quote": "The final match was played between Germany and Spain on 29 June 2008 at the Ernst Happel Stadion in Vienna, Austria. Spain won the match 1–0",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Finale Deutschland – Spanien 0:1",
+   "quote": "Bei der 0:1-Niederlage im Finale gegen Spanien wurde er zur Halbzeit gegen Marcell Jansen ausgewechselt.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
+  },
+  {
+   "seg": [
+    5,
+    9
+   ],
+   "claim": "Rückennummern: Lahm 16, Hitzlsperger 15, Schweinsteiger 7, Podolski 20, Rüştü 1, Topal 6, Zan 4, Sabri 20",
+   "quote": "LB ||'''16'''||[[Philipp Lahm]] |- |CM ||'''15'''||[[Thomas Hitzlsperger]]",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Endstand Deutschland 3:2 Türkei (Halbzeit 1:1), 25.06.2008 Basel, St. Jakob-Park",
+   "url": "https://datencenter.dfb.de/en/data-center/uefa-european-championship/2008-in-austria-switzerland/semi-final/germany-turkey-132",
+   "found": "DFB-Datencenter: Deutschland – Türkei 3:2 (1:1), 25. Juni 2008, St. Jakob-Park Basel, 39.374 Zuschauer"
+  },
+  {
+   "claim": "Alle Torschützen + Minuten: Boral 22., Schweinsteiger 26., Klose 79., Şentürk 86., Lahm 90.",
+   "url": "https://www.rte.ie/sport/soccer/2008/0625/233801-germany_turkey1",
+   "found": "RTÉ: Boral 22. (Nachschuss), Schweinsteiger vier Minuten später nach flacher Podolski-Flanke von links, Klose 79. per Kopf nach Lahm-Flanke, Semih spät, Lahm 90. nach Zuspiel Hitzlsperger in den kurzen oberen Winkel. ESPN-Ticker nennt Schweinsteiger 26' (DFB-Datencenter 27' – Minute im Text daher nur als 'vier Minuten später')."
+  },
+  {
+   "claim": "Tore Klose (Kopfball, Lahm-Flanke, 11 Min vor Schluss), Semih 86., Lahm nach Doppelpass mit Hitzlsperger",
+   "url": "https://www.uefa.com/uefaeuro/history/news/0254-0d7bf301305d-3def2cd59511-1000--germany-strike-late-to-seal-final-place/",
+   "found": "UEFA: Klose köpft nach langer Lahm-Flanke 11 Minuten vor Schluss, Semih 86. am kurzen Pfosten, Lahm-Siegtor nach Pass von Hitzlsperger; Türkei mit vier Verletzten und vier Gesperrten"
+  },
+  {
+   "claim": "Schweinsteiger 26. Minute",
+   "url": "https://global.espn.com/soccer/commentary/_/gameId/232284",
+   "found": "ESPN-Ticker: Bastian Schweinsteiger – 26'"
+  }
+ ]
+}

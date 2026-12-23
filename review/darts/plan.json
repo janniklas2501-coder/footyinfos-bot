@@ -17,7 +17,7 @@
     "top": "WORLD CHAMPIONSHIP",
     "big": "17",
     "line": "ARCHIE SELF",
-    "reveal_word": "tie-break"
+    "reveal_word": "wins"
    }
   },
   {
@@ -39,7 +39,7 @@
     "score": "3:2",
     "winner": "1",
     "decider": true,
-    "result_word": "distance"
+    "result_word": "round"
    }
   },
   {
@@ -63,8 +63,8 @@
    }
   },
   {
-   "text": "He seals it 3-2 and storms into round 3!",
-   "spoken": "He seals it three-two and storms into round three!",
+   "text": "He seals it 3-2 and reaches the third round!",
+   "spoken": "He seals it three-two and reaches the third round!",
    "scene": {
     "type": "stat",
     "top": "ARCHIE SELF, 17",

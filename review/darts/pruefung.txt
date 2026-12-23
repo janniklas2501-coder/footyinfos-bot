@@ -1,12 +1,12 @@
-Länge: 30.0 s
+Länge: 30.3 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. A 17-year-old wins a Worlds tie-break! | A seventeen-year-old wins a Worlds tie-break!
 2. Round 2: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance. | Round two: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.
 3. Self comes from behind and drags it into a tie-break.
 4. Then Self converts a 130 finish to take the lead. | Then Self converts a one hundred and thirty finish to take the lead.
-5. He seals it 3-2 and storms into round 3! | He seals it three-two and storms into round three!
+5. He seals it 3-2 and reaches the third round! | He seals it three-two and reaches the third round!
 6. Bigger Worlds story: Archie Self or Beau Greaves? Comment 1 or 2! | Bigger Worlds story: Archie Self or Beau Greaves? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-A 17 -year -old wins a world's tiebreak. Round two, Archie Self against Joe Hunt, who knocked out fifth seed Johnny Clayton. It goes the distance, Self comes from behind and drags it into a tiebreak. Then, Self converts a 1 -30 finish to take the lead. He seals it, 3 -2, and storms into round three. Bigger world story, Archie Self or Bo Greaves, comment one or two.
+A 17 -year -old wins a World Tie Break! Round 2, Archie Self against Joe Hunt, who knocked out 5th seed Johnny Clayton. It goes the distance, Self comes from behind and drags it into a tie break. Then Self converts a 1 -30 finish to take the lead. He seals it 3 -2 and reaches the third round! Bigger World Story, Archie Self or Bulk Reeves, comment 1 or 2.

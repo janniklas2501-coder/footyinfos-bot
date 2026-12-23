@@ -252,5 +252,14 @@
   "buffer_id": "6b2b979f97ccd0c07ee5c5a0",
   "length": 79.7,
   "dry_run": false
+ },
+ "2026-12-23_1900": {
+  "topic": "WM-Viertelfinale 2006: Deutschland – Argentinien 1:1, Lehmanns Zettel im Elfmeterschießen",
+  "title": "Ein Zettel im Stutzen entscheidet ein WM-Viertelfinale 📝 Deutschland – Argentinien 2006",
+  "slot": "2026-12-23T19:00:00+01:00",
+  "asset_id": "6b2bf9bf1a93fc6c228730c9",
+  "buffer_id": "6b2bf9c19861242f5751430a",
+  "length": 72.7,
+  "dry_run": false
  }
 }

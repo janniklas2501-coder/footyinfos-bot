@@ -1,86 +1,121 @@
 {
- "topic": "Match: Archie Self – Joe Hunt (round 2)",
- "mode": "drama",
- "title": "17-year-old Archie Self wins a Worlds tie-break 🎯",
- "caption": "A 17-year-old in a World Championship tie-break 😱\nArchie Self beat Joe Hunt 3-2 after a 130 finish in the tie-break.\nComment 1 for Archie Self or 2 for Beau Greaves 👇",
- "hashtags": "#darts #archieself #joehunt #worlddarts #pdc",
+ "topic": "VS: Gerwyn Price oder Jonny Clayton – Wales' Nummer eins?",
+ "mode": "versus",
+ "title": "World champion Price or 4-major Clayton? 🎯",
+ "caption": "Two World Cup winners for Wales – but who's the best? 🎯\nPrice won the 2021 world title, Clayton four majors in 2021.\nComment 1 for Price or 2 for Clayton 👇",
+ "hashtags": "#darts #gerwynprice #jonnyclayton #wales #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/Gerwyn_Price",
+  "https://en.wikipedia.org/wiki/Jonny_Clayton"
  ],
  "segments": [
   {
-   "text": "A 17-year-old wins a Worlds tie-break!",
-   "spoken": "A seventeen-year-old wins a Worlds tie-break!",
+   "text": "Two-time World Cup winners together. But who's Wales' best?",
+   "spoken": null,
    "scene": {
     "type": "hook",
-    "top": "WORLD CHAMPIONSHIP",
-    "big": "17",
-    "line": "ARCHIE SELF",
-    "reveal_word": "wins"
+    "top": "TEAM WALES",
+    "big": "2x",
+    "line": "PRICE OR CLAYTON?",
+    "reveal_word": "best"
    }
   },
   {
-   "text": "Round 2: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
-   "spoken": "Round two: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
+   "text": "PDC world titles: Price 1, Clayton 0. Majors: Price 8, Clayton 4.",
+   "spoken": "PDC world titles: Price one, Clayton zero. Majors: Price eight, Clayton four.",
+   "scene": {
+    "type": "versus",
+    "title": "HEAD TO HEAD",
+    "p1": {
+     "name": "Gerwyn Price",
+     "country": "WAL"
+    },
+    "p2": {
+     "name": "Jonny Clayton",
+     "country": "WAL"
+    },
+    "rows": [
+     {
+      "label": "PDC world titles",
+      "v1": "1",
+      "v2": "0",
+      "cue": "titles"
+     },
+     {
+      "label": "Major titles",
+      "v1": "8",
+      "v2": "4",
+      "cue": "Majors"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In 2021 Price beat Gary Anderson 7-3 and became the first Welsh PDC World Champion.",
+   "spoken": "In twenty twenty-one Price beat Gary Anderson seven-three and became the first Welsh PDC World Champion.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD FINAL 2021",
+    "big": "7-3",
+    "small": "FIRST WELSH PDC CHAMP"
+   }
+  },
+  {
+   "text": "But 2021 was Clayton's year too: four majors, including the Masters and the World Grand Prix.",
+   "spoken": "But twenty twenty-one was Clayton's year too: four majors, including the Masters and the World Grand Prix.",
+   "scene": {
+    "type": "facts",
+    "title": "CLAYTON IN 2021",
+    "items": [
+     {
+      "big": "4",
+      "sub": "major titles",
+      "cue": "four"
+     },
+     {
+      "big": "MASTERS",
+      "sub": "first major title",
+      "cue": "Masters"
+     },
+     {
+      "big": "GRAND PRIX",
+      "sub": "World Grand Prix champion",
+      "cue": "Prix"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In that Grand Prix final, he beat Price 5-1.",
+   "spoken": "In that Grand Prix final, he beat Price five sets to one.",
    "scene": {
     "type": "duel",
-    "label": "Worlds · Round 2",
+    "label": "Grand Prix final 2021",
     "p1": {
-     "name": "Archie Self",
-     "country": "ENG",
+     "name": "Jonny Clayton",
+     "country": "WAL",
      "avg": null
     },
     "p2": {
-     "name": "Joe Hunt",
-     "country": "ENG",
+     "name": "Gerwyn Price",
+     "country": "WAL",
      "avg": null
     },
-    "score": "3:2",
+    "score": "5:1",
     "winner": "1",
-    "decider": true,
-    "result_word": "round"
+    "decider": false,
+    "result_word": "beat"
    }
   },
   {
-   "text": "Self comes from behind and drags it into a tie-break.",
-   "spoken": null,
-   "scene": {
-    "type": "stat",
-    "top": "DECIDING SET",
-    "big": "2-2",
-    "small": "in sets, then a tie-break"
-   }
-  },
-  {
-   "text": "Then Self converts a 130 finish to take the lead.",
-   "spoken": "Then Self converts a one hundred and thirty finish to take the lead.",
-   "scene": {
-    "type": "stat",
-    "top": "TIE-BREAK",
-    "big": "130",
-    "small": "finish to take the lead"
-   }
-  },
-  {
-   "text": "He seals it 3-2 and reaches the third round!",
-   "spoken": "He seals it three-two and reaches the third round!",
-   "scene": {
-    "type": "stat",
-    "top": "ARCHIE SELF, 17",
-    "big": "3-2",
-    "small": "into round 3"
-   }
-  },
-  {
-   "text": "Bigger Worlds story: Archie Self or Beau Greaves? Comment 1 or 2!",
-   "spoken": "Bigger Worlds story: Archie Self or Beau Greaves? Comment one or two!",
+   "text": "Wales' number one: Price or Clayton? Comment 1 or 2!",
+   "spoken": "Wales' number one: Price or Clayton? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Bigger Worlds story?",
+    "question": "Wales' number one?",
     "options": [
-     "Archie Self",
-     "Beau Greaves"
+     "Price",
+     "Clayton"
     ]
    }
   }
@@ -89,107 +124,115 @@
   {
    "seg": [
     1,
-    5,
-    "title",
     "caption"
    ],
-   "claim": "Archie Self is 17",
-   "quote": "|date=21 December 2026 |title=Self, 17, wins thriller but Aspinall out |url=https://www.bbc.com/sport/darts/articles/ck4ggl3r5209o",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Price and Clayton won the World Cup twice together for Wales",
+   "quote": "He has won two PDC World Cups representing Wales alongside Jonny Clayton.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
   },
   {
    "seg": [
     1,
+    "caption"
+   ],
+   "claim": "Clayton won the World Cup in 2020 and 2023 with Price",
+   "quote": "He has also won the PDC World Cup of Darts on two occasions in 2020 and 2023, representing Wales alongside Gerwyn Price.",
+   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
+  },
+  {
+   "seg": [
+    2,
     3,
     "title",
     "caption"
    ],
-   "claim": "Self's match with Joe Hunt went to a tie-break",
-   "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Price won the PDC World Championship (2021) – one world title",
+   "quote": "Nicknamed \"the Iceman\", he won the PDC World Championship in 2021.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
   },
   {
    "seg": 2,
-   "claim": "The match was played in the second round",
-   "quote": "The second round (best of five sets) is taking place from 20 to 23 December 2026.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": 2,
-   "claim": "Joe Hunt knocked out fifth seed Jonny Clayton (first round, 3-2)",
-   "quote": "Fifth seed [[Jonny Clayton]] trailed Joe Hunt 2–0, but the Welshman won the next two sets to take the match to a decider",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": 2,
-   "claim": "Hunt won that match against Clayton",
-   "quote": "however, Hunt took the last set for the upset 3–2 win in his tournament debut",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Clayton has no world title – best result quarter-finals",
+   "quote": "He has reached the quarter-finals in the 2023 and 2026 editions of the PDC World Darts Championship.",
+   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
   },
   {
    "seg": [
     2,
-    3
+    "title"
    ],
-   "claim": "Match went to a deciding fifth set at 2-2 in sets, decided by extra legs (tie-break) at 2-2",
-   "quote": "Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Price has 8 PDC major titles",
+   "quote": "He has won eight PDC major titles, including four Grand Slam titles, the 2020 World Grand Prix, and the World Series Finals on two occasions.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
   },
   {
    "seg": [
-    3,
-    5
+    2,
+    4,
+    "title",
+    "caption"
    ],
-   "claim": "Self came from behind and reached the third round",
-   "quote": "Teen sensation Archie Self comes from behind to storm into Darts World Championship third round",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Clayton has 4 PDC major titles, all won in 2021",
+   "quote": "he won four PDC major singles titles in 2021: the Masters, Premier League, World Series Finals, and World Grand Prix.",
+   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
+  },
+  {
+   "seg": 3,
+   "claim": "Price beat Gary Anderson 7-3 in the 2021 World Championship final, first Welsh PDC World Champion",
+   "quote": "Price defeated Gary Anderson in the 2021 World Championship final to become the first Welsh PDC World Champion.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
+  },
+  {
+   "seg": 3,
+   "claim": "Final score 7-3",
+   "quote": "Price beat Anderson 7–3 to win his first PDC World Championship, and replaced Michael van Gerwen as world number one.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
+  },
+  {
+   "seg": 4,
+   "claim": "The Masters 2021 was Clayton's first major individual title",
+   "quote": "Clayton won the match 11–8 to win his first major individual televised title.",
+   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
   },
   {
    "seg": [
     4,
-    "caption"
+    5
    ],
-   "claim": "Self converted a 130 finish to take the lead in the tie-break",
-   "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Clayton beat Price 5-1 in the 2021 World Grand Prix final",
+   "quote": "In the final Clayton prevailed over World No. 1 Gerwyn Price with a 5–1 victory winning him his third major tournament of the year.",
+   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
   },
   {
-   "seg": [
-    2,
-    5,
-    "caption"
-   ],
-   "claim": "Self won 3-2",
-   "quote": "Archie Self converted a 130 finish to take the lead and produced a 10-dart leg to claim the 3–2 win.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    "caption"
-   ],
-   "claim": "Beau Greaves (vote option) also reached the third round with a comeback",
-   "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "seg": 5,
+   "claim": "5-1 was in sets",
+   "quote": "Price reached his first major final since the World Championship at the World Grand Prix which he lost to fellow Welshman Jonny Clayton 5–1 in sets.",
+   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Archie Self beat Joe Hunt 3-2 in a tie-break in the second round, reaching the third round; a 130 finish broke Hunt's throw",
-   "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
-   "found": "Sky Sports: Self beat Hunt 3-2 in a tie-break (second round) and is into the last 32, where he meets Andrew Gilding; he used a 130 finish to break Hunt's throw. Sky calls the final leg a 13-darter, Wikipedia a 10-dart leg -> leg length left out of the script."
+   "claim": "Price beat Gary Anderson 7-3 in the 2021 World Championship final, first Welshman to win the PDC world title",
+   "url": "https://www.skysports.com/darts/news/12288/12178562/pdc-world-darts-championship-2020-21-gerwyn-price-beats-gary-anderson-to-win-maiden-world-title",
+   "found": "Sky Sports: Price beat Anderson 7-3; first Welshman to lift the Sid Waddell Trophy (PDC), fifth Welsh world champion overall incl. BDO -> script says 'first Welsh PDC World Champion'. ITV headline also: first Welshman to win PDC World Darts Championship."
   },
   {
-   "claim": "Archie Self is 17",
-   "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
-   "found": "Sky Sports calls Self a seventeen-year-old prodigy."
+   "claim": "Clayton beat Price 5-1 in the 2021 World Grand Prix final, after already winning Masters and Premier League",
+   "url": "https://www.skysports.com/darts/news/12040/12430096/world-grand-prix-2021-jonny-clayton-beats-gerwyn-price-to-win-third-major-title-of-the-year",
+   "found": "Sky Sports: Clayton beat Price 5-1, his third major of 2021 after the Masters and the Premier League."
   },
   {
-   "claim": "Joe Hunt knocked out fifth seed Jonny Clayton in the first round",
-   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-clayton-dumped-out-of-world-championship-first-round-while-17-year-old-self-stars/4GLjT5gT/",
-   "found": "Flashscore: fifth seed Clayton lost to Joe Hunt in the first round; Hunt led 2-0, Clayton levelled, Hunt won the decider. Also describes Self as 17-year-old."
+   "claim": "Price has 8 major titles (Grand Slam 2026 was his eighth)",
+   "url": "https://www.sportinglife.com/darts/news/darts-results-gerwyn-price-wins-his-fourth-grand-slam-of-darts-title-after-beating-gian-van-veen-in-wolverhampton/235606",
+   "found": "Sporting Life: Price beat Gian van Veen 16-11, his fourth Grand Slam crown and eighth major title."
+  },
+  {
+   "claim": "Wales (Price/Clayton) won second World Cup title in 2023",
+   "url": "https://www.skysports.com/darts/news/12040/12904745/world-cup-of-darts-gerwyn-price-and-jonny-clayton-celebrate-glory-for-wales-in-frankfurt",
+   "found": "Sky Sports / PA headlines: Price and Clayton win second World Cup of Darts title for Wales (2023, Frankfurt)."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-23_1100"
+ "slot_key": "2026-12-23_1800"
 }

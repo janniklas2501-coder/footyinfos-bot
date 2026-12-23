@@ -1,0 +1,509 @@
+{
+ "topic": "WM-Viertelfinale 2006: Deutschland – Argentinien 1:1, Lehmanns Zettel im Elfmeterschießen",
+ "title": "Ein Zettel im Stutzen entscheidet ein WM-Viertelfinale 📝 Deutschland – Argentinien 2006",
+ "caption": "Ein Zettel im Stutzen entscheidet ein WM-Viertelfinale 📝\nLehmann hatte 7 Argentinier studiert – über Cambiasso stand nichts drauf.\nHättest du dich so einen Bluff getraut? 👇",
+ "hashtags": "#wm2006 #deutschland #argentinien #lehmann #klose #elfmeterschießen",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde",
+  "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#7F7F7F"
+  },
+  "B": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#000040",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#80BFFF",
+   "keeper": "#808080"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein Zettel im Stutzen schickt Argentinien nach Hause.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-VIERTELFINALE",
+    "big": "1 : 1",
+    "line": "4:2 im Elfmeterschießen",
+    "reveal_word": "Argentinien",
+    "icon": null
+   }
+  },
+  {
+   "text": "30. Juni 2006, Berlin: Gastgeber Deutschland gegen Argentinien, vor 72.000 Zuschauern.",
+   "spoken": "Dreißigster Juni zweitausendsechs, Berlin: Gastgeber Deutschland gegen Argentinien, vor zweiundsiebzigtausend Zuschauern.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 2006 · Viertelfinale",
+    "headline": "Berlin 2006",
+    "place": "Olympiastadion"
+   }
+  },
+  {
+   "text": "Zur Pause 0:0. Dann, 49. Minute: Ecke Riquelme von rechts, Ayala köpft – Argentinien führt!",
+   "spoken": "Zur Pause null zu null. Dann, neunundvierzigste Minute: Ecke Riquelme von rechts, Ajala köpft – Argentinien führt!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "49'",
+      "scorer": "Roberto Ayala",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Argentiniens Torwart Abbondanzieri verletzt sich danach, Franco kommt.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "TORWART",
+    "small": "LEO FRANCO KOMMT"
+   }
+  },
+  {
+   "text": "Doch dann, zehn Minuten vor Schluss: Klose köpft – 1:1!",
+   "spoken": "Doch dann, zehn Minuten vor Schluss: Klose köpft – eins zu eins!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:1",
+    "goals": [
+     {
+      "minute": "80'",
+      "scorer": "Miroslav Klose",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die Verlängerung bleibt torlos. Elfmeterschießen!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 1",
+    "small": "NACH VERLÄNGERUNG"
+   }
+  },
+  {
+   "text": "Vor jedem Argentinier schaut Lehmann auf einen Zettel aus dem Stutzen. 7 Spieler hat er studiert – nur 2 treten an.",
+   "spoken": "Vor jedem Argentinier schaut Lehmann auf einen Zettel aus dem Stutzen. Sieben Spieler hat er studiert – nur zwei treten an.",
+   "scene": {
+    "type": "facts",
+    "title": "LEHMANNS ZETTEL",
+    "items": [
+     {
+      "big": "IM STUTZEN",
+      "sub": "Blick vor jedem Schuss",
+      "cue": "Zettel"
+     },
+     {
+      "big": "7 SPIELER",
+      "sub": "vorher studiert",
+      "cue": "studiert"
+     },
+     {
+      "big": "NUR 2",
+      "sub": "treten an",
+      "cue": "treten"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Neuville, Cruz, Ballack treffen. Dann Ayala – Lehmann hält! 2:1 für Deutschland.",
+   "spoken": "Neuville, Cruz, Ballack treffen. Dann Ajala – Lehmann hält! Zwei zu eins für Deutschland.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Oliver Neuville",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Julio Cruz",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Michael Ballack",
+      "num": 13,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Roberto Ayala",
+      "num": 2,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Lukas Podolski",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxi Rodríguez",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Tim Borowski",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Esteban Cambiasso",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     }
+    ],
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "text": "Podolski trifft, Rodríguez auch. Borowski verwandelt zum 4:2.",
+   "spoken": "Podolski trifft, Rodrigues auch. Borowski verwandelt zum vier zu zwei.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Oliver Neuville",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Julio Cruz",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Michael Ballack",
+      "num": 13,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Roberto Ayala",
+      "num": 2,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Lukas Podolski",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxi Rodríguez",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Tim Borowski",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Esteban Cambiasso",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     }
+    ],
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "text": "Jetzt Cambiasso – über ihn steht nichts drauf. Lehmann tut so, als lese er, und nickt.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "CAMBIASSO",
+    "small": "NICHT AUF DEM ZETTEL"
+   }
+  },
+  {
+   "text": "Cambiasso läuft an … Lehmann hält! Deutschland steht im Halbfinale.",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Oliver Neuville",
+      "num": 10,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Julio Cruz",
+      "num": 20,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Michael Ballack",
+      "num": 13,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Roberto Ayala",
+      "num": 2,
+      "team": "B",
+      "result": "saved"
+     },
+     {
+      "name": "Lukas Podolski",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Maxi Rodríguez",
+      "num": 18,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Tim Borowski",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Esteban Cambiasso",
+      "num": 5,
+      "team": "B",
+      "result": "saved"
+     }
+    ],
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "text": "Argentinien verliert erstmals ein WM-Elfmeterschießen. Der Zettel? Liegt heute im Haus der Geschichte.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "MUSEUM",
+    "small": "HAUS DER GESCHICHTE"
+   }
+  },
+  {
+   "text": "Hättest du dem Zettel geglaubt? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "DEUTSCHLAND 4",
+    "line2": "ARGENTINIEN 2",
+    "question": "Zettel-Bluff genial?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    "caption",
+    7
+   ],
+   "claim": "Lehmann schaut auf Zettel im Stutzen",
+   "quote": "German goalkeeper Jens Lehmann was seen looking at a piece of paper kept in his sock before each Argentinian player would come forward for a penalty kick.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    "title",
+    1,
+    3,
+    6
+   ],
+   "claim": "1:1 n. V., 4:2 i. E., 0:0 zur Pause",
+   "quote": "Deutschland – Argentinien 1:1 n. V. (1:1, 0:0), 4:2 i. E.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "30. Juni, Berlin Olympiastadion, 72.000 Zuschauer",
+   "quote": "| ORT = [[Berlin]] ([[Olympiastadion Berlin|Olympiastadion]])\n| DATUM = 30. Juni um 17:00 Uhr\n| ZUSCHAUER = 72.000 (ausverkauft)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Deutschland ist Gastgeber",
+   "quote": "This was the fourth time that Italy defeated the host nation of tournament",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Ayala köpft in der 49. nach Ecke Riquelme von rechts",
+   "quote": "Argentina took the lead in the 49th minute with a header from Roberto Ayala after a corner from the right by Juan Román Riquelme",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Abbondanzieri verletzt, Franco kommt",
+   "quote": "the South Americans’ goalkeeper Roberto Abbondanzieri was injured after the goal and his replacement Leo Franco",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Klose Kopfball, Ausgleich 80. Minute, zehn Minuten vor Schluss",
+   "quote": "unable to stop Miroslav Klose from equalizing with a header from six yards out to the left with ten minutes left in regulation time.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Klose 80. Minute 1:1",
+   "quote": "| HEIM TORE =<br />{{Tor}} 1:1 Klose (80.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    6,
+    11
+   ],
+   "claim": "Verlängerung torlos, Elfmeterschießen um den Halbfinalplatz",
+   "quote": "The match went to extra time. With no goals scored, the semi-final spot came down to penalties,",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    7,
+    "caption"
+   ],
+   "claim": "7 Spieler studiert, nur 2 traten an",
+   "quote": "Lehmann had researched the penalty taking habits of seven players on the Argentinian team. However, only two players on his list ended up taking a penalty that day.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    8,
+    9
+   ],
+   "claim": "Elfmeter Deutschland: Neuville, Ballack, Podolski, Borowski treffen",
+   "quote": "| HEIM ELFMETER = {{Straftor}} 1:0 Neuville<br /><br />{{Straftor}} 2:1 Ballack<br /><br />{{Straftor}} 3:1 Podolski<br /><br />{{Straftor}} 4:2 Borowski",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    8,
+    9,
+    11
+   ],
+   "claim": "Elfmeter Argentinien: Cruz trifft, Ayala gehalten, Rodríguez trifft, Cambiasso gehalten",
+   "quote": "| GAST ELFMETER =<br />{{Straftor}} 1:1 Cruz<br /><br />{{Straffehl}} Ayala scheitert an Lehmann<br /><br />{{Straftor}} 3:2 Rodríguez<br /><br />{{Straffehl}} Cambiasso scheitert an Lehmann",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    10,
+    "caption"
+   ],
+   "claim": "Über Cambiasso nichts auf dem Zettel, Lehmann tut so als lese er und nickt",
+   "quote": "He then had to guess on Esteban Cambiasso's kick since he did not have any information written on his list about Cambiasso.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Lehmann täuscht Lesen vor und nickt",
+   "quote": "pretended to read the piece of paper and nodded his head before putting it away, implying to Cambiasso that he did in fact have information on the kicker.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Lehmann hält, Deutschland gewinnt, Halbfinale",
+   "quote": "Lehmann guessed correctly and saved the penalty, thus winning the shoot-out for Germany.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Argentinien verliert erstmals WM-Elfmeterschießen",
+   "quote": "Argentinien verlor erstmals ein Elfmeterschießen bei einer Weltmeisterschaft.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Zettel heute im Haus der Geschichte",
+   "quote": "\"Lehmann's list\" became so popular in the annals of German football history that it is now in the Haus der Geschichte museum.",
+   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Endstand 1:1 n. V. (0:0 zur Pause), 4:2 i. E., 30.06.2006, Olympiastadion Berlin, 72.000",
+   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
+   "found": "DFB-Datencenter: 1:1 nach Verlängerung, Halbzeit 0:0, Deutschland gewinnt 4:2 im Elfmeterschießen; 30. Juni 2006, Olympiastadion Berlin, 72.000 Zuschauer"
+  },
+  {
+   "claim": "Torschützen: Ayala 49., Klose 80.",
+   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
+   "found": "DFB-Datencenter: Tore Roberto Ayala 49. Minute, Miroslav Klose 80. Minute, keine Tore in der Verlängerung"
+  },
+  {
+   "claim": "Elfmeterschießen: Neuville 1:0, Cruz 1:1, Ballack 2:1, Ayala vergibt, Podolski 3:1, Rodríguez 3:2, Borowski 4:2, Cambiasso vergibt",
+   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
+   "found": "DFB-Datencenter listet genau diese Reihenfolge mit Zwischenständen 1:0, 1:1, 2:1, 2:1, 3:1, 3:2, 4:2, 4:2"
+  },
+  {
+   "claim": "Lehmann hält gegen Ayala und Cambiasso, Zettel im Haus der Geschichte",
+   "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
+   "found": "FIFA: Lehmann parierte die Elfmeter von Ayala und Cambiasso (vierter argentinischer Schütze), 4:2 i. E.; der Zettel mit sieben Namen ist heute im Haus der Geschichte in Bonn"
+  }
+ ]
+}

@@ -1,187 +1,165 @@
 {
- "topic": "CL-Viertelfinale 2020: FC Barcelona – FC Bayern 2:8 (Lissabon)",
- "title": "8 Gegentore! Barças Albtraum gegen Bayern im CL-Viertelfinale 😱",
- "caption": "Barça gegen Bayern in Lissabon – und dann bricht alles zusammen 😱\nZwei Bayern-Tore schoss ausgerechnet eine Leihgabe aus Barcelona.\nWelches der zehn Tore war dein Highlight? 👇",
- "hashtags": "#championsleague #fcbayern #fcbarcelona #müller #coutinho #lewandowski",
+ "topic": "EM-Halbfinale 2008: Deutschland – Türkei 3:2 (Lahm in der 90. Minute)",
+ "title": "2:2 in der 90. Minute – dann kommt Lahm! EM-Halbfinale 2008 ⚡",
+ "caption": "Deutschland gegen die Türkei – und das Bild fällt aus ⚡\nEin Gewitter über Wien stört die TV-Bilder aus Basel.\nWo hast du dieses Spiel geschaut? 👇",
+ "hashtags": "#em2008 #deutschland #türkei #lahm #klose #schweinsteiger",
  "sources": [
-  "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020",
-  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2019/20"
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008/Finalrunde",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2008",
+  "https://de.wikipedia.org/wiki/Philipp_Lahm"
  ],
  "teams": {
   "A": {
-   "short": "BAR",
-   "name": "FC Barcelona",
-   "color": "#000080",
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
    "color2": null,
-   "shorts": "#000080",
-   "socks": "#000080",
-   "keeper": "#F2D21B"
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#7F7F7F"
   },
   "B": {
-   "short": "FCB",
-   "name": "FC Bayern",
-   "color": "#E5E5E5",
+   "short": "TUR",
+   "name": "Türkei",
+   "color": "#DF0000",
    "color2": null,
-   "shorts": "#FFFFFF",
-   "socks": "#FFFFFF",
-   "keeper": "#2E8B57"
+   "shorts": "#DF0000",
+   "socks": "#DF0000",
+   "keeper": "#1E1E1E"
   }
  },
  "segments": [
   {
-   "text": "Acht Gegentore für Barça – in einem einzigen Spiel!",
-   "spoken": "Acht Gegentore für Barsa – in einem einzigen Spiel!",
+   "text": "2:2 in der 90. Minute – und dann kommt Philipp Lahm.",
+   "spoken": "Zwei zu zwei in der neunzigsten Minute – und dann kommt Philipp Lahm.",
    "scene": {
     "type": "hook",
-    "label": "CL-VIERTELFINALE",
-    "big": "2 : 8",
-    "line": "Barça gegen Bayern",
-    "reveal_word": "Spiel",
+    "label": "EM-HALBFINALE",
+    "big": "3 : 2",
+    "line": "Lahm in der 90. Minute",
+    "reveal_word": "Lahm",
     "icon": null
    }
   },
   {
-   "text": "14. August 2020, Lissabon: Barcelona gegen Bayern – ohne Zuschauer, nur ein Spiel.",
-   "spoken": "Vierzehnter August zweitausendzwanzig, Lissabon: Barcelona gegen Bayern – ohne Zuschauer, nur ein Spiel.",
+   "text": "25. Juni 2008, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
+   "spoken": "Fünfundzwanzigster Juni zweitausendacht, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
    "scene": {
     "type": "matchup",
-    "competition": "Champions League",
-    "headline": "Lissabon 2020",
-    "place": "Estádio da Luz"
+    "competition": "EM 2008 · Halbfinale",
+    "headline": "Basel 2008",
+    "place": "St. Jakob-Park"
    }
   },
   {
-   "text": "4. Minute: Doppelpass mit Lewandowski, Müller trifft. Bayern führt 1:0!",
-   "spoken": "Vierte Minute: Doppelpass mit Lewandowski, Müller trifft. Bayern führt eins zu null!",
+   "text": "Der Türkei fehlen viele Verletzte und Gesperrte.",
+   "spoken": null,
    "scene": {
     "type": "big_stat",
     "team": "B",
-    "big": "0 : 1",
-    "small": "MÜLLER, 4. MINUTE"
+    "big": "AUSFÄLLE",
+    "small": "VERLETZT & GESPERRT"
    }
   },
   {
-   "text": "Kurz darauf lenkt Alaba eine Flanke von Jordi Alba ins eigene Netz – 1:1.",
-   "spoken": "Kurz darauf lenkt Alaba eine Flanke von Jordi Alba ins eigene Netz – eins zu eins.",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "1 : 1",
-    "small": "EIGENTOR ALABA"
-   }
-  },
-  {
-   "text": "Messi trifft nur den Pfosten, Neuer hält gegen Suárez.",
-   "spoken": "Messi trifft nur den Pfosten, Neuer hält gegen Suarez.",
-   "scene": {
-    "type": "facts",
-    "title": "BARÇA-CHANCEN",
-    "items": [
-     {
-      "big": "PFOSTEN",
-      "sub": "Lionel Messi",
-      "cue": "Pfosten"
-     },
-     {
-      "big": "PARADE",
-      "sub": "Neuer gegen Suárez",
-      "cue": "Neuer"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Dann läuft das Spiel Barcelona davon: Perišić, Gnabry, wieder Müller. Nach 31 Minuten steht es 1:4.",
-   "spoken": "Dann läuft das Spiel Barcelona davon: Perischitsch, Gnabry, wieder Müller. Nach einunddreißig Minuten steht es eins zu vier.",
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "1 : 4",
-    "small": "NACH 31 MINUTEN"
-   }
-  },
-  {
-   "text": "Doch dann: Suárez dreht sich im Strafraum und verkürzt in der 57. Minute auf 2:4. Kommt Barça zurück?",
-   "spoken": "Doch dann: Suarez dreht sich im Strafraum und verkürzt in der siebenundfünfzigsten Minute auf zwei zu vier. Kommt Barsa zurück?",
+   "text": "Trotzdem kommt die Türkei besser ins Spiel. 22. Minute: Boral trifft, die Türkei führt!",
+   "spoken": "Trotzdem kommt die Türkei besser ins Spiel. Zweiundzwanzigste Minute: Boral trifft, die Türkei führt!",
    "scene": {
     "type": "goals_list",
-    "score_from": "1:4",
+    "score_from": "0:0",
     "goals": [
      {
-      "minute": "57'",
-      "scorer": "Luis Suárez",
-      "team": "A"
+      "minute": "22'",
+      "scorer": "Uğur Boral",
+      "team": "B"
      }
     ]
    }
   },
   {
-   "text": "Nein! Davies lässt Semedo stehen, bringt den Ball, Kimmich schiebt ein. Bayern führt 5:2.",
-   "spoken": "Nein! Davies lässt Semedo stehen, bringt den Ball, Kimmich schiebt ein. Bayern führt fünf zu zwei.",
+   "text": "Nur 4 Minuten später flankt Podolski von links, Schweinsteiger trifft aus kurzer Distanz. Ausgleich!",
+   "spoken": "Nur vier Minuten später flankt Podolski von links, Schweinsteiger trifft aus kurzer Distanz. Ausgleich!",
    "scene": {
     "type": "goal_replay",
     "pattern": "tap_in",
-    "team": "B",
+    "team": "A",
     "side": "left",
     "scorer": {
-     "name": "Joshua Kimmich",
-     "num": 32
+     "name": "Bastian Schweinsteiger",
+     "num": 7
     },
     "assist": {
-     "name": "Alphonso Davies",
-     "num": 19
+     "name": "Lukas Podolski",
+     "num": 20
     },
-    "keeper": "Marc-André ter Stegen",
+    "keeper": "Rüştü Reçber",
     "target": null,
-    "minute": "63'",
-    "score_before": "2 : 4",
-    "score_after": "2 : 5",
-    "goal_word": "ein",
+    "minute": "26'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "Distanz",
     "goal_text": "TOR!",
     "play": {
      "actors": [
       {
-       "id": "davies",
+       "id": "podolski",
        "team": "att",
-       "name": "Alphonso Davies",
-       "num": 19,
+       "name": "Lukas Podolski",
+       "num": 20,
        "role": "assist",
        "start": [
-        -24,
-        20
+        -26,
+        22
        ],
        "moves": [
         [
-         -16,
+         -27,
          14,
          1.0
-        ],
-        [
-         -12,
-         6,
-         1.6
         ]
        ],
        "foot": "left",
-       "skin": "dark",
+       "skin": "light",
        "hair": "black"
       },
       {
-       "id": "semedo",
-       "team": "def",
-       "name": "Nélson Semedo",
-       "num": 2,
-       "role": null,
+       "id": "schweini",
+       "team": "att",
+       "name": "Bastian Schweinsteiger",
+       "num": 7,
+       "role": "scorer",
        "start": [
-        -17,
+        4,
         14
        ],
        "moves": [
         [
-         -15,
-         12,
-         1.0
+         2,
+         6,
+         1.4
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "topal",
+       "team": "def",
+       "name": "Mehmet Topal",
+       "num": 6,
+       "role": null,
+       "start": [
+        1,
+        8
+       ],
+       "moves": [
+        [
+         1.5,
+         6.5,
+         1.4
         ]
        ],
        "foot": "right",
@@ -189,71 +167,56 @@
        "hair": "black"
       },
       {
-       "id": "kimmich",
-       "team": "att",
-       "name": "Joshua Kimmich",
-       "num": 32,
-       "role": "scorer",
+       "id": "zan",
+       "team": "def",
+       "name": "Gökhan Zan",
+       "num": 4,
+       "role": null,
        "start": [
-        6,
-        16
-       ],
-       "moves": [
-        [
-         3,
-         8,
-         1.6
-        ]
+        -6,
+        9
        ],
        "foot": "right",
-       "skin": "light",
-       "hair": "brown"
+       "skin": "medium",
+       "hair": "black"
       },
       {
-       "id": "terstegen",
+       "id": "rustu",
        "team": "def",
-       "name": "Marc-André ter Stegen",
+       "name": "Rüştü Reçber",
+       "num": 1,
        "role": "keeper",
        "start": [
-        -1,
+        0,
         1
        ],
        "foot": "right",
-       "skin": "light",
-       "hair": "blond"
+       "skin": "medium",
+       "hair": "black"
       }
      ],
      "touches": [
       {
-       "by": "davies",
+       "by": "podolski",
        "at": [
-        -17,
-        15
+        -27,
+        14
        ],
-       "kind": "dribble",
+       "kind": "cross",
        "height": "low"
       },
       {
-       "by": "davies",
+       "by": "schweini",
        "at": [
-        -12,
+        2,
         6
-       ],
-       "kind": "pass",
-       "height": "low"
-      },
-      {
-       "by": "kimmich",
-       "at": [
-        3,
-        8
        ],
        "kind": "shot",
        "height": "low"
       }
      ],
      "goal": {
-      "x": 1.5,
+      "x": 2.6,
       "h": 0.3
      },
      "result": "goal",
@@ -263,58 +226,251 @@
    }
   },
   {
-   "text": "Dann Lewandowski per Kopf und zweimal Coutinho – ausgerechnet eine Leihgabe aus Barcelona!",
-   "spoken": "Dann Lewandowski per Kopf und zweimal Kutinjo – ausgerechnet eine Leihgabe aus Barcelona!",
+   "text": "Nach der Pause wird es kurios: Ein Gewitter über Wien legt das TV-Zentrum lahm – weltweit fällt das Bild aus.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "BILDAUSFALL",
+    "items": [
+     {
+      "big": "GEWITTER",
+      "sub": "über Wien",
+      "cue": "Gewitter"
+     },
+     {
+      "big": "TV-SIGNAL",
+      "sub": "weltweit unterbrochen",
+      "cue": "Weltweit"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Auf dem Rasen wird es kampfbetont. Elf Minuten vor Schluss flankt Lahm, Klose köpft – Deutschland führt 2:1!",
+   "spoken": "Auf dem Rasen wird es kampfbetont. Elf Minuten vor Schluss flankt Lahm, Klose köpft – Deutschland führt zwei zu eins!",
    "scene": {
     "type": "goals_list",
-    "score_from": "2:5",
+    "score_from": "1:1",
     "goals": [
      {
-      "minute": "82'",
-      "scorer": "Robert Lewandowski",
-      "team": "B"
-     },
+      "minute": "79'",
+      "scorer": "Miroslav Klose",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann: 86. Minute, Semih Şentürk gleicht für die Türkei aus. 2:2!",
+   "spoken": "Doch dann: sechsundachtzigste Minute, Semih Schentürk gleicht für die Türkei aus. Zwei zu zwei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "2:1",
+    "goals": [
      {
-      "minute": "85'",
-      "scorer": "Philippe Coutinho",
-      "team": "B"
-     },
-     {
-      "minute": "89'",
-      "scorer": "Philippe Coutinho",
+      "minute": "86'",
+      "scorer": "Semih Şentürk",
       "team": "B"
      }
     ]
    }
   },
   {
-   "text": "8 Tore in einem K.-o.-Spiel der Champions League – das schaffte vorher kein Team.",
-   "spoken": "Acht Tore in einem K.-o.-Spiel der Champions League – das schaffte vorher kein Team.",
+   "text": "90. Minute: Lahm spielt Doppelpass mit Hitzlsperger, zieht ab – in die linke obere Ecke! 3:2!",
+   "spoken": "Neunzigste Minute: Lahm spielt Doppelpass mit Hitzlsperger, zieht ab – in die linke obere Ecke! Drei zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Philipp Lahm",
+     "num": 16
+    },
+    "assist": {
+     "name": "Thomas Hitzlsperger",
+     "num": 15
+    },
+    "keeper": "Rüştü Reçber",
+    "target": null,
+    "minute": "90'",
+    "score_before": "2 : 2",
+    "score_after": "3 : 2",
+    "goal_word": "Ecke",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "lahm",
+       "team": "att",
+       "name": "Philipp Lahm",
+       "num": 16,
+       "role": "scorer",
+       "start": [
+        -22,
+        30
+       ],
+       "moves": [
+        [
+         -18,
+         24,
+         0.8
+        ],
+        [
+         -12,
+         13,
+         1.8
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "hitz",
+       "team": "att",
+       "name": "Thomas Hitzlsperger",
+       "num": 15,
+       "role": "assist",
+       "start": [
+        -10,
+        26
+       ],
+       "moves": [
+        [
+         -9,
+         22,
+         1.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "sabri",
+       "team": "def",
+       "name": "Sabri Sarıoğlu",
+       "num": 20,
+       "role": null,
+       "start": [
+        -16,
+        22
+       ],
+       "moves": [
+        [
+         -14,
+         17,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "topal",
+       "team": "def",
+       "name": "Mehmet Topal",
+       "num": 6,
+       "role": null,
+       "start": [
+        -4,
+        12
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "rustu",
+       "team": "def",
+       "name": "Rüştü Reçber",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -1,
+        1
+       ],
+       "moves": [
+        [
+         -1.8,
+         1,
+         1.8
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "lahm",
+       "at": [
+        -18,
+        24
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "hitz",
+       "at": [
+        -9,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "lahm",
+       "at": [
+        -12,
+        13
+       ],
+       "kind": "shot",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -3.0,
+      "h": 2.1
+     },
+     "result": "goal",
+     "banner": null
+    },
+    "key": true
+   }
+  },
+  {
+   "text": "Lahm wird zum Man of the Match gewählt.",
+   "spoken": "Lahm wird zum Män of se Mätsch gewählt.",
    "scene": {
     "type": "big_stat",
-    "team": "B",
-    "big": "8 TORE",
-    "small": "ERSTMALS IM CL-K.-O."
+    "team": "A",
+    "big": "3 : 2",
+    "small": "MAN OF THE MATCH: LAHM"
    }
   },
   {
-   "text": "3 Tage später muss Trainer Setién gehen. Bayern holt am Ende den Titel.",
-   "spoken": "Drei Tage später muss Trainer Setjén gehen. Bayern holt am Ende den Titel.",
+   "text": "Im Finale in Wien ist dann Schluss: 0:1 gegen Spanien.",
+   "spoken": "Im Finale in Wien ist dann Schluss: null zu eins gegen Spanien.",
    "scene": {
-    "type": "trophy",
-    "team": "B",
-    "title": "CL-SIEGER",
-    "sub": "FC Bayern 2019/20"
+    "type": "big_stat",
+    "team": "A",
+    "big": "0 : 1",
+    "small": "FINALE GEGEN SPANIEN"
    }
   },
   {
-   "text": "Welches der zehn Tore war das schönste? Schreib's in die Kommentare!",
+   "text": "Hast du dieses Spiel damals gesehen? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "BARÇA 2",
-    "line2": "BAYERN 8",
-    "question": "Welches Tor war top?"
+    "line1": "DEUTSCHLAND 3",
+    "line2": "TÜRKEI 2",
+    "question": "Live gesehen?"
    }
   }
  ],
@@ -322,235 +478,160 @@
   {
    "seg": [
     "title",
-    "caption",
     1
    ],
-   "claim": "Endstand 2:8, Barcelona kassiert 8 Tore",
-   "quote": "Bayern Munich, who later went on to win the competition, defeated Barcelona 8–2",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Lahm trifft in der 90. Minute zum 3:2 im Halbfinale",
+   "quote": "Im Halbfinale schoss er in der 90. Minute gegen die Türkei den Siegtreffer zum 3:2.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
   },
   {
    "seg": [
-    2
-   ],
-   "claim": "14. August 2020, Estádio da Luz, Lissabon",
-   "quote": "a football match played on 14 August 2020 at the Estádio da Luz in Lisbon, Portugal",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Ohne Zuschauer",
-   "quote": "Due to the COVID-19 pandemic in Europe, the match was played behind closed doors.",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Nur ein Spiel statt Hin- und Rückspiel",
-   "quote": "Im August 2020 fand ab dem Viertelfinale ein Finalturnier in der portugiesischen Hauptstadt Lissabon mit nur je einem K.-o.-Spiel",
-   "source": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2019/20"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Müller trifft nach Doppelpass mit Lewandowski",
-   "quote": "In the opening 10 minutes, Thomas Müller fired Bayern Munich ahead following a one-two with Robert Lewandowski.",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Müller 4. Minute, 0:1",
-   "quote": "In der vierten Minute der ersten Halbzeit brachte Thomas Müller den FC Bayern München in Führung",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
+    1,
     8
    ],
-   "claim": "Rückennummern Kimmich 32, Davies 19, Semedo 2",
-   "quote": "RB 32 Joshua Kimmich",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Şentürk gleicht in der 86. Minute zum 2:2 aus",
+   "quote": "In der Schlussphase glich die Türkei durch ein Tor von Semih Şentürk in der 86. Minute zunächst aus.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "25. Juni 2008, Basel, St. Jakob-Park, Halbfinale",
+   "quote": "DATUM = Mittwoch, 25. Juni 2008 um 20:45 Uhr | ORT = Basel (St. Jakob-Park)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008/Finalrunde"
+  },
+  {
+   "seg": [
+    "caption",
+    3
+   ],
+   "claim": "Türkei mit vielen Verletzten und Gesperrten",
+   "quote": "Turkey entered the game with nine of their squad members missing due to injury or suspension, but still scored the first goal.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Alaba Eigentor nach Flanke von Jordi Alba, 1:1",
-   "quote": "Alaba lenkte jedoch kurz darauf eine Flanke von Jordi Alba ins eigene Netz (7.).",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+   "claim": "Türkei kommt besser ins Spiel, Boral 22. Minute Führung",
+   "quote": "Die Türken kamen zunächst besser ins Spiel, und daraus resultierte in der 22. Minute der Führungstreffer durch Uğur Boral.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
   },
   {
    "seg": [
     5
    ],
-   "claim": "Messi Pfosten, Neuer hält gegen Suárez",
-   "quote": "Barcelona themselves missed two opportunities: Luis Suárez was denied by Neuer and Lionel Messi hit the post with a curling cross-shot.",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "4 Minuten später: Podolski flankt von links, Schweinsteiger trifft aus kurzer Distanz",
+   "quote": "Vier Minuten später glich Deutschland aus, als Lukas Podolski von der linken Seite auf Bastian Schweinsteiger flankte, der aus kurzer Distanz traf.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Schweinsteiger 26. Minute, Rückennummern 7 und 20",
+   "quote": "Schweinsteiger {{goal|26}}",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  },
+  {
+   "seg": [
+    "caption",
+    6
+   ],
+   "claim": "Gewitter über Wien, TV-Signal weltweit unterbrochen, Spiel in Basel",
+   "quote": "A thunderstorm over Vienna caused technical difficulties in the International Broadcast Centre (IBC), which relayed the television feed from the match in Basel, Switzerland",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
   },
   {
    "seg": [
     6
    ],
-   "claim": "Spiel läuft Barcelona davon, Tore Perišić und Gnabry",
-   "quote": "The following minutes took the match away from Barcelona, as Ivan Perišić kicked in a deflected shot",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Gnabry trifft, Müller das vierte Tor",
-   "quote": "Gnabry selbst traf in der 28. Minute nach einer Hereingabe von Leon Goretzka. Nur drei Minuten später erzielte Müller nach einer Flanke von Joshua Kimmich das vierte Tor",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "1:4 nach 31 Minuten",
-   "quote": "Es fielen die schnellsten vier Gegentore in der Geschichte des Wettbewerbs (in den ersten 31 Minuten).",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+   "claim": "Signal in der 2. Halbzeit weltweit unterbrochen",
+   "quote": "Three times in the second half of the semi-final between Germany and Turkey, nearly the entire global television coverage of the game was interrupted.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Suárez dreht sich und trifft in der 57. Minute",
-   "quote": "In the 57th minute, a neat turn and finish from the centre of the box to the bottom-right corner by Suárez gave the Spanish side a glimmer of hope",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Zweite Halbzeit kampfbetont; 11 Min vor Ende Klose Kopfball nach Lahm-Flanke 2:1",
+   "quote": "In der zweiten Halbzeit wurde das Spiel kampfbetonter, klare Torchancen blieben aber aus. Elf Minuten vor Spielende gelang Miroslav Klose durch einen Kopfball nach Flanke von Philipp Lahm das 2:1.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Anschluss zum 2:4",
-   "quote": "Nach der Pause verkürzte Suarez in der 57. Minute auf 4:2.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Davies schlägt Semedo, Kimmich trifft zum 5:2 (63.)",
-   "quote": "Kimmich's side-footed finish in the 63rd minute, connecting with a delivery from Alphonso Davies – who had beaten his marker, Nélson Semedo, at the edge of the box – made the scoreline 5–2",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Klose 79. Minute",
+   "quote": "Klose {{goal|79}}",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
   },
   {
    "seg": [
     9
    ],
-   "claim": "Lewandowski per Kopf nach Coutinho-Flanke (82.)",
-   "quote": "Robert Lewandowski erzielte in der 82. Minute seinen 14. Treffer in der laufenden Saison der Champions League mit einem Kopfball aus kurzer Distanz",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Coutinho von Barcelona ausgeliehen",
-   "quote": "Coutinho, der für die Saison 2019/20 vom FC Barcelona an den FC Bayern München ausgeliehen wurde",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Minuten 85 und 89",
-   "quote": "nach einem Pass von Müller in der 85. Minute und setzte in der 89. Minute nach einer Kopfballvorlage von Lucas Hernández",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+   "claim": "Lahm 90. nach Doppelpass mit Hitzlsperger in die linke obere Ecke, 3:2",
+   "quote": "Den 3:2-Endstand stellte Philipp Lahm in der 90. Minute nach Doppelpass mit Thomas Hitzlsperger durch einen Treffer in die linke obere Ecke des Tors her.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
   },
   {
    "seg": [
     10
    ],
-   "claim": "Erstes Team mit 8 Toren in CL-K.-o.-Spiel",
-   "quote": "Der FC Bayern München schoss als erste Mannschaft in einem K.-o.-Spiel der UEFA Champions League acht Tore.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
+   "claim": "Lahm Man of the Match",
+   "quote": "Nach dem Spiel wurde er als „Man of the Match“ ausgezeichnet.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Setién drei Tage später entlassen",
-   "quote": "Three days after the game, Barcelona sacked manager Quique Setién.",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Finale in Wien 0:1 gegen Spanien",
+   "quote": "The final match was played between Germany and Spain on 29 June 2008 at the Ernst Happel Stadion in Vienna, Austria. Spain won the match 1–0",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Bayern gewinnt den Titel",
-   "quote": "Bayern Munich went on to win their sixth title in the competition, overtaking Barcelona's total",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Finale Deutschland – Spanien 0:1",
+   "quote": "Bei der 0:1-Niederlage im Finale gegen Spanien wurde er zur Halbzeit gegen Marcell Jansen ausgewechselt.",
+   "source": "https://de.wikipedia.org/wiki/Philipp_Lahm"
   },
   {
    "seg": [
-    "title",
-    "caption"
+    5,
+    9
    ],
-   "claim": "Viertelfinale der Champions League in Lissabon",
-   "quote": "The 2019–20 UEFA Champions League quarter-final between Barcelona and Bayern Munich was a football match played on 14 August 2020",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    "caption"
-   ],
-   "claim": "Coutinho als Leihspieler aus Barcelona trifft doppelt",
-   "quote": "Then Coutinho, who was on loan to Bayern from Barcelona, made the scoreline 8–2 in the final moments of the match",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    12
-   ],
-   "claim": "zehn Tore im Spiel",
-   "quote": "Mit zehn Toren war es das bis dahin torreichste K.-o.-Spiel der UEFA Champions League.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballspiel_FC_Barcelona_%E2%80%93_FC_Bayern_M%C3%BCnchen_am_14._August_2020"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Davies 19, Semedo 2",
-   "quote": "LB 19 Alphonso Davies",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Torwart ter Stegen trägt die 1 (Renderer setzt 1 für Torwart ohne Nummer)",
-   "quote": "GK 1 Marc-André ter Stegen RB 2 Nélson Semedo CB 3 Gerard Piqué",
-   "source": "https://en.wikipedia.org/wiki/FC_Barcelona_2%E2%80%938_FC_Bayern_Munich"
+   "claim": "Rückennummern: Lahm 16, Hitzlsperger 15, Schweinsteiger 7, Podolski 20, Rüştü 1, Topal 6, Zan 4, Sabri 20",
+   "quote": "LB ||'''16'''||[[Philipp Lahm]] |- |CM ||'''15'''||[[Thomas Hitzlsperger]]",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
   }
  ],
- "no_facts": [
-  12
- ],
+ "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Endstand Barcelona 2:8 Bayern (Halbzeit 1:4)",
-   "url": "https://datencenter.dfb.de/datencenter/champions-league/2019-20/viertelfinale/fc-barcelona-bayern-muenchen-2302469",
-   "found": "DFB-Datencenter: FC Barcelona – Bayern München 2:8 (1:4)"
+   "claim": "Endstand Deutschland 3:2 Türkei (Halbzeit 1:1), 25.06.2008 Basel, St. Jakob-Park",
+   "url": "https://datencenter.dfb.de/en/data-center/uefa-european-championship/2008-in-austria-switzerland/semi-final/germany-turkey-132",
+   "found": "DFB-Datencenter: Deutschland – Türkei 3:2 (1:1), 25. Juni 2008, St. Jakob-Park Basel, 39.374 Zuschauer"
   },
   {
-   "claim": "Alle Torschützen: Müller 4., Alaba ET 7., Perišić, Gnabry, Müller 31., Suárez 57., Kimmich 63., Lewandowski 82., Coutinho 85. und 89.",
-   "url": "https://www.skysports.com/football/news/11945/12049444/barcelona-2-8-bayern-munich-bayern-decimate-barca-to-reach-champions-league-semi-finals",
-   "found": "Sky Sports nennt dieselben Torschützen: Müller 4, Alaba Eigentor 7, Perisic 22, Gnabry 28, Müller 31, Suárez 57, Kimmich 63 (Vorlage Davies), Lewandowski 82 per Kopf (Vorlage Coutinho), Coutinho 85 und 89. Perišić/Gnabry-Minuten weichen zwischen Quellen ab (21/22, 27/28) – daher im Video nicht genannt."
+   "claim": "Alle Torschützen + Minuten: Boral 22., Schweinsteiger 26., Klose 79., Şentürk 86., Lahm 90.",
+   "url": "https://www.rte.ie/sport/soccer/2008/0625/233801-germany_turkey1",
+   "found": "RTÉ: Boral 22. (Nachschuss), Schweinsteiger vier Minuten später nach flacher Podolski-Flanke von links, Klose 79. per Kopf nach Lahm-Flanke, Semih spät, Lahm 90. nach Zuspiel Hitzlsperger in den kurzen oberen Winkel. ESPN-Ticker nennt Schweinsteiger 26' (DFB-Datencenter 27' – Minute im Text daher nur als 'vier Minuten später')."
   },
   {
-   "claim": "Müller-Führung nach Doppelpass mit Lewandowski; Ausgleich durch Alaba-Eigentor nach Alba-Flanke",
-   "url": "https://www.skysports.com/football/news/11945/12049444/barcelona-2-8-bayern-munich-bayern-decimate-barca-to-reach-champions-league-semi-finals",
-   "found": "Sky: Give-and-go mit Lewandowski, Müller trifft; Albas Flanke lenkt Alaba ins eigene Tor"
+   "claim": "Tore Klose (Kopfball, Lahm-Flanke, 11 Min vor Schluss), Semih 86., Lahm nach Doppelpass mit Hitzlsperger",
+   "url": "https://www.uefa.com/uefaeuro/history/news/0254-0d7bf301305d-3def2cd59511-1000--germany-strike-late-to-seal-final-place/",
+   "found": "UEFA: Klose köpft nach langer Lahm-Flanke 11 Minuten vor Schluss, Semih 86. am kurzen Pfosten, Lahm-Siegtor nach Pass von Hitzlsperger; Türkei mit vier Verletzten und vier Gesperrten"
+  },
+  {
+   "claim": "Schweinsteiger 26. Minute",
+   "url": "https://global.espn.com/soccer/commentary/_/gameId/232284",
+   "found": "ESPN-Ticker: Bastian Schweinsteiger – 26'"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-22_1900"
+ "slot_key": "2026-12-23_1200"
 }

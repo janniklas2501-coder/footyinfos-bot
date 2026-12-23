@@ -1,0 +1,49 @@
+{
+ "topic": "Match: Archie Self – Joe Hunt (round 2)",
+ "mode": "drama",
+ "title": "17-year-old Archie Self wins a Worlds tie-break 🎯",
+ "caption": "A 17-year-old in a World Championship tie-break 😱\nArchie Self beat Joe Hunt 3-2 after a 130 finish in the tie-break.\nComment 1 for Archie Self or 2 for Beau Greaves 👇",
+ "hashtags": "#darts #archieself #joehunt #worlddarts #pdc",
+ "sources": ["https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship", "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"],
+ "segments": [
+  {"text": "A 17-year-old wins a Worlds tie-break!",
+   "spoken": "A seventeen-year-old wins a Worlds tie-break!",
+   "scene": {"type": "hook", "top": "WORLD CHAMPIONSHIP", "big": "17", "line": "ARCHIE SELF", "reveal_word": "tie-break"}},
+  {"text": "Round 2: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
+   "spoken": "Round two: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
+   "scene": {"type": "duel", "label": "Worlds · Round 2",
+             "p1": {"name": "Archie Self", "country": "ENG", "avg": null},
+             "p2": {"name": "Joe Hunt", "country": "ENG", "avg": null},
+             "score": "3:2", "winner": "1", "decider": true, "result_word": "distance"}},
+  {"text": "Self comes from behind and drags it into a tie-break.",
+   "spoken": null,
+   "scene": {"type": "stat", "top": "DECIDING SET", "big": "2-2", "small": "in sets, then a tie-break"}},
+  {"text": "Then Self converts a 130 finish to take the lead.",
+   "spoken": "Then Self converts a one hundred and thirty finish to take the lead.",
+   "scene": {"type": "stat", "top": "TIE-BREAK", "big": "130", "small": "finish to take the lead"}},
+  {"text": "He seals it 3-2 and storms into round 3!",
+   "spoken": "He seals it three-two and storms into round three!",
+   "scene": {"type": "stat", "top": "ARCHIE SELF, 17", "big": "3-2", "small": "into round 3"}},
+  {"text": "Bigger Worlds story: Archie Self or Beau Greaves? Comment 1 or 2!",
+   "spoken": "Bigger Worlds story: Archie Self or Beau Greaves? Comment one or two!",
+   "scene": {"type": "outro", "question": "Bigger Worlds story?", "options": ["Archie Self", "Beau Greaves"]}}
+ ],
+ "factcheck": [
+  {"seg": [1, 5, "title", "caption"], "claim": "Archie Self is 17", "quote": "|date=21 December 2026 |title=Self, 17, wins thriller but Aspinall out |url=https://www.bbc.com/sport/darts/articles/ck4ggl3r5209o", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": [1, 3, "title", "caption"], "claim": "Self's match with Joe Hunt went to a tie-break", "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": 2, "claim": "The match was played in the second round", "quote": "The second round (best of five sets) is taking place from 20 to 23 December 2026.", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": 2, "claim": "Joe Hunt knocked out fifth seed Jonny Clayton (first round, 3-2)", "quote": "Fifth seed [[Jonny Clayton]] trailed Joe Hunt 2–0, but the Welshman won the next two sets to take the match to a decider", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": 2, "claim": "Hunt won that match against Clayton", "quote": "however, Hunt took the last set for the upset 3–2 win in his tournament debut", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": [2, 3], "claim": "Match went to a deciding fifth set at 2-2 in sets, decided by extra legs (tie-break) at 2-2", "quote": "Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel", "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"},
+  {"seg": [3, 5], "claim": "Self came from behind and reached the third round", "quote": "Teen sensation Archie Self comes from behind to storm into Darts World Championship third round", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": [4, "caption"], "claim": "Self converted a 130 finish to take the lead in the tie-break", "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": [2, 5, "caption"], "claim": "Self won 3-2", "quote": "Archie Self converted a 130 finish to take the lead and produced a 10-dart leg to claim the 3–2 win.", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"},
+  {"seg": ["caption"], "claim": "Beau Greaves (vote option) also reached the third round with a comeback", "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round", "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"}
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {"claim": "Archie Self beat Joe Hunt 3-2 in a tie-break in the second round, reaching the third round; a 130 finish broke Hunt's throw", "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated", "found": "Sky Sports: Self beat Hunt 3-2 in a tie-break (second round) and is into the last 32, where he meets Andrew Gilding; he used a 130 finish to break Hunt's throw. Sky calls the final leg a 13-darter, Wikipedia a 10-dart leg -> leg length left out of the script."},
+  {"claim": "Archie Self is 17", "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated", "found": "Sky Sports calls Self a seventeen-year-old prodigy."},
+  {"claim": "Joe Hunt knocked out fifth seed Jonny Clayton in the first round", "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-clayton-dumped-out-of-world-championship-first-round-while-17-year-old-self-stars/4GLjT5gT/", "found": "Flashscore: fifth seed Clayton lost to Joe Hunt in the first round; Hunt led 2-0, Clayton levelled, Hunt won the decider. Also describes Self as 17-year-old."}
+ ]
+}

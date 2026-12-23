@@ -1,12 +1,12 @@
-Länge: 35.9 s
+Länge: 36.2 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. Two-time World Cup winners together. But who's Wales' best?
 2. PDC world titles: Price 1, Clayton 0. Majors: Price 8, Clayton 4. | PDC world titles: Price one, Clayton zero. Majors: Price eight, Clayton four.
 3. In 2021 Price beat Gary Anderson 7-3 and became the first Welsh PDC World Champion. | In twenty twenty-one Price beat Gary Anderson seven-three and became the first Welsh PDC World Champion.
 4. But 2021 was Clayton's year too: four majors, including the Masters and the World Grand Prix. | But twenty twenty-one was Clayton's year too: four majors, including the Masters and the World Grand Prix.
-5. In that Grand Prix final, he beat Price 5-1. | In that Grand Prix final, he beat Price five sets to one.
+5. In that Grand Prix final, he beat Price 5-1. | In that Grand Prix final, he beat Price five-one.
 6. Wales' number one: Price or Clayton? Comment 1 or 2! | Wales' number one: Price or Clayton? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Two -time World Cup winners together, but who's Wales' best? PDC World Titles, Price 1, Clayton 0, Majors, Price 8, Clayton 4. In 2021, Price beat Gary Anderson 7 -3 and became the first Welsh PDC World Champion. But 2021 was Clayton's year 2, 4 Majors, including the Masters and the World Grand Prix. In that Grand Prix final, he beat Price 5 -6 to 1. Wales number 1, Price or Clayton, coming 1 or 2.
+Two -time World Cup winners together, but who's Wales best? PDC World titles, Price 1, Clayton 0, Majors, Price 8, Clayton 4. In 2021, Price beat Gary Anderson 7 -3 and became the first Welsh PDC World Champion. But 2021 was Clayton's year 2. Four Majors, including the Masters and the World Grand Prix. In that Grand Prix final, he beat Price 5 -1. Wales number one, Price or Clayton, coming one or two.

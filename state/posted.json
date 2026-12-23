@@ -243,5 +243,14 @@
   "buffer_id": "6b2aa7ff8c97bfa33ba9338d",
   "length": 70.8,
   "dry_run": false
+ },
+ "2026-12-23_1200": {
+  "topic": "EM-Halbfinale 2008: Deutschland – Türkei 3:2 (Lahm in der 90. Minute)",
+  "title": "2:2 in der 90. Minute – dann kommt Lahm! EM-Halbfinale 2008 ⚡",
+  "slot": "2026-12-23T12:00:00+01:00",
+  "asset_id": "6b2b979e2734e265e9ffff41",
+  "buffer_id": "6b2b979f97ccd0c07ee5c5a0",
+  "length": 79.7,
+  "dry_run": false
  }
 }

@@ -1,90 +1,86 @@
 {
- "topic": "Danny Noppert: The Freeze",
- "mode": "preview",
- "title": "7-0 down… and Danny Noppert still won 🧊",
- "caption": "Why do they call Danny Noppert the Freeze? 🧊\nHe beat Michael Smith 11-10 in the 2022 UK Open final.\nComment 1 for UK Open title or 2 for 7-0 comeback 👇",
- "hashtags": "#darts #dannynoppert #thefreeze #ukopen #pdc",
+ "topic": "Match: Archie Self – Joe Hunt (round 2)",
+ "mode": "drama",
+ "title": "17-year-old Archie Self wins a Worlds tie-break 🎯",
+ "caption": "A 17-year-old in a World Championship tie-break 😱\nArchie Self beat Joe Hunt 3-2 after a 130 finish in the tie-break.\nComment 1 for Archie Self or 2 for Beau Greaves 👇",
+ "hashtags": "#darts #archieself #joehunt #worlddarts #pdc",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ],
  "segments": [
   {
-   "text": "Danny Noppert, 7-0 down. Then this happened.",
-   "spoken": "Danny Noppert, seven-nil down. Then this happened.",
+   "text": "A 17-year-old wins a Worlds tie-break!",
+   "spoken": "A seventeen-year-old wins a Worlds tie-break!",
    "scene": {
     "type": "hook",
-    "top": "THE FREEZE",
-    "big": "7-0",
-    "line": "DANNY NOPPERT",
-    "reveal_word": "then"
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "17",
+    "line": "ARCHIE SELF",
+    "reveal_word": "tie-break"
    }
   },
   {
-   "text": "2023 European Championship quarter-final: he beat Gerwyn Price 10-8.",
-   "spoken": "Twenty twenty-three, European Championship quarter-final: he beat Gerwyn Price ten-eight.",
+   "text": "Round 2: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
+   "spoken": "Round two: Archie Self against Joe Hunt, who knocked out fifth seed Jonny Clayton. It goes the distance.",
    "scene": {
-    "type": "facts",
-    "title": "EURO CHAMPS 2023",
-    "items": [
-     {
-      "big": "0-7",
-      "sub": "down vs Gerwyn Price (QF)",
-      "cue": "quarter"
-     },
-     {
-      "big": "10-8",
-      "sub": "Noppert wins",
-      "cue": "eight"
-     }
-    ]
+    "type": "duel",
+    "label": "Worlds · Round 2",
+    "p1": {
+     "name": "Archie Self",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Joe Hunt",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "distance"
    }
   },
   {
-   "text": "Why the Freeze? Calm on stage, and his home province, Friesland.",
+   "text": "Self comes from behind and drags it into a tie-break.",
    "spoken": null,
    "scene": {
-    "type": "facts",
-    "title": "THE FREEZE",
-    "items": [
-     {
-      "big": "CALM",
-      "sub": "on stage",
-      "cue": "calm"
-     },
-     {
-      "big": "FRIESLAND",
-      "sub": "his home province",
-      "cue": "friesland"
-     }
-    ]
+    "type": "stat",
+    "top": "DECIDING SET",
+    "big": "2-2",
+    "small": "in sets, then a tie-break"
    }
   },
   {
-   "text": "2022 UK Open final: he beat Michael Smith 11-10, surviving a match dart.",
-   "spoken": "Twenty twenty-two UK Open final: he beat Michael Smith eleven-ten, surviving a match dart.",
+   "text": "Then Self converts a 130 finish to take the lead.",
+   "spoken": "Then Self converts a one hundred and thirty finish to take the lead.",
    "scene": {
     "type": "stat",
-    "top": "UK OPEN 2022 FINAL",
-    "big": "11-10",
-    "small": "vs Michael Smith"
+    "top": "TIE-BREAK",
+    "big": "130",
+    "small": "finish to take the lead"
    }
   },
   {
-   "text": "His first PDC major title. 6 PDC ranking titles in total.",
-   "spoken": "His first PDC major title. Six PDC ranking titles in total.",
+   "text": "He seals it 3-2 and storms into round 3!",
+   "spoken": "He seals it three-two and storms into round three!",
    "scene": {
     "type": "stat",
-    "top": "PDC RANKING TITLES",
-    "big": "6",
-    "small": "1st major: 2022 UK Open"
+    "top": "ARCHIE SELF, 17",
+    "big": "3-2",
+    "small": "into round 3"
    }
   },
   {
-   "text": "Bigger Freeze moment: UK Open title or 7-0 comeback? Comment 1 or 2!",
-   "spoken": "Bigger Freeze moment: UK Open title or seven-nil comeback? Comment one or two!",
+   "text": "Bigger Worlds story: Archie Self or Beau Greaves? Comment 1 or 2!",
+   "spoken": "Bigger Worlds story: Archie Self or Beau Greaves? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Biggest Freeze moment?",
+    "question": "Bigger Worlds story?",
     "options": [
-     "UK Open title",
-     "7-0 comeback"
+     "Archie Self",
+     "Beau Greaves"
     ]
    }
   }
@@ -93,66 +89,107 @@
   {
    "seg": [
     1,
-    2,
-    "title"
+    5,
+    "title",
+    "caption"
    ],
-   "claim": "Noppert came back from 7-0 down to beat Gerwyn Price 10-8 in the quarter-finals",
-   "quote": "His run included a comeback victory against Gerwyn Price in the quarter-finals where he recovered from 7–0 down to win 10–8.",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "claim": "Archie Self is 17",
+   "quote": "|date=21 December 2026 |title=Self, 17, wins thriller but Aspinall out |url=https://www.bbc.com/sport/darts/articles/ck4ggl3r5209o",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1,
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Self's match with Joe Hunt went to a tie-break",
+   "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": 2,
-   "claim": "This was at the 2023 European Championship (section 2023)",
-   "quote": "In October, Noppert was a semi-finalist at the European Championship. His run included a comeback victory against Gerwyn Price",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "claim": "The match was played in the second round",
+   "quote": "The second round (best of five sets) is taking place from 20 to 23 December 2026.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": 2,
+   "claim": "Joe Hunt knocked out fifth seed Jonny Clayton (first round, 3-2)",
+   "quote": "Fifth seed [[Jonny Clayton]] trailed Joe Hunt 2–0, but the Welshman won the next two sets to take the match to a decider",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": 2,
+   "claim": "Hunt won that match against Clayton",
+   "quote": "however, Hunt took the last set for the upset 3–2 win in his tournament debut",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    3
+   ],
+   "claim": "Match went to a deciding fifth set at 2-2 in sets, decided by extra legs (tie-break) at 2-2",
+   "quote": "Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
     3,
-    "caption"
+    5
    ],
-   "claim": "Nickname the Freeze: calmness on stage, home province Friesland",
-   "quote": "Noppert is nicknamed \"the Freeze\" due to his calmness on stage and as a reference to his home province, Friesland.",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "claim": "Self came from behind and reached the third round",
+   "quote": "Teen sensation Archie Self comes from behind to storm into Darts World Championship third round",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
     4,
     "caption"
    ],
-   "claim": "2022 UK Open final: beat Michael Smith 11-10, survived a match dart",
-   "quote": "on his way to the final, where he beat Michael Smith 11–10 in a last-leg decider, surviving a match dart from Smith in the process.",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "claim": "Self converted a 130 finish to take the lead in the tie-break",
+   "quote": "After sending his match with Joe Hunt to a tie-break, Archie Self converted a 130 finish to take the lead",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "seg": 5,
-   "claim": "First PDC major title at the 2022 UK Open",
-   "quote": "winning his first PDC major title at the 2022 UK Open by defeating Michael Smith 11–10 in the final.",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "seg": [
+    2,
+    5,
+    "caption"
+   ],
+   "claim": "Self won 3-2",
+   "quote": "Archie Self converted a 130 finish to take the lead and produced a 10-dart leg to claim the 3–2 win.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "seg": 5,
-   "claim": "6 PDC ranking titles in total",
-   "quote": "He has won a total 6 PDC ranking titles in his professional career.",
-   "source": "https://en.wikipedia.org/wiki/Danny_Noppert"
+   "seg": [
+    "caption"
+   ],
+   "claim": "Beau Greaves (vote option) also reached the third round with a comeback",
+   "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "2022 UK Open final: Noppert beat Michael Smith 11-10 in a last-leg decider after Smith missed a match dart; first PDC major",
-   "url": "https://www.sportsmole.co.uk/darts/news/noppert-beats-smith-in-last-leg-decider-to-win-uk-open_480025.html",
-   "found": "Sports Mole: Noppert won the UK Open final 11-10 against Smith on the final leg; Smith missed the bull for a 124 checkout and the match in leg 20; both were chasing a first PDC major."
+   "claim": "Archie Self beat Joe Hunt 3-2 in a tie-break in the second round, reaching the third round; a 130 finish broke Hunt's throw",
+   "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
+   "found": "Sky Sports: Self beat Hunt 3-2 in a tie-break (second round) and is into the last 32, where he meets Andrew Gilding; he used a 130 finish to break Hunt's throw. Sky calls the final leg a 13-darter, Wikipedia a 10-dart leg -> leg length left out of the script."
   },
   {
-   "claim": "2023 European Championship quarter-final: Noppert came from 7-0 down to beat Gerwyn Price 10-8",
-   "url": "https://dartsnews.com/pdc/danny-noppert-pulls-off-mind-blowing-comeback-from-7-0-down-to-defeat-gerwyn-price-and-reach-european-championship-semi-finals",
-   "found": "DartsNews: at the 2023 PDC European Championship in Dortmund Noppert beat Price 10-8 after trailing 7-0, reaching the semi-finals (so the match was the quarter-final)."
+   "claim": "Archie Self is 17",
+   "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
+   "found": "Sky Sports calls Self a seventeen-year-old prodigy."
+  },
+  {
+   "claim": "Joe Hunt knocked out fifth seed Jonny Clayton in the first round",
+   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-clayton-dumped-out-of-world-championship-first-round-while-17-year-old-self-stars/4GLjT5gT/",
+   "found": "Flashscore: fifth seed Clayton lost to Joe Hunt in the first round; Hunt led 2-0, Clayton levelled, Hunt won the decider. Also describes Self as 17-year-old."
   }
  ],
- "sources": [
-  "https://en.wikipedia.org/wiki/Danny_Noppert"
- ],
  "script_by": "claude",
- "slot_key": "2026-12-22_1800"
+ "slot_key": "2026-12-23_1100"
 }

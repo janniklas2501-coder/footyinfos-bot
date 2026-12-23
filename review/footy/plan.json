@@ -44,8 +44,8 @@
    }
   },
   {
-   "text": "25. Juni 2008, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
-   "spoken": "Fünfundzwanzigster Juni zweitausendacht, Basel: Deutschland gegen die Türkei. Es geht ums EM-Finale.",
+   "text": "25. Juni 2008, Basel: Deutschland gegen die Türkei, vor 39.374 Zuschauern. Es geht ums EM-Finale.",
+   "spoken": "Fünfundzwanzigster Juni zweitausendacht, Basel: Deutschland gegen die Türkei, vor neununddreißigtausenddreihundertvierundsiebzig Zuschauern. Es geht ums EM-Finale.",
    "scene": {
     "type": "matchup",
     "competition": "EM 2008 · Halbfinale",
@@ -64,8 +64,8 @@
    }
   },
   {
-   "text": "Trotzdem kommt die Türkei besser ins Spiel. 22. Minute: Boral trifft, die Türkei führt!",
-   "spoken": "Trotzdem kommt die Türkei besser ins Spiel. Zweiundzwanzigste Minute: Boral trifft, die Türkei führt!",
+   "text": "Deutschland beginnt eher nervös, die Türkei kommt besser ins Spiel. 22. Minute: Boral trifft, die Türkei führt!",
+   "spoken": "Deutschland beginnt eher nervös, die Türkei kommt besser ins Spiel. Zweiundzwanzigste Minute: Boral trifft, die Türkei führt!",
    "scene": {
     "type": "goals_list",
     "score_from": "0:0",
@@ -226,7 +226,7 @@
    }
   },
   {
-   "text": "Nach der Pause wird es kurios: Ein Gewitter über Wien legt das TV-Zentrum lahm – weltweit fällt das Bild aus.",
+   "text": "Nach der Pause wird es kurios: Ein Gewitter über Wien legt das TV-Zentrum lahm – weltweit fällt das Bild aus. Nur das Schweizer Fernsehen hat noch Bilder, ZDF und ORF übernehmen sie.",
    "spoken": null,
    "scene": {
     "type": "facts",
@@ -241,6 +241,11 @@
       "big": "TV-SIGNAL",
       "sub": "weltweit unterbrochen",
       "cue": "Weltweit"
+     },
+     {
+      "big": "SF",
+      "sub": "Schweizer Bilder für ZDF und ORF",
+      "cue": "Schweizer"
      }
     ]
    }
@@ -444,8 +449,8 @@
    }
   },
   {
-   "text": "Lahm wird zum Man of the Match gewählt.",
-   "spoken": "Lahm wird zum Män of se Mätsch gewählt.",
+   "text": "Lahm wird nach dem Spiel zum Man of the Match gewählt.",
+   "spoken": "Lahm wird nach dem Spiel zum Män of se Mätsch gewählt.",
    "scene": {
     "type": "big_stat",
     "team": "A",
@@ -508,6 +513,38 @@
    ],
    "claim": "Türkei mit vielen Verletzten und Gesperrten",
    "quote": "Turkey entered the game with nine of their squad members missing due to injury or suspension, but still scored the first goal.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Deutschland beginnt nervös",
+   "quote": "Deutschland begann im Halbfinalspiel gegen die Türkei relativ nervös.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "39.374 Zuschauer",
+   "quote": "ORT = Basel (St. Jakob-Park) | ZUSCHAUER = 39.374",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008/Finalrunde"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Nur Schweizer Fernsehen hatte Bilder, ZDF und ORF übernahmen sie",
+   "quote": "Während des zweiten Bildausfalls sendeten ZDF und ORF Material des Schweizer Senders SF, der ein direktes Übertragungssignal vom Stadion in Basel erhielt.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2008"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Nur SRG SSR mit voller Übertragung",
+   "quote": "Only the Swiss public broadcaster SRG SSR maintained full coverage since it used a direct signal other than the IBC's.",
    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008"
   },
   {

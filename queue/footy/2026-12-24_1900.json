@@ -41,8 +41,8 @@
    }
   },
   {
-   "text": "22. November 2022, Lusail: Argentiniens WM-Auftakt gegen Saudi-Arabien. 88.012 Zuschauer.",
-   "spoken": "Zweiundzwanzigster November zweitausendzweiundzwanzig, Lusail: Argentiniens WM-Auftakt gegen Saudi-Arabien. Achtundachtzigtausendzwölf Zuschauer.",
+   "text": "22. November 2022, Lusail: Argentiniens WM-Auftakt. 88.012 Zuschauer.",
+   "spoken": "Zweiundzwanzigster November zweitausendzweiundzwanzig, Lusail: Argentiniens WM-Auftakt. Achtundachtzigtausendzwölf Zuschauer.",
    "scene": {
     "type": "matchup",
     "competition": "WM 2022 · Gruppe C",
@@ -64,70 +64,10 @@
    "text": "10. Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – 1:0.",
    "spoken": "Zehnte Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – eins zu null.",
    "scene": {
-    "type": "goal_replay",
-    "pattern": "penalty",
+    "type": "big_stat",
     "team": "A",
-    "side": "left",
-    "scorer": {
-     "name": "Lionel Messi",
-     "num": 10
-    },
-    "assist": null,
-    "keeper": "Mohammed Al-Owais",
-    "target": "bottom_left",
-    "minute": "10'",
-    "score_before": "0 : 0",
-    "score_after": "1 : 0",
-    "goal_word": "Eck",
-    "goal_text": "TOR!",
-    "play": {
-     "actors": [
-      {
-       "id": "messi",
-       "team": "att",
-       "name": "Lionel Messi",
-       "num": 10,
-       "role": "scorer",
-       "start": [
-        0,
-        11
-       ],
-       "foot": "left",
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "owais",
-       "team": "def",
-       "name": "Mohammed Al-Owais",
-       "num": 21,
-       "role": "keeper",
-       "start": [
-        0,
-        0
-       ],
-       "skin": "tan",
-       "hair": "black"
-      }
-     ],
-     "touches": [
-      {
-       "by": "messi",
-       "at": [
-        0,
-        11
-       ],
-       "kind": "penalty",
-       "height": "low"
-      }
-     ],
-     "goal": {
-      "x": -2.8,
-      "h": 0.25
-     },
-     "result": "goal",
-     "banner": "ELFMETER!"
-    }
+    "big": "1 : 0",
+    "small": "Messi, Elfmeter 10'"
    }
   },
   {
@@ -156,18 +96,8 @@
    }
   },
   {
-   "text": "Zur Pause führt Argentinien nur 1:0. Doch dann …",
-   "spoken": "Zur Pause führt Argentinien nur eins zu null. Doch dann …",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "1 : 0",
-    "small": "Halbzeitstand"
-   }
-  },
-  {
-   "text": "48. Minute: Saleh Al-Shehri zieht flach ab, unten rechts – 1:1!",
-   "spoken": "Achtundvierzigste Minute: Saleh Al-Schehri zieht flach ab, unten rechts – eins zu eins!",
+   "text": "Zur Pause nur 1:0. Doch dann, 48. Minute: Saleh Al-Shehri zieht flach ab, unten rechts – 1:1!",
+   "spoken": "Zur Pause nur eins zu null. Doch dann, achtundvierzigste Minute: Saleh Al-Schehri zieht flach ab, unten rechts – eins zu eins!",
    "scene": {
     "type": "goals_list",
     "score_from": "1:0",
@@ -352,7 +282,7 @@
     1,
     "caption",
     6,
-    10
+    9
    ],
    "claim": "Endstand 1:2, Halbzeit 1:0",
    "quote": "Argentinien – Saudi-Arabien 1:2 (1:0)",
@@ -378,7 +308,7 @@
   {
    "seg": [
     3,
-    11
+    10
    ],
    "claim": "36 Spiele ungeschlagen seit 2019",
    "quote": "Saudi Arabia's victory ended Argentina's 36-match unbeaten streak, dating back to 2019.",
@@ -394,17 +324,8 @@
   },
   {
    "seg": [
-    4
-   ],
-   "claim": "Messi Nr. 10",
-   "quote": "|CF ||'''10'''||[[Lionel Messi]]",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    4,
-    9,
-    10
+    8,
+    9
    ],
    "claim": "Al-Owais Torwart Nr. 21",
    "quote": "|GK ||'''21'''||[[Mohammed Al-Owais]]",
@@ -421,7 +342,7 @@
   },
   {
    "seg": [
-    7
+    6
    ],
    "claim": "Al-Shehri 48. Minute flach ins rechte Eck",
    "quote": "with Saleh Al-Shehri converting a low shot into the net's right corner in the 48th minute.",
@@ -429,7 +350,7 @@
   },
   {
    "seg": [
-    8
+    7
    ],
    "claim": "Al-Dawsari fünf Minuten später aus knapp im Strafraum ins rechte Eck",
    "quote": "Saudi Arabia then took the lead five minutes later when Salem Al-Dawsari curled the ball into the right corner of the net from just inside the penalty area.",
@@ -437,7 +358,7 @@
   },
   {
    "seg": [
-    8
+    7
    ],
    "claim": "Torminute 53, Spielstand 1:2",
    "quote": "{{Tor}} 1:2 al-Dawsari (53.)",
@@ -445,7 +366,7 @@
   },
   {
    "seg": [
-    8
+    7
    ],
    "claim": "Al-Dawsari Nr. 10",
    "quote": "|LM ||'''10'''||[[Salem Al-Dawsari]]",
@@ -453,7 +374,7 @@
   },
   {
    "seg": [
-    8
+    7
    ],
    "claim": "Emiliano Martínez Nr. 23 im Tor",
    "quote": "|GK ||'''23'''||[[Emiliano Martínez]]",
@@ -461,8 +382,8 @@
   },
   {
    "seg": [
-    9,
-    10
+    8,
+    9
    ],
    "claim": "fast 14 Minuten Nachspielzeit nach Zusammenprall Al-Shahrani/Al-Owais, Sieg über die Zeit",
    "quote": "Following nearly fourteen minutes of stoppage time caused by a delay in the match due to Saudi defender Yasser Al-Shahrani colliding with his own goalkeeper Mohammed Al-Owais, Saudi Arabia managed to see out the victory.",
@@ -470,7 +391,7 @@
   },
   {
    "seg": [
-    10
+    9
    ],
    "claim": "Al-Owais Spieler des Spiels",
    "quote": "PLAYER OF THE MATCH = Mohammed al-Owais (Saudi-Arabien)",
@@ -478,7 +399,7 @@
   },
   {
    "seg": [
-    11,
+    10,
     "caption"
    ],
    "claim": "Gracenote: überraschendster Sieg der WM-Geschichte",
@@ -487,7 +408,7 @@
   },
   {
    "seg": [
-    11
+    10
    ],
    "claim": "erste Auftaktniederlage seit 1990",
    "quote": "This was also the first World Cup since 1990 in which Argentina lost their opening match.",
@@ -495,7 +416,7 @@
   },
   {
    "seg": [
-    12
+    11
    ],
    "claim": "Argentinien Weltmeister, zweites Team nach Spanien 2010 trotz Auftaktniederlage",
    "quote": "Following their eventual victory in the final, Argentina became just the second side to win the tournament despite losing their first game; Spain did the same in 2010",

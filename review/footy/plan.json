@@ -1,176 +1,194 @@
 {
- "topic": "WM-Finale 1990: Deutschland – Argentinien 1:0 (Brehmes Elfmeter)",
- "title": "Ein umstrittener Elfmeter entscheidet das WM-Finale 1990 ⚽ Deutschland – Argentinien",
- "caption": "Ein Elfmeter, zwei Rote Karten und ein Schuhwechsel 👟\nArgentinien kam im ganzen Finale nur zu einem Schuss aufs Tor.\nWar der Elfmeter für dich berechtigt? 👇",
- "hashtags": "#wm1990 #deutschland #argentinien #brehme #maradona #weltmeister",
+ "topic": "WM 2022: Argentinien – Saudi-Arabien 1:2 (die Riesen-Überraschung)",
+ "title": "Messi verliert gegen Saudi-Arabien 😱 Die WM-Sensation von 2022",
+ "caption": "Messi, Argentinien – und dann das 😱\nArgentinien trifft viermal, aber nur ein Tor zählt.\nGrößte WM-Überraschung aller Zeiten? 👇",
+ "hashtags": "#wm2022 #argentinien #saudiarabien #messi #aldawsari #fussball",
  "sources": [
-  "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C",
+  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
  ],
  "teams": {
   "A": {
-   "short": "GER",
-   "name": "Deutschland",
+   "short": "ARG",
+   "name": "Argentinien",
    "color": "#FFFFFF",
    "color2": null,
    "shorts": "#000000",
-   "socks": "#FFFFFF",
+   "socks": "#000000",
    "keeper": "#808080"
   },
   "B": {
-   "short": "ARG",
-   "name": "Argentinien",
-   "color": "#0000C0",
+   "short": "KSA",
+   "name": "Saudi-Arabien",
+   "color": "#015A55",
    "color2": null,
    "shorts": "#FFFFFF",
-   "socks": "#0000C0",
-   "keeper": "#808080"
+   "socks": "#FFFFFF",
+   "keeper": "#F2C200"
   }
  },
  "segments": [
   {
-   "text": "Ein umstrittener Elfmeter entscheidet ein WM-Finale.",
+   "text": "Argentinien mit Messi verliert gegen Saudi-Arabien.",
    "spoken": null,
    "scene": {
     "type": "hook",
-    "label": "WM-FINALE 1990",
-    "big": "1 : 0",
-    "line": "Brehme, 85. Minute",
-    "reveal_word": "entscheidet",
-    "icon": "trophy"
+    "label": "WM 2022 · GRUPPE C",
+    "big": "1 : 2",
+    "line": "Saudi-Arabien siegt!",
+    "reveal_word": "Saudi-Arabien",
+    "icon": null
    }
   },
   {
-   "text": "8. Juli 1990, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von 1986.",
-   "spoken": "Achter Juli neunzehnhundertneunzig, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von neunzehnhundertsechsundachtzig.",
+   "text": "22. November 2022, Lusail: Argentiniens WM-Auftakt. 88.012 Zuschauer.",
+   "spoken": "Zweiundzwanzigster November zweitausendzweiundzwanzig, Lusail: Argentiniens WM-Auftakt. Achtundachtzigtausendzwölf Zuschauer.",
    "scene": {
     "type": "matchup",
-    "competition": "WM 1990 · Finale",
-    "headline": "Rom 1990",
-    "place": "Stadio Olimpico"
+    "competition": "WM 2022 · Gruppe C",
+    "headline": "Lusail 2022",
+    "place": "Lusail Stadium"
    }
   },
   {
-   "text": "Deutschland greift von Beginn an unermüdlich an. Bilanz: 16 Torchancen bei 23 Schüssen.",
-   "spoken": "Deutschland greift von Beginn an unermüdlich an. Bilanz: sechzehn Torchancen bei dreiundzwanzig Schüssen.",
+   "text": "Argentinien ist seit 36 Spielen ungeschlagen – seit 2019!",
+   "spoken": "Argentinien ist seit sechsunddreißig Spielen ungeschlagen – seit zweitausendneunzehn!",
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "16 CHANCEN",
-    "small": "bei 23 Schüssen"
+    "big": "36 SPIELE",
+    "small": "ungeschlagen seit 2019"
    }
   },
   {
-   "text": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goycochea.",
-   "spoken": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goikotschea.",
+   "text": "10. Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – 1:0.",
+   "spoken": "Zehnte Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – eins zu null.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 0",
+    "small": "Messi, Elfmeter 10'"
+   }
+  },
+  {
+   "text": "Dann trifft Argentinien noch dreimal – alles knappes Abseits! Einmal Messi, zweimal Lautaro Martínez.",
+   "spoken": null,
    "scene": {
     "type": "facts",
-    "title": "ARGENTINIEN",
+    "title": "ABSEITS!",
     "items": [
      {
-      "big": "4 GESPERRT",
-      "sub": "Ersatzgeschwächt ins Finale",
-      "cue": "gesperrte"
+      "big": "3 TORE",
+      "sub": "aberkannt – knappes Abseits",
+      "cue": "Abseits"
      },
      {
-      "big": "BUCHWALD",
-      "sub": "deckt Maradona",
-      "cue": "Manndeckung"
+      "big": "MESSI",
+      "sub": "einmal",
+      "cue": "Messi"
      },
      {
-      "big": "GOYCOCHEA",
-      "sub": "der Elfmeterkiller",
-      "cue": "Elfmeterkiller"
+      "big": "L. MARTÍNEZ",
+      "sub": "zweimal",
+      "cue": "zweimal"
      }
     ]
    }
   },
   {
-   "text": "Zur Pause 0:0. Danach bringt Goycochea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
-   "spoken": "Zur Pause null zu null. Danach bringt Goikotschea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
+   "text": "Zur Pause nur 1:0. Doch dann, 48. Minute: Saleh Al-Shehri zieht flach ab, unten rechts – 1:1!",
+   "spoken": "Zur Pause nur eins zu null. Doch dann, achtundvierzigste Minute: Saleh Al-Schehri zieht flach ab, unten rechts – eins zu eins!",
    "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "KEIN ELFER",
-    "small": "Foul an Augenthaler"
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
+     {
+      "minute": "48'",
+      "scorer": "Saleh Al-Shehri",
+      "team": "B"
+     }
+    ]
    }
   },
   {
-   "text": "Dann sieht Monzón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
-   "spoken": "Dann sieht Monsón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "ROT",
-    "small": "Monzón – Premiere"
-   }
-  },
-  {
-   "text": "Doch dann, 85. Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
-   "spoken": "Doch dann, fünfundachtzigste Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "ELFMETER!",
-    "small": "Sensini gegen Völler"
-   }
-  },
-  {
-   "text": "Eigentlich schießt Matthäus. Doch er musste die Schuhe wechseln und fühlt sich unsicher. Also tritt Brehme an.",
-   "spoken": null,
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "BREHME",
-    "small": "statt Matthäus"
-   }
-  },
-  {
-   "text": "Brehme läuft an … flach, mit rechts, ins Eck – 1:0 für Deutschland!",
-   "spoken": "Brehme läuft an … flach, mit rechts, ins Eck – eins zu null für Deutschland!",
+   "text": "Fünf Minuten später zirkelt Salem Al-Dawsari den Ball knapp im Strafraum ins rechte Eck – 1:2! Saudi-Arabien führt!",
+   "spoken": "Fünf Minuten später zirkelt Salem Al-Dausari den Ball knapp im Strafraum ins rechte Eck – eins zu zwei! Saudi-Arabien führt!",
    "scene": {
     "type": "goal_replay",
-    "pattern": "penalty",
-    "team": "A",
-    "side": "right",
+    "pattern": "long_shot",
+    "team": "B",
+    "side": "left",
     "scorer": {
-     "name": "Andreas Brehme",
-     "num": 3
+     "name": "Salem Al-Dawsari",
+     "num": 10
     },
     "assist": null,
-    "keeper": "Sergio Goycochea",
-    "target": "bottom_left",
-    "minute": "85'",
-    "score_before": "0 : 0",
-    "score_after": "1 : 0",
+    "keeper": "Emiliano Martínez",
+    "target": "top_right",
+    "minute": "53'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 2",
     "goal_word": "Eck",
     "goal_text": "TOR!",
     "key": true,
     "play": {
      "actors": [
       {
-       "id": "brehme",
+       "id": "dawsari",
        "team": "att",
-       "name": "Andreas Brehme",
-       "num": 3,
+       "name": "Salem Al-Dawsari",
+       "num": 10,
        "role": "scorer",
        "start": [
-        0,
-        11
+        -13,
+        17
+       ],
+       "moves": [
+        [
+         -11,
+         15.5,
+         0.8
+        ]
        ],
        "foot": "right",
-       "skin": "light",
-       "hair": "blond"
+       "skin": "tan",
+       "hair": "black"
       },
       {
-       "id": "goyco",
+       "id": "d1",
        "team": "def",
-       "name": "Sergio Goycochea",
-       "num": 12,
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -9,
+        14
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -14,
+        13
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "emi",
+       "team": "def",
+       "name": "Emiliano Martínez",
+       "num": 23,
        "role": "keeper",
        "start": [
-        0,
-        0
+        -0.5,
+        0.5
        ],
        "skin": "light",
        "hair": "brown"
@@ -178,52 +196,82 @@
      ],
      "touches": [
       {
-       "by": "brehme",
+       "by": "dawsari",
        "at": [
-        0,
-        11
+        -11,
+        15.5
        ],
-       "kind": "penalty",
-       "height": "low"
+       "kind": "shot",
+       "height": "high"
       }
      ],
      "goal": {
-      "x": -2.9,
-      "h": 0.3
+      "x": 3.0,
+      "h": 2.0
      },
      "result": "goal",
-     "banner": "ELFMETER!"
+     "banner": null
     }
    }
   },
   {
-   "text": "Kurz vor Schluss fliegt auch Dezotti. Argentinien beendet das Finale zu neunt.",
-   "spoken": "Kurz vor Schluss fliegt auch Desotti. Argentinien beendet das Finale zu neunt.",
+   "text": "Dann prallt Al-Shahrani mit dem eigenen Torwart Al-Owais zusammen. Fast 14 Minuten Nachspielzeit!",
+   "spoken": "Dann prallt Al-Schahrani mit dem eigenen Torwart Al-Owais zusammen. Fast vierzehn Minuten Nachspielzeit!",
    "scene": {
     "type": "big_stat",
     "team": "B",
-    "big": "9 MANN",
-    "small": "Dezotti fliegt auch"
+    "big": "FAST 14'",
+    "small": "Nachspielzeit"
    }
   },
   {
-   "text": "Abpfiff! Deutschland ist zum dritten Mal Weltmeister. Maradona bricht in Tränen aus.",
+   "text": "Doch Saudi-Arabien hält durch! Al-Owais wird Spieler des Spiels.",
    "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "AL-OWAIS",
+    "small": "Spieler des Spiels"
+   }
+  },
+  {
+   "text": "Laut Gracenote der überraschendste Sieg der WM-Geschichte. Und Argentiniens erste Auftaktpleite seit 1990.",
+   "spoken": "Laut Gracenote der überraschendste Sieg der WM-Geschichte. Und Argentiniens erste Auftaktpleite seit neunzehnhundertneunzig.",
+   "scene": {
+    "type": "facts",
+    "title": "HISTORISCH",
+    "items": [
+     {
+      "big": "GRACENOTE",
+      "sub": "„überraschendster“ WM-Sieg",
+      "cue": "Gracenote"
+     },
+     {
+      "big": "SEIT 1990",
+      "sub": "erste Auftaktpleite",
+      "cue": "Auftaktpleite"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Verrückt: Argentinien wird trotzdem Weltmeister – nach Spanien 2010 erst das zweite Team mit Auftaktniederlage.",
+   "spoken": "Verrückt: Argentinien wird trotzdem Weltmeister – nach Spanien zweitausendzehn erst das zweite Team mit Auftaktniederlage.",
    "scene": {
     "type": "trophy",
     "team": "A",
     "title": "WELTMEISTER",
-    "sub": "3. Titel · Rom 1990"
+    "sub": "trotz Auftaktpleite"
    }
   },
   {
-   "text": "War der Elfmeter berechtigt? Schreib's in die Kommentare!",
+   "text": "Die größte WM-Überraschung aller Zeiten? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "DEUTSCHLAND 1",
-    "line2": "ARGENTINIEN 0",
-    "question": "Elfer berechtigt?"
+    "line1": "ARG 1 : 2 KSA",
+    "line2": "WM 2022",
+    "question": "Größte WM-Sensation?"
    }
   }
  ],
@@ -233,225 +281,170 @@
     "title",
     1,
     "caption",
+    6,
     9
    ],
-   "claim": "Deutschland gewinnt 1:0 durch Brehmes Elfmeter",
-   "quote": "was won 1–0 by West Germany, with a late penalty kick taken by Andreas Brehme being the game's only goal.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "Endstand 1:2, Halbzeit 1:0",
+   "quote": "Argentinien – Saudi-Arabien 1:2 (1:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
   },
   {
    "seg": [
     1,
-    7
+    "title"
    ],
-   "claim": "Elfmeter umstritten, 85. Minute",
-   "quote": "brachte ein Elfmeter in der 85. Minute die Entscheidung.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
-  },
-  {
-   "seg": [
-    1,
-    7
-   ],
-   "claim": "umstrittene Attacke gegen Völler",
-   "quote": "entschied er nun nach einer umstrittenen Attacke gegen Rudi Völler auf Strafstoß, was viele Beobachter als Konzessionsentscheidung auffassten.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+   "claim": "Saudi-Arabien siegt",
+   "quote": "Saudi Arabia's victory ended Argentina's 36-match unbeaten streak, dating back to 2019.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   },
   {
    "seg": [
     2
    ],
-   "claim": "8. Juli, Rom, Stadio Olimpico",
-   "quote": "The game took place on 8 July at the Stadio Olimpico in Italy's capital and largest city, Rome,",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "22. November 2022, Lusail, 1. Spieltag, 88.012 Zuschauer",
+   "quote": "SPIELTAG       = 1. Spieltag\n| ORT            = [[Lusail]] ([[Lusail Iconic Stadium]])\n| DATUM          = 22. November 2022 um 13:00 Uhr (11:00 Uhr [[Mitteleuropäische Zeit|MEZ]])\n| ZUSCHAUER      = 88.012",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
   },
   {
    "seg": [
-    2
+    3,
+    10
    ],
-   "claim": "Revanche des Finales 1986",
-   "quote": "Erstmals kam es zu einer Finalrevanche, da sich beide Mannschaften im WM-Endspiel 1986 bereits gegenübergestanden hatten.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Deutschland greift unermüdlich an",
-   "quote": "The West Germany team attacked relentlessly from the beginning of the match.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "16 Chancen bei 23 Schüssen",
-   "quote": "In total, West Germany had 16 scoring chances out of 23 shots.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "36 Spiele ungeschlagen seit 2019",
+   "quote": "Saudi Arabia's victory ended Argentina's 36-match unbeaten streak, dating back to 2019.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   },
   {
    "seg": [
     4
    ],
-   "claim": "vier gesperrt, Buchwald Manndeckung, Elfmeterkiller Goycochea",
-   "quote": "Wie im Viertel- und Halbfinale verließen sich die Argentinier auf ihren Elfmeterkiller Sergio Goycochea. Die ersatzgeschwächte Mannschaft – vier Spieler waren gesperrt –",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+   "claim": "10. Minute Elfmeter Messi nach Foul an Paredes, ins linke Eck",
+   "quote": "Argentina took the lead in the 10th minute with a penalty from Lionel Messi, awarded for a foul on Leandro Paredes, which he rolled into the left corner.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   },
   {
    "seg": [
-    4
-   ],
-   "claim": "Buchwald deckt Maradona",
-   "quote": "Insbesondere Diego Maradona konnte – von Guido Buchwald in Manndeckung genommen – nicht an die Leistungen bei der WM in Mexiko anknüpfen.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "0:0 zur Pause",
-   "quote": "At half-time, the score was still level at 0–0.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Goycochea foult Augenthaler, kein Elfmeter",
-   "quote": "Argentine goalkeeper Sergio Goycochea blatantly took down Klaus Augenthaler inside the penalty area, but the referee Edgardo Codesal again refused to award a penalty kick.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Monzón Rot nach grobem Foul an Klinsmann",
-   "quote": "Der Argentinier Pedro Monzón wurde in der 64. Minute wegen eines groben Fouls an Jürgen Klinsmann des Feldes verwiesen.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "erster Platzverweis in einem WM-Finale",
-   "quote": "Pedro Monzón had the distinction of being the first player to be sent off at a FIFA World Cup final,",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    7
-   ],
-   "claim": "Sensinis Grätsche an Völler",
-   "quote": "awarding West Germany a questionable penalty kick for Roberto Sensini's sliding tackle on Völler.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Matthäus Schuhe gewechselt, unsicher, Brehme schießt",
-   "quote": "Matthäus hatte in der Halbzeit seine Schuhe wechseln müssen und fühlte sich in den neuen Schuhen nicht sicher.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Matthäus eigentlich Schütze",
-   "quote": "Regular penalty taker Matthäus had been forced to replace his boots during the match and did not feel comfortable in the new ones,",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
+    8,
     9
    ],
-   "claim": "flach, rechter Fuß, ins Eck (rechts vom Torwart)",
-   "quote": "so Andreas Brehme took his place and converted the spot kick with a low, right-footed shot to the goalkeeper's right.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "Al-Owais Torwart Nr. 21",
+   "quote": "|GK ||'''21'''||[[Mohammed Al-Owais]]",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   },
   {
    "seg": [
-    9
-   ],
-   "claim": "Brehme Nr. 3, Goycochea Nr. 12",
-   "quote": "|LWB||'''3''' ||[[Andreas Brehme]]",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Goycochea Nr. 12",
-   "quote": "|GK ||'''12'''||[[Sergio Goycochea]]",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "Dezotti Rot kurz vor Schluss",
-   "quote": "Gustavo Dezotti, already cautioned in the first half, received a straight red card late in the match when he hauled down Jürgen Kohler",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "zu neunt",
-   "quote": "Argentina entered the game with four players suspended and ended it with nine men on the field,",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    11,
+    5,
     "caption"
    ],
-   "claim": "dritter WM-Titel",
-   "quote": "The 1990 victory gave West Germany their third FIFA World Cup title,",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "drei aberkannte Tore wegen Abseits: Messi 1x, Lautaro 2x",
+   "quote": "Argentina would have three further first-half goals ruled out for marginal offsides, once from Messi and twice from Lautaro Martínez.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Al-Shehri 48. Minute flach ins rechte Eck",
+   "quote": "with Saleh Al-Shehri converting a low shot into the net's right corner in the 48th minute.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Al-Dawsari fünf Minuten später aus knapp im Strafraum ins rechte Eck",
+   "quote": "Saudi Arabia then took the lead five minutes later when Salem Al-Dawsari curled the ball into the right corner of the net from just inside the penalty area.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Torminute 53, Spielstand 1:2",
+   "quote": "{{Tor}} 1:2 al-Dawsari (53.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Al-Dawsari Nr. 10",
+   "quote": "|LM ||'''10'''||[[Salem Al-Dawsari]]",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Emiliano Martínez Nr. 23 im Tor",
+   "quote": "|GK ||'''23'''||[[Emiliano Martínez]]",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    8,
+    9
+   ],
+   "claim": "fast 14 Minuten Nachspielzeit nach Zusammenprall Al-Shahrani/Al-Owais, Sieg über die Zeit",
+   "quote": "Following nearly fourteen minutes of stoppage time caused by a delay in the match due to Saudi defender Yasser Al-Shahrani colliding with his own goalkeeper Mohammed Al-Owais, Saudi Arabia managed to see out the victory.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Al-Owais Spieler des Spiels",
+   "quote": "PLAYER OF THE MATCH = Mohammed al-Owais (Saudi-Arabien)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+  },
+  {
+   "seg": [
+    10,
+    "caption"
+   ],
+   "claim": "Gracenote: überraschendster Sieg der WM-Geschichte",
+   "quote": "According to Gracenote, the win was the \"most surprising\" in World Cup history, with many calling it one of the biggest World Cup upsets of all time.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "erste Auftaktniederlage seit 1990",
+   "quote": "This was also the first World Cup since 1990 in which Argentina lost their opening match.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Maradona weint",
-   "quote": "At the final whistle, Maradona, who was man marked by Guido Buchwald for almost the entire match, burst into tears and blamed the referee for the loss.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    "caption"
-   ],
-   "claim": "Argentinien ohne Tor, nur ein Schuss aufs Tor",
-   "quote": "Argentina became the competition's first finalist not to score, with only one shot on goal.",
-   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+   "claim": "Argentinien Weltmeister, zweites Team nach Spanien 2010 trotz Auftaktniederlage",
+   "quote": "Following their eventual victory in the final, Argentina became just the second side to win the tournament despite losing their first game; Spain did the same in 2010",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Ergebnis 1:0 für Deutschland, 8. Juli 1990, Olympiastadion Rom",
-   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
-   "found": "DFB: Deutschland schlägt Argentinien 1:0, Rom, Olympiastadion, 8. Juli 1990, 73.603 Zuschauer."
+   "claim": "Endstand Argentinien 1:2 Saudi-Arabien, WM 2022 Gruppe C",
+   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
+   "found": "Sky Sports: Argentinien verliert 1:2 gegen Saudi-Arabien im Lusail-Stadion, Gruppe C."
   },
   {
-   "claim": "Einziges Tor: Brehme, Foulelfmeter 85. Minute, nach Foul von Sensini an Völler",
-   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
-   "found": "DFB: 1:0 Brehme (85., Foulelfmeter); Völler von Sensini gecheckt; Ball zwischen rechter Hand des Torwarts und Pfosten ins Netz."
+   "claim": "Torschützen und Minuten: Messi 10. (Elfmeter), Al-Shehri 48., Al-Dawsari 53.",
+   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
+   "found": "Sky Sports: Messi verwandelt Elfmeter (10.) nach Trikotziehen an Paredes, Al-Shehri trifft flach ins Eck (48.), Al-Dawsari zirkelt mit rechts ins lange Eck (53.)."
   },
   {
-   "claim": "Matthäus wechselte Schuh und schoss deshalb nicht",
-   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
-   "found": "DFB: Matthäus wechselte nach Stollenbruch in der Halbzeit den Schuh, fühlte sich unsicher, daher schoss Brehme."
+   "claim": "Torecken: Messi mit links unten links, Al-Shehri unten rechts, Al-Dawsari mit rechts von links im Strafraum oben rechts",
+   "url": "https://global.espn.com/soccer/commentary/_/gameId/633794",
+   "found": "ESPN-Liveticker: Messi verwandelt mit links ins untere linke Eck; Al Shehri mit links von der linken Strafraumseite ins untere rechte Eck; Al Dawsari mit rechts von der linken Strafraumseite ins obere rechte Eck."
   },
   {
-   "claim": "Rote Karten für Monzón und Dezotti, Buchwald deckte Maradona",
-   "url": "https://inside.fifa.com/news/1990-world-cup-a-magical-night-in-rome-2402993",
-   "found": "FIFA: Monzón und Dezotti flogen vom Platz (65. und 87.), Buchwald deckte Maradona fast das ganze Spiel, Brehme verwandelte in der 85. Minute."
+   "claim": "Drei aberkannte Abseitstore, 36 Spiele ungeschlagen beendet",
+   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
+   "found": "Sky Sports: drei Argentinien-Tore in der 1. Halbzeit wegen Abseits aberkannt (Messi 22., Lautaro Martínez 27. und 35.); Serie von 36 ungeschlagenen Spielen endet."
   }
  ],
- "no_facts": [
-  12
- ],
  "script_by": "claude",
- "slot_key": "2026-12-24_1200"
+ "slot_key": "2026-12-24_1900"
 }

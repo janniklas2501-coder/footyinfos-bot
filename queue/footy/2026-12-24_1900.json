@@ -155,32 +155,6 @@
        "hair": "black"
       },
       {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -9,
-        14
-       ],
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -14,
-        13
-       ],
-       "skin": "light",
-       "hair": "black"
-      },
-      {
        "id": "emi",
        "team": "def",
        "name": "Emiliano Martínez",

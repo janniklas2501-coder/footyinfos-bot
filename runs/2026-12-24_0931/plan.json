@@ -1,0 +1,457 @@
+{
+ "topic": "WM-Finale 1990: Deutschland – Argentinien 1:0 (Brehmes Elfmeter)",
+ "title": "Ein umstrittener Elfmeter entscheidet das WM-Finale 1990 ⚽ Deutschland – Argentinien",
+ "caption": "Ein Elfmeter, zwei Rote Karten und ein Schuhwechsel 👟\nArgentinien kam im ganzen Finale nur zu einem Schuss aufs Tor.\nWar der Elfmeter für dich berechtigt? 👇",
+ "hashtags": "#wm1990 #deutschland #argentinien #brehme #maradona #weltmeister",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+ ],
+ "teams": {
+  "A": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#000000",
+   "socks": "#FFFFFF",
+   "keeper": "#808080"
+  },
+  "B": {
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#0000C0",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#0000C0",
+   "keeper": "#808080"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein umstrittener Elfmeter entscheidet ein WM-Finale.",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "WM-FINALE 1990",
+    "big": "1 : 0",
+    "line": "Brehme, 85. Minute",
+    "reveal_word": "entscheidet",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "8. Juli 1990, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von 1986.",
+   "spoken": "Achter Juli neunzehnhundertneunzig, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von neunzehnhundertsechsundachtzig.",
+   "scene": {
+    "type": "matchup",
+    "competition": "WM 1990 · Finale",
+    "headline": "Rom 1990",
+    "place": "Stadio Olimpico"
+   }
+  },
+  {
+   "text": "Deutschland greift von Beginn an unermüdlich an. Bilanz: 16 Torchancen bei 23 Schüssen.",
+   "spoken": "Deutschland greift von Beginn an unermüdlich an. Bilanz: sechzehn Torchancen bei dreiundzwanzig Schüssen.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "16 CHANCEN",
+    "small": "bei 23 Schüssen"
+   }
+  },
+  {
+   "text": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goycochea.",
+   "spoken": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goikotschea.",
+   "scene": {
+    "type": "facts",
+    "title": "ARGENTINIEN",
+    "items": [
+     {
+      "big": "4 GESPERRT",
+      "sub": "Ersatzgeschwächt ins Finale",
+      "cue": "gesperrte"
+     },
+     {
+      "big": "BUCHWALD",
+      "sub": "deckt Maradona",
+      "cue": "Manndeckung"
+     },
+     {
+      "big": "GOYCOCHEA",
+      "sub": "der Elfmeterkiller",
+      "cue": "Elfmeterkiller"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Zur Pause 0:0. Danach bringt Goycochea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
+   "spoken": "Zur Pause null zu null. Danach bringt Goikotschea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "KEIN ELFER",
+    "small": "Foul an Augenthaler"
+   }
+  },
+  {
+   "text": "Dann sieht Monzón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
+   "spoken": "Dann sieht Monsón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "ROT",
+    "small": "Monzón – Premiere"
+   }
+  },
+  {
+   "text": "Doch dann, 85. Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
+   "spoken": "Doch dann, fünfundachtzigste Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "ELFMETER!",
+    "small": "Sensini gegen Völler"
+   }
+  },
+  {
+   "text": "Eigentlich schießt Matthäus. Doch er musste die Schuhe wechseln und fühlt sich unsicher. Also tritt Brehme an.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "BREHME",
+    "small": "statt Matthäus"
+   }
+  },
+  {
+   "text": "Brehme läuft an … flach, mit rechts, ins Eck – 1:0 für Deutschland!",
+   "spoken": "Brehme läuft an … flach, mit rechts, ins Eck – eins zu null für Deutschland!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Andreas Brehme",
+     "num": 3
+    },
+    "assist": null,
+    "keeper": "Sergio Goycochea",
+    "target": "bottom_left",
+    "minute": "85'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "brehme",
+       "team": "att",
+       "name": "Andreas Brehme",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "goyco",
+       "team": "def",
+       "name": "Sergio Goycochea",
+       "num": 12,
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "brehme",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.9,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Kurz vor Schluss fliegt auch Dezotti. Argentinien beendet das Finale zu neunt.",
+   "spoken": "Kurz vor Schluss fliegt auch Desotti. Argentinien beendet das Finale zu neunt.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "9 MANN",
+    "small": "Dezotti fliegt auch"
+   }
+  },
+  {
+   "text": "Abpfiff! Deutschland ist zum dritten Mal Weltmeister. Maradona bricht in Tränen aus.",
+   "spoken": null,
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "3. Titel · Rom 1990"
+   }
+  },
+  {
+   "text": "War der Elfmeter berechtigt? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "DEUTSCHLAND 1",
+    "line2": "ARGENTINIEN 0",
+    "question": "Elfer berechtigt?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    "caption",
+    9
+   ],
+   "claim": "Deutschland gewinnt 1:0 durch Brehmes Elfmeter",
+   "quote": "was won 1–0 by West Germany, with a late penalty kick taken by Andreas Brehme being the game's only goal.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    1,
+    7
+   ],
+   "claim": "Elfmeter umstritten, 85. Minute",
+   "quote": "brachte ein Elfmeter in der 85. Minute die Entscheidung.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    1,
+    7
+   ],
+   "claim": "umstrittene Attacke gegen Völler",
+   "quote": "entschied er nun nach einer umstrittenen Attacke gegen Rudi Völler auf Strafstoß, was viele Beobachter als Konzessionsentscheidung auffassten.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "8. Juli, Rom, Stadio Olimpico",
+   "quote": "The game took place on 8 July at the Stadio Olimpico in Italy's capital and largest city, Rome,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Revanche des Finales 1986",
+   "quote": "Erstmals kam es zu einer Finalrevanche, da sich beide Mannschaften im WM-Endspiel 1986 bereits gegenübergestanden hatten.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Deutschland greift unermüdlich an",
+   "quote": "The West Germany team attacked relentlessly from the beginning of the match.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "16 Chancen bei 23 Schüssen",
+   "quote": "In total, West Germany had 16 scoring chances out of 23 shots.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "vier gesperrt, Buchwald Manndeckung, Elfmeterkiller Goycochea",
+   "quote": "Wie im Viertel- und Halbfinale verließen sich die Argentinier auf ihren Elfmeterkiller Sergio Goycochea. Die ersatzgeschwächte Mannschaft – vier Spieler waren gesperrt –",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Buchwald deckt Maradona",
+   "quote": "Insbesondere Diego Maradona konnte – von Guido Buchwald in Manndeckung genommen – nicht an die Leistungen bei der WM in Mexiko anknüpfen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "0:0 zur Pause",
+   "quote": "At half-time, the score was still level at 0–0.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Goycochea foult Augenthaler, kein Elfmeter",
+   "quote": "Argentine goalkeeper Sergio Goycochea blatantly took down Klaus Augenthaler inside the penalty area, but the referee Edgardo Codesal again refused to award a penalty kick.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Monzón Rot nach grobem Foul an Klinsmann",
+   "quote": "Der Argentinier Pedro Monzón wurde in der 64. Minute wegen eines groben Fouls an Jürgen Klinsmann des Feldes verwiesen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "erster Platzverweis in einem WM-Finale",
+   "quote": "Pedro Monzón had the distinction of being the first player to be sent off at a FIFA World Cup final,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Sensinis Grätsche an Völler",
+   "quote": "awarding West Germany a questionable penalty kick for Roberto Sensini's sliding tackle on Völler.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Matthäus Schuhe gewechselt, unsicher, Brehme schießt",
+   "quote": "Matthäus hatte in der Halbzeit seine Schuhe wechseln müssen und fühlte sich in den neuen Schuhen nicht sicher.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Matthäus eigentlich Schütze",
+   "quote": "Regular penalty taker Matthäus had been forced to replace his boots during the match and did not feel comfortable in the new ones,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "flach, rechter Fuß, ins Eck (rechts vom Torwart)",
+   "quote": "so Andreas Brehme took his place and converted the spot kick with a low, right-footed shot to the goalkeeper's right.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Brehme Nr. 3, Goycochea Nr. 12",
+   "quote": "|LWB||'''3''' ||[[Andreas Brehme]]",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Goycochea Nr. 12",
+   "quote": "|GK ||'''12'''||[[Sergio Goycochea]]",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Dezotti Rot kurz vor Schluss",
+   "quote": "Gustavo Dezotti, already cautioned in the first half, received a straight red card late in the match when he hauled down Jürgen Kohler",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "zu neunt",
+   "quote": "Argentina entered the game with four players suspended and ended it with nine men on the field,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    11,
+    "caption"
+   ],
+   "claim": "dritter WM-Titel",
+   "quote": "The 1990 victory gave West Germany their third FIFA World Cup title,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Maradona weint",
+   "quote": "At the final whistle, Maradona, who was man marked by Guido Buchwald for almost the entire match, burst into tears and blamed the referee for the loss.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    "caption"
+   ],
+   "claim": "Argentinien ohne Tor, nur ein Schuss aufs Tor",
+   "quote": "Argentina became the competition's first finalist not to score, with only one shot on goal.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  }
+ ],
+ "crosscheck": [
+  {
+   "claim": "Ergebnis 1:0 für Deutschland, 8. Juli 1990, Olympiastadion Rom",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: Deutschland schlägt Argentinien 1:0, Rom, Olympiastadion, 8. Juli 1990, 73.603 Zuschauer."
+  },
+  {
+   "claim": "Einziges Tor: Brehme, Foulelfmeter 85. Minute, nach Foul von Sensini an Völler",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: 1:0 Brehme (85., Foulelfmeter); Völler von Sensini gecheckt; Ball zwischen rechter Hand des Torwarts und Pfosten ins Netz."
+  },
+  {
+   "claim": "Matthäus wechselte Schuh und schoss deshalb nicht",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: Matthäus wechselte nach Stollenbruch in der Halbzeit den Schuh, fühlte sich unsicher, daher schoss Brehme."
+  },
+  {
+   "claim": "Rote Karten für Monzón und Dezotti, Buchwald deckte Maradona",
+   "url": "https://inside.fifa.com/news/1990-world-cup-a-magical-night-in-rome-2402993",
+   "found": "FIFA: Monzón und Dezotti flogen vom Platz (65. und 87.), Buchwald deckte Maradona fast das ganze Spiel, Brehme verwandelte in der 85. Minute."
+  }
+ ],
+ "no_facts": [
+  12
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-24_1200"
+}

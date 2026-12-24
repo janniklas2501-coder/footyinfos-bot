@@ -261,5 +261,14 @@
   "buffer_id": "6b2bf9c19861242f5751430a",
   "length": 72.7,
   "dry_run": false
+ },
+ "2026-12-24_1200": {
+  "topic": "WM-Finale 1990: Deutschland – Argentinien 1:0 (Brehmes Elfmeter)",
+  "title": "Ein umstrittener Elfmeter entscheidet das WM-Finale 1990 ⚽ Deutschland – Argentinien",
+  "slot": "2026-12-24T12:00:00+01:00",
+  "asset_id": "6b2ce659a8521f015f9b2241",
+  "buffer_id": "6b2ce65aa67e7d5caa82d890",
+  "length": 78.0,
+  "dry_run": false
  }
 }

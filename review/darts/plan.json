@@ -21,8 +21,8 @@
    }
   },
   {
-   "text": "Round 2. Mensur Suljović led 2-0 and didn't even allow Gurney a dart at double in set one.",
-   "spoken": "Round two. Mensur Suljović led two-nil and didn't even allow Gurney a dart at double in set one.",
+   "text": "Round 2. Mensur Suljović led 2-0 and didn't allow Gurney a dart at double in set one.",
+   "spoken": "Round two. Mensur Suljović led two-nil and didn't allow Gurney a dart at double in set one.",
    "scene": {
     "type": "stat",
     "top": "ROUND 2",
@@ -31,8 +31,18 @@
    }
   },
   {
-   "text": "Then Gurney won four straight legs, levelled at 2-2 and took the final set. 3-2!",
-   "spoken": "Then Gurney won four straight legs, levelled at two-all and took the final set. Three sets to two!",
+   "text": "Then Gurney won four straight legs and levelled at 2-2.",
+   "spoken": "Then Gurney won four straight legs and levelled at two-all.",
+   "scene": {
+    "type": "stat",
+    "top": "THE COMEBACK",
+    "big": "2-2",
+    "small": "ALL SQUARE"
+   }
+  },
+  {
+   "text": "He took the final set. 3-2!",
+   "spoken": "He took the final set. Three sets to two!",
    "scene": {
     "type": "duel",
     "label": "Worlds · Round 2",
@@ -49,12 +59,12 @@
     "score": "3:2",
     "winner": "1",
     "decider": true,
-    "result_word": "final"
+    "result_word": "took"
    }
   },
   {
-   "text": "The averages: 96.40 to 96.33. Gurney: “I'm really proud of myself.”",
-   "spoken": "The averages: ninety-six point four oh to ninety-six point three three. Gurney: I'm really proud of myself.",
+   "text": "Averages: 96.40 to 96.33. Gurney: “I'm really proud of myself.”",
+   "spoken": "Averages: ninety-six point four oh to ninety-six point three three. Gurney: I'm really proud of myself.",
    "scene": {
     "type": "stat",
     "top": "GURNEY AVERAGE",
@@ -63,8 +73,8 @@
    }
   },
   {
-   "text": "Round 3: Gurney against Gian van Veen. Who wins? Comment 1 or 2!",
-   "spoken": "Round three: Gurney against Gian van Veen. Who wins? Comment one or two!",
+   "text": "Round 3: Gurney or Gian van Veen? Comment 1 or 2!",
+   "spoken": "Round three: Gurney or Gian van Veen? Comment one or two!",
    "scene": {
     "type": "outro",
     "question": "Who wins round 3?",
@@ -81,6 +91,7 @@
     1,
     2,
     3,
+    4,
     "title",
     "caption"
    ],
@@ -91,6 +102,7 @@
   {
    "seg": [
     2,
+    4,
     "title",
     "caption"
    ],
@@ -110,8 +122,8 @@
   },
   {
    "seg": [
-    3,
-    4
+    4,
+    5
    ],
    "claim": "Averages: Gurney 96.40, Suljović 96.33; result 3:2",
    "quote": "{{NIR|#}} '''[[Daryl Gurney]]''' {{3DartAvg|96,40}} |'''3''':2 |{{AUT|#}} [[Mensur Suljović]] {{3DartAvg|96,33}}",
@@ -119,7 +131,7 @@
   },
   {
    "seg": [
-    4
+    5
    ],
    "claim": "Gurney said he is really proud of himself",
    "quote": "from 2–0 down against a quality operator like Mensur and with my new darts, I'm really proud of myself,\" reflected Gurney",
@@ -127,7 +139,7 @@
   },
   {
    "seg": [
-    5,
+    6,
     "caption"
    ],
    "claim": "Gurney plays Gian van Veen in the third round",
@@ -136,7 +148,7 @@
   },
   {
    "seg": [
-    5,
+    6,
     "caption"
    ],
    "claim": "Round 3 match Gian van Veen vs Daryl Gurney in the schedule",

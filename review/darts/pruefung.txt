@@ -1,12 +1,12 @@
-Länge: 30.8 s
+Länge: 35.4 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 2-0 down. Then Daryl Gurney fought back. | Two-nil down. Then Daryl Gurney fought back.
-2. Round 2. Mensur Suljović led 2-0 and didn't allow Gurney a dart at double in set one. | Round two. Mensur Suljović led two-nil and didn't allow Gurney a dart at double in set one.
-3. Then Gurney won four straight legs and levelled at 2-2. | Then Gurney won four straight legs and levelled at two-all.
-4. He took the final set. 3-2! | He took the final set. Three sets to two!
-5. Averages: 96.40 to 96.33. Gurney: “I'm really proud of myself.” | Averages: ninety-six point four oh to ninety-six point three three. Gurney: I'm really proud of myself.
-6. Round 3: Gurney or Gian van Veen? Comment 1 or 2! | Round three: Gurney or Gian van Veen? Comment one or two!
+1. Two majors – then an Ally Pally no-show. | Two majors, then an Ally Pally no-show.
+2. Dimitri Van den Bergh. 2020: World Matchplay champion on debut, 18-10 over Gary Anderson. | Dimitri Van den Bergh. Twenty twenty: World Matchplay champion on debut, eighteen-ten over Gary Anderson.
+3. 2023: first Belgian in a PDC World Championship semi-final. | Twenty twenty-three: first Belgian in a PDC World Championship semi-final.
+4. 2024: UK Open, 11-10 over world champion Luke Humphries in a deciding leg. | Twenty twenty-four: UK Open, eleven-ten over world champion Luke Humphries in a deciding leg.
+5. Then his form slumped: first Ally Pally no-show since 2015. | Then his form slumped: first Ally Pally no-show since twenty fifteen.
+6. Bigger win: Matchplay 2020 or UK Open 2024? Comment 1 or 2! | Bigger win: Matchplay twenty twenty or UK Open twenty twenty-four? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-2 -0 down, then Darryl Gurney fought back! Round 2, Mensaar Suljevic led 2 -0 and didn't allow Gurney a dart at double in set 1. Then Gurney won 4 straight legs and levelled at 2 -all. He took the final set, 3 sets to 2. Averages 96 .40 to 96 .33. Gurney, I'm really proud of myself. Round 3, Gurney or Giant Van Veen? Comment 1 or 2.
+Two majors, then an Ali Pali no -show. Dimitri Vandenberg, 2020 world match -play champion on debut, 18 -10 over Gary Anderson, 2023 first Belgian in a PDC World Championship semi -final, 2024 UK Open, 11 -10 over world champion Luc Humphries in a deciding leg, then his form slumped, first Ali Pali no -show since 2015, bigger win, match -play 2020 or UK Open 2024. Comment one or two.

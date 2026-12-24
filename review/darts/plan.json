@@ -1,121 +1,76 @@
 {
- "topic": "VS: Gerwyn Price oder Jonny Clayton – Wales' Nummer eins?",
- "mode": "versus",
- "title": "World champion Price or 4-major Clayton? 🎯",
- "caption": "Two World Cup winners for Wales – but who's the best? 🎯\nPrice won the 2021 world title, Clayton four majors in 2021.\nComment 1 for Price or 2 for Clayton 👇",
- "hashtags": "#darts #gerwynprice #jonnyclayton #wales #pdc",
+ "topic": "Match: Daryl Gurney – Mensur Suljović (round 2)",
+ "mode": "drama",
+ "title": "2-0 down at the Worlds – then Gurney fought back 🎯",
+ "caption": "2-0 down in round 2 – and then? 😱\nDaryl Gurney beat Mensur Suljović 3-2 and meets Gian van Veen in round 3.\nComment 1 for Gurney or 2 for Van Veen 👇",
+ "hashtags": "#darts #darylgurney #gianvanveen #worlddartschampionship #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/Gerwyn_Price",
-  "https://en.wikipedia.org/wiki/Jonny_Clayton"
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
  ],
  "segments": [
   {
-   "text": "Two-time World Cup winners together. But who's Wales' best?",
-   "spoken": null,
+   "text": "2-0 down. Then Daryl Gurney fought back.",
+   "spoken": "Two-nil down. Then Daryl Gurney fought back.",
    "scene": {
     "type": "hook",
-    "top": "TEAM WALES",
-    "big": "2x",
-    "line": "PRICE OR CLAYTON?",
-    "reveal_word": "best"
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "2-0",
+    "line": "THEN THE COMEBACK",
+    "reveal_word": "back"
    }
   },
   {
-   "text": "PDC world titles: Price 1, Clayton 0. Majors: Price 8, Clayton 4.",
-   "spoken": "PDC world titles: Price one, Clayton zero. Majors: Price eight, Clayton four.",
-   "scene": {
-    "type": "versus",
-    "title": "HEAD TO HEAD",
-    "p1": {
-     "name": "Gerwyn Price",
-     "country": "WAL"
-    },
-    "p2": {
-     "name": "Jonny Clayton",
-     "country": "WAL"
-    },
-    "rows": [
-     {
-      "label": "PDC world titles",
-      "v1": "1",
-      "v2": "0",
-      "cue": "titles"
-     },
-     {
-      "label": "Major titles",
-      "v1": "8",
-      "v2": "4",
-      "cue": "Majors"
-     }
-    ]
-   }
-  },
-  {
-   "text": "In 2021 Price beat Gary Anderson 7-3 and became the first Welsh PDC World Champion.",
-   "spoken": "In twenty twenty-one Price beat Gary Anderson seven-three and became the first Welsh PDC World Champion.",
+   "text": "Round 2. Mensur Suljović led 2-0 and didn't even allow Gurney a dart at double in set one.",
+   "spoken": "Round two. Mensur Suljović led two-nil and didn't even allow Gurney a dart at double in set one.",
    "scene": {
     "type": "stat",
-    "top": "WORLD FINAL 2021",
-    "big": "7-3",
-    "small": "FIRST WELSH PDC CHAMP"
+    "top": "ROUND 2",
+    "big": "2-0",
+    "small": "SULJOVIC IN FRONT"
    }
   },
   {
-   "text": "But 2021 was Clayton's year too: four majors, including the Masters and the World Grand Prix.",
-   "spoken": "But twenty twenty-one was Clayton's year too: four majors, including the Masters and the World Grand Prix.",
-   "scene": {
-    "type": "facts",
-    "title": "CLAYTON IN 2021",
-    "items": [
-     {
-      "big": "4",
-      "sub": "major titles",
-      "cue": "four"
-     },
-     {
-      "big": "MASTERS",
-      "sub": "first major title",
-      "cue": "Masters"
-     },
-     {
-      "big": "GRAND PRIX",
-      "sub": "World Grand Prix champion",
-      "cue": "Prix"
-     }
-    ]
-   }
-  },
-  {
-   "text": "In that Grand Prix final, he beat Price 5-1.",
-   "spoken": "In that Grand Prix final, he beat Price five-one.",
+   "text": "Then Gurney won four straight legs, levelled at 2-2 and took the final set. 3-2!",
+   "spoken": "Then Gurney won four straight legs, levelled at two-all and took the final set. Three sets to two!",
    "scene": {
     "type": "duel",
-    "label": "Grand Prix final 2021",
+    "label": "Worlds · Round 2",
     "p1": {
-     "name": "Jonny Clayton",
-     "country": "WAL",
-     "avg": null
+     "name": "Daryl Gurney",
+     "country": "NIR",
+     "avg": "96.40"
     },
     "p2": {
-     "name": "Gerwyn Price",
-     "country": "WAL",
-     "avg": null
+     "name": "Mensur Suljović",
+     "country": "AUT",
+     "avg": "96.33"
     },
-    "score": "5:1",
+    "score": "3:2",
     "winner": "1",
-    "decider": false,
-    "result_word": "beat"
+    "decider": true,
+    "result_word": "final"
    }
   },
   {
-   "text": "Wales' number one: Price or Clayton? Comment 1 or 2!",
-   "spoken": "Wales' number one: Price or Clayton? Comment one or two!",
+   "text": "The averages: 96.40 to 96.33. Gurney: “I'm really proud of myself.”",
+   "spoken": "The averages: ninety-six point four oh to ninety-six point three three. Gurney: I'm really proud of myself.",
+   "scene": {
+    "type": "stat",
+    "top": "GURNEY AVERAGE",
+    "big": "96.40",
+    "small": "SULJOVIC: 96.33"
+   }
+  },
+  {
+   "text": "Round 3: Gurney against Gian van Veen. Who wins? Comment 1 or 2!",
+   "spoken": "Round three: Gurney against Gian van Veen. Who wins? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Wales' number one?",
+    "question": "Who wins round 3?",
     "options": [
-     "Price",
-     "Clayton"
+     "Gurney",
+     "Van Veen"
     ]
    }
   }
@@ -124,115 +79,89 @@
   {
    "seg": [
     1,
-    "caption"
-   ],
-   "claim": "Price and Clayton won the World Cup twice together for Wales",
-   "quote": "He has won two PDC World Cups representing Wales alongside Jonny Clayton.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
-  },
-  {
-   "seg": [
-    1,
-    "caption"
-   ],
-   "claim": "Clayton won the World Cup in 2020 and 2023 with Price",
-   "quote": "He has also won the PDC World Cup of Darts on two occasions in 2020 and 2023, representing Wales alongside Gerwyn Price.",
-   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
-  },
-  {
-   "seg": [
     2,
     3,
     "title",
     "caption"
    ],
-   "claim": "Price won the PDC World Championship (2021) – one world title",
-   "quote": "Nicknamed \"the Iceman\", he won the PDC World Championship in 2021.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
-  },
-  {
-   "seg": 2,
-   "claim": "Clayton has no world title – best result quarter-finals",
-   "quote": "He has reached the quarter-finals in the 2023 and 2026 editions of the PDC World Darts Championship.",
-   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
+   "claim": "Suljović led Gurney 2-0, Gurney levelled at 2-2 and won the final set 3-2",
+   "quote": "Mensur Suljović went 2–0 ahead against Daryl Gurney, not allowing Gurney a dart at double in the first set; however, Gurney won four straight legs on his way to levelling the match at 2–2, before claiming the final set for the 3–2 comeback victory.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
     2,
-    "title"
-   ],
-   "claim": "Price has 8 PDC major titles",
-   "quote": "He has won eight PDC major titles, including four Grand Slam titles, the 2020 World Grand Prix, and the World Series Finals on two occasions.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
-  },
-  {
-   "seg": [
-    2,
-    4,
     "title",
     "caption"
    ],
-   "claim": "Clayton has 4 PDC major titles, all won in 2021",
-   "quote": "he won four PDC major singles titles in 2021: the Masters, Premier League, World Series Finals, and World Grand Prix.",
-   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
-  },
-  {
-   "seg": 3,
-   "claim": "Price beat Gary Anderson 7-3 in the 2021 World Championship final, first Welsh PDC World Champion",
-   "quote": "Price defeated Gary Anderson in the 2021 World Championship final to become the first Welsh PDC World Champion.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
-  },
-  {
-   "seg": 3,
-   "claim": "Final score 7-3",
-   "quote": "Price beat Anderson 7–3 to win his first PDC World Championship, and replaced Michael van Gerwen as world number one.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
-  },
-  {
-   "seg": 4,
-   "claim": "The Masters 2021 was Clayton's first major individual title",
-   "quote": "Clayton won the match 11–8 to win his first major individual televised title.",
-   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
+   "claim": "The match was played in the second round (round 2)",
+   "quote": "|81 |2 |{{NIR|#}} '''[[Daryl Gurney]]''' {{3DartAvg|96,40}} |'''3''':2 |{{AUT|#}} [[Mensur Suljović]] {{3DartAvg|96,33}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
-    4,
-    5
+    2,
+    "title",
+    "caption"
    ],
-   "claim": "Clayton beat Price 5-1 in the 2021 World Grand Prix final",
-   "quote": "In the final Clayton prevailed over World No. 1 Gerwyn Price with a 5–1 victory winning him his third major tournament of the year.",
-   "source": "https://en.wikipedia.org/wiki/Jonny_Clayton"
+   "claim": "Second round section covering this match",
+   "quote": "The second round (best of five sets) is taking place from 20 to 23 December 2026.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "seg": 5,
-   "claim": "5-1 was in sets",
-   "quote": "Price reached his first major final since the World Championship at the World Grand Prix which he lost to fellow Welshman Jonny Clayton 5–1 in sets.",
-   "source": "https://en.wikipedia.org/wiki/Gerwyn_Price"
+   "seg": [
+    3,
+    4
+   ],
+   "claim": "Averages: Gurney 96.40, Suljović 96.33; result 3:2",
+   "quote": "{{NIR|#}} '''[[Daryl Gurney]]''' {{3DartAvg|96,40}} |'''3''':2 |{{AUT|#}} [[Mensur Suljović]] {{3DartAvg|96,33}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Gurney said he is really proud of himself",
+   "quote": "from 2–0 down against a quality operator like Mensur and with my new darts, I'm really proud of myself,\" reflected Gurney",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Gurney plays Gian van Veen in the third round",
+   "quote": "reflected Gurney, who progressed to a match with Van Veen in the third round.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Round 3 match Gian van Veen vs Daryl Gurney in the schedule",
+   "quote": "|108 |3 |{{NLD|#}} [[Gian van Veen]] {{3DartAvg|}} |: |{{NIR|#}} [[Daryl Gurney]]",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Price beat Gary Anderson 7-3 in the 2021 World Championship final, first Welshman to win the PDC world title",
-   "url": "https://www.skysports.com/darts/news/12288/12178562/pdc-world-darts-championship-2020-21-gerwyn-price-beats-gary-anderson-to-win-maiden-world-title",
-   "found": "Sky Sports: Price beat Anderson 7-3; first Welshman to lift the Sid Waddell Trophy (PDC), fifth Welsh world champion overall incl. BDO -> script says 'first Welsh PDC World Champion'. ITV headline also: first Welshman to win PDC World Darts Championship."
+   "claim": "Gurney beat Suljović 3-2 in the second round after losing the first two sets",
+   "url": "https://news.bet365.com/en-gb/article/daryl-gurney-v-mensur-suljovic-match-stats/2026122214074775436",
+   "found": "Match stats: Gurney 3-2 Suljovic, second round, Gurney into round three; sets 0-3, 2-3, 3-2, 3-0, 3-1"
   },
   {
-   "claim": "Clayton beat Price 5-1 in the 2021 World Grand Prix final, after already winning Masters and Premier League",
-   "url": "https://www.skysports.com/darts/news/12040/12430096/world-grand-prix-2021-jonny-clayton-beats-gerwyn-price-to-win-third-major-title-of-the-year",
-   "found": "Sky Sports: Clayton beat Price 5-1, his third major of 2021 after the Masters and the Premier League."
+   "claim": "Averages 96.40 (Gurney) and 96.33 (Suljović)",
+   "url": "https://news.bet365.com/en-gb/article/daryl-gurney-v-mensur-suljovic-match-stats/2026122214074775436",
+   "found": "Three-dart averages listed as Gurney 96.40, Suljovic 96.33"
   },
   {
-   "claim": "Price has 8 major titles (Grand Slam 2026 was his eighth)",
-   "url": "https://www.sportinglife.com/darts/news/darts-results-gerwyn-price-wins-his-fourth-grand-slam-of-darts-title-after-beating-gian-van-veen-in-wolverhampton/235606",
-   "found": "Sporting Life: Price beat Gian van Veen 16-11, his fourth Grand Slam crown and eighth major title."
-  },
-  {
-   "claim": "Wales (Price/Clayton) won second World Cup title in 2023",
-   "url": "https://www.skysports.com/darts/news/12040/12904745/world-cup-of-darts-gerwyn-price-and-jonny-clayton-celebrate-glory-for-wales-in-frankfurt",
-   "found": "Sky Sports / PA headlines: Price and Clayton win second World Cup of Darts title for Wales (2023, Frankfurt)."
+   "claim": "Comeback from 2-0 down, reaching the third round, 22 December 2026",
+   "url": "https://www.irishnews.com/sport/daryl-gurney-stages-brilliant-comeback-to-beat-mensur-suljovic-and-reach-third-round-of-pdc-world-darts-championship-FZ7G2R2DYNHRPASBLB7YTJ4E4I/",
+   "found": "Gurney went behind 2-0, won set three, the fourth set in straight legs and the decider to reach the third round (article dated 22 Dec 2026)"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-23_1800"
+ "slot_key": "2026-12-24_1100"
 }

@@ -1,12 +1,11 @@
-Länge: 36.2 s
+Länge: 32.4 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Two-time World Cup winners together. But who's Wales' best?
-2. PDC world titles: Price 1, Clayton 0. Majors: Price 8, Clayton 4. | PDC world titles: Price one, Clayton zero. Majors: Price eight, Clayton four.
-3. In 2021 Price beat Gary Anderson 7-3 and became the first Welsh PDC World Champion. | In twenty twenty-one Price beat Gary Anderson seven-three and became the first Welsh PDC World Champion.
-4. But 2021 was Clayton's year too: four majors, including the Masters and the World Grand Prix. | But twenty twenty-one was Clayton's year too: four majors, including the Masters and the World Grand Prix.
-5. In that Grand Prix final, he beat Price 5-1. | In that Grand Prix final, he beat Price five-one.
-6. Wales' number one: Price or Clayton? Comment 1 or 2! | Wales' number one: Price or Clayton? Comment one or two!
+1. 2-0 down. Then Daryl Gurney fought back. | Two-nil down. Then Daryl Gurney fought back.
+2. Round 2. Mensur Suljović led 2-0 and didn't even allow Gurney a dart at double in set one. | Round two. Mensur Suljović led two-nil and didn't even allow Gurney a dart at double in set one.
+3. Then Gurney won four straight legs, levelled at 2-2 and took the final set. 3-2! | Then Gurney won four straight legs, levelled at two-all and took the final set. Three sets to two!
+4. The averages: 96.40 to 96.33. Gurney: “I'm really proud of myself.” | The averages: ninety-six point four oh to ninety-six point three three. Gurney: I'm really proud of myself.
+5. Round 3: Gurney against Gian van Veen. Who wins? Comment 1 or 2! | Round three: Gurney against Gian van Veen. Who wins? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Two -time World Cup winners together, but who's Wales best? PDC World titles, Price 1, Clayton 0, Majors, Price 8, Clayton 4. In 2021, Price beat Gary Anderson 7 -3 and became the first Welsh PDC World Champion. But 2021 was Clayton's year 2. Four Majors, including the Masters and the World Grand Prix. In that Grand Prix final, he beat Price 5 -1. Wales number one, Price or Clayton, coming one or two.
+2 -0 down, then Darryl Gurney fought back. Round 2, Mansour Siljevic led 2 -0 and didn't even allow Gurney a dart at doubles in set 1. Then Gurney won 4 straight legs, levelled it to all and took the final set. 3 sets to 2. The average is 96 .40 to 96 .33. Gurney, I'm really proud of myself. Round 3, Gurney against Gian Van Veen. Who wins? Comment 1 or 2.

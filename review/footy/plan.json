@@ -1,11 +1,11 @@
 {
- "topic": "WM-Viertelfinale 2006: Deutschland – Argentinien 1:1, Lehmanns Zettel im Elfmeterschießen",
- "title": "Ein Zettel im Stutzen entscheidet ein WM-Viertelfinale 📝 Deutschland – Argentinien 2006",
- "caption": "Ein Zettel im Stutzen entscheidet ein WM-Viertelfinale 📝\nLehmann hatte 7 Argentinier studiert – über Cambiasso stand nichts drauf.\nHättest du dich so einen Bluff getraut? 👇",
- "hashtags": "#wm2006 #deutschland #argentinien #lehmann #klose #elfmeterschießen",
+ "topic": "WM-Finale 1990: Deutschland – Argentinien 1:0 (Brehmes Elfmeter)",
+ "title": "Ein umstrittener Elfmeter entscheidet das WM-Finale 1990 ⚽ Deutschland – Argentinien",
+ "caption": "Ein Elfmeter, zwei Rote Karten und ein Schuhwechsel 👟\nArgentinien kam im ganzen Finale nur zu einem Schuss aufs Tor.\nWar der Elfmeter für dich berechtigt? 👇",
+ "hashtags": "#wm1990 #deutschland #argentinien #brehme #maradona #weltmeister",
  "sources": [
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde",
-  "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
  ],
  "teams": {
   "A": {
@@ -15,311 +15,215 @@
    "color2": null,
    "shorts": "#000000",
    "socks": "#FFFFFF",
-   "keeper": "#7F7F7F"
+   "keeper": "#808080"
   },
   "B": {
    "short": "ARG",
    "name": "Argentinien",
-   "color": "#000040",
+   "color": "#0000C0",
    "color2": null,
-   "shorts": "#000000",
-   "socks": "#80BFFF",
+   "shorts": "#FFFFFF",
+   "socks": "#0000C0",
    "keeper": "#808080"
   }
  },
  "segments": [
   {
-   "text": "Ein Zettel im Stutzen schickt Argentinien nach Hause.",
+   "text": "Ein umstrittener Elfmeter entscheidet ein WM-Finale.",
    "spoken": null,
    "scene": {
     "type": "hook",
-    "label": "WM-VIERTELFINALE",
-    "big": "1 : 1",
-    "line": "4:2 im Elfmeterschießen",
-    "reveal_word": "Argentinien",
-    "icon": null
+    "label": "WM-FINALE 1990",
+    "big": "1 : 0",
+    "line": "Brehme, 85. Minute",
+    "reveal_word": "entscheidet",
+    "icon": "trophy"
    }
   },
   {
-   "text": "30. Juni 2006, Berlin: Gastgeber Deutschland gegen Argentinien im Olympiastadion.",
-   "spoken": "Dreißigster Juni zweitausendsechs, Berlin: Gastgeber Deutschland gegen Argentinien im Olympiastadion.",
+   "text": "8. Juli 1990, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von 1986.",
+   "spoken": "Achter Juli neunzehnhundertneunzig, Rom: Deutschland gegen Argentinien – die Revanche für das Finale von neunzehnhundertsechsundachtzig.",
    "scene": {
     "type": "matchup",
-    "competition": "WM 2006 · Viertelfinale",
-    "headline": "Berlin 2006",
-    "place": "Olympiastadion"
+    "competition": "WM 1990 · Finale",
+    "headline": "Rom 1990",
+    "place": "Stadio Olimpico"
    }
   },
   {
-   "text": "Zur Pause 0:0. 49. Minute: Ecke Riquelme von rechts, Ayala köpft – Argentinien führt!",
-   "spoken": "Zur Pause null zu null. Neunundvierzigste Minute: Ecke Riquelme von rechts, Ajala köpft – Argentinien führt!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "0:0",
-    "goals": [
-     {
-      "minute": "49'",
-      "scorer": "Roberto Ayala",
-      "team": "B"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Doch dann, zehn Minuten vor Schluss: Klose köpft – 1:1!",
-   "spoken": "Doch dann, zehn Minuten vor Schluss: Klose köpft – eins zu eins!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "0:1",
-    "goals": [
-     {
-      "minute": "80'",
-      "scorer": "Miroslav Klose",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Die Verlängerung bleibt torlos. Elfmeterschießen!",
-   "spoken": null,
+   "text": "Deutschland greift von Beginn an unermüdlich an. Bilanz: 16 Torchancen bei 23 Schüssen.",
+   "spoken": "Deutschland greift von Beginn an unermüdlich an. Bilanz: sechzehn Torchancen bei dreiundzwanzig Schüssen.",
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "1 : 1",
-    "small": "NACH VERLÄNGERUNG"
+    "big": "16 CHANCEN",
+    "small": "bei 23 Schüssen"
    }
   },
   {
-   "text": "Vor jedem Argentinier schaut Lehmann auf einen Zettel aus dem Stutzen. 7 Spieler hat er studiert – nur 2 treten an.",
-   "spoken": "Vor jedem Argentinier schaut Lehmann auf einen Zettel aus dem Stutzen. Sieben Spieler hat er studiert – nur zwei treten an.",
+   "text": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goycochea.",
+   "spoken": "Argentinien fehlen vier gesperrte Spieler. Buchwald nimmt Maradona in Manndeckung. Die Hoffnung: Elfmeterkiller Goikotschea.",
    "scene": {
     "type": "facts",
-    "title": "LEHMANNS ZETTEL",
+    "title": "ARGENTINIEN",
     "items": [
      {
-      "big": "IM STUTZEN",
-      "sub": "Blick vor jedem Schuss",
-      "cue": "Zettel"
+      "big": "4 GESPERRT",
+      "sub": "Ersatzgeschwächt ins Finale",
+      "cue": "gesperrte"
      },
      {
-      "big": "7 SPIELER",
-      "sub": "vorher studiert",
-      "cue": "studiert"
+      "big": "BUCHWALD",
+      "sub": "deckt Maradona",
+      "cue": "Manndeckung"
      },
      {
-      "big": "NUR 2",
-      "sub": "treten an",
-      "cue": "treten"
+      "big": "GOYCOCHEA",
+      "sub": "der Elfmeterkiller",
+      "cue": "Elfmeterkiller"
      }
     ]
    }
   },
   {
-   "text": "Neuville, Cruz, Ballack treffen. Dann Ayala – Lehmann hält! 2:1 für Deutschland.",
-   "spoken": "Neuville, Cruz, Ballack treffen. Dann Ajala – Lehmann hält! Zwei zu eins für Deutschland.",
+   "text": "Zur Pause 0:0. Danach bringt Goycochea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
+   "spoken": "Zur Pause null zu null. Danach bringt Goikotschea Augenthaler im Strafraum zu Fall – kein Elfmeter!",
    "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Oliver Neuville",
-      "num": 10,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Julio Cruz",
-      "num": 20,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Michael Ballack",
-      "num": 13,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Ayala",
-      "num": 2,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Lukas Podolski",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Maxi Rodríguez",
-      "num": 18,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Tim Borowski",
-      "num": 18,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Esteban Cambiasso",
-      "num": 5,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 3,
-    "to": 4
+    "type": "big_stat",
+    "team": "A",
+    "big": "KEIN ELFER",
+    "small": "Foul an Augenthaler"
    }
   },
   {
-   "text": "Podolski trifft, Rodríguez auch. Borowski verwandelt zum 4:2.",
-   "spoken": "Podolski trifft, Rodrigues auch. Borowski verwandelt zum vier zu zwei.",
-   "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Oliver Neuville",
-      "num": 10,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Julio Cruz",
-      "num": 20,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Michael Ballack",
-      "num": 13,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Ayala",
-      "num": 2,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Lukas Podolski",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Maxi Rodríguez",
-      "num": 18,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Tim Borowski",
-      "num": 18,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Esteban Cambiasso",
-      "num": 5,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 5,
-    "to": 7
-   }
-  },
-  {
-   "text": "Jetzt Cambiasso – über ihn steht nichts drauf. Lehmann tut so, als lese er, und nickt.",
-   "spoken": null,
+   "text": "Dann sieht Monzón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
+   "spoken": "Dann sieht Monsón nach einem groben Foul an Klinsmann Rot – der erste Platzverweis in einem WM-Finale.",
    "scene": {
     "type": "big_stat",
     "team": "B",
-    "big": "CAMBIASSO",
-    "small": "NICHT AUF DEM ZETTEL"
+    "big": "ROT",
+    "small": "Monzón – Premiere"
    }
   },
   {
-   "text": "Cambiasso läuft an … Lehmann hält! Deutschland steht im Halbfinale.",
-   "spoken": null,
+   "text": "Doch dann, 85. Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
+   "spoken": "Doch dann, fünfundachtzigste Minute: Sensini grätscht, Völler fällt. Der Schiedsrichter zeigt auf den Punkt!",
    "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Oliver Neuville",
-      "num": 10,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Julio Cruz",
-      "num": 20,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Michael Ballack",
-      "num": 13,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Ayala",
-      "num": 2,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Lukas Podolski",
-      "num": 20,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Maxi Rodríguez",
-      "num": 18,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Tim Borowski",
-      "num": 18,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Esteban Cambiasso",
-      "num": 5,
-      "team": "B",
-      "result": "saved"
-     }
-    ],
-    "from": 7,
-    "to": 8
+    "type": "big_stat",
+    "team": "A",
+    "big": "ELFMETER!",
+    "small": "Sensini gegen Völler"
    }
   },
   {
-   "text": "Argentinien verliert erstmals ein WM-Elfmeterschießen. Der Zettel? Liegt heute im Haus der Geschichte.",
+   "text": "Eigentlich schießt Matthäus. Doch er musste die Schuhe wechseln und fühlt sich unsicher. Also tritt Brehme an.",
    "spoken": null,
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "MUSEUM",
-    "small": "HAUS DER GESCHICHTE"
+    "big": "BREHME",
+    "small": "statt Matthäus"
    }
   },
   {
-   "text": "Hättest du dem Zettel geglaubt? Schreib's in die Kommentare!",
+   "text": "Brehme läuft an … flach, mit rechts, ins Eck – 1:0 für Deutschland!",
+   "spoken": "Brehme läuft an … flach, mit rechts, ins Eck – eins zu null für Deutschland!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Andreas Brehme",
+     "num": 3
+    },
+    "assist": null,
+    "keeper": "Sergio Goycochea",
+    "target": "bottom_left",
+    "minute": "85'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "brehme",
+       "team": "att",
+       "name": "Andreas Brehme",
+       "num": 3,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "goyco",
+       "team": "def",
+       "name": "Sergio Goycochea",
+       "num": 12,
+       "role": "keeper",
+       "start": [
+        0,
+        0
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "brehme",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.9,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Kurz vor Schluss fliegt auch Dezotti. Argentinien beendet das Finale zu neunt.",
+   "spoken": "Kurz vor Schluss fliegt auch Desotti. Argentinien beendet das Finale zu neunt.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "9 MANN",
+    "small": "Dezotti fliegt auch"
+   }
+  },
+  {
+   "text": "Abpfiff! Deutschland ist zum dritten Mal Weltmeister. Maradona bricht in Tränen aus.",
+   "spoken": null,
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "WELTMEISTER",
+    "sub": "3. Titel · Rom 1990"
+   }
+  },
+  {
+   "text": "War der Elfmeter berechtigt? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "DEUTSCHLAND 4",
-    "line2": "ARGENTINIEN 2",
-    "question": "Zettel-Bluff genial?"
+    "line1": "DEUTSCHLAND 1",
+    "line2": "ARGENTINIEN 0",
+    "question": "Elfer berechtigt?"
    }
   }
  ],
@@ -329,165 +233,225 @@
     "title",
     1,
     "caption",
-    6
+    9
    ],
-   "claim": "Lehmann schaut auf Zettel im Stutzen",
-   "quote": "German goalkeeper Jens Lehmann was seen looking at a piece of paper kept in his sock before each Argentinian player would come forward for a penalty kick.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Deutschland gewinnt 1:0 durch Brehmes Elfmeter",
+   "quote": "was won 1–0 by West Germany, with a late penalty kick taken by Andreas Brehme being the game's only goal.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
-    "title",
     1,
-    3,
-    5
+    7
    ],
-   "claim": "1:1 n. V., 4:2 i. E., 0:0 zur Pause",
-   "quote": "Deutschland – Argentinien 1:1 n. V. (1:1, 0:0), 4:2 i. E.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+   "claim": "Elfmeter umstritten, 85. Minute",
+   "quote": "brachte ein Elfmeter in der 85. Minute die Entscheidung.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    1,
+    7
+   ],
+   "claim": "umstrittene Attacke gegen Völler",
+   "quote": "entschied er nun nach einer umstrittenen Attacke gegen Rudi Völler auf Strafstoß, was viele Beobachter als Konzessionsentscheidung auffassten.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
   },
   {
    "seg": [
     2
    ],
-   "claim": "30. Juni, Berlin Olympiastadion",
-   "quote": "| ORT = [[Berlin]] ([[Olympiastadion Berlin|Olympiastadion]])\n| DATUM = 30. Juni um 17:00 Uhr\n| ZUSCHAUER = 72.000 (ausverkauft)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+   "claim": "8. Juli, Rom, Stadio Olimpico",
+   "quote": "The game took place on 8 July at the Stadio Olimpico in Italy's capital and largest city, Rome,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
     2
    ],
-   "claim": "Deutschland ist Gastgeber",
-   "quote": "This was the fourth time that Italy defeated the host nation of tournament",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Revanche des Finales 1986",
+   "quote": "Erstmals kam es zu einer Finalrevanche, da sich beide Mannschaften im WM-Endspiel 1986 bereits gegenübergestanden hatten.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
   },
   {
    "seg": [
     3
    ],
-   "claim": "Ayala köpft in der 49. nach Ecke Riquelme von rechts",
-   "quote": "Argentina took the lead in the 49th minute with a header from Roberto Ayala after a corner from the right by Juan Román Riquelme",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Deutschland greift unermüdlich an",
+   "quote": "The West Germany team attacked relentlessly from the beginning of the match.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "16 Chancen bei 23 Schüssen",
+   "quote": "In total, West Germany had 16 scoring chances out of 23 shots.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Klose Kopfball, Ausgleich 80. Minute, zehn Minuten vor Schluss",
-   "quote": "unable to stop Miroslav Klose from equalizing with a header from six yards out to the left with ten minutes left in regulation time.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "vier gesperrt, Buchwald Manndeckung, Elfmeterkiller Goycochea",
+   "quote": "Wie im Viertel- und Halbfinale verließen sich die Argentinier auf ihren Elfmeterkiller Sergio Goycochea. Die ersatzgeschwächte Mannschaft – vier Spieler waren gesperrt –",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Klose 80. Minute 1:1",
-   "quote": "| HEIM TORE =<br />{{Tor}} 1:1 Klose (80.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+   "claim": "Buchwald deckt Maradona",
+   "quote": "Insbesondere Diego Maradona konnte – von Guido Buchwald in Manndeckung genommen – nicht an die Leistungen bei der WM in Mexiko anknüpfen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
   },
   {
    "seg": [
-    5,
-    10
+    5
    ],
-   "claim": "Verlängerung torlos, Elfmeterschießen um den Halbfinalplatz",
-   "quote": "The match went to extra time. With no goals scored, the semi-final spot came down to penalties,",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "0:0 zur Pause",
+   "quote": "At half-time, the score was still level at 0–0.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
-    6,
-    "caption"
+    5
    ],
-   "claim": "7 Spieler studiert, nur 2 traten an",
-   "quote": "Lehmann had researched the penalty taking habits of seven players on the Argentinian team. However, only two players on his list ended up taking a penalty that day.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Goycochea foult Augenthaler, kein Elfmeter",
+   "quote": "Argentine goalkeeper Sergio Goycochea blatantly took down Klaus Augenthaler inside the penalty area, but the referee Edgardo Codesal again refused to award a penalty kick.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
-    7,
+    6
+   ],
+   "claim": "Monzón Rot nach grobem Foul an Klinsmann",
+   "quote": "Der Argentinier Pedro Monzón wurde in der 64. Minute wegen eines groben Fouls an Jürgen Klinsmann des Feldes verwiesen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "erster Platzverweis in einem WM-Finale",
+   "quote": "Pedro Monzón had the distinction of being the first player to be sent off at a FIFA World Cup final,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Sensinis Grätsche an Völler",
+   "quote": "awarding West Germany a questionable penalty kick for Roberto Sensini's sliding tackle on Völler.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
     8
    ],
-   "claim": "Elfmeter Deutschland: Neuville, Ballack, Podolski, Borowski treffen",
-   "quote": "| HEIM ELFMETER = {{Straftor}} 1:0 Neuville<br /><br />{{Straftor}} 2:1 Ballack<br /><br />{{Straftor}} 3:1 Podolski<br /><br />{{Straftor}} 4:2 Borowski",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+   "claim": "Matthäus Schuhe gewechselt, unsicher, Brehme schießt",
+   "quote": "Matthäus hatte in der Halbzeit seine Schuhe wechseln müssen und fühlte sich in den neuen Schuhen nicht sicher.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
   },
   {
    "seg": [
-    7,
-    8,
-    10
+    8
    ],
-   "claim": "Elfmeter Argentinien: Cruz trifft, Ayala gehalten, Rodríguez trifft, Cambiasso gehalten",
-   "quote": "| GAST ELFMETER =<br />{{Straftor}} 1:1 Cruz<br /><br />{{Straffehl}} Ayala scheitert an Lehmann<br /><br />{{Straftor}} 3:2 Rodríguez<br /><br />{{Straffehl}} Cambiasso scheitert an Lehmann",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
-  },
-  {
-   "seg": [
-    9,
-    "caption"
-   ],
-   "claim": "Über Cambiasso nichts auf dem Zettel, Lehmann tut so als lese er und nickt",
-   "quote": "He then had to guess on Esteban Cambiasso's kick since he did not have any information written on his list about Cambiasso.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Matthäus eigentlich Schütze",
+   "quote": "Regular penalty taker Matthäus had been forced to replace his boots during the match and did not feel comfortable in the new ones,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
     9
    ],
-   "claim": "Lehmann täuscht Lesen vor und nickt",
-   "quote": "pretended to read the piece of paper and nodded his head before putting it away, implying to Cambiasso that he did in fact have information on the kicker.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "flach, rechter Fuß, ins Eck (rechts vom Torwart)",
+   "quote": "so Andreas Brehme took his place and converted the spot kick with a low, right-footed shot to the goalkeeper's right.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Brehme Nr. 3, Goycochea Nr. 12",
+   "quote": "|LWB||'''3''' ||[[Andreas Brehme]]",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Goycochea Nr. 12",
+   "quote": "|GK ||'''12'''||[[Sergio Goycochea]]",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
     10
    ],
-   "claim": "Lehmann hält, Deutschland gewinnt, Halbfinale",
-   "quote": "Lehmann guessed correctly and saved the penalty, thus winning the shoot-out for Germany.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Dezotti Rot kurz vor Schluss",
+   "quote": "Gustavo Dezotti, already cautioned in the first half, received a straight red card late in the match when he hauled down Jürgen Kohler",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "zu neunt",
+   "quote": "Argentina entered the game with four players suspended and ended it with nine men on the field,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
+  },
+  {
+   "seg": [
+    11,
+    "caption"
+   ],
+   "claim": "dritter WM-Titel",
+   "quote": "The 1990 victory gave West Germany their third FIFA World Cup title,",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Argentinien verliert erstmals WM-Elfmeterschießen",
-   "quote": "Argentinien verlor erstmals ein Elfmeterschießen bei einer Weltmeisterschaft.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006/Finalrunde"
+   "claim": "Maradona weint",
+   "quote": "At the final whistle, Maradona, who was man marked by Guido Buchwald for almost the entire match, burst into tears and blamed the referee for the loss.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   },
   {
    "seg": [
-    11
+    "caption"
    ],
-   "claim": "Zettel heute im Haus der Geschichte",
-   "quote": "\"Lehmann's list\" became so popular in the annals of German football history that it is now in the Haus der Geschichte museum.",
-   "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+   "claim": "Argentinien ohne Tor, nur ein Schuss aufs Tor",
+   "quote": "Argentina became the competition's first finalist not to score, with only one shot on goal.",
+   "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final"
   }
  ],
- "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Endstand 1:1 n. V. (0:0 zur Pause), 4:2 i. E., 30.06.2006, Olympiastadion Berlin, 72.000",
-   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
-   "found": "DFB-Datencenter: 1:1 nach Verlängerung, Halbzeit 0:0, Deutschland gewinnt 4:2 im Elfmeterschießen; 30. Juni 2006, Olympiastadion Berlin, 72.000 Zuschauer"
+   "claim": "Ergebnis 1:0 für Deutschland, 8. Juli 1990, Olympiastadion Rom",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: Deutschland schlägt Argentinien 1:0, Rom, Olympiastadion, 8. Juli 1990, 73.603 Zuschauer."
   },
   {
-   "claim": "Torschützen: Ayala 49., Klose 80.",
-   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
-   "found": "DFB-Datencenter: Tore Roberto Ayala 49. Minute, Miroslav Klose 80. Minute, keine Tore in der Verlängerung"
+   "claim": "Einziges Tor: Brehme, Foulelfmeter 85. Minute, nach Foul von Sensini an Völler",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: 1:0 Brehme (85., Foulelfmeter); Völler von Sensini gecheckt; Ball zwischen rechter Hand des Torwarts und Pfosten ins Netz."
   },
   {
-   "claim": "Elfmeterschießen: Neuville 1:0, Cruz 1:1, Ballack 2:1, Ayala vergibt, Podolski 3:1, Rodríguez 3:2, Borowski 4:2, Cambiasso vergibt",
-   "url": "https://www.dfb.de/en/data-center/fifa-world-cup/2006-in-germany/quarter-final/germany-argentina-103",
-   "found": "DFB-Datencenter listet genau diese Reihenfolge mit Zwischenständen 1:0, 1:1, 2:1, 2:1, 3:1, 3:2, 4:2, 4:2"
+   "claim": "Matthäus wechselte Schuh und schoss deshalb nicht",
+   "url": "https://www.dfb.de/news/detail/wm-1990-elfmeter-brehme-weltmeister-186099/",
+   "found": "DFB: Matthäus wechselte nach Stollenbruch in der Halbzeit den Schuh, fühlte sich unsicher, daher schoss Brehme."
   },
   {
-   "claim": "Lehmann hält gegen Ayala und Cambiasso, Zettel im Haus der Geschichte",
-   "url": "https://inside.fifa.com/news/the-piece-of-paper-that-helped-germany-turn-the-page-2811265",
-   "found": "FIFA: Lehmann parierte die Elfmeter von Ayala und Cambiasso (vierter argentinischer Schütze), 4:2 i. E.; der Zettel mit sieben Namen ist heute im Haus der Geschichte in Bonn"
+   "claim": "Rote Karten für Monzón und Dezotti, Buchwald deckte Maradona",
+   "url": "https://inside.fifa.com/news/1990-world-cup-a-magical-night-in-rome-2402993",
+   "found": "FIFA: Monzón und Dezotti flogen vom Platz (65. und 87.), Buchwald deckte Maradona fast das ganze Spiel, Brehme verwandelte in der 85. Minute."
   }
  ],
+ "no_facts": [
+  12
+ ],
  "script_by": "claude",
- "slot_key": "2026-12-23_1900"
+ "slot_key": "2026-12-24_1200"
 }

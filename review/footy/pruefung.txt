@@ -1,10 +1,10 @@
-Länge: 79.3 s
+Länge: 77.7 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. Deutschland führt zur Pause – und verliert trotzdem gegen Japan!
-2. 23. November 2022, ar-Rayyan: WM-Auftakt vor 42.608 Zuschauern. | Dreiundzwanzigster November zweitausendzweiundzwanzig, Ar-Rayyan: WM-Auftakt vor zweiundvierzigtausendsechshundertacht Zuschauern.
-3. Nach 8 Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits! | Nach acht Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits!
-4. 33. Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland. | Dreiunddreißigste Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.
+2. 23. November, ar-Rayyan: 42.608 Zuschauer beim WM-Auftakt. | Dreiundzwanzigster November, Ar-Rayyan: zweiundvierzigtausendsechshundertacht Zuschauer beim WM-Auftakt.
+3. Nach 8 Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits! | Nach acht Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits!
+4. 33. Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland. | Dreiunddreißigste Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.
 5. Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: 1:0. | Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: eins zu null.
 6. Doch dann wechselt Japan Asano und Dōan ein. | Doch dann wechselt Japan Asano und Doan ein.
 7. 75. Minute: Neuer pariert einen flachen Schuss von links, Dōan staubt ab – 1:1! | Fünfundsiebzigste Minute: Neuer pariert einen flachen Schuss von links, Doan staubt ab – eins zu eins!
@@ -16,4 +16,4 @@ SOLL (Segmente, Text im Bild | gesprochen):
 13. Die bitterste deutsche WM-Pleite? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Deutschland führt zur Pause und verliert trotzdem gegen Japan. 23. November 2020, Arayan, WM -Auftakt vor 42 .608 Zuschauern. Nach 8 Minuten jubelt Japan schon. Maeda verwandelt eine Flanke, doch abseits. 33. Minute. Japans Torwart, Gondar, Faul, David Raum, 11 Meter. Gündoan schießt in die Mitte, 1 -0 für Deutschland. Kurz vor der Pause trifft auch Hawarts wieder abseits. Halbzeit, 1 -0. Doch dann wechselt Japan, Asano und Dohan ein. 75. Minute. Neuer pariert einen flachen Schuss von links. Dohan staubt ab, 1 -1. 8 Minuten später, Asano auf rechts lässt Schlotterbeck stehen und trifft. 1 -2. Japan dreht das Spiel. 2 Joker, 2 Tore. Entstand, 1 -2. Spieler des Spiels, ausgerechnet Gondar, der den Elfmeter verursacht hatte. Für Deutschland die zweite Auftakt -Pleite in Folge, nach 2018. Immerhin, Götzes erstes WM -Spiel seit dem Finale 2014. Und am Ende, Japan wird Gruppensieger. Deutschland scheidet in der Gruppe aus. Die bitterste deutsche WM -Pleite? Schreib's in die Kommentare!
+Deutschland führt zur Pause und verliert trotzdem gegen Japan. 23. November, Arayan, 42 .608 Zuschauer beim WM auftagt. Nach 8 Minuten jubelt Japan, Maeda verwandelt eine Flanke, doch abseits! 33. Minute, Torwart, Gonda, V. Davidraum, 11 Meter! Gündoan schießt in die Mitte, 1 -0 für Deutschland. Kurz vor der Pause trifft auch Haarwärts, wieder abseits. Halbzeit, 1 -0. Doch dann wechselt Japan, Asano und Dohan ein. 75. Minute, neu appariert einen flachen Schuss von links. Dohan staubt ab, 1 -1. 8 Minuten später, Asano auf rechts, lässt Schlotterbeck stehen und trifft! 1 -2. Japan dreht das Spiel, 2 Joker, 2 Tore. Entstand, 1 -2. Spieler des Spiels, ausgerechnet Gonda, der den 11 Meter verursacht hatte. Für Deutschland die zweite Auftaktpleite in Folge, nach 2018. Immerhin, Götzes erstes WM -Spiel, weit den Finale 2014. Und am Ende? Japan wird Gruppensieger, Deutschland scheidet in der Gruppe aus. Die bitterste deutsche WM -Pleite? Schreibt's in die Kommentare.

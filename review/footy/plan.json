@@ -41,8 +41,8 @@
    }
   },
   {
-   "text": "23. November 2022, ar-Rayyan: WM-Auftakt vor 42.608 Zuschauern.",
-   "spoken": "Dreiundzwanzigster November zweitausendzweiundzwanzig, Ar-Rayyan: WM-Auftakt vor zweiundvierzigtausendsechshundertacht Zuschauern.",
+   "text": "23. November, ar-Rayyan: 42.608 Zuschauer beim WM-Auftakt.",
+   "spoken": "Dreiundzwanzigster November, Ar-Rayyan: zweiundvierzigtausendsechshundertacht Zuschauer beim WM-Auftakt.",
    "scene": {
     "type": "matchup",
     "competition": "WM 2022 · Gruppe E",
@@ -51,8 +51,8 @@
    }
   },
   {
-   "text": "Nach 8 Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits!",
-   "spoken": "Nach acht Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits!",
+   "text": "Nach 8 Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits!",
+   "spoken": "Nach acht Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits!",
    "scene": {
     "type": "big_stat",
     "team": "B",
@@ -61,8 +61,8 @@
    }
   },
   {
-   "text": "33. Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland.",
-   "spoken": "Dreiunddreißigste Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.",
+   "text": "33. Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland.",
+   "spoken": "Dreiunddreißigste Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.",
    "scene": {
     "type": "goal_replay",
     "pattern": "penalty",
@@ -193,9 +193,6 @@
       {
        "id": "shooter",
        "team": "att",
-       "name": null,
-       "num": null,
-       "role": null,
        "start": [
         -14,
         13
@@ -235,9 +232,6 @@
       {
        "id": "def1",
        "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
        "start": [
         -2,
         8
@@ -327,17 +321,17 @@
        "num": 18,
        "role": "scorer",
        "start": [
-        20,
+        14,
         34
        ],
        "moves": [
         [
-         16,
-         22,
+         12,
+         23,
          1.0
         ],
         [
-         11,
+         9,
          14,
          1.8
         ]
@@ -353,18 +347,18 @@
        "num": 23,
        "role": null,
        "start": [
-        18,
-        33
+        10,
+        37
        ],
        "moves": [
         [
-         15,
-         24,
+         9,
+         26,
          1.0
         ],
         [
-         12,
-         17,
+         6.5,
+         18,
          1.8
         ]
        ],
@@ -396,8 +390,8 @@
       {
        "by": "asano",
        "at": [
-        20,
-        33
+        13,
+        30
        ],
        "kind": "dribble",
        "height": "low"
@@ -405,7 +399,7 @@
       {
        "by": "asano",
        "at": [
-        11,
+        9,
         14
        ],
        "kind": "shot",

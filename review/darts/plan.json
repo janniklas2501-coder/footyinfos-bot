@@ -1,73 +1,73 @@
 {
- "topic": "Damon Heta: The Heat",
+ "topic": "Max Hopp: Der Maximiser",
  "mode": "preview",
- "title": "A nine-darter at the Worlds – and he still lost 😳",
- "caption": "A nine-darter – and still out 😳\nDamon Heta hit a nine-darter at the 2025 Worlds but lost 4-3 to Luke Woodhouse.\nComment 1 for Brisbane 2019 or 2 for World Cup 2022 👇",
- "hashtags": "#darts #damonheta #ninedarter #worldcupofdarts #pdc",
+ "title": "121 on the bull to win – then he did it AGAIN 🎯",
+ "caption": "Same checkout, two matches 🎯\nMax Hopp won the 2018 German Darts Open 8-7 with 121 on the bull – after a 121 bull finish in the semi too.\nComment 1 for the semi or 2 for the final 👇",
+ "hashtags": "#darts #maxhopp #germandartsopen #robcross #michaelsmith",
  "sources": [
-  "https://en.wikipedia.org/wiki/Damon_Heta"
+  "https://en.wikipedia.org/wiki/Max_Hopp"
  ],
  "segments": [
   {
-   "text": "A nine-darter at the Worlds – and he still lost.",
-   "spoken": "A nine-darter at the Worlds, and he still lost.",
+   "text": "121 on the bull. Twice. Back to back.",
+   "spoken": "One-twenty-one on the bull. Twice. Back to back.",
    "scene": {
     "type": "hook",
-    "top": "THE HEAT",
-    "big": "9-DART",
-    "line": "...AND HE STILL LOST",
-    "reveal_word": "lost"
+    "top": "MAX HOPP",
+    "big": "121",
+    "line": "ON THE BULL. TWICE.",
+    "reveal_word": "Twice"
    }
   },
   {
-   "text": "Damon Heta. 2019: a 250/1 outsider, he wins in Brisbane, 8-7 over Rob Cross.",
-   "spoken": "Damon Heta. Twenty nineteen: a two-fifty-to-one outsider, he wins in Brisbane, eight-seven over Rob Cross.",
+   "text": "2018 German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright.",
+   "spoken": "Twenty eighteen German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright.",
    "scene": {
     "type": "stat",
-    "top": "BRISBANE 2019",
-    "big": "250/1",
-    "small": "8-7 VS ROB CROSS"
+    "top": "GERMAN DARTS OPEN",
+    "big": "6-4",
+    "small": "VS PETER WRIGHT"
    }
   },
   {
-   "text": "2022: World Cup champion with Simon Whitlock – a first for Australia.",
-   "spoken": "Twenty twenty-two: World Cup champion with Simon Whitlock, a first for Australia.",
+   "text": "Semi-final: world champion Rob Cross. 4 match darts missed, then 121 on the bull – 7-6!",
+   "spoken": "Semi-final: world champion Rob Cross. Four match darts missed, then one-twenty-one on the bull, seven-six!",
    "scene": {
     "type": "stat",
-    "top": "WORLD CUP 2022",
-    "big": "3-1",
-    "small": "FINAL VS WALES"
+    "top": "SEMI-FINAL",
+    "big": "7-6",
+    "small": "VS ROB CROSS"
    }
   },
   {
-   "text": "Then the 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3.",
-   "spoken": "Then the twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.",
+   "text": "Final against Michael Smith: same 121, same route – 8-7!",
+   "spoken": "Final against Michael Smith: same one-twenty-one, same route, eight-seven!",
    "scene": {
     "type": "stat",
-    "top": "WORLDS 2025 ROUND 3",
-    "big": "4-3",
-    "small": "LOST TO LUKE WOODHOUSE"
+    "top": "FINAL",
+    "big": "8-7",
+    "small": "VS MICHAEL SMITH"
    }
   },
   {
-   "text": "Reward: a £60,000 bonus – he bought a Rolex.",
-   "spoken": "Reward: a sixty thousand pound bonus, he bought a Rolex.",
+   "text": "The first German to win on the PDC European Tour.",
+   "spoken": null,
    "scene": {
     "type": "stat",
-    "top": "NINE-DART BONUS",
-    "big": "£60,000",
-    "small": "HE BOUGHT A ROLEX"
+    "top": "HISTORY",
+    "big": "1st",
+    "small": "GERMAN EURO TOUR WINNER"
    }
   },
   {
-   "text": "Bigger moment: Brisbane or World Cup? Comment 1 or 2!",
-   "spoken": "Bigger moment: Brisbane or World Cup? Comment one or two!",
+   "text": "Better finish: the semi or the final? Comment 1 or 2!",
+   "spoken": "Better finish: the semi or the final? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Bigger moment?",
+    "question": "Better finish?",
     "options": [
-     "Brisbane 2019",
-     "World Cup 2022"
+     "Semi vs Cross",
+     "Final vs Smith"
     ]
    }
   }
@@ -76,11 +76,13 @@
   {
    "seg": [
     1,
-    "title"
+    3,
+    "title",
+    "caption"
    ],
-   "claim": "Nicknamed the Heat",
-   "quote": "Nicknamed \"the Heat\", he has been a PDC Tour Card holder since 2020.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+   "claim": "Semi-final vs reigning world champion Rob Cross won 7-6 after missing 4 match darts, with 121 on the bullseye",
+   "quote": "He then defeated the reigning world champion Rob Cross 7–6 in a last leg decider in the semi-finals. After missing 4 match darts to win 7–5, Hopp took out 121 on the bullseye.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
   },
   {
    "seg": [
@@ -89,90 +91,54 @@
     "title",
     "caption"
    ],
-   "claim": "Hit a nine-darter in his third-round match with Luke Woodhouse at the 2025 World Championship and lost 4-3",
-   "quote": "He then achieved the nine-darter in his third-round match with Luke Woodhouse, a contest Heta ultimately lost 4–3.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
-  },
-  {
-   "seg": [
-    4,
-    "caption"
-   ],
-   "claim": "This was at the 2025 World Championship, lost 3-4 to Woodhouse in the third round",
-   "quote": "2025: Third round (lost to Luke Woodhouse 3–4)",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "2019 Brisbane Darts Masters: beat Rob Cross 8-7 in the final",
-   "quote": "He won his maiden PDC title by defeating former world champion Rob Cross 8–7 in the final.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Entered the tournament as a 250/1 outsider",
-   "quote": "Heta's win was considered a shock upset as he entered the tournament as a 250/1 betting outsider",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+   "claim": "Final vs Michael Smith won 8-7, again 121 on the bullseye with the same route",
+   "quote": "Hopp won 8–7, again taking out 121 on the bullseye (with exactly the same route as in his semi-finals victory over Cross), to win the title.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
   },
   {
    "seg": [
     2,
-    6,
     "caption"
    ],
-   "claim": "Tournament was the 2019 Brisbane Darts Masters",
-   "quote": "Prior to turning professional in 2020, Heta won his first overall PDC title at the 2019 Brisbane Darts Masters as a regional qualifier.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+   "claim": "2018 German Darts Open, host nation qualifier",
+   "quote": "Hopp was one of four Host Nation Qualifiers for the 2018 German Darts Open.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
   },
   {
    "seg": [
-    3,
-    6,
-    "caption"
+    2
    ],
-   "claim": "Won the 2022 World Cup of Darts alongside Simon Whitlock",
-   "quote": "winning the 2022 edition of the tournament alongside teammate Simon Whitlock.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Beat Wales 3-1 in the final, Australia's first title",
-   "quote": "They defeated Wales (Gerwyn Price and Jonny Clayton) 3–1 in the final to claim the title for Australia for the first time",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+   "claim": "Beat defending champion Peter Wright 6-4",
+   "quote": "before defeating the defending champion and No. 2 seed Peter Wright, Benito van de Pas and Joe Cullen each 6–4.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
   },
   {
    "seg": [
     5
    ],
-   "claim": "£60,000 bonus for the nine-darter, bought a Rolex",
-   "quote": "Heta received a £60,000 bonus from tournament sponsor Paddy Power for hitting the nine-darter; he bought a Rolex watch upon the money entering his bank account.",
-   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+   "claim": "First German to win on the PDC European Tour",
+   "quote": "becoming the first German to win a Pro Tour event and the first to win on the PDC European Tour.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "2025 World Championship: Heta hit a nine-darter but lost 4-3 to Luke Woodhouse (third round, winner into last 16), £60,000 for the nine-darter",
-   "url": "https://www.skysports.com/darts/news/12288/13280538/world-darts-championship-stephen-bunting-cruises-into-fourth-round-after-damon-heta-hits-nine-darter-but-loses-to-luke-woodhouse",
-   "found": "Sky Sports: Heta hit a nine-darter in the second set, led 3-1 but lost 4-3 to Woodhouse, who goes into the last 16; Heta wins £60,000 for the nine-darter"
+   "claim": "2018 German Darts Open: Hopp beat Michael Smith 8-7 in the final with 121 on the bull; semi-final 7-6 over Rob Cross with 121 on the bullseye",
+   "url": "https://sportinglife.com/darts/news/hopp-lands-maiden-pdc-title/146354",
+   "found": "Sporting Life: Hopp 8-7 Smith in the final, won with a 121 finish on the bull; in the semi he took out 121 on the bullseye to beat Cross 7-6; results list Max Hopp 7-6 Rob Cross"
   },
   {
-   "claim": "2019 Brisbane Darts Masters final: Heta beat Rob Cross 8-7, 250/1 outsider",
-   "url": "https://www.sportinglife.com/darts/news/heta-completes-brisbane-fairytale/170054",
-   "found": "Sporting Life: Heta 8-7 Rob Cross in the final; Heta was 250/1 pre-tournament"
+   "claim": "First German European Tour winner; beat defending champion Peter Wright",
+   "url": "https://sportinglife.com/darts/news/hopp-lands-maiden-pdc-title/146354",
+   "found": "Sporting Life: he becomes the first German to win a European Tour title; he saw off defending champion Wright on Saturday"
   },
   {
-   "claim": "2022 World Cup of Darts: Australia (Whitlock/Heta) beat Wales 3-1, first title",
-   "url": "https://www.skysports.com/darts/news/12288/12636527/world-cup-of-darts-australia-upset-england-and-wales-to-win-maiden-title-in-frankfurt",
-   "found": "Sky Sports: Australia beat Wales (Price/Clayton) 3-1 in the final for their maiden World Cup title"
+   "claim": "Hopp beat Smith in the final after a 7-6 thriller against Cross, 121 to take the final decider",
+   "url": "https://www.skysports.com/darts/news/12288/11333558/max-hopp-beats-michael-smith-to-win-german-darts-open",
+   "found": "Sky Sports: Hopp beat Michael Smith to win the German Darts Open, 121 on the bull to take the deciding leg; earlier beat Cross 7-6 and the defending champion Wright"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-25_1100"
+ "slot_key": "2026-12-25_1800"
 }

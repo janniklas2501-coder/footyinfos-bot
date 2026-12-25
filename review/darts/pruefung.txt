@@ -1,12 +1,12 @@
-Länge: 34.5 s
+Länge: 35.8 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. A nine-darter at the Worlds – and he still lost. | A nine-darter at the Worlds, and he still lost.
-2. Damon Heta. 2019: a 250/1 outsider, he wins in Brisbane, 8-7 over Rob Cross. | Damon Heta. Twenty nineteen: a two-fifty-to-one outsider, he wins in Brisbane, eight-seven over Rob Cross.
-3. 2022: World Cup champion with Simon Whitlock – a first for Australia. | Twenty twenty-two: World Cup champion with Simon Whitlock, a first for Australia.
-4. Then the 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3. | Then the twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.
-5. Reward: a £60,000 bonus – he bought a Rolex. | Reward: a sixty thousand pound bonus, he bought a Rolex.
-6. Bigger moment: Brisbane or World Cup? Comment 1 or 2! | Bigger moment: Brisbane or World Cup? Comment one or two!
+1. 121 on the bull. Twice. Back to back. | One-twenty-one on the bull. Twice. Back to back.
+2. 2018 German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright. | Twenty eighteen German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright.
+3. Semi-final: world champion Rob Cross. 4 match darts missed, then 121 on the bull – 7-6! | Semi-final: world champion Rob Cross. Four match darts missed, then one-twenty-one on the bull, seven-six!
+4. Final against Michael Smith: same 121, same route – 8-7! | Final against Michael Smith: same one-twenty-one, same route, eight-seven!
+5. The first German to win on the PDC European Tour.
+6. Better finish: the semi or the final? Comment 1 or 2! | Better finish: the semi or the final? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-The 9 -dater at the Worlds and he's still lost! Damon Heater! 2019, a 2 -50 -1 outsider. He wins in Brisbane, 8 -7 over Rob Cross. 2022, World Cup champion with Simon Whitlock. A fast for Australia. Then the 2025 Worlds. Third round, a 9 -dater against Luke Woodhouse. Yet Heater lost 4 -3. Reward a £60 ,000 bonus. He bought a Rolex. Bigger moment. Brisbane or World Cup? Comment one or two.
+121 on the ball, twice, back to back. 2018 German Darts Open, Max Hop, a host nation qualifier, beats defending champion Peter Wright. Semi -final, world champion Rob Cross, four matchdarts missed. Then 121 on the ball, seven, six. Final against Michael Smith, same 121, same route, eight, seven. The first German to win on the PDC European Tour. Better finish, the semi or the final. Coming one or two.

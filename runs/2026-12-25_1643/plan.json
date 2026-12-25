@@ -1,0 +1,501 @@
+{
+ "topic": "EM-Viertelfinale 2024: Spanien – Deutschland 2:1 n.V. (Merino in der 119. Minute)",
+ "title": "Kopfball in der 119.! Spanien beendet Deutschlands Heim-EM 😱 #EM2024",
+ "caption": "Deutschland gleicht in der 89. aus – doch das Drama geht weiter 😳\nMerinos Vater jubelte 1991 im selben Stadion genauso.\nHätte es nach Cucurellas Handspiel Elfmeter geben müssen? 👇",
+ "hashtags": "#em2024 #spanien #deutschland #merino #wirtz #fussball",
+ "sources": [
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage",
+  "https://en.wikipedia.org/wiki/Mikel_Merino",
+  "https://en.wikipedia.org/wiki/Florian_Wirtz",
+  "https://en.wikipedia.org/wiki/Dani_Olmo"
+ ],
+ "teams": {
+  "A": {
+   "short": "ESP",
+   "name": "Spanien",
+   "color": "#FF0000",
+   "color2": null,
+   "shorts": "#004080",
+   "socks": "#FF0000",
+   "keeper": "#2E8B57"
+  },
+  "B": {
+   "short": "GER",
+   "name": "Deutschland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#555555"
+  }
+ },
+ "segments": [
+  {
+   "text": "In der 119. Minute beendet ein Kopfball Deutschlands Heim-EM!",
+   "spoken": "In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!",
+   "scene": {
+    "type": "hook",
+    "label": "EM-VIERTELFINALE",
+    "big": "2 : 1",
+    "line": "Spanien siegt n. V.",
+    "reveal_word": "Kopfball",
+    "icon": null
+   }
+  },
+  {
+   "text": "5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland.",
+   "spoken": "Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM 2024 · Viertelfinale",
+    "headline": "Stuttgart 2024",
+    "place": "Stuttgart Arena"
+   }
+  },
+  {
+   "text": "Für Toni Kroos ist es das letzte Profispiel seiner Karriere.",
+   "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "ABSCHIED",
+    "items": [
+     {
+      "big": "TONI KROOS",
+      "sub": "letztes Profispiel",
+      "cue": "Kroos"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
+   "spoken": "Schon nach acht Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "8'",
+    "small": "Olmo kommt für Pedri"
+   }
+  },
+  {
+   "text": "51. Minute: Ausgerechnet Olmo trifft – 1:0 für Spanien!",
+   "spoken": "Einundfünfzigste Minute: Ausgerechnet Olmo trifft – eins zu null für Spanien!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "51'",
+      "scorer": "Dani Olmo",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deutschland hat zur Pause Florian Wirtz für Leroy Sané gebracht.",
+   "spoken": "Deutschland hat zur Pause Florian Wirtz für Leroy Sanee gebracht.",
+   "scene": {
+    "type": "facts",
+    "title": "JOKER",
+    "items": [
+     {
+      "big": "WIRTZ",
+      "sub": "kommt für Sané (46')",
+      "cue": "Wirtz"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann, 89. Minute: Wirtz trifft zum 1:1! Verlängerung!",
+   "spoken": "Doch dann, neunundachtzigste Minute: Wirtz trifft zum eins zu eins! Verlängerung!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
+     {
+      "minute": "89'",
+      "scorer": "Florian Wirtz",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "106. Minute: Handspiel von Cucurella! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
+   "spoken": "Hundertsechste Minute: Handspiel von Kukurelja! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "HAND!",
+    "small": "106' – kein Elfmeter"
+   }
+  },
+  {
+   "text": "Im September 2024 urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
+   "spoken": "Im September zweitausendvierundzwanzig urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
+   "scene": {
+    "type": "facts",
+    "title": "UEFA-URTEIL",
+    "items": [
+     {
+      "big": "STRAFSTOSS",
+      "sub": "hätte es geben müssen",
+      "cue": "Strafstoß"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Und dann, 119. Minute: Olmo flankt, Merino steigt hoch – Kopfball – 2:1 für Spanien!",
+   "spoken": "Und dann, hundertneunzehnte Minute: Olmo flankt, Merino steigt hoch – Kopfball – zwei zu eins für Spanien!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Mikel Merino",
+     "num": 6
+    },
+    "assist": {
+     "name": "Dani Olmo",
+     "num": 10
+    },
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "119'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "Kopfball",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "olmo",
+       "team": "att",
+       "name": "Dani Olmo",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        22,
+        20
+       ],
+       "moves": [
+        [
+         20,
+         15,
+         0.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "merino",
+       "team": "att",
+       "name": "Mikel Merino",
+       "num": 6,
+       "role": "scorer",
+       "start": [
+        -2,
+        14
+       ],
+       "moves": [
+        [
+         1,
+         8,
+         1.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "start": [
+        0,
+        10
+       ],
+       "moves": [
+        [
+         1.5,
+         7,
+         1.2
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "def2",
+       "team": "def",
+       "start": [
+        -4,
+        7
+       ],
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0.5,
+        0.6
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "olmo",
+       "at": [
+        20,
+        15
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "merino",
+       "at": [
+        1,
+        8
+       ],
+       "kind": "header",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": -1.0,
+      "h": 1.7
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater 1991 für Osasuna, im selben Stadion!",
+   "spoken": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater neunzehnhunderteinundneunzig für Osasuna, im selben Stadion!",
+   "scene": {
+    "type": "facts",
+    "title": "WIE DER VATER",
+    "items": [
+     {
+      "big": "1991",
+      "sub": "gleicher Jubel, gleiches Stadion",
+      "cue": "1991"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Spanien zieht ins Halbfinale ein – und gewinnt später auch das Finale.",
+   "spoken": null,
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "EM-TITEL",
+    "sub": "Finale: 2:1 gegen England"
+   }
+  },
+  {
+   "text": "Hätte Deutschland mit diesem Elfmeter gewonnen? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "2:1 N. V.",
+    "line2": "MERINO 119'",
+    "question": "Mit Elfmeter gewonnen?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    2,
+    10
+   ],
+   "claim": "Merino köpft in der 119. Minute nach Flanke von Olmo das 2:1 gegen Deutschland im EM-Viertelfinale",
+   "quote": "In the quarter-final against Germany in Stuttgart, he scored a header from a cross by Dani Olmo in the 119th minute to secure his nation a spot in the semi-finals with a 2–1 win",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+  },
+  {
+   "seg": [
+    1,
+    2
+   ],
+   "claim": "Deutschland war Gastgeber (Heim-EM)",
+   "quote": "In the quarter-final match against hosts Germany, he was awarded player of the match",
+   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
+  },
+  {
+   "seg": [
+    1,
+    "title"
+   ],
+   "claim": "Endstand 2:1 n. V. für Spanien, Halbzeit 0:0, nach 90 Min 1:1",
+   "quote": "Spanien – Deutschland 2:1 n. V. (1:1, 0:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 2,
+   "claim": "5. Juli 2024 (Datum)",
+   "quote": "DATUM = 5. Juli 2024 um 18:00 Uhr MESZ | ZUSCHAUER = 54.000",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 3,
+   "claim": "Kroos' letztes Profispiel",
+   "quote": "This was German midfielder Toni Kroos' last professional football match, as he had announced that he would retire after the Euros.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 4,
+   "claim": "Pedri in der 8. Minute für Olmo ausgewechselt",
+   "quote": "Pedri (8. Dani Olmo)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 4,
+   "claim": "Pedri war verletzt",
+   "quote": "after replacing the injured Pedri early in the first half",
+   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Olmo 1:0 in der 51.",
+   "quote": "HEIM TORE = Tor 1:0 Olmo (51.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 6,
+   "claim": "Wirtz kam zur Halbzeit für Sané",
+   "quote": "In the quarter-final against Spain, Wirtz replaced Leroy Sané at half-time and scored an 89th-minute equalising goal which took the match to extra time.",
+   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+  },
+  {
+   "seg": 6,
+   "claim": "Wechsel in der 46. Minute",
+   "quote": "Leroy Sané (46. Florian Wirtz)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": [
+    7,
+    "caption"
+   ],
+   "claim": "Wirtz 1:1 in der 89., Verlängerung",
+   "quote": "GAST TORE = Tor 1:1 Wirtz (89.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 8,
+   "claim": "Handspiel Cucurella 106., Taylor kein Strafstoß, VAR griff nicht ein",
+   "quote": "einen Strafstoß zugunsten von Deutschland nach einem klaren Handspiel des Spaniers Marc Cucurella zu verweigern (106.). Auch der Videoschiedsrichter griff nicht ein.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 8,
+   "claim": "Schiedsrichter Anthony Taylor",
+   "quote": "Kontrovers diskutiert wurde die Entscheidung des Schiedsrichters Anthony Taylor in der Verlängerung",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": [
+    9,
+    "caption"
+   ],
+   "claim": "UEFA-Schiedsrichterkommission September 2024: Strafstoß hätte gegeben werden müssen",
+   "quote": "kam die UEFA-Schiedsrichterkommission im September 2024 zu dem Schluss, dass ein Strafstoß hätte verhängt werden müssen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 10,
+   "claim": "Merino 2:1 in der 119.",
+   "quote": "HEIM TORE = Tor 1:0 Olmo (51.) Tor 2:1 Merino (119.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 10,
+   "claim": "Rückennummern Merino 6, Olmo 10",
+   "quote": "FW 10 Dani Olmo subon 8",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 10,
+   "claim": "Rückennummer Merino 6",
+   "quote": "MF 6 Mikel Merino subon 80",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 10,
+   "claim": "Neuer Torwart mit Nummer 1",
+   "quote": "GK 1 Manuel Neuer",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": [
+    11,
+    "caption"
+   ],
+   "claim": "Jubel um die Eckfahne wie der Vater 1991 für Osasuna im selben Stadion",
+   "quote": "his celebration after the goal (running around the corner flag) mirrored that of his father after he had done the same for Osasuna in a UEFA Cup fixture at the same stadium in 1991",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+  },
+  {
+   "seg": 12,
+   "claim": "Spanien gewann das Finale gegen England 2:1",
+   "quote": "He also featured in Spain's win in the final where they defeated England 2–1",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+  },
+  {
+   "seg": 12,
+   "claim": "Finale Spanien – England 2:1",
+   "quote": "Finale Spanien – England 2:1 (0:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": "caption",
+   "claim": "Deutschland gleicht in der 89. aus, das Spiel geht in die Verlängerung",
+   "quote": "scored an 89th-minute equalising goal which took the match to extra time",
+   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+  }
+ ],
+ "crosscheck": [
+  {
+   "claim": "Endstand Spanien – Deutschland 2:1 n. V., EM-Viertelfinale 2024, Stuttgart, 54.000 Zuschauer",
+   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
+   "found": "ESPN-Spielbericht: Spain 2-1 Germany nach Verlängerung, MHPArena Stuttgart, 54.000 Zuschauer, Schiedsrichter Anthony Taylor, 5. Juli 2024."
+  },
+  {
+   "claim": "Torschützen: Olmo 51., Wirtz 89., Merino 119. (Kopfball nach Olmo-Flanke)",
+   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
+   "found": "ESPN: Olmo 51', Wirtz 89' (Ausgleich, erzwingt Verlängerung), Merino 119' per Kopf nach Flanke von Olmo."
+  },
+  {
+   "claim": "Wirtz 89., Merino 119. per Kopf, Cucurella-Handspiel 106. ohne Elfmeter",
+   "url": "https://www.dfb.de/news/detail/traum-geplatzt-dfb-team-unterliegt-spanien-262938/",
+   "found": "DFB: 1:1 durch Wirtz (89.), 1:2 durch Merinos Kopfball in der letzten Minute der Verlängerung (119.); Cucurella blockt Musialas Schuss mit der Hand (106.), kein Elfmeter. (DFB nennt für Olmos Tor die 52. Minute – daher Olmo-Minute mit ESPN und Wikipedia = 51. belegt.)"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-25_1900"
+}

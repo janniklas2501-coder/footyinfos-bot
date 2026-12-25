@@ -1,0 +1,144 @@
+{
+ "topic": "Max Hopp: Der Maximiser",
+ "mode": "preview",
+ "title": "121 on the bull to win – then he did it AGAIN 🎯",
+ "caption": "Same checkout, two matches 🎯\nMax Hopp won the 2018 German Darts Open 8-7 with 121 on the bull – after a 121 bull finish in the semi too.\nComment 1 for the semi or 2 for the final 👇",
+ "hashtags": "#darts #maxhopp #germandartsopen #robcross #michaelsmith",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Max_Hopp"
+ ],
+ "segments": [
+  {
+   "text": "121 on the bull. Twice. Back to back.",
+   "spoken": "One-twenty-one on the bull. Twice. Back to back.",
+   "scene": {
+    "type": "hook",
+    "top": "MAX HOPP",
+    "big": "121",
+    "line": "ON THE BULL. TWICE.",
+    "reveal_word": "Twice"
+   }
+  },
+  {
+   "text": "2018 German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright.",
+   "spoken": "Twenty eighteen German Darts Open: Max Hopp, a host nation qualifier, beats defending champion Peter Wright.",
+   "scene": {
+    "type": "stat",
+    "top": "GERMAN DARTS OPEN",
+    "big": "6-4",
+    "small": "VS PETER WRIGHT"
+   }
+  },
+  {
+   "text": "Semi-final: world champion Rob Cross. 4 match darts missed, then 121 on the bull – 7-6!",
+   "spoken": "Semi-final: world champion Rob Cross. Four match darts missed, then one-twenty-one on the bull, seven-six!",
+   "scene": {
+    "type": "stat",
+    "top": "SEMI-FINAL",
+    "big": "7-6",
+    "small": "VS ROB CROSS"
+   }
+  },
+  {
+   "text": "Final against Michael Smith: same 121, same route – 8-7!",
+   "spoken": "Final against Michael Smith: same one-twenty-one, same route, eight-seven!",
+   "scene": {
+    "type": "stat",
+    "top": "FINAL",
+    "big": "8-7",
+    "small": "VS MICHAEL SMITH"
+   }
+  },
+  {
+   "text": "The first German to win on the PDC European Tour.",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "HISTORY",
+    "big": "1st",
+    "small": "GERMAN EURO TOUR WINNER"
+   }
+  },
+  {
+   "text": "Better finish: the semi or the final? Comment 1 or 2!",
+   "spoken": "Better finish: the semi or the final? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Better finish?",
+    "options": [
+     "Semi vs Cross",
+     "Final vs Smith"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Semi-final vs reigning world champion Rob Cross won 7-6 after missing 4 match darts, with 121 on the bullseye",
+   "quote": "He then defeated the reigning world champion Rob Cross 7–6 in a last leg decider in the semi-finals. After missing 4 match darts to win 7–5, Hopp took out 121 on the bullseye.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
+  },
+  {
+   "seg": [
+    1,
+    4,
+    "title",
+    "caption"
+   ],
+   "claim": "Final vs Michael Smith won 8-7, again 121 on the bullseye with the same route",
+   "quote": "Hopp won 8–7, again taking out 121 on the bullseye (with exactly the same route as in his semi-finals victory over Cross), to win the title.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
+  },
+  {
+   "seg": [
+    2,
+    "caption"
+   ],
+   "claim": "2018 German Darts Open, host nation qualifier",
+   "quote": "Hopp was one of four Host Nation Qualifiers for the 2018 German Darts Open.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Beat defending champion Peter Wright 6-4",
+   "quote": "before defeating the defending champion and No. 2 seed Peter Wright, Benito van de Pas and Joe Cullen each 6–4.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "First German to win on the PDC European Tour",
+   "quote": "becoming the first German to win a Pro Tour event and the first to win on the PDC European Tour.",
+   "source": "https://en.wikipedia.org/wiki/Max_Hopp"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "2018 German Darts Open: Hopp beat Michael Smith 8-7 in the final with 121 on the bull; semi-final 7-6 over Rob Cross with 121 on the bullseye",
+   "url": "https://sportinglife.com/darts/news/hopp-lands-maiden-pdc-title/146354",
+   "found": "Sporting Life: Hopp 8-7 Smith in the final, won with a 121 finish on the bull; in the semi he took out 121 on the bullseye to beat Cross 7-6; results list Max Hopp 7-6 Rob Cross"
+  },
+  {
+   "claim": "First German European Tour winner; beat defending champion Peter Wright",
+   "url": "https://sportinglife.com/darts/news/hopp-lands-maiden-pdc-title/146354",
+   "found": "Sporting Life: he becomes the first German to win a European Tour title; he saw off defending champion Wright on Saturday"
+  },
+  {
+   "claim": "Hopp beat Smith in the final after a 7-6 thriller against Cross, 121 to take the final decider",
+   "url": "https://www.skysports.com/darts/news/12288/11333558/max-hopp-beats-michael-smith-to-win-german-darts-open",
+   "found": "Sky Sports: Hopp beat Michael Smith to win the German Darts Open, 121 on the bull to take the deciding leg; earlier beat Cross 7-6 and the defending champion Wright"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-25_1800"
+}

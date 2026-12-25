@@ -44,8 +44,8 @@
    }
   },
   {
-   "text": "5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland, vor 54.000 Zuschauern.",
-   "spoken": "Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland, vor vierundfünfzigtausend Zuschauern.",
+   "text": "5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland.",
+   "spoken": "Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland.",
    "scene": {
     "type": "matchup",
     "competition": "EM 2024 · Viertelfinale",
@@ -354,7 +354,7 @@
   },
   {
    "seg": 2,
-   "claim": "5. Juli 2024, Stuttgart, 54.000 Zuschauer",
+   "claim": "5. Juli 2024 (Datum)",
    "quote": "DATUM = 5. Juli 2024 um 18:00 Uhr MESZ | ZUSCHAUER = 54.000",
    "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
   },

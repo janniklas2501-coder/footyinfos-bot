@@ -1,4 +1,4 @@
-Länge: 78.2 s
+Länge: 68.3 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. In der 119. Minute beendet ein Kopfball Deutschlands Heim-EM! | In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!
@@ -9,11 +9,11 @@ SOLL (Segmente, Text im Bild | gesprochen):
 6. Deutschland hat zur Pause Florian Wirtz für Leroy Sané gebracht. | Deutschland hat zur Pause Florian Wirtz für Leroy Sanee gebracht.
 7. Doch dann, 89. Minute: Wirtz trifft zum 1:1! Verlängerung! | Doch dann, neunundachtzigste Minute: Wirtz trifft zum eins zu eins! Verlängerung!
 8. 106. Minute: Handspiel von Cucurella! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein. | Hundertsechste Minute: Handspiel von Kukurelja! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.
-9. Im September 2024 urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen. | Im September zweitausendvierundzwanzig urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen.
+9. Im September 2024 urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen. | Im September zweitausendvierundzwanzig urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.
 10. Und dann, 119. Minute: Olmo flankt, Merino steigt hoch – Kopfball – 2:1 für Spanien! | Und dann, hundertneunzehnte Minute: Olmo flankt, Merino steigt hoch – Kopfball – zwei zu eins für Spanien!
 11. Merino läuft jubelnd um die Eckfahne – genau wie sein Vater 1991 für Osasuna, im selben Stadion! | Merino läuft jubelnd um die Eckfahne – genau wie sein Vater neunzehnhunderteinundneunzig für Osasuna, im selben Stadion!
 12. Spanien zieht ins Halbfinale ein – und gewinnt später auch das Finale.
 13. Hätte Deutschland mit diesem Elfmeter gewonnen? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-In der 119. Minute beendet ein Kopfball Deutschlands Heim -EM. 5. Juli 2024. Stuttgart. Spanien gegen Gastgeber Deutschland. Für Tony Groß ist es das letzte Profispiel seiner Karriere. Schon nach 8 Minuten muss Petri verletzt raus. Für ihn kommt Dani Olmo. 51. Minute. Ausgerechnet Olmo trifft. 1 -0 für Spanien. Deutschland hat zur Pause Florian Wirz für Leroy Sané gebracht. Doch dann, 89. Minute. Wirz trifft zum 1 -1 Verlängerung. 106. Minute. Handspiel von Kukureya. Doch Schiedsrichter Taylor gibt keinen Elfmeter. Auch der Videochiedsrichter greift nicht ein. Im September 2024 urteilt die UEFA -Schiedsrichter -Kommission. Das hätte Strafstoß geben müssen. Und dann, 119. Minute. Olmo flankt. Merino steigt hoch. Kopfball. 2 -1 für Spanien. Merino läuft jubelnd um die Eckfahne. Genau wie sein Vater 1991 für Osasuna. Im selben Stadion. Spanien zieht ins Halbfinale ein und gewinnt später auch das Finale. Hätte Deutschland mit diesem Elfmeter gewonnen? Schreibt es in die Kommentare.
+In der 119. Minute beendet ein Kopfball Deutschlands Heim -EM. 5. Juli 2024, Stuttgart, Spanien gegen Gastgeber Deutschland. Für Toni Groß ist es das letzte Profispiel seiner Karriere. Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo. 51. Minute, ausgerechnet Olmo trifft, 1 -0 für Spanien. Deutschland hat zur Pause Florian Wirts für Leroy Saneh gebracht. Doch dann, 89. Minute, Wirts trifft zum 1 -1, Verlängerung. 106. Minute, Handspiel von Coquerelia. Doch Schiedsrichter Taylor gibt keinen Elfmeter. Auch der Videochiedsrichter greift nicht ein. Im September 2024 urteilt die UEFA -Kommission für Schiedsrichter, das hätte Strafstoß geben müssen. Und dann, 119. Minute, Olmo flangt. Merino steigt hoch, Kopfball, 2 -1 für Spanien. Merino läuft Jubeln um die Eckfahne, genau wie sein Vater 1991 für Usasuna, im selben Stadion. Spanien zieht ins Halbfinale ein und gewinnt später auch das Finale. Hätte Deutschland mit diesem Elfmeter gewonnen, schreit es in die Kommentare.

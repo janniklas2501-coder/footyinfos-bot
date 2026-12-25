@@ -1,186 +1,419 @@
 {
- "topic": "WM 2022: Argentinien – Saudi-Arabien 1:2 (die Riesen-Überraschung)",
- "title": "Messi verliert gegen Saudi-Arabien 😱 Die WM-Sensation von 2022",
- "caption": "Messi, Argentinien – und dann das 😱\nArgentinien trifft viermal, aber nur ein Tor zählt.\nGrößte WM-Überraschung aller Zeiten? 👇",
- "hashtags": "#wm2022 #argentinien #saudiarabien #messi #aldawsari #fussball",
+ "topic": "WM 2022: Deutschland – Japan 1:2",
+ "title": "Deutschland führt – und verliert gegen Japan 😱 Der WM-Schock 2022",
+ "caption": "Deutschland führt zur Pause – dann kommen Japans Joker 😳\nDer Spieler des Spiels hatte den Elfmeter verursacht.\nDie bitterste deutsche WM-Pleite? 👇",
+ "hashtags": "#wm2022 #deutschland #japan #asano #doan #fussball",
  "sources": [
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C",
-  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E",
+  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
  ],
  "teams": {
   "A": {
-   "short": "ARG",
-   "name": "Argentinien",
+   "short": "GER",
+   "name": "Deutschland",
    "color": "#FFFFFF",
    "color2": null,
    "shorts": "#000000",
-   "socks": "#000000",
+   "socks": "#FFFFFF",
    "keeper": "#808080"
   },
   "B": {
-   "short": "KSA",
-   "name": "Saudi-Arabien",
-   "color": "#015A55",
+   "short": "JPN",
+   "name": "Japan",
+   "color": "#1038C5",
    "color2": null,
    "shorts": "#FFFFFF",
-   "socks": "#FFFFFF",
-   "keeper": "#F2C200"
+   "socks": "#1038C5",
+   "keeper": "#808080"
   }
  },
  "segments": [
   {
-   "text": "Argentinien mit Messi verliert gegen Saudi-Arabien.",
+   "text": "Deutschland führt zur Pause – und verliert trotzdem gegen Japan!",
    "spoken": null,
    "scene": {
     "type": "hook",
-    "label": "WM 2022 · GRUPPE C",
+    "label": "WM 2022 · GRUPPE E",
     "big": "1 : 2",
-    "line": "Saudi-Arabien siegt!",
-    "reveal_word": "Saudi-Arabien",
+    "line": "Japan dreht das Spiel!",
+    "reveal_word": "verliert",
     "icon": null
    }
   },
   {
-   "text": "22. November 2022, Lusail: Argentiniens WM-Auftakt. 88.012 Zuschauer.",
-   "spoken": "Zweiundzwanzigster November zweitausendzweiundzwanzig, Lusail: Argentiniens WM-Auftakt. Achtundachtzigtausendzwölf Zuschauer.",
+   "text": "23. November 2022, ar-Rayyan: WM-Auftakt vor 42.608 Zuschauern.",
+   "spoken": "Dreiundzwanzigster November zweitausendzweiundzwanzig, Ar-Rayyan: WM-Auftakt vor zweiundvierzigtausendsechshundertacht Zuschauern.",
    "scene": {
     "type": "matchup",
-    "competition": "WM 2022 · Gruppe C",
-    "headline": "Lusail 2022",
-    "place": "Lusail Stadium"
+    "competition": "WM 2022 · Gruppe E",
+    "headline": "ar-Rayyan 2022",
+    "place": "Khalifa International Stadium"
    }
   },
   {
-   "text": "Argentinien ist seit 36 Spielen ungeschlagen – seit 2019!",
-   "spoken": "Argentinien ist seit sechsunddreißig Spielen ungeschlagen – seit zweitausendneunzehn!",
+   "text": "Nach 8 Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits!",
+   "spoken": "Nach acht Minuten jubelt Japan schon: Maeda verwandelt eine Flanke – doch Abseits!",
    "scene": {
     "type": "big_stat",
-    "team": "A",
-    "big": "36 SPIELE",
-    "small": "ungeschlagen seit 2019"
+    "team": "B",
+    "big": "ABSEITS!",
+    "small": "Maeda nach 8 Minuten"
    }
   },
   {
-   "text": "10. Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – 1:0.",
-   "spoken": "Zehnte Minute: Foul an Paredes, Elfmeter! Messi schiebt ihn flach ins linke Eck – eins zu null.",
+   "text": "33. Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland.",
+   "spoken": "Dreiunddreißigste Minute: Japans Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "İlkay Gündoğan",
+     "num": 21
+    },
+    "assist": null,
+    "keeper": "Shūichi Gonda",
+    "target": "center",
+    "minute": "33'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Mitte",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "guendogan",
+       "team": "att",
+       "name": "İlkay Gündoğan",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        0,
+        13
+       ],
+       "moves": [
+        [
+         0,
+         11.5,
+         0.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "gonda",
+       "team": "def",
+       "name": "Shūichi Gonda",
+       "num": 12,
+       "role": "keeper",
+       "start": [
+        0,
+        0.3
+       ],
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "guendogan",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 0.0,
+      "h": 0.6
+     },
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: 1:0.",
+   "spoken": "Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: eins zu null.",
    "scene": {
     "type": "big_stat",
     "team": "A",
     "big": "1 : 0",
-    "small": "Messi, Elfmeter 10'"
+    "small": "Halbzeit"
    }
   },
   {
-   "text": "Dann trifft Argentinien noch dreimal – alles knappes Abseits! Einmal Messi, zweimal Lautaro Martínez.",
-   "spoken": null,
+   "text": "Doch dann wechselt Japan Asano und Dōan ein.",
+   "spoken": "Doch dann wechselt Japan Asano und Doan ein.",
    "scene": {
     "type": "facts",
-    "title": "ABSEITS!",
+    "title": "JOKER",
     "items": [
      {
-      "big": "3 TORE",
-      "sub": "aberkannt – knappes Abseits",
-      "cue": "Abseits"
+      "big": "ASANO",
+      "sub": "eingewechselt 57'",
+      "cue": "Asano"
      },
      {
-      "big": "MESSI",
-      "sub": "einmal",
-      "cue": "Messi"
-     },
-     {
-      "big": "L. MARTÍNEZ",
-      "sub": "zweimal",
-      "cue": "zweimal"
+      "big": "DŌAN",
+      "sub": "eingewechselt 71'",
+      "cue": "Dōan"
      }
     ]
    }
   },
   {
-   "text": "Zur Pause nur 1:0. Doch dann, 48. Minute: Saleh Al-Shehri zieht flach ab, unten rechts – 1:1!",
-   "spoken": "Zur Pause nur eins zu null. Doch dann, achtundvierzigste Minute: Saleh Al-Schehri zieht flach ab, unten rechts – eins zu eins!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "1:0",
-    "goals": [
-     {
-      "minute": "48'",
-      "scorer": "Saleh Al-Shehri",
-      "team": "B"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Fünf Minuten später zirkelt Salem Al-Dawsari den Ball knapp im Strafraum ins rechte Eck – 1:2! Saudi-Arabien führt!",
-   "spoken": "Fünf Minuten später zirkelt Salem Al-Dausari den Ball knapp im Strafraum ins rechte Eck – eins zu zwei! Saudi-Arabien führt!",
+   "text": "75. Minute: Neuer pariert einen flachen Schuss von links, Dōan staubt ab – 1:1!",
+   "spoken": "Fünfundsiebzigste Minute: Neuer pariert einen flachen Schuss von links, Doan staubt ab – eins zu eins!",
    "scene": {
     "type": "goal_replay",
-    "pattern": "long_shot",
+    "pattern": "rebound",
     "team": "B",
     "side": "left",
     "scorer": {
-     "name": "Salem Al-Dawsari",
-     "num": 10
+     "name": "Ritsu Dōan",
+     "num": 8
     },
     "assist": null,
-    "keeper": "Emiliano Martínez",
-    "target": "top_right",
-    "minute": "53'",
-    "score_before": "1 : 1",
-    "score_after": "1 : 2",
-    "goal_word": "Eck",
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "75'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "staubt",
     "goal_text": "TOR!",
     "key": true,
     "play": {
      "actors": [
       {
-       "id": "dawsari",
+       "id": "shooter",
        "team": "att",
-       "name": "Salem Al-Dawsari",
-       "num": 10,
-       "role": "scorer",
+       "name": null,
+       "num": null,
+       "role": null,
        "start": [
-        -13,
-        17
+        -14,
+        13
        ],
        "moves": [
         [
          -11,
-         15.5,
-         0.8
+         10,
+         0.6
         ]
        ],
-       "foot": "right",
-       "skin": "tan",
+       "foot": "left",
+       "skin": "medium",
        "hair": "black"
       },
       {
-       "id": "emi",
-       "team": "def",
-       "name": "Emiliano Martínez",
-       "num": 23,
-       "role": "keeper",
+       "id": "doan",
+       "team": "att",
+       "name": "Ritsu Dōan",
+       "num": 8,
+       "role": "scorer",
        "start": [
-        -0.5,
-        0.5
+        3,
+        11
+       ],
+       "moves": [
+        [
+         1,
+         5,
+         1.0
+        ]
+       ],
+       "foot": "left",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "def1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -2,
+        8
        ],
        "skin": "light",
        "hair": "brown"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        -1,
+        0.5
+       ],
+       "skin": "light",
+       "hair": "blond"
       }
      ],
      "touches": [
       {
-       "by": "dawsari",
+       "by": "shooter",
        "at": [
         -11,
-        15.5
+        10
+       ],
+       "kind": "shot",
+       "height": "low"
+      },
+      {
+       "by": "neuer",
+       "at": [
+        -1.5,
+        1
+       ],
+       "kind": "save",
+       "height": "low"
+      },
+      {
+       "by": "doan",
+       "at": [
+        1,
+        5
+       ],
+       "kind": "rebound",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": 0.8,
+      "h": 0.5
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Acht Minuten später: Asano auf rechts, lässt Schlotterbeck stehen – und trifft! 1:2!",
+   "spoken": "Acht Minuten später: Asano auf rechts, lässt Schlotterbeck stehen – und trifft! Eins zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "solo_run",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Takuma Asano",
+     "num": 18
+    },
+    "assist": null,
+    "keeper": "Manuel Neuer",
+    "target": null,
+    "minute": "83'",
+    "score_before": "1 : 1",
+    "score_after": "1 : 2",
+    "goal_word": "trifft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "asano",
+       "team": "att",
+       "name": "Takuma Asano",
+       "num": 18,
+       "role": "scorer",
+       "start": [
+        20,
+        34
+       ],
+       "moves": [
+        [
+         16,
+         22,
+         1.0
+        ],
+        [
+         11,
+         14,
+         1.8
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "schlotterbeck",
+       "team": "def",
+       "name": "Nico Schlotterbeck",
+       "num": 23,
+       "role": null,
+       "start": [
+        18,
+        33
+       ],
+       "moves": [
+        [
+         15,
+         24,
+         1.0
+        ],
+        [
+         12,
+         17,
+         1.8
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "neuer",
+       "team": "def",
+       "name": "Manuel Neuer",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        1,
+        0.6
+       ],
+       "moves": [
+        [
+         2.5,
+         2,
+         1.8
+        ]
+       ],
+       "skin": "light",
+       "hair": "blond"
+      }
+     ],
+     "touches": [
+      {
+       "by": "asano",
+       "at": [
+        20,
+        33
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "asano",
+       "at": [
+        11,
+        14
        ],
        "kind": "shot",
        "height": "high"
       }
      ],
      "goal": {
-      "x": 3.0,
+      "x": 0.6,
       "h": 2.0
      },
      "result": "goal",
@@ -189,63 +422,64 @@
    }
   },
   {
-   "text": "Dann prallt Al-Shahrani mit dem eigenen Torwart Al-Owais zusammen. Fast 14 Minuten Nachspielzeit!",
-   "spoken": "Dann prallt Al-Schahrani mit dem eigenen Torwart Al-Owais zusammen. Fast vierzehn Minuten Nachspielzeit!",
+   "text": "Japan dreht das Spiel – zwei Joker, zwei Tore. Endstand 1:2!",
+   "spoken": "Japan dreht das Spiel – zwei Joker, zwei Tore. Endstand eins zu zwei!",
    "scene": {
-    "type": "big_stat",
+    "type": "fans",
     "team": "B",
-    "big": "FAST 14'",
-    "small": "Nachspielzeit"
+    "mood": "cheer",
+    "banner": "JAPAN SIEGT!",
+    "cue_word": "Endstand"
    }
   },
   {
-   "text": "Doch Saudi-Arabien hält durch! Al-Owais wird Spieler des Spiels.",
+   "text": "Spieler des Spiels: ausgerechnet Gonda, der den Elfmeter verursacht hatte.",
    "spoken": null,
    "scene": {
     "type": "big_stat",
     "team": "B",
-    "big": "AL-OWAIS",
+    "big": "GONDA",
     "small": "Spieler des Spiels"
    }
   },
   {
-   "text": "Laut Gracenote der überraschendste Sieg der WM-Geschichte. Und Argentiniens erste Auftaktpleite seit 1990.",
-   "spoken": "Laut Gracenote der überraschendste Sieg der WM-Geschichte. Und Argentiniens erste Auftaktpleite seit neunzehnhundertneunzig.",
+   "text": "Für Deutschland die zweite Auftaktpleite in Folge, nach 2018. Immerhin: Götzes erstes WM-Spiel seit dem Finale 2014.",
+   "spoken": "Für Deutschland die zweite Auftaktpleite in Folge, nach zweitausendachtzehn. Immerhin: Götzes erstes WM-Spiel seit dem Finale zweitausendvierzehn.",
    "scene": {
     "type": "facts",
-    "title": "HISTORISCH",
+    "title": "BITTER",
     "items": [
      {
-      "big": "GRACENOTE",
-      "sub": "„überraschendster“ WM-Sieg",
-      "cue": "Gracenote"
+      "big": "2. PLEITE",
+      "sub": "WM-Auftakt verloren – wie 2018",
+      "cue": "Auftaktpleite"
      },
      {
-      "big": "SEIT 1990",
-      "sub": "erste Auftaktpleite",
-      "cue": "Auftaktpleite"
+      "big": "GÖTZE",
+      "sub": "erstes WM-Spiel seit 2014",
+      "cue": "Götze"
      }
     ]
    }
   },
   {
-   "text": "Verrückt: Argentinien wird trotzdem Weltmeister – nach Spanien 2010 erst das zweite Team mit Auftaktniederlage.",
-   "spoken": "Verrückt: Argentinien wird trotzdem Weltmeister – nach Spanien zweitausendzehn erst das zweite Team mit Auftaktniederlage.",
+   "text": "Und am Ende? Japan wird Gruppensieger, Deutschland scheidet in der Gruppe aus.",
+   "spoken": null,
    "scene": {
-    "type": "trophy",
-    "team": "A",
-    "title": "WELTMEISTER",
-    "sub": "trotz Auftaktpleite"
+    "type": "big_stat",
+    "team": "B",
+    "big": "1. PLATZ",
+    "small": "Deutschland raus"
    }
   },
   {
-   "text": "Die größte WM-Überraschung aller Zeiten? Schreib's in die Kommentare!",
+   "text": "Die bitterste deutsche WM-Pleite? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "ARG 1 : 2 KSA",
+    "line1": "GER 1 : 2 JPN",
     "line2": "WM 2022",
-    "question": "Größte WM-Sensation?"
+    "question": "Bitterste WM-Pleite?"
    }
   }
  ],
@@ -255,170 +489,163 @@
     "title",
     1,
     "caption",
-    6,
-    9
+    9,
+    13
    ],
-   "claim": "Endstand 1:2, Halbzeit 1:0",
-   "quote": "Argentinien – Saudi-Arabien 1:2 (1:0)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+   "claim": "Endstand Deutschland – Japan 1:2, Halbzeit 1:0, WM 2022 Gruppe E",
+   "quote": "Deutschland – Japan 1:2 (1:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
   },
   {
    "seg": [
     1,
-    "title"
+    8,
+    9
    ],
-   "claim": "Saudi-Arabien siegt",
-   "quote": "Saudi Arabia's victory ended Argentina's 36-match unbeaten streak, dating back to 2019.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Japan gleicht aus und geht in Führung (dreht das Spiel)",
+   "quote": "In the 75th minute, Japan equalized through Ritsu Dōan",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
     2
    ],
-   "claim": "22. November 2022, Lusail, 1. Spieltag, 88.012 Zuschauer",
-   "quote": "SPIELTAG       = 1. Spieltag\n| ORT            = [[Lusail]] ([[Lusail Iconic Stadium]])\n| DATUM          = 22. November 2022 um 13:00 Uhr (11:00 Uhr [[Mitteleuropäische Zeit|MEZ]])\n| ZUSCHAUER      = 88.012",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+   "claim": "23. November 2022, ar-Rayyan, Khalifa International Stadium, 1. Spieltag, 42.608 Zuschauer",
+   "quote": "SPIELTAG       = 1. Spieltag\n| ORT            = [[ar-Rayyan]] ([[Khalifa International Stadium]])\n| DATUM          = 23. November 2022 um 16:00 Uhr (14:00 Uhr [[Mitteleuropäische Zeit|MEZ]])\n| ZUSCHAUER      = 42.608",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
   },
   {
    "seg": [
-    3,
-    10
+    3
    ],
-   "claim": "36 Spiele ungeschlagen seit 2019",
-   "quote": "Saudi Arabia's victory ended Argentina's 36-match unbeaten streak, dating back to 2019.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Maeda trifft nach 8 Minuten nach Flanke, Abseits",
+   "quote": "Japan's Daizen Maeda would convert a cross into the net 8 minutes in, but the goal was ruled out for offside.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
     4
    ],
-   "claim": "10. Minute Elfmeter Messi nach Foul an Paredes, ins linke Eck",
-   "quote": "Argentina took the lead in the 10th minute with a penalty from Lionel Messi, awarded for a foul on Leandro Paredes, which he rolled into the left corner.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "33. Minute Elfmeter nach Foul von Gonda an Raum, Gündoğan in die Mitte, 1:0",
+   "quote": "In the 33rd minute, Germany was awarded a penalty when Japanese goalkeeper Shūichi Gonda fouled David Raum inside the area.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
-    8,
+    4
+   ],
+   "claim": "Gündoğan schießt in die Mitte",
+   "quote": "İlkay Gündoğan converted the penalty via a shot down the middle of the net, with the goalkeeper diving to the right.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Gündoğan Nr. 21, Gonda Nr. 12",
+   "quote": "|CM ||'''21'''||[[İlkay Gündoğan]] || || {{suboff|67}}",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Havertz trifft kurz vor der Pause, Abseits; Halbzeit 1:0",
+   "quote": "Germany would have the ball in the net again just before half-time through Kai Havertz, but the goal was then once again disallowed for offside.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  },
+  {
+   "seg": [
+    6,
     9
    ],
-   "claim": "Al-Owais Torwart Nr. 21",
-   "quote": "|GK ||'''21'''||[[Mohammed Al-Owais]]",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    5,
-    "caption"
-   ],
-   "claim": "drei aberkannte Tore wegen Abseits: Messi 1x, Lautaro 2x",
-   "quote": "Argentina would have three further first-half goals ruled out for marginal offsides, once from Messi and twice from Lautaro Martínez.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Al-Shehri 48. Minute flach ins rechte Eck",
-   "quote": "with Saleh Al-Shehri converting a low shot into the net's right corner in the 48th minute.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Asano in der 57., Dōan in der 71. Minute eingewechselt",
+   "quote": "[[Ao Tanaka]] (71. [[Ritsu Dōan]]) – [[Jun’ya Itō]], [[Daichi Kamada]], [[Takefusa Kubo]] (46. [[Takehiro Tomiyasu]]) – [[Daizen Maeda]] (57. [[Takuma Asano]])",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Al-Dawsari fünf Minuten später aus knapp im Strafraum ins rechte Eck",
-   "quote": "Saudi Arabia then took the lead five minutes later when Salem Al-Dawsari curled the ball into the right corner of the net from just inside the penalty area.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "75. Minute: Neuer pariert flachen Schuss von links, Dōan verwertet den Abpraller, 1:1",
+   "quote": "In the 75th minute, Japan equalized through Ritsu Dōan, after he finished a rebound into the net following goalkeeper Manuel Neuer's save from a low shot from the left.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Torminute 53, Spielstand 1:2",
-   "quote": "{{Tor}} 1:2 al-Dawsari (53.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+   "claim": "Dōan Nr. 8, Neuer Nr. 1",
+   "quote": "|MF ||'''8''' ||[[Ritsu Dōan]] || || {{subon|71}}",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
-    7
+    8
    ],
-   "claim": "Al-Dawsari Nr. 10",
-   "quote": "|LM ||'''10'''||[[Salem Al-Dawsari]]",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Acht Minuten später: Asano auf rechts, enteilt Schlotterbeck, Richtung Strafraum, Tor zum 1:2 (83.)",
+   "quote": "Japan went in front eight minutes later, when Takuma Asano received the ball down the right wing before pulling away from defender Nico Schlotterbeck towards the penalty area",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   },
   {
    "seg": [
-    7
+    8
    ],
-   "claim": "Emiliano Martínez Nr. 23 im Tor",
-   "quote": "|GK ||'''23'''||[[Emiliano Martínez]]",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    8,
-    9
-   ],
-   "claim": "fast 14 Minuten Nachspielzeit nach Zusammenprall Al-Shahrani/Al-Owais, Sieg über die Zeit",
-   "quote": "Following nearly fourteen minutes of stoppage time caused by a delay in the match due to Saudi defender Yasser Al-Shahrani colliding with his own goalkeeper Mohammed Al-Owais, Saudi Arabia managed to see out the victory.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Al-Owais Spieler des Spiels",
-   "quote": "PLAYER OF THE MATCH = Mohammed al-Owais (Saudi-Arabien)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_C"
+   "claim": "Asano Nr. 18, Schlotterbeck Nr. 23, Tor 83. Minute",
+   "quote": "{{Tor}} 1:1 Dōan (75.)<br />{{Tor}} 1:2 Asano (83.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
   },
   {
    "seg": [
     10,
     "caption"
    ],
-   "claim": "Gracenote: überraschendster Sieg der WM-Geschichte",
-   "quote": "According to Gracenote, the win was the \"most surprising\" in World Cup history, with many calling it one of the biggest World Cup upsets of all time.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "erste Auftaktniederlage seit 1990",
-   "quote": "This was also the first World Cup since 1990 in which Argentina lost their opening match.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Gonda Spieler des Spiels",
+   "quote": "PLAYER OF THE MATCH = Shūichi Gonda (Japan)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Argentinien Weltmeister, zweites Team nach Spanien 2010 trotz Auftaktniederlage",
-   "quote": "Following their eventual victory in the final, Argentina became just the second side to win the tournament despite losing their first game; Spain did the same in 2010",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_C"
+   "claim": "Zweite Auftaktniederlage in Folge nach Mexiko 2018",
+   "quote": "The result marked the second consecutive occasion that Germany lost their opening World Cup match, after a 1–0 defeat to Mexico in 2018.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Götze erstes WM-Spiel seit Finale 2014",
+   "quote": "the contest also saw the return of Mario Götze in a World Cup match, his first since scoring the decisive goal in extra time of the 2014 final against Argentina.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Japan Gruppensieger, Deutschland ausgeschieden",
+   "quote": "Japan won 2–1 to top Group E ahead of Spain and Germany, the latter being eliminated.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Endstand Argentinien 1:2 Saudi-Arabien, WM 2022 Gruppe C",
-   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
-   "found": "Sky Sports: Argentinien verliert 1:2 gegen Saudi-Arabien im Lusail-Stadion, Gruppe C."
+   "claim": "Endstand Deutschland 1:2 Japan (Halbzeit 1:0), WM 2022 Gruppe E, 23.11.2022, Khalifa International Stadium, 42.608 Zuschauer",
+   "url": "https://datencenter.dfb.de/en/data-center/fifa-world-cup/2022-in-qatar/group-e/2337960",
+   "found": "DFB-Datencenter: Deutschland – Japan 1:2 (1:0) am 23.11.2022 im Khalifa International Stadium, 42.608 Zuschauer."
   },
   {
-   "claim": "Torschützen und Minuten: Messi 10. (Elfmeter), Al-Shehri 48., Al-Dawsari 53.",
-   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
-   "found": "Sky Sports: Messi verwandelt Elfmeter (10.) nach Trikotziehen an Paredes, Al-Shehri trifft flach ins Eck (48.), Al-Dawsari zirkelt mit rechts ins lange Eck (53.)."
+   "claim": "Torschützen: Gündoğan 33. (Elfmeter), Dōan 75., Asano 83.",
+   "url": "https://datencenter.dfb.de/en/data-center/fifa-world-cup/2022-in-qatar/group-e/2337960",
+   "found": "DFB-Datencenter: Gündoğan per Elfmeter 33., Dōan 75., Asano 83.; Rückennummern Gündoğan 21, Gonda 12, Neuer 1, Schlotterbeck 23."
   },
   {
-   "claim": "Torecken: Messi mit links unten links, Al-Shehri unten rechts, Al-Dawsari mit rechts von links im Strafraum oben rechts",
-   "url": "https://global.espn.com/soccer/commentary/_/gameId/633794",
-   "found": "ESPN-Liveticker: Messi verwandelt mit links ins untere linke Eck; Al Shehri mit links von der linken Strafraumseite ins untere rechte Eck; Al Dawsari mit rechts von der linken Strafraumseite ins obere rechte Eck."
-  },
-  {
-   "claim": "Drei aberkannte Abseitstore, 36 Spiele ungeschlagen beendet",
-   "url": "https://www.skysports.com/amp/football/news/11095/12752965/world-cup-2022-argentina-1-2-saudi-arabia-salem-al-dawsari-scores-winner-as-lionel-messi-penalty-is-cancelled-out-by-famous-second-half-comeback",
-   "found": "Sky Sports: drei Argentinien-Tore in der 1. Halbzeit wegen Abseits aberkannt (Messi 22., Lautaro Martínez 27. und 35.); Serie von 36 ungeschlagenen Spielen endet."
+   "claim": "Elfmeter nach Foul Gonda an Raum; Dōan staubt nach Neuer-Parade ab; Asano läuft Schlotterbeck davon; Maeda (früh) und Havertz (vor der Pause) Abseitstore",
+   "url": "https://www.skysports.com/football/germany-vs-japan/report/462968",
+   "found": "Sky Sports: Gonda bringt Raum zu Fall, Gündoğan verwandelt (33.); Dōan verwertet den Abpraller, nachdem Neuer einen Ball pariert hat (75.); Asano setzt sich auf rechts gegen Schlotterbeck durch und trifft (83.); Maeda früh und Havertz in der Nachspielzeit der 1. Halbzeit wegen Abseits aberkannt."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-24_1900"
+ "slot_key": "2026-12-25_1200"
 }

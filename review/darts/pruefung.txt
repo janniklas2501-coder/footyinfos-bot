@@ -1,12 +1,12 @@
-Länge: 35.4 s
+Länge: 34.3 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Two majors – then an Ally Pally no-show. | Two majors, then an Ally Pally no-show.
-2. Dimitri Van den Bergh. 2020: World Matchplay champion on debut, 18-10 over Gary Anderson. | Dimitri Van den Bergh. Twenty twenty: World Matchplay champion on debut, eighteen-ten over Gary Anderson.
-3. 2023: first Belgian in a PDC World Championship semi-final. | Twenty twenty-three: first Belgian in a PDC World Championship semi-final.
-4. 2024: UK Open, 11-10 over world champion Luke Humphries in a deciding leg. | Twenty twenty-four: UK Open, eleven-ten over world champion Luke Humphries in a deciding leg.
-5. Then his form slumped: first Ally Pally no-show since 2015. | Then his form slumped: first Ally Pally no-show since twenty fifteen.
-6. Bigger win: Matchplay 2020 or UK Open 2024? Comment 1 or 2! | Bigger win: Matchplay twenty twenty or UK Open twenty twenty-four? Comment one or two!
+1. A nine-darter at the Worlds – and he still lost. | A nine-darter at the Worlds, and he still lost.
+2. Damon Heta. 2019: a 250/1 outsider, he wins in Brisbane, 8-7 over Rob Cross. | Damon Heta. Twenty nineteen: a two-fifty-to-one outsider, he wins in Brisbane, eight-seven over Rob Cross.
+3. 2022: World Cup champion with Simon Whitlock – a first for Australia. | Twenty twenty-two: World Cup champion with Simon Whitlock, a first for Australia.
+4. 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3. | Twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.
+5. Reward: a £60,000 bonus – he bought a Rolex. | Reward: a sixty thousand pound bonus, he bought a Rolex.
+6. Bigger moment: Brisbane or the World Cup? Comment 1 or 2! | Bigger moment: Brisbane or the World Cup? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Two majors, then an Ali Pali no -show. Dimitri Vandenberg, 2020 world match -play champion on debut, 18 -10 over Gary Anderson, 2023 first Belgian in a PDC World Championship semi -final, 2024 UK Open, 11 -10 over world champion Luc Humphries in a deciding leg, then his form slumped, first Ali Pali no -show since 2015, bigger win, match -play 2020 or UK Open 2024. Comment one or two.
+A 9 -dater at the Worlds and he still lost! Damon Heta! 2019, a 250 -to -1 outsider. He wins in Brisbane, 8 -7 over Rob Cross. 2022, World Cup champion with Simon Whitlock. A first for Australia. 2022 Worlds, third round. A 9 -dater against Luke Woodhouse. Yet Heta lost 4 -3. Reward a £60 ,000 bonus. He bought a Rolex. Bigger moment, Brisbane or the World Cup. Comment one or two.

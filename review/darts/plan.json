@@ -1,73 +1,73 @@
 {
- "topic": "Dimitri Van den Bergh: The DreamMaker",
+ "topic": "Damon Heta: The Heat",
  "mode": "preview",
- "title": "From World Matchplay champion to Ally Pally no-show 🎯",
- "caption": "Two majors – and then this 😳\nVan den Bergh beat Gary Anderson 18-10 in the 2020 World Matchplay final.\nComment 1 for Matchplay 2020 or 2 for UK Open 2024 👇",
- "hashtags": "#darts #dimitrivandenbergh #worldmatchplay #ukopen #pdc",
+ "title": "A nine-darter at the Worlds – and he still lost 😳",
+ "caption": "A nine-darter – and still out 😳\nDamon Heta hit a nine-darter at the 2025 Worlds but lost 4-3 to Luke Woodhouse.\nComment 1 for Brisbane 2019 or 2 for World Cup 2022 👇",
+ "hashtags": "#darts #damonheta #ninedarter #worldcupofdarts #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+  "https://en.wikipedia.org/wiki/Damon_Heta"
  ],
  "segments": [
   {
-   "text": "Two majors – then an Ally Pally no-show.",
-   "spoken": "Two majors, then an Ally Pally no-show.",
+   "text": "A nine-darter at the Worlds – and he still lost.",
+   "spoken": "A nine-darter at the Worlds, and he still lost.",
    "scene": {
     "type": "hook",
-    "top": "THE DREAMMAKER",
-    "big": "2",
-    "line": "MAJOR TITLES",
-    "reveal_word": "majors"
+    "top": "THE HEAT",
+    "big": "9-DART",
+    "line": "...AND HE STILL LOST",
+    "reveal_word": "lost"
    }
   },
   {
-   "text": "Dimitri Van den Bergh. 2020: World Matchplay champion on debut, 18-10 over Gary Anderson.",
-   "spoken": "Dimitri Van den Bergh. Twenty twenty: World Matchplay champion on debut, eighteen-ten over Gary Anderson.",
+   "text": "Damon Heta. 2019: a 250/1 outsider, he wins in Brisbane, 8-7 over Rob Cross.",
+   "spoken": "Damon Heta. Twenty nineteen: a two-fifty-to-one outsider, he wins in Brisbane, eight-seven over Rob Cross.",
    "scene": {
     "type": "stat",
-    "top": "WORLD MATCHPLAY 2020",
-    "big": "18-10",
-    "small": "FINAL VS GARY ANDERSON"
+    "top": "BRISBANE 2019",
+    "big": "250/1",
+    "small": "8-7 VS ROB CROSS"
    }
   },
   {
-   "text": "2023: first Belgian in a PDC World Championship semi-final.",
-   "spoken": "Twenty twenty-three: first Belgian in a PDC World Championship semi-final.",
+   "text": "2022: World Cup champion with Simon Whitlock – a first for Australia.",
+   "spoken": "Twenty twenty-two: World Cup champion with Simon Whitlock, a first for Australia.",
    "scene": {
     "type": "stat",
-    "top": "WORLDS 2023",
-    "big": "LAST 4",
-    "small": "FIRST BELGIAN"
+    "top": "WORLD CUP 2022",
+    "big": "3-1",
+    "small": "FINAL VS WALES"
    }
   },
   {
-   "text": "2024: UK Open, 11-10 over world champion Luke Humphries in a deciding leg.",
-   "spoken": "Twenty twenty-four: UK Open, eleven-ten over world champion Luke Humphries in a deciding leg.",
+   "text": "2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3.",
+   "spoken": "Twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.",
    "scene": {
     "type": "stat",
-    "top": "UK OPEN FINAL 2024",
-    "big": "11-10",
-    "small": "VS LUKE HUMPHRIES"
+    "top": "WORLDS 2025 ROUND 3",
+    "big": "4-3",
+    "small": "LOST TO LUKE WOODHOUSE"
    }
   },
   {
-   "text": "Then his form slumped: first Ally Pally no-show since 2015.",
-   "spoken": "Then his form slumped: first Ally Pally no-show since twenty fifteen.",
+   "text": "Reward: a £60,000 bonus – he bought a Rolex.",
+   "spoken": "Reward: a sixty thousand pound bonus, he bought a Rolex.",
    "scene": {
     "type": "stat",
-    "top": "ALLY PALLY",
-    "big": "NO-SHOW",
-    "small": "FIRST SINCE 2015"
+    "top": "NINE-DART BONUS",
+    "big": "£60,000",
+    "small": "HE BOUGHT A ROLEX"
    }
   },
   {
-   "text": "Bigger win: Matchplay 2020 or UK Open 2024? Comment 1 or 2!",
-   "spoken": "Bigger win: Matchplay twenty twenty or UK Open twenty twenty-four? Comment one or two!",
+   "text": "Bigger moment: Brisbane or the World Cup? Comment 1 or 2!",
+   "spoken": "Bigger moment: Brisbane or the World Cup? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Bigger win?",
+    "question": "Bigger moment?",
     "options": [
-     "Matchplay 2020",
-     "UK Open 2024"
+     "Brisbane 2019",
+     "World Cup 2022"
     ]
    }
   }
@@ -76,102 +76,103 @@
   {
    "seg": [
     1,
-    "title",
-    "caption"
+    "title"
    ],
-   "claim": "Nicknamed the Dreammaker, he has won two PDC major titles, the World Matchplay and the UK Open",
-   "quote": "Nicknamed \"the Dreammaker\", Van den Bergh has won two PDC major titles – the World Matchplay and the UK Open.",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "Nicknamed the Heat",
+   "quote": "Nicknamed \"the Heat\", he has been a PDC Tour Card holder since 2020.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   },
   {
    "seg": [
     1,
-    5,
-    "title"
+    4,
+    "title",
+    "caption"
    ],
-   "claim": "His form slumped; he did not try to qualify, first no-show at Alexandra Palace since 2015",
-   "quote": "He did not attempt to qualify for the World Championship via the Tour Card Holder qualifier, confirming his first no-show at Alexandra Palace since 2015",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "Hit a nine-darter in his third-round match with Luke Woodhouse at the 2025 World Championship and lost 4-3",
+   "quote": "He then achieved the nine-darter in his third-round match with Luke Woodhouse, a contest Heta ultimately lost 4–3.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   },
   {
    "seg": [
-    5
+    4,
+    "caption"
    ],
-   "claim": "His form slumped",
-   "quote": "Van den Bergh's form slumped even further as he only managed to win £20,750 over the course of the year",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
-  },
-  {
-   "seg": [
-    2,
-    "caption",
-    "title"
-   ],
-   "claim": "Beat Gary Anderson 18-10 in the 2020 World Matchplay final",
-   "quote": "He defeated Gary Anderson 18–10 in the 2020 World Matchplay final, and defeated Luke Humphries 11–10 in the 2024 UK Open final.",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "This was at the 2025 World Championship, lost 3-4 to Woodhouse in the third round",
+   "quote": "2025: Third round (lost to Luke Woodhouse 3–4)",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   },
   {
    "seg": [
     2
    ],
-   "claim": "Won the 2020 World Matchplay on his debut",
-   "quote": "Van den Bergh pulled off the biggest achievement of his career by winning the 2020 World Matchplay on his debut",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "2019 Brisbane Darts Masters: beat Rob Cross 8-7 in the final",
+   "quote": "He won his maiden PDC title by defeating former world champion Rob Cross 8–7 in the final.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   },
   {
    "seg": [
-    3
+    2
    ],
-   "claim": "2023: first Belgian to reach a PDC World Championship semi-final",
-   "quote": "as a result became the first Belgian player to reach the semi-finals of a PDC World Championship",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "Entered the tournament as a 250/1 outsider",
+   "quote": "Heta's win was considered a shock upset as he entered the tournament as a 250/1 betting outsider",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   },
   {
    "seg": [
-    3
-   ],
-   "claim": "Semi-final was at the 2023 World Championship",
-   "quote": "He is a one-time World Championship semi-finalist, reaching the last four at the 2023 PDC World Championship.",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "Won 2024 UK Open beating world champion Luke Humphries in a deciding leg in the final",
-   "quote": "Van den Bergh won his second major title at the 2024 UK Open, beating World Champion Luke Humphries in a deciding leg in the final.",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
-  },
-  {
-   "seg": [
-    4,
+    2,
     6,
     "caption"
    ],
-   "claim": "UK Open 2024 final score 11-10 vs Humphries",
-   "quote": "and defeated Luke Humphries 11–10 in the 2024 UK Open final.",
-   "source": "https://en.wikipedia.org/wiki/Dimitri_Van_den_Bergh"
+   "claim": "Tournament was the 2019 Brisbane Darts Masters",
+   "quote": "Prior to turning professional in 2020, Heta won his first overall PDC title at the 2019 Brisbane Darts Masters as a regional qualifier.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+  },
+  {
+   "seg": [
+    3,
+    6,
+    "caption"
+   ],
+   "claim": "Won the 2022 World Cup of Darts alongside Simon Whitlock",
+   "quote": "winning the 2022 edition of the tournament alongside teammate Simon Whitlock.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Beat Wales 3-1 in the final, Australia's first title",
+   "quote": "They defeated Wales (Gerwyn Price and Jonny Clayton) 3–1 in the final to claim the title for Australia for the first time",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "£60,000 bonus for the nine-darter, bought a Rolex",
+   "quote": "Heta received a £60,000 bonus from tournament sponsor Paddy Power for hitting the nine-darter; he bought a Rolex watch upon the money entering his bank account.",
+   "source": "https://en.wikipedia.org/wiki/Damon_Heta"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "2020 World Matchplay final: Van den Bergh beat Gary Anderson 18-10, on his debut",
-   "url": "https://www.skysports.com/darts/news/12288/12036932/world-matchplay-dimitri-van-den-bergh-stuns-gary-anderson-in-final",
-   "found": "Sky Sports: Van den Bergh won the final 18-10 against Gary Anderson and won the World Matchplay on his debut"
+   "claim": "2025 World Championship: Heta hit a nine-darter but lost 4-3 to Luke Woodhouse (third round, winner into last 16), £60,000 for the nine-darter",
+   "url": "https://www.skysports.com/darts/news/12288/13280538/world-darts-championship-stephen-bunting-cruises-into-fourth-round-after-damon-heta-hits-nine-darter-but-loses-to-luke-woodhouse",
+   "found": "Sky Sports: Heta hit a nine-darter in the second set, led 3-1 but lost 4-3 to Woodhouse, who goes into the last 16; Heta wins £60,000 for the nine-darter"
   },
   {
-   "claim": "2024 UK Open final: 11-10 over reigning world champion Luke Humphries in a last-leg decider, his second major",
-   "url": "https://www.skysports.com/darts/news/12288/13086861/van-den-bergh-pips-humphries-in-last-leg-epic-to-win-uk-open",
-   "found": "Sky Sports: 11-10 win in a last-leg decider against reigning world champion Humphries, his second PDC major"
+   "claim": "2019 Brisbane Darts Masters final: Heta beat Rob Cross 8-7, 250/1 outsider",
+   "url": "https://www.sportinglife.com/darts/news/heta-completes-brisbane-fairytale/170054",
+   "found": "Sporting Life: Heta 8-7 Rob Cross in the final; Heta was 250/1 pre-tournament"
   },
   {
-   "claim": "Misses the 2027 World Championship, first time since 2015",
-   "url": "https://au.news.yahoo.com/notable-players-not-2027-pdc-151113448.html",
-   "found": "Yahoo (4 Dec 2026): he did not qualify for the 2027 WC, first time he has not qualified since 2015; DartsNews (17 Dec 2026) confirms he played every Worlds since 2016 and that run has ended"
+   "claim": "2022 World Cup of Darts: Australia (Whitlock/Heta) beat Wales 3-1, first title",
+   "url": "https://www.skysports.com/darts/news/12288/12636527/world-cup-of-darts-australia-upset-england-and-wales-to-win-maiden-title-in-frankfurt",
+   "found": "Sky Sports: Australia beat Wales (Price/Clayton) 3-1 in the final for their maiden World Cup title"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-24_1800"
+ "slot_key": "2026-12-25_1100"
 }

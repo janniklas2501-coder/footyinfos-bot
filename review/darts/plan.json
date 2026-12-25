@@ -40,8 +40,8 @@
    }
   },
   {
-   "text": "2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3.",
-   "spoken": "Twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.",
+   "text": "Then the 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3.",
+   "spoken": "Then the twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.",
    "scene": {
     "type": "stat",
     "top": "WORLDS 2025 ROUND 3",
@@ -60,8 +60,8 @@
    }
   },
   {
-   "text": "Bigger moment: Brisbane or the World Cup? Comment 1 or 2!",
-   "spoken": "Bigger moment: Brisbane or the World Cup? Comment one or two!",
+   "text": "Bigger moment: Brisbane or World Cup? Comment 1 or 2!",
+   "spoken": "Bigger moment: Brisbane or World Cup? Comment one or two!",
    "scene": {
     "type": "outro",
     "question": "Bigger moment?",

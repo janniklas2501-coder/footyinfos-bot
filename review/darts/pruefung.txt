@@ -1,12 +1,12 @@
-Länge: 34.3 s
+Länge: 34.5 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. A nine-darter at the Worlds – and he still lost. | A nine-darter at the Worlds, and he still lost.
 2. Damon Heta. 2019: a 250/1 outsider, he wins in Brisbane, 8-7 over Rob Cross. | Damon Heta. Twenty nineteen: a two-fifty-to-one outsider, he wins in Brisbane, eight-seven over Rob Cross.
 3. 2022: World Cup champion with Simon Whitlock – a first for Australia. | Twenty twenty-two: World Cup champion with Simon Whitlock, a first for Australia.
-4. 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3. | Twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.
+4. Then the 2025 Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost 4-3. | Then the twenty twenty-five Worlds, third round: a nine-darter against Luke Woodhouse. Yet Heta lost four-three.
 5. Reward: a £60,000 bonus – he bought a Rolex. | Reward: a sixty thousand pound bonus, he bought a Rolex.
-6. Bigger moment: Brisbane or the World Cup? Comment 1 or 2! | Bigger moment: Brisbane or the World Cup? Comment one or two!
+6. Bigger moment: Brisbane or World Cup? Comment 1 or 2! | Bigger moment: Brisbane or World Cup? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-A 9 -dater at the Worlds and he still lost! Damon Heta! 2019, a 250 -to -1 outsider. He wins in Brisbane, 8 -7 over Rob Cross. 2022, World Cup champion with Simon Whitlock. A first for Australia. 2022 Worlds, third round. A 9 -dater against Luke Woodhouse. Yet Heta lost 4 -3. Reward a £60 ,000 bonus. He bought a Rolex. Bigger moment, Brisbane or the World Cup. Comment one or two.
+The 9 -dater at the Worlds and he's still lost! Damon Heater! 2019, a 2 -50 -1 outsider. He wins in Brisbane, 8 -7 over Rob Cross. 2022, World Cup champion with Simon Whitlock. A fast for Australia. Then the 2025 Worlds. Third round, a 9 -dater against Luke Woodhouse. Yet Heater lost 4 -3. Reward a £60 ,000 bonus. He bought a Rolex. Bigger moment. Brisbane or World Cup? Comment one or two.

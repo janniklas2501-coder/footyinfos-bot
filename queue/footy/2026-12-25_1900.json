@@ -36,7 +36,7 @@
    "spoken": "In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!",
    "scene": {
     "type": "hook",
-    "label": "EM 2024 · VIERTELFINALE",
+    "label": "EM-VIERTELFINALE",
     "big": "2 : 1",
     "line": "Spanien siegt n. V.",
     "reveal_word": "Kopfball",
@@ -134,8 +134,8 @@
    }
   },
   {
-   "text": "Im September 2024 urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen.",
-   "spoken": "Im September zweitausendvierundzwanzig urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen.",
+   "text": "Im September 2024 urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
+   "spoken": "Im September zweitausendvierundzwanzig urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
    "scene": {
     "type": "facts",
     "title": "UEFA-URTEIL",

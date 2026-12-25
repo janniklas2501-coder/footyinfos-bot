@@ -1,386 +1,257 @@
 {
- "topic": "WM 2022: Deutschland – Japan 1:2",
- "title": "Deutschland führt – und verliert gegen Japan 😱 Der WM-Schock 2022",
- "caption": "Deutschland führt zur Pause – dann kommen Japans Joker 😳\nDer Spieler des Spiels hatte den Elfmeter verursacht.\nDie bitterste deutsche WM-Pleite? 👇",
- "hashtags": "#wm2022 #deutschland #japan #asano #doan #fussball",
+ "topic": "EM-Viertelfinale 2024: Spanien – Deutschland 2:1 n.V. (Merino in der 119. Minute)",
+ "title": "Kopfball in der 119.! Spanien beendet Deutschlands Heim-EM 😱 #EM2024",
+ "caption": "Deutschland gleicht in der 89. aus – doch das Drama geht weiter 😳\nMerinos Vater jubelte 1991 im selben Stadion genauso.\nHätte es nach Cucurellas Handspiel Elfmeter geben müssen? 👇",
+ "hashtags": "#em2024 #spanien #deutschland #merino #wirtz #fussball",
  "sources": [
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E",
-  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde",
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage",
+  "https://en.wikipedia.org/wiki/Mikel_Merino",
+  "https://en.wikipedia.org/wiki/Florian_Wirtz",
+  "https://en.wikipedia.org/wiki/Dani_Olmo"
  ],
  "teams": {
   "A": {
+   "short": "ESP",
+   "name": "Spanien",
+   "color": "#FF0000",
+   "color2": null,
+   "shorts": "#004080",
+   "socks": "#FF0000",
+   "keeper": "#2E8B57"
+  },
+  "B": {
    "short": "GER",
    "name": "Deutschland",
    "color": "#FFFFFF",
    "color2": null,
-   "shorts": "#000000",
-   "socks": "#FFFFFF",
-   "keeper": "#808080"
-  },
-  "B": {
-   "short": "JPN",
-   "name": "Japan",
-   "color": "#1038C5",
-   "color2": null,
    "shorts": "#FFFFFF",
-   "socks": "#1038C5",
-   "keeper": "#808080"
+   "socks": "#FFFFFF",
+   "keeper": "#555555"
   }
  },
  "segments": [
   {
-   "text": "Deutschland führt zur Pause – und verliert trotzdem gegen Japan!",
-   "spoken": null,
+   "text": "In der 119. Minute beendet ein Kopfball Deutschlands Heim-EM!",
+   "spoken": "In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!",
    "scene": {
     "type": "hook",
-    "label": "WM 2022 · GRUPPE E",
-    "big": "1 : 2",
-    "line": "Japan dreht das Spiel!",
-    "reveal_word": "verliert",
+    "label": "EM 2024 · VIERTELFINALE",
+    "big": "2 : 1",
+    "line": "Spanien siegt n. V.",
+    "reveal_word": "Kopfball",
     "icon": null
    }
   },
   {
-   "text": "23. November, ar-Rayyan: 42.608 Zuschauer beim WM-Auftakt.",
-   "spoken": "Dreiundzwanzigster November, Ar-Rayyan: zweiundvierzigtausendsechshundertacht Zuschauer beim WM-Auftakt.",
+   "text": "5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland.",
+   "spoken": "Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland.",
    "scene": {
     "type": "matchup",
-    "competition": "WM 2022 · Gruppe E",
-    "headline": "ar-Rayyan 2022",
-    "place": "Khalifa International Stadium"
+    "competition": "EM 2024 · Viertelfinale",
+    "headline": "Stuttgart 2024",
+    "place": "Stuttgart Arena"
    }
   },
   {
-   "text": "Nach 8 Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits!",
-   "spoken": "Nach acht Minuten jubelt Japan: Maeda verwandelt eine Flanke – doch Abseits!",
+   "text": "Für Toni Kroos ist es das letzte Profispiel seiner Karriere.",
+   "spoken": null,
    "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "ABSEITS!",
-    "small": "Maeda nach 8 Minuten"
+    "type": "facts",
+    "title": "ABSCHIED",
+    "items": [
+     {
+      "big": "TONI KROOS",
+      "sub": "letztes Profispiel",
+      "cue": "Kroos"
+     }
+    ]
    }
   },
   {
-   "text": "33. Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoğan schießt in die Mitte, 1:0 für Deutschland.",
-   "spoken": "Dreiunddreißigste Minute: Torwart Gonda foult David Raum – Elfmeter! Gündoan schießt in die Mitte, eins zu null für Deutschland.",
-   "scene": {
-    "type": "goal_replay",
-    "pattern": "penalty",
-    "team": "A",
-    "side": "left",
-    "scorer": {
-     "name": "İlkay Gündoğan",
-     "num": 21
-    },
-    "assist": null,
-    "keeper": "Shūichi Gonda",
-    "target": "center",
-    "minute": "33'",
-    "score_before": "0 : 0",
-    "score_after": "1 : 0",
-    "goal_word": "Mitte",
-    "goal_text": "TOR!",
-    "play": {
-     "actors": [
-      {
-       "id": "guendogan",
-       "team": "att",
-       "name": "İlkay Gündoğan",
-       "num": 21,
-       "role": "scorer",
-       "start": [
-        0,
-        13
-       ],
-       "moves": [
-        [
-         0,
-         11.5,
-         0.6
-        ]
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "black"
-      },
-      {
-       "id": "gonda",
-       "team": "def",
-       "name": "Shūichi Gonda",
-       "num": 12,
-       "role": "keeper",
-       "start": [
-        0,
-        0.3
-       ],
-       "skin": "medium",
-       "hair": "black"
-      }
-     ],
-     "touches": [
-      {
-       "by": "guendogan",
-       "at": [
-        0,
-        11
-       ],
-       "kind": "penalty",
-       "height": "low"
-      }
-     ],
-     "goal": {
-      "x": 0.0,
-      "h": 0.6
-     },
-     "result": "goal",
-     "banner": "ELFMETER!"
-    }
-   }
-  },
-  {
-   "text": "Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: 1:0.",
-   "spoken": "Kurz vor der Pause trifft auch Havertz – wieder Abseits. Halbzeit: eins zu null.",
+   "text": "Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
+   "spoken": "Schon nach acht Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "1 : 0",
-    "small": "Halbzeit"
+    "big": "8'",
+    "small": "Olmo kommt für Pedri"
    }
   },
   {
-   "text": "Doch dann wechselt Japan Asano und Dōan ein.",
-   "spoken": "Doch dann wechselt Japan Asano und Doan ein.",
+   "text": "51. Minute: Ausgerechnet Olmo trifft – 1:0 für Spanien!",
+   "spoken": "Einundfünfzigste Minute: Ausgerechnet Olmo trifft – eins zu null für Spanien!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "51'",
+      "scorer": "Dani Olmo",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deutschland hat zur Pause Florian Wirtz für Leroy Sané gebracht.",
+   "spoken": "Deutschland hat zur Pause Florian Wirtz für Leroy Sanee gebracht.",
    "scene": {
     "type": "facts",
     "title": "JOKER",
     "items": [
      {
-      "big": "ASANO",
-      "sub": "eingewechselt 57'",
-      "cue": "Asano"
-     },
-     {
-      "big": "DŌAN",
-      "sub": "eingewechselt 71'",
-      "cue": "Dōan"
+      "big": "WIRTZ",
+      "sub": "kommt für Sané (46')",
+      "cue": "Wirtz"
      }
     ]
    }
   },
   {
-   "text": "75. Minute: Neuer pariert einen flachen Schuss von links, Dōan staubt ab – 1:1!",
-   "spoken": "Fünfundsiebzigste Minute: Neuer pariert einen flachen Schuss von links, Doan staubt ab – eins zu eins!",
+   "text": "Doch dann, 89. Minute: Wirtz trifft zum 1:1! Verlängerung!",
+   "spoken": "Doch dann, neunundachtzigste Minute: Wirtz trifft zum eins zu eins! Verlängerung!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
+     {
+      "minute": "89'",
+      "scorer": "Florian Wirtz",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "106. Minute: Handspiel von Cucurella! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
+   "spoken": "Hundertsechste Minute: Handspiel von Kukurelja! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "HAND!",
+    "small": "106' – kein Elfmeter"
+   }
+  },
+  {
+   "text": "Im September 2024 urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen.",
+   "spoken": "Im September zweitausendvierundzwanzig urteilt die UEFA-Schiedsrichterkommission: Das hätte Strafstoß geben müssen.",
+   "scene": {
+    "type": "facts",
+    "title": "UEFA-URTEIL",
+    "items": [
+     {
+      "big": "STRAFSTOSS",
+      "sub": "hätte es geben müssen",
+      "cue": "Strafstoß"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Und dann, 119. Minute: Olmo flankt, Merino steigt hoch – Kopfball – 2:1 für Spanien!",
+   "spoken": "Und dann, hundertneunzehnte Minute: Olmo flankt, Merino steigt hoch – Kopfball – zwei zu eins für Spanien!",
    "scene": {
     "type": "goal_replay",
-    "pattern": "rebound",
-    "team": "B",
-    "side": "left",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
     "scorer": {
-     "name": "Ritsu Dōan",
-     "num": 8
+     "name": "Mikel Merino",
+     "num": 6
     },
-    "assist": null,
+    "assist": {
+     "name": "Dani Olmo",
+     "num": 10
+    },
     "keeper": "Manuel Neuer",
     "target": null,
-    "minute": "75'",
-    "score_before": "1 : 0",
-    "score_after": "1 : 1",
-    "goal_word": "staubt",
+    "minute": "119'",
+    "score_before": "1 : 1",
+    "score_after": "2 : 1",
+    "goal_word": "Kopfball",
     "goal_text": "TOR!",
     "key": true,
     "play": {
      "actors": [
       {
-       "id": "shooter",
+       "id": "olmo",
        "team": "att",
+       "name": "Dani Olmo",
+       "num": 10,
+       "role": "assist",
        "start": [
-        -14,
-        13
+        22,
+        20
        ],
        "moves": [
         [
-         -11,
-         10,
+         20,
+         15,
          0.6
         ]
        ],
-       "foot": "left",
-       "skin": "medium",
-       "hair": "black"
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
       },
       {
-       "id": "doan",
+       "id": "merino",
        "team": "att",
-       "name": "Ritsu Dōan",
-       "num": 8,
+       "name": "Mikel Merino",
+       "num": 6,
        "role": "scorer",
        "start": [
-        3,
-        11
+        -2,
+        14
        ],
        "moves": [
         [
          1,
-         5,
-         1.0
+         8,
+         1.2
         ]
        ],
-       "foot": "left",
-       "skin": "medium",
-       "hair": "black"
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
       },
       {
        "id": "def1",
        "team": "def",
        "start": [
-        -2,
-        8
+        0,
+        10
+       ],
+       "moves": [
+        [
+         1.5,
+         7,
+         1.2
+        ]
        ],
        "skin": "light",
        "hair": "brown"
       },
       {
-       "id": "neuer",
+       "id": "def2",
        "team": "def",
-       "name": "Manuel Neuer",
-       "num": 1,
-       "role": "keeper",
        "start": [
-        -1,
-        0.5
+        -4,
+        7
        ],
-       "skin": "light",
-       "hair": "blond"
-      }
-     ],
-     "touches": [
-      {
-       "by": "shooter",
-       "at": [
-        -11,
-        10
-       ],
-       "kind": "shot",
-       "height": "low"
-      },
-      {
-       "by": "neuer",
-       "at": [
-        -1.5,
-        1
-       ],
-       "kind": "save",
-       "height": "low"
-      },
-      {
-       "by": "doan",
-       "at": [
-        1,
-        5
-       ],
-       "kind": "rebound",
-       "height": "low"
-      }
-     ],
-     "goal": {
-      "x": 0.8,
-      "h": 0.5
-     },
-     "result": "goal",
-     "banner": null
-    }
-   }
-  },
-  {
-   "text": "Acht Minuten später: Asano auf rechts, lässt Schlotterbeck stehen – und trifft! 1:2!",
-   "spoken": "Acht Minuten später: Asano auf rechts, lässt Schlotterbeck stehen – und trifft! Eins zu zwei!",
-   "scene": {
-    "type": "goal_replay",
-    "pattern": "solo_run",
-    "team": "B",
-    "side": "right",
-    "scorer": {
-     "name": "Takuma Asano",
-     "num": 18
-    },
-    "assist": null,
-    "keeper": "Manuel Neuer",
-    "target": null,
-    "minute": "83'",
-    "score_before": "1 : 1",
-    "score_after": "1 : 2",
-    "goal_word": "trifft",
-    "goal_text": "TOR!",
-    "key": true,
-    "play": {
-     "actors": [
-      {
-       "id": "asano",
-       "team": "att",
-       "name": "Takuma Asano",
-       "num": 18,
-       "role": "scorer",
-       "start": [
-        14,
-        34
-       ],
-       "moves": [
-        [
-         12,
-         23,
-         1.0
-        ],
-        [
-         9,
-         14,
-         1.8
-        ]
-       ],
-       "foot": "right",
-       "skin": "medium",
+       "skin": "dark",
        "hair": "black"
       },
       {
-       "id": "schlotterbeck",
-       "team": "def",
-       "name": "Nico Schlotterbeck",
-       "num": 23,
-       "role": null,
-       "start": [
-        10,
-        37
-       ],
-       "moves": [
-        [
-         9,
-         26,
-         1.0
-        ],
-        [
-         6.5,
-         18,
-         1.8
-        ]
-       ],
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
        "id": "neuer",
        "team": "def",
        "name": "Manuel Neuer",
        "num": 1,
        "role": "keeper",
        "start": [
-        1,
+        0.5,
         0.6
-       ],
-       "moves": [
-        [
-         2.5,
-         2,
-         1.8
-        ]
        ],
        "skin": "light",
        "hair": "blond"
@@ -388,27 +259,27 @@
      ],
      "touches": [
       {
-       "by": "asano",
+       "by": "olmo",
        "at": [
-        13,
-        30
+        20,
+        15
        ],
-       "kind": "dribble",
-       "height": "low"
+       "kind": "cross",
+       "height": "high"
       },
       {
-       "by": "asano",
+       "by": "merino",
        "at": [
-        9,
-        14
+        1,
+        8
        ],
-       "kind": "shot",
+       "kind": "header",
        "height": "high"
       }
      ],
      "goal": {
-      "x": 0.6,
-      "h": 2.0
+      "x": -1.0,
+      "h": 1.7
      },
      "result": "goal",
      "banner": null
@@ -416,64 +287,38 @@
    }
   },
   {
-   "text": "Japan dreht das Spiel – zwei Joker, zwei Tore. Endstand 1:2!",
-   "spoken": "Japan dreht das Spiel – zwei Joker, zwei Tore. Endstand eins zu zwei!",
-   "scene": {
-    "type": "fans",
-    "team": "B",
-    "mood": "cheer",
-    "banner": "JAPAN SIEGT!",
-    "cue_word": "Endstand"
-   }
-  },
-  {
-   "text": "Spieler des Spiels: ausgerechnet Gonda, der den Elfmeter verursacht hatte.",
-   "spoken": null,
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "GONDA",
-    "small": "Spieler des Spiels"
-   }
-  },
-  {
-   "text": "Für Deutschland die zweite Auftaktpleite in Folge, nach 2018. Immerhin: Götzes erstes WM-Spiel seit dem Finale 2014.",
-   "spoken": "Für Deutschland die zweite Auftaktpleite in Folge, nach zweitausendachtzehn. Immerhin: Götzes erstes WM-Spiel seit dem Finale zweitausendvierzehn.",
+   "text": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater 1991 für Osasuna, im selben Stadion!",
+   "spoken": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater neunzehnhunderteinundneunzig für Osasuna, im selben Stadion!",
    "scene": {
     "type": "facts",
-    "title": "BITTER",
+    "title": "WIE DER VATER",
     "items": [
      {
-      "big": "2. PLEITE",
-      "sub": "WM-Auftakt verloren – wie 2018",
-      "cue": "Auftaktpleite"
-     },
-     {
-      "big": "GÖTZE",
-      "sub": "erstes WM-Spiel seit 2014",
-      "cue": "Götze"
+      "big": "1991",
+      "sub": "gleicher Jubel, gleiches Stadion",
+      "cue": "1991"
      }
     ]
    }
   },
   {
-   "text": "Und am Ende? Japan wird Gruppensieger, Deutschland scheidet in der Gruppe aus.",
+   "text": "Spanien zieht ins Halbfinale ein – und gewinnt später auch das Finale.",
    "spoken": null,
    "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "1. PLATZ",
-    "small": "Deutschland raus"
+    "type": "trophy",
+    "team": "A",
+    "title": "EM-TITEL",
+    "sub": "Finale: 2:1 gegen England"
    }
   },
   {
-   "text": "Die bitterste deutsche WM-Pleite? Schreib's in die Kommentare!",
+   "text": "Hätte Deutschland mit diesem Elfmeter gewonnen? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "GER 1 : 2 JPN",
-    "line2": "WM 2022",
-    "question": "Bitterste WM-Pleite?"
+    "line1": "2:1 N. V.",
+    "line2": "MERINO 119'",
+    "question": "Mit Elfmeter gewonnen?"
    }
   }
  ],
@@ -482,164 +327,175 @@
    "seg": [
     "title",
     1,
-    "caption",
-    9,
-    13
+    2,
+    10
    ],
-   "claim": "Endstand Deutschland – Japan 1:2, Halbzeit 1:0, WM 2022 Gruppe E",
-   "quote": "Deutschland – Japan 1:2 (1:0)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
+   "claim": "Merino köpft in der 119. Minute nach Flanke von Olmo das 2:1 gegen Deutschland im EM-Viertelfinale",
+   "quote": "In the quarter-final against Germany in Stuttgart, he scored a header from a cross by Dani Olmo in the 119th minute to secure his nation a spot in the semi-finals with a 2–1 win",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
   },
   {
    "seg": [
     1,
-    8,
-    9
-   ],
-   "claim": "Japan gleicht aus und geht in Führung (dreht das Spiel)",
-   "quote": "In the 75th minute, Japan equalized through Ritsu Dōan",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
     2
    ],
-   "claim": "23. November 2022, ar-Rayyan, Khalifa International Stadium, 1. Spieltag, 42.608 Zuschauer",
-   "quote": "SPIELTAG       = 1. Spieltag\n| ORT            = [[ar-Rayyan]] ([[Khalifa International Stadium]])\n| DATUM          = 23. November 2022 um 16:00 Uhr (14:00 Uhr [[Mitteleuropäische Zeit|MEZ]])\n| ZUSCHAUER      = 42.608",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
+   "claim": "Deutschland war Gastgeber (Heim-EM)",
+   "quote": "In the quarter-final match against hosts Germany, he was awarded player of the match",
+   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
   },
   {
    "seg": [
-    3
+    1,
+    "title"
    ],
-   "claim": "Maeda trifft nach 8 Minuten nach Flanke, Abseits",
-   "quote": "Japan's Daizen Maeda would convert a cross into the net 8 minutes in, but the goal was ruled out for offside.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+   "claim": "Endstand 2:1 n. V. für Spanien, Halbzeit 0:0, nach 90 Min 1:1",
+   "quote": "Spanien – Deutschland 2:1 n. V. (1:1, 0:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 2,
+   "claim": "5. Juli 2024 (Datum)",
+   "quote": "DATUM = 5. Juli 2024 um 18:00 Uhr MESZ | ZUSCHAUER = 54.000",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 3,
+   "claim": "Kroos' letztes Profispiel",
+   "quote": "This was German midfielder Toni Kroos' last professional football match, as he had announced that he would retire after the Euros.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 4,
+   "claim": "Pedri in der 8. Minute für Olmo ausgewechselt",
+   "quote": "Pedri (8. Dani Olmo)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 4,
+   "claim": "Pedri war verletzt",
+   "quote": "after replacing the injured Pedri early in the first half",
+   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
   },
   {
    "seg": [
-    4
-   ],
-   "claim": "33. Minute Elfmeter nach Foul von Gonda an Raum, Gündoğan in die Mitte, 1:0",
-   "quote": "In the 33rd minute, Germany was awarded a penalty when Japanese goalkeeper Shūichi Gonda fouled David Raum inside the area.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "Gündoğan schießt in die Mitte",
-   "quote": "İlkay Gündoğan converted the penalty via a shot down the middle of the net, with the goalkeeper diving to the right.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "Gündoğan Nr. 21, Gonda Nr. 12",
-   "quote": "|CM ||'''21'''||[[İlkay Gündoğan]] || || {{suboff|67}}",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Havertz trifft kurz vor der Pause, Abseits; Halbzeit 1:0",
-   "quote": "Germany would have the ball in the net again just before half-time through Kai Havertz, but the goal was then once again disallowed for offside.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    6,
-    9
-   ],
-   "claim": "Asano in der 57., Dōan in der 71. Minute eingewechselt",
-   "quote": "[[Ao Tanaka]] (71. [[Ritsu Dōan]]) – [[Jun’ya Itō]], [[Daichi Kamada]], [[Takefusa Kubo]] (46. [[Takehiro Tomiyasu]]) – [[Daizen Maeda]] (57. [[Takuma Asano]])",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
-  },
-  {
-   "seg": [
-    7
-   ],
-   "claim": "75. Minute: Neuer pariert flachen Schuss von links, Dōan verwertet den Abpraller, 1:1",
-   "quote": "In the 75th minute, Japan equalized through Ritsu Dōan, after he finished a rebound into the net following goalkeeper Manuel Neuer's save from a low shot from the left.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    7
-   ],
-   "claim": "Dōan Nr. 8, Neuer Nr. 1",
-   "quote": "|MF ||'''8''' ||[[Ritsu Dōan]] || || {{subon|71}}",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Acht Minuten später: Asano auf rechts, enteilt Schlotterbeck, Richtung Strafraum, Tor zum 1:2 (83.)",
-   "quote": "Japan went in front eight minutes later, when Takuma Asano received the ball down the right wing before pulling away from defender Nico Schlotterbeck towards the penalty area",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Asano Nr. 18, Schlotterbeck Nr. 23, Tor 83. Minute",
-   "quote": "{{Tor}} 1:1 Dōan (75.)<br />{{Tor}} 1:2 Asano (83.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
-  },
-  {
-   "seg": [
-    10,
+    5,
     "caption"
    ],
-   "claim": "Gonda Spieler des Spiels",
-   "quote": "PLAYER OF THE MATCH = Shūichi Gonda (Japan)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Gruppe_E"
+   "claim": "Olmo 1:0 in der 51.",
+   "quote": "HEIM TORE = Tor 1:0 Olmo (51.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 6,
+   "claim": "Wirtz kam zur Halbzeit für Sané",
+   "quote": "In the quarter-final against Spain, Wirtz replaced Leroy Sané at half-time and scored an 89th-minute equalising goal which took the match to extra time.",
+   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+  },
+  {
+   "seg": 6,
+   "claim": "Wechsel in der 46. Minute",
+   "quote": "Leroy Sané (46. Florian Wirtz)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
   },
   {
    "seg": [
-    11
+    7,
+    "caption"
    ],
-   "claim": "Zweite Auftaktniederlage in Folge nach Mexiko 2018",
-   "quote": "The result marked the second consecutive occasion that Germany lost their opening World Cup match, after a 1–0 defeat to Mexico in 2018.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+   "claim": "Wirtz 1:1 in der 89., Verlängerung",
+   "quote": "GAST TORE = Tor 1:1 Wirtz (89.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 8,
+   "claim": "Handspiel Cucurella 106., Taylor kein Strafstoß, VAR griff nicht ein",
+   "quote": "einen Strafstoß zugunsten von Deutschland nach einem klaren Handspiel des Spaniers Marc Cucurella zu verweigern (106.). Auch der Videoschiedsrichter griff nicht ein.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 8,
+   "claim": "Schiedsrichter Anthony Taylor",
+   "quote": "Kontrovers diskutiert wurde die Entscheidung des Schiedsrichters Anthony Taylor in der Verlängerung",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
   },
   {
    "seg": [
-    11
+    9,
+    "caption"
    ],
-   "claim": "Götze erstes WM-Spiel seit Finale 2014",
-   "quote": "the contest also saw the return of Mario Götze in a World Cup match, his first since scoring the decisive goal in extra time of the 2014 final against Argentina.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+   "claim": "UEFA-Schiedsrichterkommission September 2024: Strafstoß hätte gegeben werden müssen",
+   "quote": "kam die UEFA-Schiedsrichterkommission im September 2024 zu dem Schluss, dass ein Strafstoß hätte verhängt werden müssen.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 10,
+   "claim": "Merino 2:1 in der 119.",
+   "quote": "HEIM TORE = Tor 1:0 Olmo (51.) Tor 2:1 Merino (119.)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": 10,
+   "claim": "Rückennummern Merino 6, Olmo 10",
+   "quote": "FW 10 Dani Olmo subon 8",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 10,
+   "claim": "Rückennummer Merino 6",
+   "quote": "MF 6 Mikel Merino subon 80",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+  },
+  {
+   "seg": 10,
+   "claim": "Neuer Torwart mit Nummer 1",
+   "quote": "GK 1 Manuel Neuer",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
   },
   {
    "seg": [
-    12
+    11,
+    "caption"
    ],
-   "claim": "Japan Gruppensieger, Deutschland ausgeschieden",
-   "quote": "Japan won 2–1 to top Group E ahead of Spain and Germany, the latter being eliminated.",
-   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E"
+   "claim": "Jubel um die Eckfahne wie der Vater 1991 für Osasuna im selben Stadion",
+   "quote": "his celebration after the goal (running around the corner flag) mirrored that of his father after he had done the same for Osasuna in a UEFA Cup fixture at the same stadium in 1991",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+  },
+  {
+   "seg": 12,
+   "claim": "Spanien gewann das Finale gegen England 2:1",
+   "quote": "He also featured in Spain's win in the final where they defeated England 2–1",
+   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+  },
+  {
+   "seg": 12,
+   "claim": "Finale Spanien – England 2:1",
+   "quote": "Finale Spanien – England 2:1 (0:0)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+  },
+  {
+   "seg": "caption",
+   "claim": "Deutschland gleicht in der 89. aus, das Spiel geht in die Verlängerung",
+   "quote": "scored an 89th-minute equalising goal which took the match to extra time",
+   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Endstand Deutschland 1:2 Japan (Halbzeit 1:0), WM 2022 Gruppe E, 23.11.2022, Khalifa International Stadium, 42.608 Zuschauer",
-   "url": "https://datencenter.dfb.de/en/data-center/fifa-world-cup/2022-in-qatar/group-e/2337960",
-   "found": "DFB-Datencenter: Deutschland – Japan 1:2 (1:0) am 23.11.2022 im Khalifa International Stadium, 42.608 Zuschauer."
+   "claim": "Endstand Spanien – Deutschland 2:1 n. V., EM-Viertelfinale 2024, Stuttgart, 54.000 Zuschauer",
+   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
+   "found": "ESPN-Spielbericht: Spain 2-1 Germany nach Verlängerung, MHPArena Stuttgart, 54.000 Zuschauer, Schiedsrichter Anthony Taylor, 5. Juli 2024."
   },
   {
-   "claim": "Torschützen: Gündoğan 33. (Elfmeter), Dōan 75., Asano 83.",
-   "url": "https://datencenter.dfb.de/en/data-center/fifa-world-cup/2022-in-qatar/group-e/2337960",
-   "found": "DFB-Datencenter: Gündoğan per Elfmeter 33., Dōan 75., Asano 83.; Rückennummern Gündoğan 21, Gonda 12, Neuer 1, Schlotterbeck 23."
+   "claim": "Torschützen: Olmo 51., Wirtz 89., Merino 119. (Kopfball nach Olmo-Flanke)",
+   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
+   "found": "ESPN: Olmo 51', Wirtz 89' (Ausgleich, erzwingt Verlängerung), Merino 119' per Kopf nach Flanke von Olmo."
   },
   {
-   "claim": "Elfmeter nach Foul Gonda an Raum; Dōan staubt nach Neuer-Parade ab; Asano läuft Schlotterbeck davon; Maeda (früh) und Havertz (vor der Pause) Abseitstore",
-   "url": "https://www.skysports.com/football/germany-vs-japan/report/462968",
-   "found": "Sky Sports: Gonda bringt Raum zu Fall, Gündoğan verwandelt (33.); Dōan verwertet den Abpraller, nachdem Neuer einen Ball pariert hat (75.); Asano setzt sich auf rechts gegen Schlotterbeck durch und trifft (83.); Maeda früh und Havertz in der Nachspielzeit der 1. Halbzeit wegen Abseits aberkannt."
+   "claim": "Wirtz 89., Merino 119. per Kopf, Cucurella-Handspiel 106. ohne Elfmeter",
+   "url": "https://www.dfb.de/news/detail/traum-geplatzt-dfb-team-unterliegt-spanien-262938/",
+   "found": "DFB: 1:1 durch Wirtz (89.), 1:2 durch Merinos Kopfball in der letzten Minute der Verlängerung (119.); Cucurella blockt Musialas Schuss mit der Hand (106.), kein Elfmeter. (DFB nennt für Olmos Tor die 52. Minute – daher Olmo-Minute mit ESPN und Wikipedia = 51. belegt.)"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-25_1200"
+ "slot_key": "2026-12-25_1900"
 }

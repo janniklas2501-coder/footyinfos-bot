@@ -709,5 +709,14 @@
   "buffer_id": "6b2f7be12b0a8710742c18f2",
   "length": 31.0,
   "dry_run": false
+ },
+ "2026-12-26_1800": {
+  "topic": "Sid Waddell: Die Stimme des Darts",
+  "title": "The darts world trophy named after a commentator 🎤",
+  "slot": "2026-12-26T18:00:00+01:00",
+  "asset_id": "6b2fdd6bc070b81a60d4459f",
+  "buffer_id": "6b2fdd6d6a8dfd2bf745b009",
+  "length": 38.3,
+  "dry_run": false
  }
 }

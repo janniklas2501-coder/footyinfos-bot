@@ -40,8 +40,8 @@
    }
   },
   {
-   "text": "16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden, beide noch ohne Punktverlust.",
-   "spoken": "Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden, beide noch ohne Punktverlust.",
+   "text": "16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
+   "spoken": "Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
    "scene": {
     "type": "matchup",
     "competition": "WM-Qualifikation 2014",
@@ -60,8 +60,8 @@
    }
   },
   {
-   "text": "Deutschland ist die ganze erste Halbzeit überlegen. 39. Minute: Per Mertesacker, 3:0.",
-   "spoken": "Deutschland ist die ganze erste Halbzeit überlegen. Neununddreißigste Minute: Per Mertesacker, drei zu null.",
+   "text": "39. Minute: Per Mertesacker erhöht auf 3:0.",
+   "spoken": "Neununddreißigste Minute: Per Mertesacker erhöht auf drei zu null.",
    "scene": {
     "type": "big_stat",
     "team": "A",
@@ -135,8 +135,8 @@
    }
   },
   {
-   "text": "Sofort pfeift Proença ab. Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung.",
-   "spoken": "Sofort pfeift Proensa ab. Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.",
+   "text": "Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung.",
+   "spoken": "Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.",
    "scene": {
     "type": "facts",
     "title": "HISTORISCH",
@@ -220,14 +220,6 @@
   },
   {
    "seg": [
-    2
-   ],
-   "claim": "Beide ohne Punktverlust",
-   "quote": "Bis zu diesem Spiel waren beide Mannschaften in der WM-Qualifikation ohne Punktverlust.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
-  },
-  {
-   "seg": [
     3
    ],
    "claim": "8. Minute Lahm auf Reus, verlängert zu Klose 1:0",
@@ -246,8 +238,8 @@
    "seg": [
     4
    ],
-   "claim": "Deutschland erste Halbzeit überlegen, Mertesacker 3:0 in der 39.",
-   "quote": "Die gesamte erste Halbzeit war die deutsche Mannschaft Schweden überlegen. Das 3:0 fiel in der 39. Minute durch Per Mertesacker.",
+   "claim": "Mertesacker 3:0 in der 39.",
+   "quote": "Das 3:0 fiel in der 39. Minute durch Per Mertesacker.",
    "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
@@ -288,14 +280,6 @@
    ],
    "claim": "Ibrahimović Kopfballduell gegen Mertesacker, Elm Direktabnahme 4:4",
    "quote": "Nach einem Kopfball von Ibrahimović, der sich im Kopfballduell gegen Mertesacker durchsetzen konnte, markierte Rasmus Elm per Direktabnahme das 4:4.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "Proença beendete das Spiel unmittelbar danach",
-   "quote": "Unmittelbar nach dem schwedischen Torerfolg beendete der portugiesische Schiedsrichter Pedro Proença das WM-Qualifikationsspiel.",
    "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {

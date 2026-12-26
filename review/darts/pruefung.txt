@@ -1,12 +1,12 @@
-Länge: 31.0 s
+Länge: 38.3 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Taylor: 44 straight Worlds wins. Then came Darth Maple. | Taylor: forty-four straight Worlds wins. Then came Darth Maple.
-2. 2003 world final. Part opens with 121 on the bull. | Two thousand and three world final. Part opens with one-twenty-one on the bull.
-3. Part leads 4-1. Taylor wins 4 straight sets to lead 5-4. | Part leads four-one. Taylor wins four straight sets to lead five-four.
-4. Part goes 6-5 up. Deciding set. Part breaks throw and wins with his first match dart! | Part goes six-five up. Deciding set. Part breaks throw and wins with his first match dart!
-5. 3 world titles, the first player to win at 3 venues. | Three world titles, the first player to win at three venues.
-6. Bigger title: the debut or the Taylor final? Comment 1 or 2! | Bigger title: the debut or the Taylor final? Comment one or two!
+1. In 2013, the world trophy got a commentator's name. | In twenty thirteen, the world trophy got a commentator's name.
+2. The Voice of Darts: Sid Waddell, miner's son, Cambridge graduate.
+3. On the BBC, he called the first World Championship in 1978. | On the BBC, he called the first World Championship in nineteen seventy-eight.
+4. 1994: off to Sky Sports, starting at the World Matchplay. | Nineteen ninety-four: off to Sky Sports, starting at the World Matchplay.
+5. Sid on Bristow: "When Alexander of Macedonia was 33, he cried salt tears because there were no more worlds to conquer... Bristow's only 27." | Sid on Bristow: When Alexander of Macedonia was thirty-three, he cried salt tears because there were no more worlds to conquer... Bristow's only twenty-seven.
+6. Bigger legacy: the trophy or the one-liners? Comment 1 or 2! | Bigger legacy: the trophy or the one-liners? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Taylor, 44 straight -worlds wins, then came Darth Maiple, 2003 world final, part opens with 121 on the ball, part leads 4 -1, Taylor wins 4 straight sets to lead 5 -4, part goes 6 -5 -up, deciding set, part breaks through and wins with his first match, Darth! Three world titles, the first player to win at three venues, bigger title, the debut, all the Taylor final, coming one or two!
+In 2013, the World Trophy got a commentator's name, The Voice of Darts, Sid Waddle, Miner's Son, Cambridge Graduate. On the BBC, he called the first World Championship in 1978, 1994 off to Sky Sports, starting at the World Match Play. Sid on Bristow. When Alexander of Macedonia was 33, he cried Salt Tears because there were no more worlds to conquer. Bristow's only 27. Bigger legacy, the trophy or the one -liners. Comment one or two.

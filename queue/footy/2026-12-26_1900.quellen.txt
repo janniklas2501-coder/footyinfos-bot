@@ -1,0 +1,533 @@
+### UEFA Europa League 2015/16 (de, abgerufen 2026-12-26)
+URL: https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16
+
+htelfinals fand am 26. Februar 2016 in Nyon statt; gezogen wurden die acht Paarungen von Alexander Frei. Die Hinspiele fanden am 10. März, die Rückspiele eine Woche später, am 17. März 2016, statt.
+
+
+=== Viertelfinale ===
+Am Viertelfinale nahmen die acht Sieger des Achtelfinals teil. Die Auslosung fand am 18. März 2016 in Nyon statt; gezogen wurden die vier Paarungen erneut von Alexander Frei. Die Hinspiele fanden am 7. April, die Rückspiele eine Woche später, am 14. April 2016, statt.
+
+
+=== Halbfinale ===
+Am Halbfinale nahmen die vier Sieger des Viertelfinals teil. Die Auslosung fand am 15. April 2016 in Nyon statt. Die Hinspiele fanden am 28. April, die Rückspiele eine Woche später, am 5. Mai 2016, statt.
+
+
+=== Finale ===
+
+
+== Beste Torschützen ==
+Nachfolgend sind die besten Torschützen der Europa-League-Saison (ohne Qualifikation) aufgeführt. Die Sortierung erfolgte analog zur UEFA-Torschützenliste nach Anzahl der Tore, bei gleicher Trefferzahl werden diese Spieler nach Einsatzzeit sortiert.
+
+
+== Eingesetzte Spieler FC Sevilla ==
+
+
+== Doping ==
+Der französische Nationalspieler Mamadou Sakho vom englischen Erstligisten FC Liverpool wurde nach dem Achtelfinale gegen Manchester United positiv auf einen nicht erlaubten Fatburner getestet. Auf eine Öffnung der B-Probe verzichtete der 26 Jahre alte Verteidiger. Die UEFA sperrte ihn vorläufig für 30 Tage bis zum 28. Mai. Von einer Strafe gegen die von Jürgen Klopp trainierte Mannschaft wurde abgesehen.
+
+
+== Weblinks ==
+
+Offizielle Site der UEFA zur Saison 2015/16
+
+
+== Einzelnachweise und Anmerkungen ==
+
+### 2015–16 UEFA Europa League knockout phase (en, abgerufen 2026-12-26)
+URL: https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase
+
+te.
+
+2–2 on aggregate; Athletic Bilbao won on away goals.
+
+Liverpool won 3–1 on aggregate.
+
+Sparta Prague won 4–1 on aggregate.
+
+Borussia Dortmund won 5–1 on aggregate.
+
+Braga won 4–2 on aggregate.
+
+
+== Quarter-finals ==
+The draw was held on 18 March 2016. The first legs were played on 7 April, and the second legs were played on 14 April 2016.
+
+
+=== Summary ===
+
+
+=== Matches ===
+
+Shakhtar Donetsk won 6–1 on aggregate.
+
+Villarreal won 6–3 on aggregate.
+
+3–3 on aggregate; Sevilla won 5–4 on penalties.
+
+Liverpool won 5–4 on aggregate.
+
+
+== Semi-finals ==
+The draw was held on 15 April 2016. The first legs were played on 28 April, and the second legs were played on 5 May 2016.
+
+
+=== Summary ===
+
+
+=== Matches ===
+
+Sevilla won 5–3 on aggregate.
+
+Liverpool won 3–1 on aggregate.
+
+
+== Final ==
+
+The final was played on 18 May 2016 at the St. Jakob-Park in Basel, Switzerland. The "home" team (for administrative purposes) was determined by an additional draw held after the semi-final draw.
+
+
+== Notes ==
+
+
+== References ==
+
+
+== External links ==
+2015–16 UEFA Europa League
+
+### 2015–16 UEFA Europa League knockout phase (en, Wikitext, abgerufen 2026-12-26)
+URL: https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase
+
+te=18 March 2016}}</ref>
+|referee    = [[Ivan Bebek]] ([[Croatian Football Federation|Croatia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017213/
+}}
+''Braga won 4–2 on aggregate.''
+
+==Quarter-finals==
+The draw was held on 18 March 2016. The first legs were played on 7 April, and the second legs were played on 14 April 2016.
+
+===Summary===
+<section begin=QF />
+{{#invoke:Sports series|main|generate_links=y
+|[[S.C. Braga|Braga]]|POR|1–6|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|1–2|0–4
+|[[Villarreal CF|Villarreal]]|ESP|6–3|[[AC Sparta Prague|Sparta Prague]]|CZE|2–1|4–2
+|[[Athletic Bilbao]]|ESP|3–3 (4–5 p)|[[Sevilla FC|Sevilla]]|ESP|1–2|2–1 (aet)
+|[[Borussia Dortmund]]|GER|4–5|[[Liverpool F.C.|Liverpool]]|ENG|1–1|3–4
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2016|4|7|df=y}}
+|time       = 21:05
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 1–2
+|team2      = {{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|goals1     =
+*[[Wilson Eduardo|Eduardo]] {{goal|89}}
+|goals2     =
+*[[Yaroslav Rakitskiy|Rakitskiy]] {{goal|45}}
+*[[Facundo Ferreyra|Ferreyra]] {{goal|75}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 21,645<ref>{{cite web|url=https://www.soccerway.com/match/braga-dpUer7ht/shakhtar-4ENWX2OA/?mid=ja4SyjJS|publisher=Soccerway|title=Braga vs. Shakhtar Donetsk|access-date=12 April 2016}}</ref>
+|referee    = [[Jonas Eriksson (referee)|Jonas Eriksson]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017214/
+}}
+{{Football box
+|date       = {{Start date|2016|4|14|df=y}}
+|time       = 21:05
+|team1      = Shakhtar Donetsk {{fbaicon|UKR}}
+|score      = 4–0
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+*[[Darijo Srna|Srna]] {{goal|25|pen.}}
+*[[Ricardo Ferreira (footballer, born 1992)|Ferreira]] {{goal|43|o.g.|73|o.g.}}
+*[[Viktor Kovalenko (footballer)|Kovalenko]] {{goal|50}}
+|goals2     =
+|stadium    = [[Arena Lviv]], [[Lviv]]{{refn|group=note|name=Shakhtar Donetsk}}
+|attendance = 33,617<ref>{{cite web|url=https://www.soccerway.com/match/braga-dpUer7ht/shakhtar-4ENWX2OA/?mid=xjwofXYd|publisher=Soccerway|title=Shakhtar Donetsk vs. Braga|access-date=16 April 2016}}</ref>
+|referee    = [[Pavel Královec]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017218/
+}}
+''Shakhtar Donetsk won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2016|4|7|df=y}}
+|time       = 21:05
+|team1      = [[Villarreal CF|Villarreal]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|goals1     =
+*[[Cédric Bakambu|Bakambu]] {{goal|3||63}}
+|goals2     =
+*[[Jakub Brabec|Brabec]] {{goal|45+4}}
+|stadium    = [[Estadio El Madrigal|El Madrigal]], [[Villarreal]]
+|attendance = 15,803<ref>{{cite web|url=https://www.soccerway.com/match/sparta-prague-6qA358jH/villarreal-lUatW5jE/?mid=SKefX9Rq|publisher=Soccerway|title=Villarreal vs. Sparta Praha|access-date=12 April 2016}}</ref>
+|referee    = [[Ovidiu Hațegan]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017215/
+}}
+{{Football box
+|date       = {{Start date|2016|4|14|df=y}}
+|time       = 21:05
+|team1      = Sparta Prague {{fbaicon|CZE}}
+|score      = 2–4
+|team2      = {{fbaicon|ESP}} Villarreal
+|goals1     =
+*[[Bořek Dočkal|Dočkal]] {{goal|65}}
+*[[Ladislav Krejčí (footballer, born 1992)|Krejčí]] {{goal|71}}
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|5||49}}
+*[[Samu Castillejo|Castillejo]] {{goal|43}}
+*[[David Lafata|Lafata]] {{goal|45+1|o.g.}}
+|stadium    = [[Generali Arena]], [[Prague]]
+|attendance = 18,201<ref>{{cite web|url=https://www.soccerway.com/match/sparta-prague-6qA358jH/villarreal-lUatW5jE/?mid=Gtxkgil3|publisher=Soccerway|title=Sparta Praha vs. Villarreal|access-date=19 April 2016}}</ref>
+|referee    = [[Martin Atkinson]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017219/
+}}
+''Villarreal won 6–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2016|4|7|df=y}}
+|time       = 21:05
+|team1      = [[Athletic Bilbao]] {{fbaicon|ESP}}
+|score      = 1–2
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Aritz Aduriz|Aduriz]] {{goal|48}}
+|goals2     =
+*[[Timothée Kolodziejczak|Kolodziejczak]] {{goal|56}}
+*[[Vicente Iborra|Iborra]] {{goal|83}}
+|stadium    = [[San Mamés Stadium (2013)|San Mamés]], [[Bilbao]]
+|attendance = 40,856<ref>{{cite web|url=https://www.soccerway.com/match/ath-bilbao-IP5zl0cJ/sevilla-h8oAv4Ts/?mid=MsebWTtj|publisher=Soccerway|title=Athletic Bilbao vs. Sevilla|access-date=12 April 2016}}</ref>
+|referee    = [[Mark Clattenburg]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017216/
+}}
+{{Football box
+|date       = {{Start date|2016|4|14|df=y}}
+|time       = 21:05
+|team1      = Sevilla {{fbaicon|ESP}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|ESP}} Athletic Bilbao
+|goals1     =
+*[[Kévin Gameiro|Gameiro]] {{goal|59}}
+|goals2     =
+*[[Aritz Aduriz|Aduriz]] {{goal|57}}
+*[[Raúl García (footballer, born 1986)|R. García]] {{goal|80}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 38,567<ref>{{cite web|url=https://www.soccerway.com/match/ath-bilbao-IP5zl0cJ/sevilla-h8oAv4Ts/?mid=A3yghB39|publisher=Soccerway|title=Sevilla vs. Athletic Bilbao|access-date=16 April 2016}}</ref>
+|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
+|penalties1 =
+*[[Coke (footballer)|Coke]] {{pengoal}}
+*[[Grzegorz Krychowiak|Krychowiak]] {{pengoal}}
+*[[Yevhen Konoplyanka|Konoplyanka]] {{pengoal}}
+*[[Steven Nzonzi|Nzonzi]] {{pengoal}}
+*[[Kévin Gameiro|Gameiro]] {{pengoal}}
+|penaltyscore = 5–4
+|penalties2 =
+*{{pengoal}} [[Raúl García (footballer, born 1986)|R. García]]
+*{{pengoal}} [[Borja Viguera|Viguera]]
+*{{pengoal}} [[Mikel San José|San José]]
+*{{penmiss}} [[Beñat Etxebarria|Beñat]]
+*{{pengoal}} [[Markel Susaeta|Susaeta]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017220/
+}}
+''3–3 on aggregate; Sevilla won 5–4 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2016|4|7|df=y}}
+|time       = 21:05
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 1–1
+|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|goals1     =
+*[[Mats Hummels|Hummels]] {{goal|48}}
+|goals2     =
+*[[Divock Origi|Origi]] {{goal|36}}
+|stadium    = [[Westfalenstadion|Signal Iduna Park]], [[Dortmund]]
+|attendance = 65,848<ref>{{cite web|url=https://www.soccerway.com/match/dortmund-nP1i5US1/liverpool-lId4TMwf/?mid=0Yg2Vmdd|publisher=Soccerway|title=Borussia Dortmund vs. Liverpool|access-date=12 April 2016}}</ref>
+|referee    = [[Carlos Velasco Carballo]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017217/
+}}
+{{Football box
+|date       = {{Start date|2016|4|14|df=y}}
+|time       = 21:05
+|team1      = Liverpool {{fbaicon|ENG}}
+|score      = 4–3
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     =
+*[[Divock Origi|Origi]] {{goal|48}}
+*[[Philippe Coutinho|Coutinho]] {{goal|66}}
+*[[Mamadou Sakho|Sakho]] {{goal|78}}
+*[[Dejan Lovren|Lovren]] {{goal|90+1}}
+|goals2     =
+*[[Henrikh Mkhitaryan|Mkhitaryan]] {{goal|5}}
+*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|9}}
+*[[Marco Reus|Reus]] {{goal|57}}
+|stadium    = [[Anfield]], [[Liverpool]]
+|attendance = 42,984<ref>{{cite web|url=https://www.soccerway.com/match/dortmund-nP1i5US1/liverpool-lId4TMwf/?mid=MwuciVIF|publisher=Soccerway|title=Liverpool vs. Borussia Dortmund|access-date=18 April 2016}}</ref>
+|referee    = [[Cüneyt Çakır]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017221/
+}}
+''Liverpool won 5–4 on aggregate.''
+
+==Semi-finals==
+The draw was held on 15 April 2016. The first legs were played on 28 April, and the second legs were played on 5 May 2016.
+
+===Summary===
+<section begin=SF />
+{{#invoke:Sports series|main|generate_links=y
+|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|3–5|[[Sevilla FC|Sevilla]]|ESP|2–2|1–3
+|[[Villarreal CF|Villarreal]]|ESP|1–3|[[Liverpool F.C.|Liverpool]]|ENG|1–0|0–3
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2016|4|28|df=y}}
+|time       = 21:05
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 2–2
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Marlos]] {{goal|23}}
+*[[Taras Stepanenko|Stepanenko]] {{goal|36}}
+|goals2     =
+*[[Vitolo (footballer, born 1989)|Vitolo]] {{goal|6}}
+*[[Kévin Gameiro|Gameiro]] {{goal|82|pen.}}
+|stadium    = [[Arena Lviv]], [[Lviv]]{{refn|group=note|name=Shakhtar Donetsk}}
+|attendance = 34,267<ref>{{cite web|url=https://www.soccerway.com/match/sevilla-h8oAv4Ts/shakhtar-4ENWX2OA/?mid=QRTB7gSS|publisher=Soccerway|title=Shakhtar Donetsk vs. Sevilla|access-date=29 April 2016}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017223/
+}}
+{{Football box
+|date       = {{Start date|2016|5|5|df=y}}
+|time       = 21:05
+|team1      = Sevilla {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
+|goals1     =
+*[[Kévin Gameiro|Gameiro]] {{goal|9||47}}
+*[[Mariano (footballer, born 1986)|Mariano]] {{goal|59}}
+|goals2     =
+*[[Eduardo da Silva|Eduardo]] {{goal|44}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 41,286<ref>{{cite web|url=https://www.soccerway.com/match/sevilla-h8oAv4Ts/shakhtar-4ENWX2OA/?mid=pCAr2Xkj|publisher=Soccerway|title=Sevilla vs. Shakhtar Donetsk|access-date=9 May 2016}}</ref>
+|referee    = [[Björn Kuipers]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017225/
+}}
+''Sevilla won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2016|4|28|df=y}}
+|time       = 21:05
+|team1      = [[Villarreal CF|Villarreal]] {{fbaicon|ESP}}
+|score      = 1–0
+|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|goals1     =
+*[[Adrián López (footballer, born 1988)|López]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Estadio El Madrigal|El Madrigal]], [[Villarreal]]
+|attendance = 21,606<ref>{{cite web|url=https://www.soccerway.com/match/liverpool-lId4TMwf/villarreal-lUatW5jE/?mid=W4U78ZCM|publisher=Soccerway|title=Villarreal vs. Liverpool|access-date=29 April 2016}}</ref>
+|referee    = [[Damir Skomina]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017224/
+}}
+{{Football box
+|date       = {{Start date|2016|5|5|df=y}}
+|time       = 21:05
+|team1      = Liverpool {{fbaicon|ENG}}
+|score      = 3–0
+|team2      = {{fbaicon|ESP}} Villarreal
+|goals1     =
+*[[Bruno Soriano|Soriano]] {{goal|7|o.g.}}
+*[[Daniel Sturridge|Sturridge]] {{goal|63}}
+*[[Adam Lallana|Lallana]] {{goal|81}}
+|goals2     =
+|stadium    = [[Anfield]], [[Liverpool]]
+|attendance = 43,074<ref>{{cite web|url=https://www.soccerway.com/match/liverpool-lId4TMwf/villarreal-lUatW5jE/?mid=SzGw3Dzp|publisher=Soccerway|title=Liverpool vs. Villarreal|access-date=10 May 2016}}</ref>
+|referee    = [[Viktor Kassai]] ([[Hungarian Football Federation|Hungary]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2017226/
+}}
+''Liverpool won 3–1 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2016 UEFA Europa League final}}
+
+The final was played on 18 May 2016 at the [[St. Jakob-Park]] in [[Basel]], Switzerland.<ref>{{cite web|url=http://www.uefa.com/uefaeuropaleague/season=2016/final/index.html|archive-url=https://web.archive.org/web/20150705221356/http://www.uefa.com/uefaeuropaleague/season=2016/final/index.html|url-status=dead|archive-date=July 5, 2015|title=2016 final: St. Jakob-Park, Basel|publisher=[[UEFA]]}}</ref> The "home" team (for administrative purposes) was determined by an additional draw held after the semi-final draw.<ref name="drawSF_1"/>
+{{:2016 UEFA Europa League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://web.archive.org/web/20150627141227/http://www.uefa.com/uefaeuropaleague/season=2016/index.html 2015–16 UEFA Europa League]
+
+{{UEFA Europa League phases}}
+{{2015–16 in European football (UEFA)}}
+
+{{DEFAULTSORT:2015-16 Uefa Europa League Knockout Phase}}
+[[Category:2015–16 UEFA Europa League|*3]]
+[[Category:UEFA Europa League knockout phases]]
+
+### UEFA Europa League 2015/16 (de, Wikitext, abgerufen 2026-12-26)
+URL: https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16
+
+om]]|ITA|1:1|3:0}}
+{{TwoLegResult|'''[[Borussia Dortmund]]'''|DEU| 5:1 |[[Tottenham Hotspur]]|ENG|3:0|2:1}}
+{{TwoLegResult|[[Fenerbahçe Istanbul]]|TUR| 2:4 |'''[[Sporting Braga]]'''|PRT|1:0|1:4}}
+|}
+
+=== Viertelfinale ===
+Am Viertelfinale nahmen die acht Sieger des Achtelfinals teil. Die Auslosung fand am 18. März 2016 in Nyon statt; gezogen wurden die vier Paarungen erneut von [[Alexander Frei (Fussballspieler)|Alexander Frei]]. Die Hinspiele fanden am 7. April, die Rückspiele eine Woche später, am 14. April 2016, statt.
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Sporting Braga]]|PRT| 1:6 |'''[[Schachtar Donezk]]'''|UKR|1:2|0:4}}
+{{TwoLegResult|'''[[FC Villarreal]]'''|ESP| 6:3 |[[Sparta Prag]]|CZE|2:1|4:2}}
+{{TwoLegResult|[[Athletic Bilbao]]|ESP| 3:3<br /><small>(4:5 i.&nbsp;E.)</small> |'''[[FC Sevilla]]'''|ESP|1:2|2:1 n. V.}}
+{{TwoLegResult|[[Borussia Dortmund]]|DEU| 4:5 |'''[[FC Liverpool]]'''|ENG|1:1|3:4}}
+|}
+
+=== Halbfinale ===
+Am Halbfinale nahmen die vier Sieger des Viertelfinals teil. Die Auslosung fand am 15. April 2016 in Nyon statt. Die Hinspiele fanden am 28. April, die Rückspiele eine Woche später, am 5. Mai 2016, statt.<ref>{{Internetquelle | url=https://de.uefa.com/uefaeuropaleague/season=2016/matches/day=9/index.html | titel=Spielplan der UEFA | hrsg=UEFA | werk=uefa.com | abruf=2016-03-02}}</ref>
+
+{{TwoLegStart}}
+{{TwoLegResult|[[Schachtar Donezk]]|UKR| 3:5 |'''[[FC Sevilla]]'''|ESP|2:2|1:3}}
+{{TwoLegResult|[[FC Villarreal]]|ESP| 1:3 |'''[[FC Liverpool]]'''|ENG|1:0|0:3}}
+|}
+
+=== Finale ===
+{{Fußball Gruppenspiel
+| HEIM NAME = [[FC Liverpool]]
+| GAST NAME = '''[[FC Sevilla]]'''
+| HEIM LOGO = FC Liverpool.svg
+| GAST LOGO = 
+| ORT = [[Basel]] ([[St. Jakob-Park]])
+| DATUM = [[18. Mai]] [[2016]] um 20:45 Uhr ([[UTC+2|MESZ]])
+| ERGEBNIS = '''1:3''' (1:0)
+| ZUSCHAUER = 34.429
+| SCHIEDSRICHTER = [[Jonas Eriksson (Schiedsrichter)|Jonas Eriksson]] ({{SWE}}){{FN|gruppe=Schiedsrichter|1}}
+| SPIELBERICHT = http://de.uefa.com/uefaeuropaleague/season=2016/matches/round=2000663/match=2017222/index.html
+| HEIM SPIELER = [[Simon Mignolet]] – [[Nathaniel Clyne]], [[Kolo Touré]] (82. [[Christian Benteke]]), [[Dejan Lovren]], [[Alberto Moreno]] – [[James Milner]] {{Kapitän}}, [[Emre Can]] – [[Adam Lallana]] (73. [[Joe Allen (Fußballspieler, 1990)|Joe Allen]]), [[Roberto Firmino]] (69. [[Divock Origi]]), [[Philippe Coutinho]] – [[Daniel Sturridge]]
+| HEIM TRAINER = [[Jürgen Klopp]] ({{DEU}})
+| HEIM TORE = {{Tor}} 1:0 Daniel Sturridge (35.)
+| HEIM GELBE KARTEN = Dejan Lovren (30.), Divock Origi (72.), Nathaniel Clyne (90.+4')
+| GAST SPIELER = [[David Soria]] – [[Mariano Ferreira Filho|Mariano]], [[Adil Rami]] (78. [[Timothée Kolodziejczak]]), [[Daniel Carriço]], [[Sergio Escudero (Fußballspieler, 1989)|Sergio Escudero]] – [[Grzegorz Krychowiak]], [[Steven Nzonzi]] – [[Coke (Fußballspieler)|Coke]] {{Kapitän}}, [[Éver Banega]] (90.+3' [[Sebastián Cristóforo]]), [[Vitolo (Fußballspieler, 1989)|Vitolo]] – [[Kevin Gameiro]] (89. [[Vicente Iborra]])
+| GAST TORE = <br />{{Tor}} 1:1 Kevin Gameiro (46.)<br>{{Tor}} 1:2 Coke (64.)<br>{{Tor}} 1:3 Coke (70.)
+| GAST GELBE KARTEN = Vitolo (56.), Éver Banega (57.), Adil Rami (77.), Mariano (84.)
+| GAST TRAINER = [[Unai Emery]]
+| AUFSTELLUNGSPLAN = Liverpool vs Sevilla 2016-05-18.svg
+| PLAYER OF THE MATCH =
+}}
+{{FNBox|
+{{FNZ|gruppe=Schiedsrichter|1|Assistenten: {{SWE|Ziel=Mathias Klasenius}} und {{SWE|Ziel=Daniel Wärnmark}}, Vierter Offizieller: {{NOR|Ziel=Svein Oddvar Moen}}}}
+}}
+
+== Beste Torschützen ==
+Nachfolgend sind die besten Torschützen der Europa-League-Saison (ohne Qualifikation) aufgeführt. Die Sortierung erfolgte analog zur UEFA-Torschützenliste nach Anzahl der Tore, bei gleicher Trefferzahl werden diese Spieler nach Einsatzzeit sortiert.<ref>{{Internetquelle | url=http://www.uefa.com/uefaeuropaleague/season=2016/statistics/round=2000658/players/kind=goals/index.html | titel=Torschützenliste auf uefa.com | hrsg=UEFA | werk=uefa.com | abruf=2016-05-05}}</ref>
+
+{| class="wikitable"
+! Rang !! Spieler !! Klub !! Tore
+|-
+! 1
+| {{ESP|Ziel=Aritz Aduriz|3=Spanier}} || [[Athletic Bilbao]] || style="text-align:center"| 10
+|-
+! 2
+| {{FRA|Ziel=Cédric Bakambu|3=Franzose}} || [[FC Villarreal]] || style="text-align:center"| 9
+|-
+! 3
+| {{GAB|Ziel=Pierre-Emerick Aubameyang|3=Gabuner}} || [[Borussia Dortmund]] || style="text-align:center"| 8
+|-
+!
+| {{FRA|Ziel=Kevin Gameiro|3=Franzose}} || [[FC Sevilla]] || style="text-align:center"| 8
+|-
+! 5
+| {{PRY|Ziel=Raúl Bobadilla|3=Paraguayer}} || [[FC Augsburg]] || style="text-align:center"| 6
+|-
+!
+| {{ARG|Ziel=Erik Lamela|3=Argentinier}} || [[Tottenham Hotspur]] || style="text-align:center"| 6
+|-
+! 7
+| {{CMR|Ziel=Aboubakar Oumarou|3=Kameruner}} || [[FK Partizan Belgrad]] || style="text-align:center"| 5
+|-
+!
+| {{BEL|Ziel=Dries Mertens|3=Belgier}} || [[SSC Neapel]] || style="text-align:center"| 5
+|-
+!
+| {{ESP|Ziel=José Callejón|3=Spanier}} || SSC Neapel || style="text-align:center"| 5
+|-
+!
+| {{ARG|Ziel=Franco Di Santo|3=Argentinier}} || [[FC Schalke 04]] || style="text-align:center"| 5
+|-
+!
+| {{CZE|Ziel=David Lafata|3=Tscheche}} || [[Sparta Prag]] || style="text-align:center"| 5
+|-
+!
+| {{RUS|Alexander Sergejewitsch Samedow|Alexander Samedow|3=Russe}} || [[Lokomotive Moskau]] || style="text-align:center"| 5
+|-
+!
+| {{DEU|Ziel=Marco Reus|3=Deutscher}} || Borussia Dortmund || style="text-align:center"| 5
+|}
+{{Hauptartikel|Liste der Torschützenkönige der UEFA Europa League}}
+
+== Eingesetzte Spieler FC Sevilla ==
+{| class="wikitable" style="text-align:center"
+|- style="background-color:#FF0000"
+| colspan="2" align="center" | <span style="color:#FFFFFF">'''FC Sevilla'''</span><ref>{{Internetquelle | url=http://www.weltfussball.de/team_einsaetze/sevilla-fc/europa-league-2015-2016/ | titel=Sevilla FC » Einsätze Europa League 2015/2016 | werk=weltfussball.de | abruf=2016-05-19}}</ref>
+|-
+| style="background-color:#FFFFFF" |
+| style="background-color:#E8E8E8; text-align:left" |
+* '''Tor''': [[David Soria]] (9/-)
+* '''Abwehr''': [[Coke (Fußballspieler)|Coke]] {{Kapitän}} (7/2); [[Sergio Escudero (Fußballspieler, 1989)|Sergio Escudero]] (7/-); [[Timothée Kolodziejczak]] (7/1); [[Adil Rami]] (7/1); [[Daniel Carriço]] (6/-); [[Mariano Ferreira|Mariano]] (6/1); [[Benoît Trémoulinas]] (4/-); [[Federico Fazio]] (2/-); [[Diogo Figueiras|Diogo]] (1/-)
+* '''Mittelfeld''': [[Éver Banega]] (8/-); [[Vicente Iborra]] (7/1); [[Michael Krohn-Dehli]] (7/-); [[Steven Nzonzi]] (7/-); [[Vitolo (Fußballspieler, 1989)|Vitolo]] (7/1); [[Sebastián Cristóforo]] (6/-); [[Jewhen Konopljanka]] (6/-); [[Grzegorz Krychowiak]] (6/-)
+* '''Sturm''': [[Kevin Gameiro]] (9/8); [[Fernando Llorente]] (4/2)
+* '''Trainer''': [[Unai Emery]]
+|}
+
+== Doping ==
+Der französische Nationalspieler [[Mamadou Sakho]] vom englischen Erstligisten [[FC Liverpool]] wurde nach dem Achtelfinale gegen [[Manchester United]] positiv auf einen nicht erlaubten [[Fatburner]] getestet. Auf eine Öffnung der [[Dopingtest|B-Probe]] verzichtete der 26 Jahre alte Verteidiger. Die [[UEFA]] sperrte ihn vorläufig für 30 Tage bis zum 28. Mai. Von einer Strafe gegen die von [[Jürgen Klopp]] trainierte Mannschaft wurde abgesehen.<ref>{{Internetquelle | url=https://rp-online.de/sport/fussball/international/england/fc-liverpool-uefa-sperrt-mamadou-sakho-wegen-dopings-fuer-30-tage_aid-18097369 | titel=Dopingvergehen–Uefa sperrt Sakho vorläufig für 30 Tage | hrsg=[[Rheinische Post]] | werk=rp-online.de | datum=2016-04-28 | abruf=2016-05-20}}</ref>
+
+== Weblinks ==
+{{Commonscat|2015–16 UEFA Europa League|UEFA Europa League 2015/16|audio=0|video=0}}
+* [https://de.uefa.com/uefaeuropaleague/history/seasons/2016/ Offizielle Site der UEFA zur Saison 2015/16]
+
+== Einzelnachweise und Anmerkungen ==
+<references />
+
+{{NaviBlock
+|Navigationsleiste UEFA Europa League
+|Navigationsleiste Europa-Fußball 2016
+}}
+
+{{SORTIERUNG:Uefa Europa League 201516}}
+[[Kategorie:UEFA-Europa-League-Saison|#2015]]
+[[Kategorie:Fußballsaison 2015/16]]
+
+### Jürgen Klopp (en, abgerufen 2026-12-26)
+URL: https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp
+
+ Wolfsburg. Dortmund finished in the league in seventh place and were knocked out of Champions League in the round of 16 by Juventus. He finished with a record of 180 wins, 69 draws, and 70 losses.
+
+
+=== Liverpool ===
+
+
+==== 2015–2017: European runners-up and return to Champions League ====
+On 8 October 2015, Klopp agreed a three-year deal to become Liverpool manager, replacing Brendan Rodgers. According to El País, Liverpool co-owner John W. Henry did not trust public opinion so he looked for a mathematical method similar to Moneyball, the approach that Henry used for Major League Baseball's Boston Red Sox in guiding them to three World Series wins, which he also owns via Fenway Sports Group. The mathematical model turned out to be that of Cambridge physicist Ian Graham, which was used to select the manager, Klopp, and players essential for Liverpool to win the Champions League. In his first press conference, Klopp described his new side saying "it is not a normal club, it is a special club. I had two very special clubs with Mainz and Dortmund. It is the perfect next step for me to be here and try and help" and stating his intention to deliver trophies within four years. During his first conference, Klopp dubbed himself 'The Normal One' in a parody of José Mourinho's famous 'The Special One' statement in 2004.
+
+Klopp's debut was a 0–0 away draw with Tottenham Hotspur on 17 October. On 28 October, Klopp secured his first win as Liverpool manager against AFC Bournemouth in the League Cup to proceed to the quarter-finals. His first Premier League win came three days later, a 3–1 away victory against Chelsea. After three 1–1 draws in the opening matches of the UEFA Europa League, Liverpool defeated Rubin Kazan 1–0 in Klopp's first win in Europe as Liverpool manager. On 6 February 2016, he missed a league match to have an appendectomy after suffering suspected appendicitis. On 28 February, Liverpool lost the 2016 League Cup final at Wembley to Manchester City on penalties. On 17 March, Liverpool progressed to the quarter-final of the Europa League by defeating Manchester United 3–1 on aggregate. On 14 April, Liverpool fought back from a 3–1 second half deficit in the second leg of their quarter-final match against his former club Dortmund to win 4–3, advancing to the semi-finals 5–4 on aggregate. On 5 May, Klopp guided Liverpool to their first European final since 2007 by beating Villarreal 3–1 on aggregate in the semi-finals of the Europa League. In the final, Liverpool faced Sevilla, losing 3–1 with Daniel Sturridge scoring the opening goal for Liverpool in the first half. Liverpool finished the 2015–16 season in eighth place. On 8 July 2016, Klopp and his coaching staff signed six-year extensions to their deals keeping them at Liverpool until 2022. Liverpool qualified for the Champions League for the first time since 2014–15 on 21 May 2017, after winning 3–0 at home against Middlesbrough and finishing fourth in the 2016–17 Premier League season.
+
+
+==== 2017–2019: First Champions League title ====
+Klopp's side finished fourth in the 2017–18 Premier League, securing qualification for the Champions League for a second consecutive season. Along with the emergence of Andrew Robertson and Trent Alexander-Arnold as regular starters at fullback, Virgil van Dijk and Dejan Lovren built a strong partnership at the heart of Liverpool's defence, with the Dutchman being credited for improving Liverpool's previous defensive issues. Klopp guided Liverpool to their first Champions League final since 2007 in 2018 after a 5–1 aggregate quarter-final win against eventual Premier League champions, Manchester City and a 7–6 aggregate win over Roma in the semi-final. However, Liverpool went on to lose in the final 3–1 to Real Madrid. This was Klopp's sixth defeat in seven major finals. Despite their attacking prowess, Klopp's side had been criticised for their relatively high number of goals conceded, something which Klopp sought to improve by signing defender Virgil van Dijk in the January transfer window, for a reported fee of £75 million, a world record transfer fee for a defender. In the summer transfer window, Klopp made a number of high-profile signings including midfielders Naby Keïta and Fabinho, forward Xherdan Shaqiri and goalkeeper Alisson.
+
+Liverpool started the 2018–19 season with the best league start in the club's history, winning their first six matches. On 2 December 2018, Klopp was charged with misconduct after running onto the pitch during the Merseyside derby to celebrate Divock Origi's 96th-minute winning goal with goalkeeper Alisson. Following a 2–0 win against Wolverhampton Wanderers, Liverpool ended Christmas Day four points clear at the top of the league. A 4–0 win against Newcastle United on Boxing Day saw Klopp's side extend their lead in the league to six points at the half-way point of the season, as well as becoming only the fourth Premier League team to be unbeaten at this stage. It was Klopp's 100th win in 181 matches as Liverpool manager. Klopp's defensive additions proved to be effective as his side equalled the all-time record for the fewest goals conceded at this stage of a top-flight season, conceding just 7 goals and keeping 12 clean sheets in 19 matches. On 29 December, Klopp's side thrashed Arsenal 5–1 at Anfield, extending their unbeaten home run in the league to 31 matches, matching their best such run in the competition. The result saw them move nine points clear at the top of the league, and meant Liverpool won all 8 of their matches in December. Klopp subsequently received the Premier League Manager of the Month award for December. Klopp's side finished the season as runners-up to Manchester City, to whom they suffered their only league defeat of the season. Winning all of their last nine matches, Klopp's Liverpool scored 97 points, the third-highest total in the history of the English top-division and the most points scored by a team without winning the title, and remained unbeaten at home for the second season running. Their thirty league wins matched the club record for wins in a season.
+
+Success eluded Klopp's Liverpool side in domestic cup competitions in 2018–19. On 26 September 2018, Klopp's side were knocked out in the third round of the League Cup after losing 2–1 to Chelsea, their first defeat of the season in all competitions, and were knocked out of the FA Cup after losing 2–1 to Wolves in the third round. Despite a lack of success in domestic cup competitions, Liverpool enjoyed a vintage run in the 2018–19 UEFA Champions League. Klopp's side finished second in their group by virtue of goals scored to qualify for the knockout phase, before drawing German champions Bayern Munich in the round of 16. A scoreless draw in the first leg, followed by 3–1 victory in the second leg at the Allianz Arena saw Liverpool qualify for the quarter-finals. Liverpool won their quarter-final tie against Porto with an aggregate score of 6–1 to advance to the semi-finals, where Klopp's Liverpool faced tournament favourites Barcelona. After suffering a 3–0 defeat at the Nou Camp, Klopp reportedly asked his players to "just try" or "fail in the most beautiful way" in the second leg of the tie at Anfield. In the second leg, Klopp's side overturned the deficit with a 4–0 win, advancing to the final 4–3 on aggregate, despite Mohamed Salah and Roberto Firmino being absent with injuries, in what was described as one of the greatest comebacks in Champions League history. In the final at the Metropolitano Stadium in Madrid against Tottenham Hotspur, Liverpool won 2–0 with goals from Salah and Divock Origi, despite only having 39% possession over the course of the game, giving Klopp his first trophy with Liverpool, his first Champions League title, and the club's sixth European Cup/Champions League title overall.
+
+
+==== 2019–2020: Premier League title ====
+
+Klopp's side started the 2019–20 season by playing Manchester City in the 2019 FA Community Shield, against whom they lost 5–4 on penalties. Having qualified as winners of the Champions League, Klopp's side played Europa League champions Chelsea in the Super Cup. With the scores level after extra-time, Klopp's side won 5–4 on penalties, giving Klopp his second trophy with the club. It was Liverpool's fourth triumph in the tournament, placing them behind only Barcelona and AC Milan with five titles apiece. In the 2019–20 Premier League, Klopp's Liverpool won their first six matches to move five points clear at the top of the table. After the fourth match week, Klopp was named Premier League Manager of the Month for August, his fourth award of the monthly prize. Their 2–1 away victory over Chelsea set a club-record seven successive away league wins and made Liverpool the first Premier League club to win their first six games in successive seasons. On 23 September, Klopp was named as The Best FIFA Men's Coach for 2019, ahead of Pep Guardiola and Mauricio Pochettino. At the awards ceremony, Klopp revealed that he had signed up to the Common Goal movement, donating 1% of his salary to a charity which funds organisations around the world using football to tackle social issues.

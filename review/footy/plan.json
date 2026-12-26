@@ -1,193 +1,207 @@
 {
- "topic": "WM-Qualifikation 2012: Deutschland – Schweden 4:4 nach 4:0",
- "title": "4:0 geführt – und trotzdem nur 4:4! 😱 Deutschland – Schweden 2012",
- "caption": "Deutschland führt 4:0 gegen Schweden – und dann? 😳\n72.369 Zuschauer im Olympiastadion sahen 8 Tore.\nHast du so ein Comeback schon mal erlebt? 👇",
- "hashtags": "#deutschland #schweden #wmquali #ibrahimovic #klose #fussball",
+ "topic": "Europa League 2016: FC Liverpool – Borussia Dortmund 4:3 (Klopps Rückkehr)",
+ "title": "1:3 hinten – und dann dreht Liverpool das Spiel! 🤯 Klopp vs. Dortmund 2016",
+ "caption": "Klopp trifft auf seinen Ex-Klub – und keiner ahnt, was kommt 😳\nNach 9 Minuten liegt Liverpool schon 0:2 hinten.\nWelches Comeback ist für dich das größte? 👇",
+ "hashtags": "#liverpool #dortmund #europaleague #klopp #lovren #fussball",
  "sources": [
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Qualifikation_%28UEFA%29"
+  "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season",
+  "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase",
+  "https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16",
+  "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp",
+  "https://de.wikipedia.org/wiki/J%C3%BCrgen_Klopp",
+  "https://en.wikipedia.org/wiki/Dejan_Lovren"
  ],
  "teams": {
   "A": {
-   "short": "GER",
-   "name": "Deutschland",
-   "color": "#FFFFFF",
+   "short": "LIV",
+   "name": "FC Liverpool",
+   "color": "#C8102E",
    "color2": null,
-   "shorts": "#111111",
-   "socks": "#FFFFFF",
-   "keeper": "#2E8B57"
+   "shorts": "#C8102E",
+   "socks": "#C8102E",
+   "keeper": "#222222"
   },
   "B": {
-   "short": "SWE",
-   "name": "Schweden",
-   "color": "#FECC00",
+   "short": "BVB",
+   "name": "Borussia Dortmund",
+   "color": "#FDE100",
    "color2": null,
-   "shorts": "#005BAC",
-   "socks": "#FECC00",
-   "keeper": "#333333"
+   "shorts": "#111111",
+   "socks": "#FDE100",
+   "keeper": "#2E8B57"
   }
  },
  "segments": [
   {
-   "text": "Deutschland führt 4:0 – und am Ende steht es 4:4!",
-   "spoken": "Deutschland führt vier zu null – und am Ende steht es vier zu vier!",
+   "text": "Liverpool liegt 1:3 hinten – und gewinnt am Ende noch 4:3!",
+   "spoken": "Liverpool liegt eins zu drei hinten – und gewinnt am Ende noch vier zu drei!",
    "scene": {
     "type": "hook",
-    "label": "WM-QUALIFIKATION",
-    "big": "4 : 4",
-    "line": "Nach 4:0-Führung",
+    "label": "EUROPA LEAGUE",
+    "big": "4 : 3",
+    "line": "Nach 1:3-Rückstand",
     "reveal_word": "Ende",
     "icon": null
    }
   },
   {
-   "text": "16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
-   "spoken": "Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
+   "text": "14. April 2016, Anfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.",
+   "spoken": "Vierzehnter April zweitausendsechzehn, Änfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.",
    "scene": {
     "type": "matchup",
-    "competition": "WM-Qualifikation 2014",
-    "headline": "Berlin 2012",
-    "place": "Olympiastadion"
+    "competition": "Europa League 2015/16",
+    "headline": "Anfield 2016",
+    "place": "Anfield"
    }
   },
   {
-   "text": "8. Minute: Reus verlängert zu Miroslav Klose – 1:0! Sieben Minuten später macht Klose das 2:0.",
-   "spoken": "Achte Minute: Reus verlängert zu Miroslav Klose – eins zu null! Sieben Minuten später macht Klose das zwei zu null.",
+   "text": "Das Hinspiel in Dortmund endete 1:1.",
+   "spoken": "Das Hinspiel in Dortmund endete eins zu eins.",
    "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "2 : 0",
-    "small": "Klose doppelt"
+    "type": "facts",
+    "title": "HINSPIEL",
+    "items": [
+     {
+      "big": "1 : 1",
+      "sub": "in Dortmund",
+      "cue": "Hinspiel"
+     }
+    ]
    }
   },
   {
-   "text": "39. Minute: Per Mertesacker erhöht auf 3:0.",
-   "spoken": "Neununddreißigste Minute: Per Mertesacker erhöht auf drei zu null.",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "3 : 0",
-    "small": "Mertesacker 39'"
-   }
-  },
-  {
-   "text": "Nach der Pause erhöht Mesut Özil auf 4:0.",
-   "spoken": "Nach der Pause erhöht Mesut Özil auf vier zu null.",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "4 : 0",
-    "small": "Özil erhöht"
-   }
-  },
-  {
-   "text": "Doch dann, 62. Minute: Zlatan Ibrahimović verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch 4:2.",
-   "spoken": "Doch dann, zweiundsechzigste Minute: Zlatan Ibrahimowitsch verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch vier zu zwei.",
+   "text": "Dann der Schock: 5. Minute Mkhitaryan, 9. Minute Aubameyang – Dortmund führt 2:0!",
+   "spoken": "Dann der Schock: fünfte Minute Mchitarjan, neunte Minute Aubameyang – Dortmund führt zwei zu null!",
    "scene": {
     "type": "goals_list",
-    "score_from": "4:0",
+    "score_from": "0:0",
     "goals": [
      {
-      "minute": "62'",
-      "scorer": "Zlatan Ibrahimović",
+      "minute": "5'",
+      "scorer": "Henrikh Mkhitaryan",
       "team": "B"
      },
      {
-      "minute": "64'",
-      "scorer": "Mikael Lustig",
+      "minute": "9'",
+      "scorer": "Pierre-Emerick Aubameyang",
       "team": "B"
      }
     ]
    }
   },
   {
-   "text": "76. Minute: Johan Elmander nach Flanke von Kačaniklić – 4:3!",
-   "spoken": "Sechsundsiebzigste Minute: Johan Elmander nach Flanke von Katschaniklitsch – vier zu drei!",
+   "text": "Kurz nach der Pause, 48. Minute: Origi verkürzt.",
+   "spoken": "Kurz nach der Pause, achtundvierzigste Minute: Origi verkürzt.",
    "scene": {
     "type": "goals_list",
-    "score_from": "4:2",
+    "score_from": "0:2",
     "goals": [
      {
-      "minute": "76'",
-      "scorer": "Johan Elmander",
+      "minute": "48'",
+      "scorer": "Divock Origi",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann, 57. Minute: Marco Reus trifft – Dortmund führt 3:1. Liverpool braucht jetzt drei Tore!",
+   "spoken": "Doch dann, siebenundfünfzigste Minute: Marco Reus trifft – Dortmund führt drei zu eins. Liverpool braucht jetzt drei Tore!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:2",
+    "goals": [
+     {
+      "minute": "57'",
+      "scorer": "Marco Reus",
       "team": "B"
      }
     ]
    }
   },
   {
-   "text": "Ab jetzt stürmen fast nur noch die Schweden.",
-   "spoken": null,
+   "text": "66. Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.",
+   "spoken": "Sechsundsechzigste Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.",
    "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "4 : 3",
-    "small": "Schweden stürmt"
+    "type": "goals_list",
+    "score_from": "1:3",
+    "goals": [
+     {
+      "minute": "66'",
+      "scorer": "Philippe Coutinho",
+      "team": "A"
+     }
+    ]
    }
   },
   {
-   "text": "Nachspielzeit: Ibrahimović gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – 4:4!",
-   "spoken": "Nachspielzeit: Ibrahimowitsch gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – vier zu vier!",
+   "text": "78. Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember 2013!",
+   "spoken": "Achtundsiebzigste Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember zweitausenddreizehn!",
    "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "4 : 4",
-    "small": "Elm, Nachspielzeit"
+    "type": "goals_list",
+    "score_from": "2:3",
+    "goals": [
+     {
+      "minute": "78'",
+      "scorer": "Mamadou Sakho",
+      "team": "A"
+     }
+    ]
    }
   },
   {
-   "text": "Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung.",
-   "spoken": "Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.",
+   "text": "Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt 4:3!",
+   "spoken": "Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt vier zu drei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "3:3",
+    "goals": [
+     {
+      "minute": "90+1'",
+      "scorer": "Dejan Lovren",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Lovrens erstes Saisontor – Liverpool steht mit 5:4 nach Hin- und Rückspiel im Halbfinale.",
+   "spoken": "Lovrens erstes Saisontor – Liverpool steht mit fünf zu vier nach Hin- und Rückspiel im Halbfinale.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "5 : 4",
+    "small": "nach Hin- und Rückspiel"
+   }
+  },
+  {
+   "text": "Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel 1:3 gegen Sevilla.",
+   "spoken": "Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel eins zu drei gegen Sevilla.",
    "scene": {
     "type": "facts",
-    "title": "HISTORISCH",
+    "title": "DANACH",
     "items": [
      {
-      "big": "ERSTMALS",
-      "sub": "4:0-Führung verspielt",
-      "cue": "Erstmals"
+      "big": "HALBFINALE",
+      "sub": "Villarreal ausgeschaltet",
+      "cue": "Villarreal"
      },
      {
-      "big": "104 JAHRE",
-      "sub": "Länderspielgeschichte",
-      "cue": "Jahren"
+      "big": "1 : 3",
+      "sub": "Finale gegen Sevilla",
+      "cue": "Finale"
      }
     ]
    }
   },
   {
-   "text": "Und Schweden? Ein Remis mit mehr Toren gab es in seiner Geschichte nie.",
-   "spoken": null,
-   "scene": {
-    "type": "facts",
-    "title": "SCHWEDEN",
-    "items": [
-     {
-      "big": "4 : 4",
-      "sub": "kein Remis mit mehr Toren",
-      "cue": "Remis"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Ein Jahr später gewinnt Deutschland das Rückspiel 5:3 – und wird 2014 Weltmeister.",
-   "spoken": "Ein Jahr später gewinnt Deutschland das Rückspiel fünf zu drei – und wird zweitausendvierzehn Weltmeister.",
-   "scene": {
-    "type": "trophy",
-    "team": "A",
-    "title": "WELTMEISTER",
-    "sub": "Rückspiel 5:3 in Solna"
-   }
-  },
-  {
-   "text": "Schon mal so ein Comeback gesehen? Schreib's in die Kommentare!",
+   "text": "Klopps verrücktestes Comeback? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "AUS 4:0 WIRD",
-    "line2": "4:4 IN BERLIN",
-    "question": "Je so ein Comeback?"
+    "line1": "AUS 1:3",
+    "line2": "WIRD 4:3",
+    "question": "Klopps bestes Comeback?"
    }
   }
  ],
@@ -196,143 +210,167 @@
    "seg": [
     "title",
     1,
-    10,
-    "caption"
+    6
    ],
-   "claim": "Endstand 4:4, Deutschland verspielte erstmals in 104 Jahren eine 4:0-Führung",
-   "quote": "Es endete mit 4:4, wobei die deutsche Mannschaft zum ersten Mal in ihrer bis dahin 104-jährigen Länderspielgeschichte einen 4:0-Vorsprung verspielte.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Liverpool lag 1:3 hinten (Reus 57.) und gewann 4:3",
+   "quote": "Marco Reus put Borussia Dortmund 3–1 up on 57 minutes. With Liverpool requiring three more goals",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
+  },
+  {
+   "seg": [
+    "title",
+    1,
+    2
+   ],
+   "claim": "Rückspiel 14. April 2016 in Anfield gegen Dortmund, Liverpool gewinnt 4:3, Klopps früherer Klub",
+   "quote": "On 14 April, Liverpool fought back from a 3–1 second half deficit in the second leg of their quarter-final match against his former club Dortmund to win 4–3",
+   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
   },
   {
    "seg": [
     2
    ],
-   "claim": "16.10.2012, Olympiastadion Berlin, WM-Qualifikation",
-   "quote": "wurde am 16. Oktober 2012 im Rahmen der Qualifikation zur Fußball-Weltmeisterschaft 2014 in Brasilien zwischen den Nationalmannschaften aus Deutschland und Schweden im Berliner Olympiastadion ausgetragen",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Viertelfinal-Rückspiel Europa League in Anfield",
+   "quote": "On 14 April, Liverpool played Borussia Dortmund in the Europa League quarter-finals second leg at Anfield after a 1–1 away draw in the first leg on 7 April.",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
   },
   {
    "seg": [
+    2
+   ],
+   "claim": "Datum 14. April 2016",
+   "quote": "The first legs were played on 7 April, and the second legs were played on 14 April 2016.",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Hinspiel in Dortmund 1:1",
+   "quote": "|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}\n|score      = 1–1\n|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
+  },
+  {
+   "seg": [
+    4,
     "caption"
    ],
-   "claim": "72.369 Zuschauer",
-   "quote": "ERGEBNIS = 4:4 (3:0) | ZUSCHAUER = 72.369 | SCHIEDSRICHTER = Pedro Proença",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Nach neun Minuten 0:2",
+   "quote": "The match started horribly for Liverpool with the club trailing 2–0 after nine minutes.",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
   },
   {
    "seg": [
-    3
+    4,
+    6
    ],
-   "claim": "8. Minute Lahm auf Reus, verlängert zu Klose 1:0",
-   "quote": "In der achten Minute ging die deutsche Mannschaft in Führung: Nach einem Pass vom deutschen Kapitän Philipp Lahm auf Marco Reus verlängerte dieser zu Miroslav Klose, der aus halblinker Position zum 1:0 traf.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Dortmund-Tore: Mkhitaryan 5., Aubameyang 9., Reus 57.",
+   "quote": "|goals2     =\n*[[Henrikh Mkhitaryan|Mkhitaryan]] {{goal|5}}\n*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|9}}\n*[[Marco Reus|Reus]] {{goal|57}}",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
   },
   {
    "seg": [
-    3
+    5,
+    7,
+    8,
+    9
    ],
-   "claim": "Klose 2:0 sieben Minuten später (15.)",
-   "quote": "Sieben Minuten später erzielte Klose auch das 2:0.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "Mertesacker 3:0 in der 39.",
-   "quote": "Das 3:0 fiel in der 39. Minute durch Per Mertesacker.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Liverpool-Tore: Origi 48., Coutinho 66., Sakho 78., Lovren 90.+1",
+   "quote": "|goals1     =\n*[[Divock Origi|Origi]] {{goal|48}}\n*[[Philippe Coutinho|Coutinho]] {{goal|66}}\n*[[Mamadou Sakho|Sakho]] {{goal|78}}\n*[[Dejan Lovren|Lovren]] {{goal|90+1}}",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
   },
   {
    "seg": [
     5
    ],
-   "claim": "Auch in der zweiten Halbzeit besser, Özil 4:0",
-   "quote": "Anfangs war die DFB-Elf auch in der zweiten Halbzeit die bessere Mannschaft. In der 56. Minute erhöhte Mesut Özil auf 4:0.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Ibrahimović 62., Lustig zwei Minuten später 2:4",
-   "quote": "Den ersten Treffer für die Schweden erzielte Ibrahimović in der 62. Minute. Bereits zwei Minuten später traf Mikael Lustig zum 2:4.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Origi verkürzt früh in der zweiten Halbzeit",
+   "quote": "Early in the second half, Divock Origi scored to cut down the deficit",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Elmander 76. nach Flanke Kačaniklić 3:4",
-   "quote": "Johan Elmander erzielte in der 76. Minute nach einer Flanke von Kačaniklić den Anschlusstreffer zum 3:4.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Coutinho schlenzt von der Strafraumgrenze",
+   "quote": "Philippe Coutinho curled home from the edge of the area",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
   },
   {
    "seg": [
     8
    ],
-   "claim": "Fortan stürmten fast nur noch die Schweden",
-   "quote": "Fortan stürmten fast nur noch die Skandinavier und erzielten in der dritten Minute der Nachspielzeit den Ausgleich.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Sakho nach Ecke 78., erstes Tor seit Dezember 2013",
+   "quote": "Mamadou Sakho scored his first goal since December 2013 for the club from a corner on 78 minutes",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
   },
   {
    "seg": [
-    9
+    9,
+    10
    ],
-   "claim": "Ibrahimović Kopfballduell gegen Mertesacker, Elm Direktabnahme 4:4",
-   "quote": "Nach einem Kopfball von Ibrahimović, der sich im Kopfballduell gegen Mertesacker durchsetzen konnte, markierte Rasmus Elm per Direktabnahme das 4:4.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Lovren köpft in der ersten Minute der Nachspielzeit nach Milners Flanke, erstes Saisontor, 5:4 insgesamt",
+   "quote": "in the first minute of injury time, Dejan Lovren headed in his first goal of the season off James Milner's cross to send Liverpool through 5–4 on aggregate",
+   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Einzug ins Halbfinale mit 5:4",
+   "quote": "to win 4–3, advancing to the semi-finals 5–4 on aggregate",
+   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
   },
   {
    "seg": [
     11
    ],
-   "claim": "Kein Remis mit mehr Toren in Schwedens Geschichte",
-   "quote": "Remis mit mehr Toren gab es in der Geschichte der schwedischen Nationalmannschaft nicht.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Halbfinale 3:1 gegen Villarreal",
+   "quote": "by beating Villarreal 3–1 on aggregate in the semi-finals of the Europa League",
+   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
   },
   {
    "seg": [
-    12
+    11
    ],
-   "claim": "Rückspiel ein Jahr später 5:3 in Solna, Weltmeister 2014",
-   "quote": "am 15. Oktober 2013, gewann Deutschland das Rückspiel in Solna nach einer erneut torreichen Begegnung mit 5:3 (1:2)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Finale 1:3 gegen Sevilla in Basel",
+   "quote": "| ORT = [[Basel]] ([[St. Jakob-Park]])\n| DATUM = [[18. Mai]] [[2016]] um 20:45 Uhr ([[UTC+2|MESZ]])\n| ERGEBNIS = '''1:3''' (1:0)",
+   "source": "https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16"
   },
   {
    "seg": [
-    12
+    11
    ],
-   "claim": "Deutschland wurde 2014 Weltmeister",
-   "quote": "qualifizierte sich damit direkt für die WM-Endrunde und wurde schließlich bei der WM 2014 in Brasilien Weltmeister",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Finale gegen Sevilla verloren",
+   "quote": "In the final, Liverpool faced Sevilla, losing 3–1 with Daniel Sturridge scoring the opening goal",
+   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
   },
   {
    "seg": [
     "caption"
    ],
-   "claim": "Deutschland führte 4:0 (Özil)",
-   "quote": "In der 56. Minute erhöhte Mesut Özil auf 4:0.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+   "claim": "Klopps Ex-Klub",
+   "quote": "against his former club Dortmund to win 4–3, advancing to the semi-finals",
+   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Endstand 4:4 und alle Torschützen mit Minuten (Klose 8./15., Mertesacker 39., Ibrahimović 62., Lustig 64., Elmander 76., Elm 90.+3)",
-   "url": "https://www.espn.co.uk/football/match/_/gameId/334669/sweden-germany",
-   "found": "ESPN: Germany 4-4 Sweden; Klose 8' und 15', Mertesacker 39', Özil 55' (Wikipedia: 56' – deshalb Minute im Skript weggelassen), Ibrahimović 62', Lustig 64', Elmander 76', Elm 90'+3'; Olympiastadion Berlin, 72.369 Zuschauer."
+   "claim": "Endstand 4:3 in Anfield am 14.04.2016, 5:4 nach Hin- und Rückspiel, Halbzeit 0:2",
+   "url": "https://www.lfchistory.net/games/5549",
+   "found": "LFChistory: Liverpool – Dortmund 4:3, Halbzeit 0:2, Gesamt 5:4, Anfield, 14. April 2016, 42.984 Zuschauer, Schiedsrichter Çakır"
   },
   {
-   "claim": "Ort, Zuschauer, Schiedsrichter, Torschützen",
-   "url": "https://www.11v11.com/matches/germany-v-sweden-16-october-2012-299901/",
-   "found": "11v11: Germany 4-4 Sweden am 16.10.2012 im Berliner Olympiastadion, 72.369 Zuschauer, Schiedsrichter Pedro Proença; gleiche Torschützen und Minuten wie ESPN (Özil 55')."
+   "claim": "Alle Torschützen mit Minuten",
+   "url": "https://www.lfchistory.net/games/5549",
+   "found": "Mkhitaryan 5., Aubameyang 9., Origi 48. (Vorlage Can), Reus 57., Coutinho 66. (Milner), Sakho 78. (Coutinho), Lovren 90.+1 (Milner)"
   },
   {
-   "claim": "Schweden holt 0:4-Rückstand auf, Ibrahimović 62., Elmander 76. zum 4:3, Elm gleicht kurz vor Schluss aus",
-   "url": "https://fourfourtwo.com/news/sweden-rally-4-0-down-draw-germany",
-   "found": "FourFourTwo: Sweden rally from 4-0 down to draw; Klose zweimal in den ersten 15 Minuten, Mertesacker 3:0 vor der Pause, Özil 4:0 elf Minuten nach der Pause, Ibrahimović 62. per Kopf, Elmander 76. zum 4:3, Elm Ausgleich kurz vor Schlusspfiff."
+   "claim": "Torfolge und Lovren als Siegtorschütze in der Nachspielzeit",
+   "url": "https://www.uefa.com/uefaeuropaleague/news/025b-0f051d8427fe-b6ccf4aceb27-1000--full-story-liverpool-4-3-dortmund",
+   "found": "UEFA: Mkhitaryan und Aubameyang in den ersten neun Minuten, Origi kurz nach der Pause, Reus, Coutinho, Sakho, Lovren mit dem Siegtor in der Nachspielzeit"
   }
  ],
+ "no_facts": [],
  "script_by": "claude",
- "slot_key": "2026-12-26_1200"
+ "slot_key": "2026-12-26_1900"
 }

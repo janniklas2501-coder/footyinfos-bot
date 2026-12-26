@@ -1,19 +1,18 @@
-Länge: 70.9 s
+Länge: 72.0 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Deutschland führt 4:0 – und am Ende steht es 4:4! | Deutschland führt vier zu null – und am Ende steht es vier zu vier!
-2. 16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation. | Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.
-3. 8. Minute: Reus verlängert zu Miroslav Klose – 1:0! Sieben Minuten später macht Klose das 2:0. | Achte Minute: Reus verlängert zu Miroslav Klose – eins zu null! Sieben Minuten später macht Klose das zwei zu null.
-4. 39. Minute: Per Mertesacker erhöht auf 3:0. | Neununddreißigste Minute: Per Mertesacker erhöht auf drei zu null.
-5. Nach der Pause erhöht Mesut Özil auf 4:0. | Nach der Pause erhöht Mesut Özil auf vier zu null.
-6. Doch dann, 62. Minute: Zlatan Ibrahimović verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch 4:2. | Doch dann, zweiundsechzigste Minute: Zlatan Ibrahimowitsch verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch vier zu zwei.
-7. 76. Minute: Johan Elmander nach Flanke von Kačaniklić – 4:3! | Sechsundsiebzigste Minute: Johan Elmander nach Flanke von Katschaniklitsch – vier zu drei!
-8. Ab jetzt stürmen fast nur noch die Schweden.
-9. Nachspielzeit: Ibrahimović gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – 4:4! | Nachspielzeit: Ibrahimowitsch gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – vier zu vier!
-10. Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung. | Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.
-11. Und Schweden? Ein Remis mit mehr Toren gab es in seiner Geschichte nie.
-12. Ein Jahr später gewinnt Deutschland das Rückspiel 5:3 – und wird 2014 Weltmeister. | Ein Jahr später gewinnt Deutschland das Rückspiel fünf zu drei – und wird zweitausendvierzehn Weltmeister.
-13. Schon mal so ein Comeback gesehen? Schreib's in die Kommentare!
+1. Liverpool liegt 1:3 hinten – und gewinnt am Ende noch 4:3! | Liverpool liegt eins zu drei hinten – und gewinnt am Ende noch vier zu drei!
+2. 14. April 2016, Anfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund. | Vierzehnter April zweitausendsechzehn, Änfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.
+3. Das Hinspiel in Dortmund endete 1:1. | Das Hinspiel in Dortmund endete eins zu eins.
+4. Dann der Schock: 5. Minute Mkhitaryan, 9. Minute Aubameyang – Dortmund führt 2:0! | Dann der Schock: fünfte Minute Mchitarjan, neunte Minute Aubameyang – Dortmund führt zwei zu null!
+5. Kurz nach der Pause, 48. Minute: Origi verkürzt. | Kurz nach der Pause, achtundvierzigste Minute: Origi verkürzt.
+6. Doch dann, 57. Minute: Marco Reus trifft – Dortmund führt 3:1. Liverpool braucht jetzt drei Tore! | Doch dann, siebenundfünfzigste Minute: Marco Reus trifft – Dortmund führt drei zu eins. Liverpool braucht jetzt drei Tore!
+7. 66. Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor. | Sechsundsechzigste Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.
+8. 78. Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember 2013! | Achtundsiebzigste Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember zweitausenddreizehn!
+9. Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt 4:3! | Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt vier zu drei!
+10. Lovrens erstes Saisontor – Liverpool steht mit 5:4 nach Hin- und Rückspiel im Halbfinale. | Lovrens erstes Saisontor – Liverpool steht mit fünf zu vier nach Hin- und Rückspiel im Halbfinale.
+11. Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel 1:3 gegen Sevilla. | Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel eins zu drei gegen Sevilla.
+12. Klopps verrücktestes Comeback? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Deutschland führt 4 -0 und am Ende steht es 4 -4. 16. Oktober 2012, Berliner Olympia -Stadion, Deutschland gegen Schweden in der WM -Qualifikation. 8. Minute, Reusverlänger zu Miroslav Klose, 1 -0. 7 Minuten später macht Klose das 2 -0. 39. Minute, Pierre Mertesacker erhöht auf 3 -0. Nach der Pause erhöht Mesut Özil auf 4 -0. Doch dann, 62. Minute, Slatan Ibrahimovic verkürzt. 2 Minuten später trifft Mikael Lustig nur noch 4 -2. 76. Minute, Johann Elmander nach Flanke von Katzaniklitsch 4 -3. Ab jetzt stürmen fast nur noch die Schweden. Nach Spielzeit, Ibrahimovic gewinnt das Kopfball -Duell gegen Mertesacker. Rasmus Elm nimmt direkt 4 -4. Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4 -0 -Führung. Und Schweden? Ein Remi mit mehr Toren gab es in seiner Geschichte nie. Ein Jahr später gewinnt Deutschland das Rückspiel 5 -3 und wird 2014 Weltmeister. Schon mal so ein Comeback gesehen? Schreib es in die Kommentare.
+Liverpool liegt 1 zu 3 hinten und gewinnt am Ende noch 4 zu 3. 14. April 2016. Enfield. Viertelfinalrückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex -Kluck Dortmund. Das Hinspiel in Dortmund endete 1 zu 1. Dann der Schock. 5. Minute Michitarian. 9. Minute Aubameyang. Dortmund führt 2 zu 0. Kurz nach der Pause. 48. Minute. Origi verkürzt. Doch dann 57. Minute. Marco Reus trifft. Dortmund führt 3 zu 1. Liverpool braucht jetzt 3 Tore. 66. Minute. Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor. 78. Minute. Nach einer Ecke. Sacco gleicht aus. Sein erstes Liverpool -Tor seit Dezember 2013. Erste Minute der Nachspielzeit. James Milner flankt. Dejan Lovren köpft. Liverpool führt 4 zu 3. Lovrens erstes Saison -Tor. Liverpool steckt mit 5 zu 4 nach Hin - und Rückspiel im Halbfinale. Dort schlägt Liverpool via Real. Verliert aber das Finale in Basel 1 zu 3 gegen Sevilla. Klops verrückt es des Comeback. Schreibt es in die Kommentare.

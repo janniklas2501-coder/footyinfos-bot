@@ -700,5 +700,14 @@
   "buffer_id": "6b2e8c082b0a871074dc5b7f",
   "length": 35.8,
   "dry_run": false
+ },
+ "2026-12-26_1100": {
+  "topic": "John Part: Darth Maple",
+  "title": "Taylor had won 44 straight at the Worlds. Then came Darth Maple 🍁",
+  "slot": "2026-12-26T11:00:00+01:00",
+  "asset_id": "6b2f7be0c070b81a60d3bf73",
+  "buffer_id": "6b2f7be12b0a8710742c18f2",
+  "length": 31.0,
+  "dry_run": false
  }
 }

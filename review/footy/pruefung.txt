@@ -1,19 +1,19 @@
-Länge: 68.3 s
+Länge: 70.9 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. In der 119. Minute beendet ein Kopfball Deutschlands Heim-EM! | In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!
-2. 5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland. | Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland.
-3. Für Toni Kroos ist es das letzte Profispiel seiner Karriere.
-4. Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo. | Schon nach acht Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.
-5. 51. Minute: Ausgerechnet Olmo trifft – 1:0 für Spanien! | Einundfünfzigste Minute: Ausgerechnet Olmo trifft – eins zu null für Spanien!
-6. Deutschland hat zur Pause Florian Wirtz für Leroy Sané gebracht. | Deutschland hat zur Pause Florian Wirtz für Leroy Sanee gebracht.
-7. Doch dann, 89. Minute: Wirtz trifft zum 1:1! Verlängerung! | Doch dann, neunundachtzigste Minute: Wirtz trifft zum eins zu eins! Verlängerung!
-8. 106. Minute: Handspiel von Cucurella! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein. | Hundertsechste Minute: Handspiel von Kukurelja! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.
-9. Im September 2024 urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen. | Im September zweitausendvierundzwanzig urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.
-10. Und dann, 119. Minute: Olmo flankt, Merino steigt hoch – Kopfball – 2:1 für Spanien! | Und dann, hundertneunzehnte Minute: Olmo flankt, Merino steigt hoch – Kopfball – zwei zu eins für Spanien!
-11. Merino läuft jubelnd um die Eckfahne – genau wie sein Vater 1991 für Osasuna, im selben Stadion! | Merino läuft jubelnd um die Eckfahne – genau wie sein Vater neunzehnhunderteinundneunzig für Osasuna, im selben Stadion!
-12. Spanien zieht ins Halbfinale ein – und gewinnt später auch das Finale.
-13. Hätte Deutschland mit diesem Elfmeter gewonnen? Schreib's in die Kommentare!
+1. Deutschland führt 4:0 – und am Ende steht es 4:4! | Deutschland führt vier zu null – und am Ende steht es vier zu vier!
+2. 16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation. | Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.
+3. 8. Minute: Reus verlängert zu Miroslav Klose – 1:0! Sieben Minuten später macht Klose das 2:0. | Achte Minute: Reus verlängert zu Miroslav Klose – eins zu null! Sieben Minuten später macht Klose das zwei zu null.
+4. 39. Minute: Per Mertesacker erhöht auf 3:0. | Neununddreißigste Minute: Per Mertesacker erhöht auf drei zu null.
+5. Nach der Pause erhöht Mesut Özil auf 4:0. | Nach der Pause erhöht Mesut Özil auf vier zu null.
+6. Doch dann, 62. Minute: Zlatan Ibrahimović verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch 4:2. | Doch dann, zweiundsechzigste Minute: Zlatan Ibrahimowitsch verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch vier zu zwei.
+7. 76. Minute: Johan Elmander nach Flanke von Kačaniklić – 4:3! | Sechsundsiebzigste Minute: Johan Elmander nach Flanke von Katschaniklitsch – vier zu drei!
+8. Ab jetzt stürmen fast nur noch die Schweden.
+9. Nachspielzeit: Ibrahimović gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – 4:4! | Nachspielzeit: Ibrahimowitsch gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – vier zu vier!
+10. Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung. | Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.
+11. Und Schweden? Ein Remis mit mehr Toren gab es in seiner Geschichte nie.
+12. Ein Jahr später gewinnt Deutschland das Rückspiel 5:3 – und wird 2014 Weltmeister. | Ein Jahr später gewinnt Deutschland das Rückspiel fünf zu drei – und wird zweitausendvierzehn Weltmeister.
+13. Schon mal so ein Comeback gesehen? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-In der 119. Minute beendet ein Kopfball Deutschlands Heim -EM. 5. Juli 2024, Stuttgart, Spanien gegen Gastgeber Deutschland. Für Toni Groß ist es das letzte Profispiel seiner Karriere. Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo. 51. Minute, ausgerechnet Olmo trifft, 1 -0 für Spanien. Deutschland hat zur Pause Florian Wirts für Leroy Saneh gebracht. Doch dann, 89. Minute, Wirts trifft zum 1 -1, Verlängerung. 106. Minute, Handspiel von Coquerelia. Doch Schiedsrichter Taylor gibt keinen Elfmeter. Auch der Videochiedsrichter greift nicht ein. Im September 2024 urteilt die UEFA -Kommission für Schiedsrichter, das hätte Strafstoß geben müssen. Und dann, 119. Minute, Olmo flangt. Merino steigt hoch, Kopfball, 2 -1 für Spanien. Merino läuft Jubeln um die Eckfahne, genau wie sein Vater 1991 für Usasuna, im selben Stadion. Spanien zieht ins Halbfinale ein und gewinnt später auch das Finale. Hätte Deutschland mit diesem Elfmeter gewonnen, schreit es in die Kommentare.
+Deutschland führt 4 -0 und am Ende steht es 4 -4. 16. Oktober 2012, Berliner Olympia -Stadion, Deutschland gegen Schweden in der WM -Qualifikation. 8. Minute, Reusverlänger zu Miroslav Klose, 1 -0. 7 Minuten später macht Klose das 2 -0. 39. Minute, Pierre Mertesacker erhöht auf 3 -0. Nach der Pause erhöht Mesut Özil auf 4 -0. Doch dann, 62. Minute, Slatan Ibrahimovic verkürzt. 2 Minuten später trifft Mikael Lustig nur noch 4 -2. 76. Minute, Johann Elmander nach Flanke von Katzaniklitsch 4 -3. Ab jetzt stürmen fast nur noch die Schweden. Nach Spielzeit, Ibrahimovic gewinnt das Kopfball -Duell gegen Mertesacker. Rasmus Elm nimmt direkt 4 -4. Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4 -0 -Führung. Und Schweden? Ein Remi mit mehr Toren gab es in seiner Geschichte nie. Ein Jahr später gewinnt Deutschland das Rückspiel 5 -3 und wird 2014 Weltmeister. Schon mal so ein Comeback gesehen? Schreib es in die Kommentare.

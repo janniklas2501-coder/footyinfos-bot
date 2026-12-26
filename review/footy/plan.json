@@ -1,324 +1,193 @@
 {
- "topic": "EM-Viertelfinale 2024: Spanien – Deutschland 2:1 n.V. (Merino in der 119. Minute)",
- "title": "Kopfball in der 119.! Spanien beendet Deutschlands Heim-EM 😱 #EM2024",
- "caption": "Deutschland gleicht in der 89. aus – doch das Drama geht weiter 😳\nMerinos Vater jubelte 1991 im selben Stadion genauso.\nHätte es nach Cucurellas Handspiel Elfmeter geben müssen? 👇",
- "hashtags": "#em2024 #spanien #deutschland #merino #wirtz #fussball",
+ "topic": "WM-Qualifikation 2012: Deutschland – Schweden 4:4 nach 4:0",
+ "title": "4:0 geführt – und trotzdem nur 4:4! 😱 Deutschland – Schweden 2012",
+ "caption": "Deutschland führt 4:0 gegen Schweden – und dann? 😳\n72.369 Zuschauer im Olympiastadion sahen 8 Tore.\nHast du so ein Comeback schon mal erlebt? 👇",
+ "hashtags": "#deutschland #schweden #wmquali #ibrahimovic #klose #fussball",
  "sources": [
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde",
-  "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage",
-  "https://en.wikipedia.org/wiki/Mikel_Merino",
-  "https://en.wikipedia.org/wiki/Florian_Wirtz",
-  "https://en.wikipedia.org/wiki/Dani_Olmo"
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014/Qualifikation_%28UEFA%29"
  ],
  "teams": {
   "A": {
-   "short": "ESP",
-   "name": "Spanien",
-   "color": "#FF0000",
-   "color2": null,
-   "shorts": "#004080",
-   "socks": "#FF0000",
-   "keeper": "#2E8B57"
-  },
-  "B": {
    "short": "GER",
    "name": "Deutschland",
    "color": "#FFFFFF",
    "color2": null,
-   "shorts": "#FFFFFF",
+   "shorts": "#111111",
    "socks": "#FFFFFF",
-   "keeper": "#555555"
+   "keeper": "#2E8B57"
+  },
+  "B": {
+   "short": "SWE",
+   "name": "Schweden",
+   "color": "#FECC00",
+   "color2": null,
+   "shorts": "#005BAC",
+   "socks": "#FECC00",
+   "keeper": "#333333"
   }
  },
  "segments": [
   {
-   "text": "In der 119. Minute beendet ein Kopfball Deutschlands Heim-EM!",
-   "spoken": "In der hundertneunzehnten Minute beendet ein Kopfball Deutschlands Heim-EM!",
+   "text": "Deutschland führt 4:0 – und am Ende steht es 4:4!",
+   "spoken": "Deutschland führt vier zu null – und am Ende steht es vier zu vier!",
    "scene": {
     "type": "hook",
-    "label": "EM-VIERTELFINALE",
-    "big": "2 : 1",
-    "line": "Spanien siegt n. V.",
-    "reveal_word": "Kopfball",
+    "label": "WM-QUALIFIKATION",
+    "big": "4 : 4",
+    "line": "Nach 4:0-Führung",
+    "reveal_word": "Ende",
     "icon": null
    }
   },
   {
-   "text": "5. Juli 2024, Stuttgart: Spanien gegen Gastgeber Deutschland.",
-   "spoken": "Fünfter Juli zweitausendvierundzwanzig, Stuttgart: Spanien gegen Gastgeber Deutschland.",
+   "text": "16. Oktober 2012, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
+   "spoken": "Sechzehnter Oktober zweitausendzwölf, Berliner Olympiastadion: Deutschland gegen Schweden in der WM-Qualifikation.",
    "scene": {
     "type": "matchup",
-    "competition": "EM 2024 · Viertelfinale",
-    "headline": "Stuttgart 2024",
-    "place": "Stuttgart Arena"
+    "competition": "WM-Qualifikation 2014",
+    "headline": "Berlin 2012",
+    "place": "Olympiastadion"
    }
   },
   {
-   "text": "Für Toni Kroos ist es das letzte Profispiel seiner Karriere.",
-   "spoken": null,
-   "scene": {
-    "type": "facts",
-    "title": "ABSCHIED",
-    "items": [
-     {
-      "big": "TONI KROOS",
-      "sub": "letztes Profispiel",
-      "cue": "Kroos"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Schon nach 8 Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
-   "spoken": "Schon nach acht Minuten muss Pedri verletzt raus. Für ihn kommt Dani Olmo.",
+   "text": "8. Minute: Reus verlängert zu Miroslav Klose – 1:0! Sieben Minuten später macht Klose das 2:0.",
+   "spoken": "Achte Minute: Reus verlängert zu Miroslav Klose – eins zu null! Sieben Minuten später macht Klose das zwei zu null.",
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "8'",
-    "small": "Olmo kommt für Pedri"
+    "big": "2 : 0",
+    "small": "Klose doppelt"
    }
   },
   {
-   "text": "51. Minute: Ausgerechnet Olmo trifft – 1:0 für Spanien!",
-   "spoken": "Einundfünfzigste Minute: Ausgerechnet Olmo trifft – eins zu null für Spanien!",
+   "text": "39. Minute: Per Mertesacker erhöht auf 3:0.",
+   "spoken": "Neununddreißigste Minute: Per Mertesacker erhöht auf drei zu null.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "3 : 0",
+    "small": "Mertesacker 39'"
+   }
+  },
+  {
+   "text": "Nach der Pause erhöht Mesut Özil auf 4:0.",
+   "spoken": "Nach der Pause erhöht Mesut Özil auf vier zu null.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "4 : 0",
+    "small": "Özil erhöht"
+   }
+  },
+  {
+   "text": "Doch dann, 62. Minute: Zlatan Ibrahimović verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch 4:2.",
+   "spoken": "Doch dann, zweiundsechzigste Minute: Zlatan Ibrahimowitsch verkürzt. Zwei Minuten später trifft Mikael Lustig – nur noch vier zu zwei.",
    "scene": {
     "type": "goals_list",
-    "score_from": "0:0",
+    "score_from": "4:0",
     "goals": [
      {
-      "minute": "51'",
-      "scorer": "Dani Olmo",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Deutschland hat zur Pause Florian Wirtz für Leroy Sané gebracht.",
-   "spoken": "Deutschland hat zur Pause Florian Wirtz für Leroy Sanee gebracht.",
-   "scene": {
-    "type": "facts",
-    "title": "JOKER",
-    "items": [
+      "minute": "62'",
+      "scorer": "Zlatan Ibrahimović",
+      "team": "B"
+     },
      {
-      "big": "WIRTZ",
-      "sub": "kommt für Sané (46')",
-      "cue": "Wirtz"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Doch dann, 89. Minute: Wirtz trifft zum 1:1! Verlängerung!",
-   "spoken": "Doch dann, neunundachtzigste Minute: Wirtz trifft zum eins zu eins! Verlängerung!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "1:0",
-    "goals": [
-     {
-      "minute": "89'",
-      "scorer": "Florian Wirtz",
+      "minute": "64'",
+      "scorer": "Mikael Lustig",
       "team": "B"
      }
     ]
    }
   },
   {
-   "text": "106. Minute: Handspiel von Cucurella! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
-   "spoken": "Hundertsechste Minute: Handspiel von Kukurelja! Doch Schiedsrichter Taylor gibt keinen Elfmeter, auch der Videoschiedsrichter greift nicht ein.",
+   "text": "76. Minute: Johan Elmander nach Flanke von Kačaniklić – 4:3!",
+   "spoken": "Sechsundsiebzigste Minute: Johan Elmander nach Flanke von Katschaniklitsch – vier zu drei!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "4:2",
+    "goals": [
+     {
+      "minute": "76'",
+      "scorer": "Johan Elmander",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ab jetzt stürmen fast nur noch die Schweden.",
+   "spoken": null,
    "scene": {
     "type": "big_stat",
     "team": "B",
-    "big": "HAND!",
-    "small": "106' – kein Elfmeter"
+    "big": "4 : 3",
+    "small": "Schweden stürmt"
    }
   },
   {
-   "text": "Im September 2024 urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
-   "spoken": "Im September zweitausendvierundzwanzig urteilt die UEFA-Kommission für Schiedsrichter: Das hätte Strafstoß geben müssen.",
+   "text": "Nachspielzeit: Ibrahimović gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – 4:4!",
+   "spoken": "Nachspielzeit: Ibrahimowitsch gewinnt das Kopfballduell gegen Mertesacker, Rasmus Elm nimmt direkt – vier zu vier!",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "4 : 4",
+    "small": "Elm, Nachspielzeit"
+   }
+  },
+  {
+   "text": "Erstmals in 104 Jahren Länderspielgeschichte verspielt Deutschland eine 4:0-Führung.",
+   "spoken": "Erstmals in hundertvier Jahren Länderspielgeschichte verspielt Deutschland eine vier zu null Führung.",
    "scene": {
     "type": "facts",
-    "title": "UEFA-URTEIL",
+    "title": "HISTORISCH",
     "items": [
      {
-      "big": "STRAFSTOSS",
-      "sub": "hätte es geben müssen",
-      "cue": "Strafstoß"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Und dann, 119. Minute: Olmo flankt, Merino steigt hoch – Kopfball – 2:1 für Spanien!",
-   "spoken": "Und dann, hundertneunzehnte Minute: Olmo flankt, Merino steigt hoch – Kopfball – zwei zu eins für Spanien!",
-   "scene": {
-    "type": "goal_replay",
-    "pattern": "header_cross",
-    "team": "A",
-    "side": "right",
-    "scorer": {
-     "name": "Mikel Merino",
-     "num": 6
-    },
-    "assist": {
-     "name": "Dani Olmo",
-     "num": 10
-    },
-    "keeper": "Manuel Neuer",
-    "target": null,
-    "minute": "119'",
-    "score_before": "1 : 1",
-    "score_after": "2 : 1",
-    "goal_word": "Kopfball",
-    "goal_text": "TOR!",
-    "key": true,
-    "play": {
-     "actors": [
-      {
-       "id": "olmo",
-       "team": "att",
-       "name": "Dani Olmo",
-       "num": 10,
-       "role": "assist",
-       "start": [
-        22,
-        20
-       ],
-       "moves": [
-        [
-         20,
-         15,
-         0.6
-        ]
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "merino",
-       "team": "att",
-       "name": "Mikel Merino",
-       "num": 6,
-       "role": "scorer",
-       "start": [
-        -2,
-        14
-       ],
-       "moves": [
-        [
-         1,
-         8,
-         1.2
-        ]
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "def1",
-       "team": "def",
-       "start": [
-        0,
-        10
-       ],
-       "moves": [
-        [
-         1.5,
-         7,
-         1.2
-        ]
-       ],
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "def2",
-       "team": "def",
-       "start": [
-        -4,
-        7
-       ],
-       "skin": "dark",
-       "hair": "black"
-      },
-      {
-       "id": "neuer",
-       "team": "def",
-       "name": "Manuel Neuer",
-       "num": 1,
-       "role": "keeper",
-       "start": [
-        0.5,
-        0.6
-       ],
-       "skin": "light",
-       "hair": "blond"
-      }
-     ],
-     "touches": [
-      {
-       "by": "olmo",
-       "at": [
-        20,
-        15
-       ],
-       "kind": "cross",
-       "height": "high"
-      },
-      {
-       "by": "merino",
-       "at": [
-        1,
-        8
-       ],
-       "kind": "header",
-       "height": "high"
-      }
-     ],
-     "goal": {
-      "x": -1.0,
-      "h": 1.7
+      "big": "ERSTMALS",
+      "sub": "4:0-Führung verspielt",
+      "cue": "Erstmals"
      },
-     "result": "goal",
-     "banner": null
-    }
-   }
-  },
-  {
-   "text": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater 1991 für Osasuna, im selben Stadion!",
-   "spoken": "Merino läuft jubelnd um die Eckfahne – genau wie sein Vater neunzehnhunderteinundneunzig für Osasuna, im selben Stadion!",
-   "scene": {
-    "type": "facts",
-    "title": "WIE DER VATER",
-    "items": [
      {
-      "big": "1991",
-      "sub": "gleicher Jubel, gleiches Stadion",
-      "cue": "1991"
+      "big": "104 JAHRE",
+      "sub": "Länderspielgeschichte",
+      "cue": "Jahren"
      }
     ]
    }
   },
   {
-   "text": "Spanien zieht ins Halbfinale ein – und gewinnt später auch das Finale.",
+   "text": "Und Schweden? Ein Remis mit mehr Toren gab es in seiner Geschichte nie.",
    "spoken": null,
+   "scene": {
+    "type": "facts",
+    "title": "SCHWEDEN",
+    "items": [
+     {
+      "big": "4 : 4",
+      "sub": "kein Remis mit mehr Toren",
+      "cue": "Remis"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ein Jahr später gewinnt Deutschland das Rückspiel 5:3 – und wird 2014 Weltmeister.",
+   "spoken": "Ein Jahr später gewinnt Deutschland das Rückspiel fünf zu drei – und wird zweitausendvierzehn Weltmeister.",
    "scene": {
     "type": "trophy",
     "team": "A",
-    "title": "EM-TITEL",
-    "sub": "Finale: 2:1 gegen England"
+    "title": "WELTMEISTER",
+    "sub": "Rückspiel 5:3 in Solna"
    }
   },
   {
-   "text": "Hätte Deutschland mit diesem Elfmeter gewonnen? Schreib's in die Kommentare!",
+   "text": "Schon mal so ein Comeback gesehen? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "2:1 N. V.",
-    "line2": "MERINO 119'",
-    "question": "Mit Elfmeter gewonnen?"
+    "line1": "AUS 4:0 WIRD",
+    "line2": "4:4 IN BERLIN",
+    "question": "Je so ein Comeback?"
    }
   }
  ],
@@ -327,175 +196,143 @@
    "seg": [
     "title",
     1,
-    2,
-    10
+    10,
+    "caption"
    ],
-   "claim": "Merino köpft in der 119. Minute nach Flanke von Olmo das 2:1 gegen Deutschland im EM-Viertelfinale",
-   "quote": "In the quarter-final against Germany in Stuttgart, he scored a header from a cross by Dani Olmo in the 119th minute to secure his nation a spot in the semi-finals with a 2–1 win",
-   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
+   "claim": "Endstand 4:4, Deutschland verspielte erstmals in 104 Jahren eine 4:0-Führung",
+   "quote": "Es endete mit 4:4, wobei die deutsche Mannschaft zum ersten Mal in ihrer bis dahin 104-jährigen Länderspielgeschichte einen 4:0-Vorsprung verspielte.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
    "seg": [
-    1,
     2
    ],
-   "claim": "Deutschland war Gastgeber (Heim-EM)",
-   "quote": "In the quarter-final match against hosts Germany, he was awarded player of the match",
-   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
+   "claim": "16.10.2012, Olympiastadion Berlin, WM-Qualifikation",
+   "quote": "wurde am 16. Oktober 2012 im Rahmen der Qualifikation zur Fußball-Weltmeisterschaft 2014 in Brasilien zwischen den Nationalmannschaften aus Deutschland und Schweden im Berliner Olympiastadion ausgetragen",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
    "seg": [
-    1,
-    "title"
-   ],
-   "claim": "Endstand 2:1 n. V. für Spanien, Halbzeit 0:0, nach 90 Min 1:1",
-   "quote": "Spanien – Deutschland 2:1 n. V. (1:1, 0:0)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 2,
-   "claim": "5. Juli 2024 (Datum)",
-   "quote": "DATUM = 5. Juli 2024 um 18:00 Uhr MESZ | ZUSCHAUER = 54.000",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 3,
-   "claim": "Kroos' letztes Profispiel",
-   "quote": "This was German midfielder Toni Kroos' last professional football match, as he had announced that he would retire after the Euros.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
-  },
-  {
-   "seg": 4,
-   "claim": "Pedri in der 8. Minute für Olmo ausgewechselt",
-   "quote": "Pedri (8. Dani Olmo)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 4,
-   "claim": "Pedri war verletzt",
-   "quote": "after replacing the injured Pedri early in the first half",
-   "source": "https://en.wikipedia.org/wiki/Dani_Olmo"
-  },
-  {
-   "seg": [
-    5,
     "caption"
    ],
-   "claim": "Olmo 1:0 in der 51.",
-   "quote": "HEIM TORE = Tor 1:0 Olmo (51.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 6,
-   "claim": "Wirtz kam zur Halbzeit für Sané",
-   "quote": "In the quarter-final against Spain, Wirtz replaced Leroy Sané at half-time and scored an 89th-minute equalising goal which took the match to extra time.",
-   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
-  },
-  {
-   "seg": 6,
-   "claim": "Wechsel in der 46. Minute",
-   "quote": "Leroy Sané (46. Florian Wirtz)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+   "claim": "72.369 Zuschauer",
+   "quote": "ERGEBNIS = 4:4 (3:0) | ZUSCHAUER = 72.369 | SCHIEDSRICHTER = Pedro Proença",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
    "seg": [
-    7,
-    "caption"
+    3
    ],
-   "claim": "Wirtz 1:1 in der 89., Verlängerung",
-   "quote": "GAST TORE = Tor 1:1 Wirtz (89.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 8,
-   "claim": "Handspiel Cucurella 106., Taylor kein Strafstoß, VAR griff nicht ein",
-   "quote": "einen Strafstoß zugunsten von Deutschland nach einem klaren Handspiel des Spaniers Marc Cucurella zu verweigern (106.). Auch der Videoschiedsrichter griff nicht ein.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 8,
-   "claim": "Schiedsrichter Anthony Taylor",
-   "quote": "Kontrovers diskutiert wurde die Entscheidung des Schiedsrichters Anthony Taylor in der Verlängerung",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
+   "claim": "8. Minute Lahm auf Reus, verlängert zu Klose 1:0",
+   "quote": "In der achten Minute ging die deutsche Mannschaft in Führung: Nach einem Pass vom deutschen Kapitän Philipp Lahm auf Marco Reus verlängerte dieser zu Miroslav Klose, der aus halblinker Position zum 1:0 traf.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
    "seg": [
-    9,
-    "caption"
+    3
    ],
-   "claim": "UEFA-Schiedsrichterkommission September 2024: Strafstoß hätte gegeben werden müssen",
-   "quote": "kam die UEFA-Schiedsrichterkommission im September 2024 zu dem Schluss, dass ein Strafstoß hätte verhängt werden müssen.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 10,
-   "claim": "Merino 2:1 in der 119.",
-   "quote": "HEIM TORE = Tor 1:0 Olmo (51.) Tor 2:1 Merino (119.)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": 10,
-   "claim": "Rückennummern Merino 6, Olmo 10",
-   "quote": "FW 10 Dani Olmo subon 8",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
-  },
-  {
-   "seg": 10,
-   "claim": "Rückennummer Merino 6",
-   "quote": "MF 6 Mikel Merino subon 80",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
-  },
-  {
-   "seg": 10,
-   "claim": "Neuer Torwart mit Nummer 1",
-   "quote": "GK 1 Manuel Neuer",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_knockout_stage"
+   "claim": "Klose 2:0 sieben Minuten später (15.)",
+   "quote": "Sieben Minuten später erzielte Klose auch das 2:0.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   },
   {
    "seg": [
-    11,
+    4
+   ],
+   "claim": "Mertesacker 3:0 in der 39.",
+   "quote": "Das 3:0 fiel in der 39. Minute durch Per Mertesacker.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Auch in der zweiten Halbzeit besser, Özil 4:0",
+   "quote": "Anfangs war die DFB-Elf auch in der zweiten Halbzeit die bessere Mannschaft. In der 56. Minute erhöhte Mesut Özil auf 4:0.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Ibrahimović 62., Lustig zwei Minuten später 2:4",
+   "quote": "Den ersten Treffer für die Schweden erzielte Ibrahimović in der 62. Minute. Bereits zwei Minuten später traf Mikael Lustig zum 2:4.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Elmander 76. nach Flanke Kačaniklić 3:4",
+   "quote": "Johan Elmander erzielte in der 76. Minute nach einer Flanke von Kačaniklić den Anschlusstreffer zum 3:4.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Fortan stürmten fast nur noch die Schweden",
+   "quote": "Fortan stürmten fast nur noch die Skandinavier und erzielten in der dritten Minute der Nachspielzeit den Ausgleich.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Ibrahimović Kopfballduell gegen Mertesacker, Elm Direktabnahme 4:4",
+   "quote": "Nach einem Kopfball von Ibrahimović, der sich im Kopfballduell gegen Mertesacker durchsetzen konnte, markierte Rasmus Elm per Direktabnahme das 4:4.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Kein Remis mit mehr Toren in Schwedens Geschichte",
+   "quote": "Remis mit mehr Toren gab es in der Geschichte der schwedischen Nationalmannschaft nicht.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Rückspiel ein Jahr später 5:3 in Solna, Weltmeister 2014",
+   "quote": "am 15. Oktober 2013, gewann Deutschland das Rückspiel in Solna nach einer erneut torreichen Begegnung mit 5:3 (1:2)",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Deutschland wurde 2014 Weltmeister",
+   "quote": "qualifizierte sich damit direkt für die WM-Endrunde und wurde schließlich bei der WM 2014 in Brasilien Weltmeister",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
+  },
+  {
+   "seg": [
     "caption"
    ],
-   "claim": "Jubel um die Eckfahne wie der Vater 1991 für Osasuna im selben Stadion",
-   "quote": "his celebration after the goal (running around the corner flag) mirrored that of his father after he had done the same for Osasuna in a UEFA Cup fixture at the same stadium in 1991",
-   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
-  },
-  {
-   "seg": 12,
-   "claim": "Spanien gewann das Finale gegen England 2:1",
-   "quote": "He also featured in Spain's win in the final where they defeated England 2–1",
-   "source": "https://en.wikipedia.org/wiki/Mikel_Merino"
-  },
-  {
-   "seg": 12,
-   "claim": "Finale Spanien – England 2:1",
-   "quote": "Finale Spanien – England 2:1 (0:0)",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2024/Finalrunde"
-  },
-  {
-   "seg": "caption",
-   "claim": "Deutschland gleicht in der 89. aus, das Spiel geht in die Verlängerung",
-   "quote": "scored an 89th-minute equalising goal which took the match to extra time",
-   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+   "claim": "Deutschland führte 4:0 (Özil)",
+   "quote": "In der 56. Minute erhöhte Mesut Özil auf 4:0.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fballl%C3%A4nderspiel_Deutschland_%E2%80%93_Schweden_2012"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Endstand Spanien – Deutschland 2:1 n. V., EM-Viertelfinale 2024, Stuttgart, 54.000 Zuschauer",
-   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
-   "found": "ESPN-Spielbericht: Spain 2-1 Germany nach Verlängerung, MHPArena Stuttgart, 54.000 Zuschauer, Schiedsrichter Anthony Taylor, 5. Juli 2024."
+   "claim": "Endstand 4:4 und alle Torschützen mit Minuten (Klose 8./15., Mertesacker 39., Ibrahimović 62., Lustig 64., Elmander 76., Elm 90.+3)",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/334669/sweden-germany",
+   "found": "ESPN: Germany 4-4 Sweden; Klose 8' und 15', Mertesacker 39', Özil 55' (Wikipedia: 56' – deshalb Minute im Skript weggelassen), Ibrahimović 62', Lustig 64', Elmander 76', Elm 90'+3'; Olympiastadion Berlin, 72.369 Zuschauer."
   },
   {
-   "claim": "Torschützen: Olmo 51., Wirtz 89., Merino 119. (Kopfball nach Olmo-Flanke)",
-   "url": "https://www.espn.com/soccer/report/_/gameId/703939",
-   "found": "ESPN: Olmo 51', Wirtz 89' (Ausgleich, erzwingt Verlängerung), Merino 119' per Kopf nach Flanke von Olmo."
+   "claim": "Ort, Zuschauer, Schiedsrichter, Torschützen",
+   "url": "https://www.11v11.com/matches/germany-v-sweden-16-october-2012-299901/",
+   "found": "11v11: Germany 4-4 Sweden am 16.10.2012 im Berliner Olympiastadion, 72.369 Zuschauer, Schiedsrichter Pedro Proença; gleiche Torschützen und Minuten wie ESPN (Özil 55')."
   },
   {
-   "claim": "Wirtz 89., Merino 119. per Kopf, Cucurella-Handspiel 106. ohne Elfmeter",
-   "url": "https://www.dfb.de/news/detail/traum-geplatzt-dfb-team-unterliegt-spanien-262938/",
-   "found": "DFB: 1:1 durch Wirtz (89.), 1:2 durch Merinos Kopfball in der letzten Minute der Verlängerung (119.); Cucurella blockt Musialas Schuss mit der Hand (106.), kein Elfmeter. (DFB nennt für Olmos Tor die 52. Minute – daher Olmo-Minute mit ESPN und Wikipedia = 51. belegt.)"
+   "claim": "Schweden holt 0:4-Rückstand auf, Ibrahimović 62., Elmander 76. zum 4:3, Elm gleicht kurz vor Schluss aus",
+   "url": "https://fourfourtwo.com/news/sweden-rally-4-0-down-draw-germany",
+   "found": "FourFourTwo: Sweden rally from 4-0 down to draw; Klose zweimal in den ersten 15 Minuten, Mertesacker 3:0 vor der Pause, Özil 4:0 elf Minuten nach der Pause, Ibrahimović 62. per Kopf, Elmander 76. zum 4:3, Elm Ausgleich kurz vor Schlusspfiff."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-25_1900"
+ "slot_key": "2026-12-26_1200"
 }

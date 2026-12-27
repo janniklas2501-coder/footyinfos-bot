@@ -315,5 +315,14 @@
   "buffer_id": "6b2fec2fb240e18b87045eec",
   "length": 72.0,
   "dry_run": false
+ },
+ "2026-12-27_1200": {
+  "topic": "CL-Finale 2016: Real Madrid – Atlético Madrid 1:1, Real gewinnt im Elfmeterschießen",
+  "title": "Latte, Pfosten, Ronaldo: Das Madrider Derby im CL-Finale 2016 ⚽🏆",
+  "slot": "2026-12-27T12:00:00+01:00",
+  "asset_id": "6b30dd8f8ecc7cccc5610e19",
+  "buffer_id": "6b30dd8fbdeb193644a21a95",
+  "length": 71.6,
+  "dry_run": false
  }
 }

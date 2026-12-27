@@ -1,0 +1,175 @@
+{
+ "topic": "Match: Man Lok Leung – Luke Woodhouse (round 2)",
+ "mode": "drama",
+ "title": "A final-set tie-break at the Worlds – and Leung wins it 😱",
+ "caption": "Final set, tie-break – who holds on? 😱\nMan Lok Leung beat Luke Woodhouse 3-2 in round 2 and meets Cam Crabtree in round 3.\nComment 1 for Leung or 2 for Crabtree 👇",
+ "hashtags": "#darts #manlokleung #lukewoodhouse #worlddartschampionship #pdc",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ],
+ "segments": [
+  {
+   "text": "A final-set tie-break at the Worlds!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "3-2",
+    "line": "TIE-BREAK DRAMA",
+    "reveal_word": "Worlds"
+   }
+  },
+  {
+   "text": "Round 2: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets 1 and 3, Woodhouse hit back each time: 2-2.",
+   "spoken": "Round two: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets one and three, Woodhouse hit back each time: two-all.",
+   "scene": {
+    "type": "stat",
+    "top": "ROUND 2",
+    "big": "2-2",
+    "small": "AFTER FOUR SETS"
+   }
+  },
+  {
+   "text": "Final set, 2-2 in legs: tie-break! Leung takes it 4-2 and wins 3-2.",
+   "spoken": "Final set, two-all in legs: tie-break! Leung takes it four-two and wins three sets to two.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 2",
+    "p1": {
+     "name": "Man Lok Leung",
+     "country": "HKG",
+     "avg": "92.84"
+    },
+    "p2": {
+     "name": "Luke Woodhouse",
+     "country": "ENG",
+     "avg": "93.35"
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "wins"
+   }
+  },
+  {
+   "text": "The twist: his average was lower, 92.84 to 93.35.",
+   "spoken": "The twist: his average was lower, ninety-two point eight four to ninety-three point three five.",
+   "scene": {
+    "type": "stat",
+    "top": "LEUNG AVERAGE",
+    "big": "92.84",
+    "small": "WOODHOUSE: 93.35"
+   }
+  },
+  {
+   "text": "That made him the only Asian player remaining.",
+   "spoken": null,
+   "scene": {
+    "type": "stat",
+    "top": "LAST ASIAN STANDING",
+    "big": "1",
+    "small": "ONLY ASIAN PLAYER LEFT"
+   }
+  },
+  {
+   "text": "Round 3: Leung or Cam Crabtree? Comment 1 or 2!",
+   "spoken": "Round three: Leung or Cam Crabtree? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins round 3?",
+    "options": [
+     "Leung",
+     "Crabtree"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Leung beat Woodhouse 3-2 after a tie-break situation, in the second round",
+   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    3,
+    "caption"
+   ],
+   "claim": "Match 92 was a round-2 match: Woodhouse (93.35) lost 2:3 to Leung (92.84)",
+   "quote": "|92\n|2\n|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    2,
+    3
+   ],
+   "claim": "Set scores (Woodhouse:Leung): 2:3, 3:0, 1:3, 3:0, 2:4 – Leung won sets 1 and 3, Woodhouse sets 2 and 4, Leung the final set 4-2 in legs",
+   "quote": "[[Man Lok Leung]]''' {{3DartAvg|92,84}}\n|2:3\n|3:0\n|1:3\n|3:0\n|2:4{{FN|3}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Footnote 3: extra legs at 2:2 under the two-clear-legs rule (tie-break in the final set)",
+   "quote": "{{FNBox|{{FNZ|3|Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Leung is from Hong Kong",
+   "quote": "making him the only Asian player remaining in the tournament and the first player from Hong Kong to reach the last 32",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Leung averaged 92.84, Woodhouse 93.35 (Leung's average lower)",
+   "quote": "|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "The win made Leung the only Asian player remaining in the tournament",
+   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    "caption"
+   ],
+   "claim": "Leung meets Cam Crabtree in round 3 (match 109)",
+   "quote": "|109\n|3\n|{{ENG|#}} [[Cam Crabtree]] {{3DartAvg|}}\n|:\n|{{CN-HK|#}} [[Man Lok Leung]] {{3DartAvg|}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Leung beat Woodhouse 3-2 in the second round, winning a final-set decider 4-2 after Woodhouse levelled at 2-2; reached round 3; last Asian player standing",
+   "url": "https://www.irishnews.com/sport/man-lok-leung-stuns-luke-woodhouse-in-pdc-world-darts-championship-at-alexandra-palace-L2ND764WN5BPFB3DROY2S4TYSI/",
+   "found": "Irish News (PA), 23 Dec 2026: Leung won a final-set decider for a 3-2 second-round win after Woodhouse had levelled at 2-2, decider 4-2; Leung is the last Asian player standing and is through to the third round"
+  },
+  {
+   "claim": "Averages: Leung 92.84, Woodhouse 93.35; second round, 3-2; next opponent Searle/Crabtree winner",
+   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-sensation-naechster-gesetzter-spieler-ausgeschieden",
+   "found": "Sport1, 23 Dec 2026: Leung won 3:2 in sets in round 2 with a 92.84 average, Woodhouse slightly higher at 93.35; Leung faces Ryan Searle or Cam Crabtree in round 3"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-27_1100"
+}

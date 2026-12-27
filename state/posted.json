@@ -324,5 +324,14 @@
   "buffer_id": "6b30dd8fbdeb193644a21a95",
   "length": 71.6,
   "dry_run": false
+ },
+ "2026-12-27_1900": {
+  "topic": "Bundesliga 2009: VfL Wolfsburg – FC Bayern 5:1 (Grafites Hackentor)",
+  "title": "Grafites Hackentor: Als Wolfsburg die Bayern 5:1 abschoss ⚽🐺",
+  "slot": "2026-12-27T19:00:00+01:00",
+  "asset_id": "6b3140cc31be2c2330810a4a",
+  "buffer_id": "6b3140cd4276e63d639b6bd8",
+  "length": 66.4,
+  "dry_run": false
  }
 }

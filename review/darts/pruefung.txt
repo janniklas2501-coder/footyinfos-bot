@@ -1,12 +1,12 @@
-Länge: 32.4 s
+Länge: 30.8 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. 14 world titles. One man: Phil Taylor. | Fourteen world titles. One man: Phil Taylor.
 2. He won 110 matches there and lost only 11. | He won a hundred and ten matches there and lost only eleven.
 3. In 2010 he was first to average over 100 in all six rounds. | In twenty ten he was first to average over one hundred in all six rounds.
 4. Nine-darters in a final? Two: Adrian Lewis in 2011, Michael Smith in 2023. | Nine-darters in a final? Two: Adrian Lewis in twenty eleven, Michael Smith in twenty twenty-three.
-5. Luke Littler: youngest champion at 17 in 2025. Champion again in 2026. | Luke Littler: youngest champion at seventeen in twenty twenty-five. Champion again in twenty twenty-six.
+5. Luke Littler: youngest world champion, at 17 in 2025. | Luke Littler: youngest world champion, at seventeen, in twenty twenty-five.
 6. Taylor or Littler? Comment 1 or 2! | Taylor or Littler? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-14 world titles, one man, Phil Taylor. He won 110 matches there and lost only 11. In 2010, he was first to average over 100 in all six rounds. 9 datas in a final, 2. Adrian Lewis in 2011, Michael Smith in 2023, Luke Littler, youngest champion at 17 in 2025, champion again in 2025, Taylor or Littler, comment one or two.
+14 world titles. One man. Phil Taylor. He won 110 matches there and lost only 11. In 2010, he was first to average over 100 in all six rounds. Nine datas in a final. Two. Adrian Lewis in 2011. Michael Smith in 2023. Luke Littler, youngest world champion at 17 in 2025. Taylor or Littler? Comment one or two.

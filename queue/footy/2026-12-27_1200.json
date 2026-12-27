@@ -41,8 +41,8 @@
    }
   },
   {
-   "text": "28. Mai 2016, San Siro in Mailand: Real gegen Atlético – wie schon im Finale 2014.",
-   "spoken": "Achtundzwanzigster Mai zweitausendsechzehn, San Siro in Mailand: Real gegen Atlético – wie schon im Finale zweitausendvierzehn.",
+   "text": "28. Mai 2016, Mailand: Real gegen Atlético – wie schon im Finale 2014.",
+   "spoken": "Achtundzwanzigster Mai zweitausendsechzehn, Mailand: Real gegen Atlético – wie schon im Finale zweitausendvierzehn.",
    "scene": {
     "type": "matchup",
     "competition": "Champions League – Finale",
@@ -51,8 +51,8 @@
    }
   },
   {
-   "text": "15. Minute: Bale verlängert einen Freistoß von Kroos, Ramos drückt den Ball an Oblak vorbei – 1:0 für Real!",
-   "spoken": "Fünfzehnte Minute: Bale verlängert einen Freistoß von Kroos, Ramos drückt den Ball an Oblak vorbei – eins zu null für Real!",
+   "text": "15. Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – 1:0!",
+   "spoken": "Fünfzehnte Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – eins zu null!",
    "scene": {
     "type": "goal_replay",
     "pattern": "tap_in",
@@ -225,7 +225,7 @@
    }
   },
   {
-   "text": "Doch dann, nach der Pause: Pepe foult Torres – Elfmeter für Atlético! Griezmann schießt … an die Latte!",
+   "text": "Doch dann: Pepe foult Torres – Elfmeter! Griezmann … an die Latte!",
    "spoken": null,
    "scene": {
     "type": "big_stat",
@@ -397,8 +397,8 @@
    }
   },
   {
-   "text": "Ramos bringt Real 4:3 nach vorn. Dann kommt Juanfran … und trifft nur den Pfosten!",
-   "spoken": "Ramos bringt Real vier zu drei nach vorn. Dann kommt Chuanfran … und trifft nur den Pfosten!",
+   "text": "Ramos trifft zum 4:3. Dann Juanfran … nur der Pfosten!",
+   "spoken": "Ramos trifft zum vier zu drei. Dann Chuanfran … nur der Pfosten!",
    "scene": {
     "type": "shootout",
     "kicks": [
@@ -538,21 +538,6 @@
    }
   },
   {
-   "text": "Und Zidane wird der erste französische Trainer, der die Champions League gewinnt.",
-   "spoken": "Und Sidann wird der erste französische Trainer, der die Champions League gewinnt.",
-   "scene": {
-    "type": "facts",
-    "title": "REKORD",
-    "items": [
-     {
-      "big": "ZIDANE",
-      "sub": "1. Franzose als Sieger-Trainer",
-      "cue": "Zidane"
-     }
-    ]
-   }
-  },
-  {
    "text": "Wer war für dich der Held von Mailand? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
@@ -677,14 +662,6 @@
    "claim": "Ronaldo schießt den letzten Elfmeter zum 5:3",
    "quote": "{{Straftor}} 4:3 Sergio Ramos<br /><br />{{Straftor}} 5:3 Cristiano Ronaldo",
    "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
-  },
-  {
-   "seg": [
-    12
-   ],
-   "claim": "Zidane erster französischer Trainer, der die Champions League gewinnt",
-   "quote": "Real Madrid coach Zidane became the first French coach to win the Champions League",
-   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   }
  ],
  "crosscheck": [

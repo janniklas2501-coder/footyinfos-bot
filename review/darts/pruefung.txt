@@ -1,12 +1,12 @@
-Länge: 38.3 s
+Länge: 34.2 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. In 2013, the world trophy got a commentator's name. | In twenty thirteen, the world trophy got a commentator's name.
-2. The Voice of Darts: Sid Waddell, miner's son, Cambridge graduate.
-3. On the BBC, he called the first World Championship in 1978. | On the BBC, he called the first World Championship in nineteen seventy-eight.
-4. 1994: off to Sky Sports, starting at the World Matchplay. | Nineteen ninety-four: off to Sky Sports, starting at the World Matchplay.
-5. Sid on Bristow: "When Alexander of Macedonia was 33, he cried salt tears because there were no more worlds to conquer... Bristow's only 27." | Sid on Bristow: When Alexander of Macedonia was thirty-three, he cried salt tears because there were no more worlds to conquer... Bristow's only twenty-seven.
-6. Bigger legacy: the trophy or the one-liners? Comment 1 or 2! | Bigger legacy: the trophy or the one-liners? Comment one or two!
+1. A final-set tie-break at the Worlds!
+2. Round 2: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets 1 and 3, Woodhouse hit back each time: 2-2. | Round two: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets one and three, Woodhouse hit back each time: two-all.
+3. Final set, 2-2 in legs: tie-break! Leung takes it 4-2 and wins 3-2. | Final set, two-all in legs: tie-break! Leung takes it four-two and wins three sets to two.
+4. The twist: his average was lower, 92.84 to 93.35. | The twist: his average was lower, ninety-two point eight four to ninety-three point three five.
+5. That made him the only Asian player remaining.
+6. Round 3: Leung or Cam Crabtree? Comment 1 or 2! | Round three: Leung or Cam Crabtree? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-In 2013, the World Trophy got a commentator's name, The Voice of Darts, Sid Waddle, Miner's Son, Cambridge Graduate. On the BBC, he called the first World Championship in 1978, 1994 off to Sky Sports, starting at the World Match Play. Sid on Bristow. When Alexander of Macedonia was 33, he cried Salt Tears because there were no more worlds to conquer. Bristow's only 27. Bigger legacy, the trophy or the one -liners. Comment one or two.
+A final set tie -breaker, the Worlds! Round two, manlock Leng of Hong Kong against Luke Woodhouse. Leng won sets one and three, Woodhouse hit back each time, two all. Final set, two all in legs, tie -break! Leng takes it four -two and wins three sets to two. The twist, his average was lower, 92 .84 to 93 .35. That made him the only Asian player remaining. Round three, Leng or Cam Crabtree, comment one or two.

@@ -1,93 +1,86 @@
 {
- "topic": "Sid Waddell: Die Stimme des Darts",
- "mode": "preview",
- "title": "The darts world trophy named after a commentator 🎤",
- "caption": "Why is the world darts trophy named after a commentator? 🎤\nSid Waddell called the first World Championship in 1978; the trophy took his name from 2013.\nComment 1 for the trophy or 2 for the one-liners 👇",
- "hashtags": "#darts #sidwaddell #voiceofdarts #pdcworlds #ericbristow",
+ "topic": "Match: Man Lok Leung – Luke Woodhouse (round 2)",
+ "mode": "drama",
+ "title": "A final-set tie-break at the Worlds – and Leung wins it 😱",
+ "caption": "Final set, tie-break – who holds on? 😱\nMan Lok Leung beat Luke Woodhouse 3-2 in round 2 and meets Cam Crabtree in round 3.\nComment 1 for Leung or 2 for Crabtree 👇",
+ "hashtags": "#darts #manlokleung #lukewoodhouse #worlddartschampionship #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/Sid_Waddell"
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
  ],
  "segments": [
   {
-   "text": "In 2013, the world trophy got a commentator's name.",
-   "spoken": "In twenty thirteen, the world trophy got a commentator's name.",
-   "scene": {
-    "type": "hook",
-    "top": "PDC WORLD TROPHY",
-    "big": "2013",
-    "line": "THE SID WADDELL TROPHY",
-    "reveal_word": "name"
-   }
-  },
-  {
-   "text": "The Voice of Darts: Sid Waddell, miner's son, Cambridge graduate.",
+   "text": "A final-set tie-break at the Worlds!",
    "spoken": null,
    "scene": {
-    "type": "facts",
-    "title": "VOICE OF DARTS",
-    "items": [
-     {
-      "big": "MINER'S SON",
-      "sub": "NORTHUMBERLAND",
-      "cue": "son"
-     },
-     {
-      "big": "CAMBRIDGE",
-      "sub": "MODERN HISTORY GRADUATE",
-      "cue": "Cambridge"
-     }
-    ]
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "3-2",
+    "line": "TIE-BREAK DRAMA",
+    "reveal_word": "Worlds"
    }
   },
   {
-   "text": "On the BBC, he called the first World Championship in 1978.",
-   "spoken": "On the BBC, he called the first World Championship in nineteen seventy-eight.",
+   "text": "Round 2: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets 1 and 3, Woodhouse hit back each time: 2-2.",
+   "spoken": "Round two: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets one and three, Woodhouse hit back each time: two-all.",
    "scene": {
     "type": "stat",
-    "top": "FIRST WORLDS",
-    "big": "1978",
-    "small": "BBC COMMENTATOR"
+    "top": "ROUND 2",
+    "big": "2-2",
+    "small": "AFTER FOUR SETS"
    }
   },
   {
-   "text": "1994: off to Sky Sports, starting at the World Matchplay.",
-   "spoken": "Nineteen ninety-four: off to Sky Sports, starting at the World Matchplay.",
+   "text": "Final set, 2-2 in legs: tie-break! Leung takes it 4-2 and wins 3-2.",
+   "spoken": "Final set, two-all in legs: tie-break! Leung takes it four-two and wins three sets to two.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 2",
+    "p1": {
+     "name": "Man Lok Leung",
+     "country": "HKG",
+     "avg": "92.84"
+    },
+    "p2": {
+     "name": "Luke Woodhouse",
+     "country": "ENG",
+     "avg": "93.35"
+    },
+    "score": "3:2",
+    "winner": "1",
+    "decider": true,
+    "result_word": "wins"
+   }
+  },
+  {
+   "text": "The twist: his average was lower, 92.84 to 93.35.",
+   "spoken": "The twist: his average was lower, ninety-two point eight four to ninety-three point three five.",
    "scene": {
     "type": "stat",
-    "top": "SKY SPORTS",
-    "big": "1994",
-    "small": "FIRST EVENT: MATCHPLAY"
+    "top": "LEUNG AVERAGE",
+    "big": "92.84",
+    "small": "WOODHOUSE: 93.35"
    }
   },
   {
-   "text": "Sid on Bristow: \"When Alexander of Macedonia was 33, he cried salt tears because there were no more worlds to conquer... Bristow's only 27.\"",
-   "spoken": "Sid on Bristow: When Alexander of Macedonia was thirty-three, he cried salt tears because there were no more worlds to conquer... Bristow's only twenty-seven.",
+   "text": "That made him the only Asian player remaining.",
+   "spoken": null,
    "scene": {
-    "type": "facts",
-    "title": "SID ON BRISTOW",
-    "items": [
-     {
-      "big": "ALEXANDER: 33",
-      "sub": "NO MORE WORLDS TO CONQUER",
-      "cue": "Macedonia"
-     },
-     {
-      "big": "BRISTOW: 27",
-      "sub": "...BRISTOW'S ONLY 27",
-      "cue": "only"
-     }
-    ]
+    "type": "stat",
+    "top": "LAST ASIAN STANDING",
+    "big": "1",
+    "small": "ONLY ASIAN PLAYER LEFT"
    }
   },
   {
-   "text": "Bigger legacy: the trophy or the one-liners? Comment 1 or 2!",
-   "spoken": "Bigger legacy: the trophy or the one-liners? Comment one or two!",
+   "text": "Round 3: Leung or Cam Crabtree? Comment 1 or 2!",
+   "spoken": "Round three: Leung or Cam Crabtree? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Sid's bigger legacy?",
+    "question": "Who wins round 3?",
     "options": [
-     "The trophy",
-     "The one-liners"
+     "Leung",
+     "Crabtree"
     ]
    }
   }
@@ -96,105 +89,87 @@
   {
    "seg": [
     1,
+    3,
     "title",
     "caption"
    ],
-   "claim": "The PDC World Championship trophy was renamed the Sid Waddell trophy from 2013",
-   "quote": "the decision was made to rename the PDC World Darts Championship trophy the Sid Waddell trophy from 2013.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
+   "claim": "Leung beat Woodhouse 3-2 after a tie-break situation, in the second round",
+   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
-    1,
-    "title",
-    "caption"
-   ],
-   "claim": "Waddell was a sports commentator (darts commentator)",
-   "quote": "Sidney Waddell (10 August 1940 – 11 August 2012) was an English sports commentator and television personality.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Nicknamed the Voice of Darts",
-   "quote": "He was nicknamed the Voice of Darts due to his fame as a darts commentator, and worked for Granada, Yorkshire, BBC and Sky Sports.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Son of a Northumberland miner",
-   "quote": "The son of a Northumberland miner, he attended King Edward VI Grammar School, Morpeth",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Graduated from Cambridge in Modern History",
-   "quote": "St John's College, Cambridge, where he graduated with an upper second degree in Modern History.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
-  },
-  {
-   "seg": [
+    2,
     3,
     "caption"
    ],
-   "claim": "At the BBC he was one of the commentators on the first World Professional Darts Championship in 1978",
-   "quote": "In 1976, Waddell switched to the BBC and his experience with televised darts helped him to become one of the commentators on the first World Professional Darts Championship when it began in 1978.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
+   "claim": "Match 92 was a round-2 match: Woodhouse (93.35) lost 2:3 to Leung (92.84)",
+   "quote": "|92\n|2\n|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    2,
+    3
+   ],
+   "claim": "Set scores (Woodhouse:Leung): 2:3, 3:0, 1:3, 3:0, 2:4 – Leung won sets 1 and 3, Woodhouse sets 2 and 4, Leung the final set 4-2 in legs",
+   "quote": "[[Man Lok Leung]]''' {{3DartAvg|92,84}}\n|2:3\n|3:0\n|1:3\n|3:0\n|2:4{{FN|3}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Footnote 3: extra legs at 2:2 under the two-clear-legs rule (tie-break in the final set)",
+   "quote": "{{FNBox|{{FNZ|3|Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Leung is from Hong Kong",
+   "quote": "making him the only Asian player remaining in the tournament and the first player from Hong Kong to reach the last 32",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
     4
    ],
-   "claim": "His first darts tournament for Sky Sports was the 1994 World Matchplay",
-   "quote": "The first darts tournament he commentated on for Sky Sports was the 1994 World Matchplay at the Winter Gardens, Blackpool, in August 1994.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
+   "claim": "Leung averaged 92.84, Woodhouse 93.35 (Leung's average lower)",
+   "quote": "|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
     5
    ],
-   "claim": "Waddell quote about Alexander of Macedonia and Bristow being 27",
-   "quote": "\"When Alexander of Macedonia was 33, he cried salt tears because there were no more worlds to conquer... Bristow's only 27.\"",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
+   "claim": "The win made Leung the only Asian player remaining in the tournament",
+   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
-    6,
     "caption"
    ],
-   "claim": "Known for jokes/one-liners (nicknamed Thief of Bad Gags)",
-   "quote": "Due to his joke-telling skills he was also nicknamed the Thief of Bad Gags, firstly by Dave Lanning.",
-   "source": "https://en.wikipedia.org/wiki/Sid_Waddell"
+   "claim": "Leung meets Cam Crabtree in round 3 (match 109)",
+   "quote": "|109\n|3\n|{{ENG|#}} [[Cam Crabtree]] {{3DartAvg|}}\n|:\n|{{CN-HK|#}} [[Man Lok Leung]] {{3DartAvg|}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "World Championship trophy renamed the Sid Waddell Trophy for the 2013 World Championship",
-   "url": "https://www.reddragondarts.com/blogs/news/ladbrokes-world-darts-championship-draw-made-sid-waddell-trophy-unveiled",
-   "found": "Red Dragon: the trophy for the 2013 Ladbrokes World Darts Championship is the Sid Waddell Trophy, renamed in memory of the commentator who died in August 2012"
+   "claim": "Leung beat Woodhouse 3-2 in the second round, winning a final-set decider 4-2 after Woodhouse levelled at 2-2; reached round 3; last Asian player standing",
+   "url": "https://www.irishnews.com/sport/man-lok-leung-stuns-luke-woodhouse-in-pdc-world-darts-championship-at-alexandra-palace-L2ND764WN5BPFB3DROY2S4TYSI/",
+   "found": "Irish News (PA), 23 Dec 2026: Leung won a final-set decider for a 3-2 second-round win after Woodhouse had levelled at 2-2, decider 4-2; Leung is the last Asian player standing and is through to the third round"
   },
   {
-   "claim": "Commentated on the first World Championship in 1978 for the BBC; moved to Sky in 1994, first event the World Matchplay; miner's son from Northumberland, Cambridge",
-   "url": "https://uk.sports.yahoo.com/news/voices-of-sport-sid-waddell-the-memorable-maverick-of-the-darts-commentary-box-who-helped-sell-the-sport-to-the-masses-161000342.html",
-   "found": "Yahoo Sport: joined the BBC in 1976, covered the first World Championship in February 1978; joined Sky in 1994, first event the World Matchplay in Blackpool; son of a Northumberland miner, Cambridge graduate"
-  },
-  {
-   "claim": "Voice of darts, at Sky since 1994, Cambridge graduate",
-   "url": "https://www.skysports.com/darts/news/12288/7984796/waddell-dies-aged-72",
-   "found": "Sky Sports obituary: the 'voice of darts', central part of Sky's PDC coverage since 1994, Cambridge University graduate"
-  },
-  {
-   "claim": "Alexander of Macedonia / Bristow only 27 quote is Waddell's",
-   "url": "https://www.skysports.com/darts/news/7984880/ten-classic-quotes",
-   "found": "Sky Sports 'ten classic quotes': Waddell's line that Alexander of Macedonia cried at 33 with no more worlds to conquer, ending that Bristow was only 27"
+   "claim": "Averages: Leung 92.84, Woodhouse 93.35; second round, 3-2; next opponent Searle/Crabtree winner",
+   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-sensation-naechster-gesetzter-spieler-ausgeschieden",
+   "found": "Sport1, 23 Dec 2026: Leung won 3:2 in sets in round 2 with a 92.84 average, Woodhouse slightly higher at 93.35; Leung faces Ryan Searle or Cam Crabtree in round 3"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-26_1800"
+ "slot_key": "2026-12-27_1100"
 }

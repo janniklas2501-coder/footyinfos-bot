@@ -1,86 +1,83 @@
 {
- "topic": "Match: Man Lok Leung – Luke Woodhouse (round 2)",
- "mode": "drama",
- "title": "A final-set tie-break at the Worlds – and Leung wins it 😱",
- "caption": "Final set, tie-break – who holds on? 😱\nMan Lok Leung beat Luke Woodhouse 3-2 in round 2 and meets Cam Crabtree in round 3.\nComment 1 for Leung or 2 for Crabtree 👇",
- "hashtags": "#darts #manlokleung #lukewoodhouse #worlddartschampionship #pdc",
+ "topic": "WM-Rekorde: Titel, Averages und Neun-Darter bei der PDC-WM",
+ "mode": "preview",
+ "title": "14 titles, 110 wins: the wildest World Championship records 🎯",
+ "caption": "Phil Taylor's World Championship numbers are unreal 🤯\nLuke Littler was 17 when he won his first world title in 2025.\nComment 1 for Taylor or 2 for Littler 👇",
+ "hashtags": "#darts #philtaylor #lukelittler #worlddartschampionship #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
  ],
  "segments": [
   {
-   "text": "A final-set tie-break at the Worlds!",
-   "spoken": null,
+   "text": "14 world titles. One man: Phil Taylor.",
+   "spoken": "Fourteen world titles. One man: Phil Taylor.",
    "scene": {
     "type": "hook",
     "top": "WORLD CHAMPIONSHIP",
-    "big": "3-2",
-    "line": "TIE-BREAK DRAMA",
-    "reveal_word": "Worlds"
+    "big": "14",
+    "line": "PHIL TAYLOR",
+    "reveal_word": "Taylor"
    }
   },
   {
-   "text": "Round 2: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets 1 and 3, Woodhouse hit back each time: 2-2.",
-   "spoken": "Round two: Man Lok Leung of Hong Kong against Luke Woodhouse. Leung won sets one and three, Woodhouse hit back each time: two-all.",
+   "text": "He won 110 matches there and lost only 11.",
+   "spoken": "He won a hundred and ten matches there and lost only eleven.",
    "scene": {
     "type": "stat",
-    "top": "ROUND 2",
-    "big": "2-2",
-    "small": "AFTER FOUR SETS"
+    "top": "MOST MATCH WINS",
+    "big": "110",
+    "small": "ONLY 11 DEFEATS"
    }
   },
   {
-   "text": "Final set, 2-2 in legs: tie-break! Leung takes it 4-2 and wins 3-2.",
-   "spoken": "Final set, two-all in legs: tie-break! Leung takes it four-two and wins three sets to two.",
-   "scene": {
-    "type": "duel",
-    "label": "Worlds · Round 2",
-    "p1": {
-     "name": "Man Lok Leung",
-     "country": "HKG",
-     "avg": "92.84"
-    },
-    "p2": {
-     "name": "Luke Woodhouse",
-     "country": "ENG",
-     "avg": "93.35"
-    },
-    "score": "3:2",
-    "winner": "1",
-    "decider": true,
-    "result_word": "wins"
-   }
-  },
-  {
-   "text": "The twist: his average was lower, 92.84 to 93.35.",
-   "spoken": "The twist: his average was lower, ninety-two point eight four to ninety-three point three five.",
+   "text": "In 2010 he was first to average over 100 in all six rounds.",
+   "spoken": "In twenty ten he was first to average over one hundred in all six rounds.",
    "scene": {
     "type": "stat",
-    "top": "LEUNG AVERAGE",
-    "big": "92.84",
-    "small": "WOODHOUSE: 93.35"
+    "top": "100+ IN ALL 6 ROUNDS",
+    "big": "2010",
+    "small": "TAYLOR WAS FIRST"
    }
   },
   {
-   "text": "That made him the only Asian player remaining.",
-   "spoken": null,
+   "text": "Nine-darters in a final? Two: Adrian Lewis in 2011, Michael Smith in 2023.",
+   "spoken": "Nine-darters in a final? Two: Adrian Lewis in twenty eleven, Michael Smith in twenty twenty-three.",
+   "scene": {
+    "type": "facts",
+    "title": "9-DARTERS IN FINALS",
+    "items": [
+     {
+      "big": "2011",
+      "sub": "Adrian Lewis",
+      "cue": "Lewis"
+     },
+     {
+      "big": "2023",
+      "sub": "Michael Smith",
+      "cue": "Smith"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Luke Littler: youngest champion at 17 in 2025. Champion again in 2026.",
+   "spoken": "Luke Littler: youngest champion at seventeen in twenty twenty-five. Champion again in twenty twenty-six.",
    "scene": {
     "type": "stat",
-    "top": "LAST ASIAN STANDING",
-    "big": "1",
-    "small": "ONLY ASIAN PLAYER LEFT"
+    "top": "YOUNGEST CHAMPION",
+    "big": "17",
+    "small": "LUKE LITTLER, 2025"
    }
   },
   {
-   "text": "Round 3: Leung or Cam Crabtree? Comment 1 or 2!",
-   "spoken": "Round three: Leung or Cam Crabtree? Comment one or two!",
+   "text": "Taylor or Littler? Comment 1 or 2!",
+   "spoken": "Taylor or Littler? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Who wins round 3?",
+    "question": "Greatest at the Worlds?",
     "options": [
-     "Leung",
-     "Crabtree"
+     "Taylor",
+     "Littler"
     ]
    }
   }
@@ -89,87 +86,87 @@
   {
    "seg": [
     1,
-    3,
-    "title",
+    "title"
+   ],
+   "claim": "Phil Taylor won 14 PDC world titles",
+   "quote": "Most titles: 14, Phil Taylor. Taylor's two BDO titles take his total to 16, a record across both organisations.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1,
     "caption"
    ],
-   "claim": "Leung beat Woodhouse 3-2 after a tie-break situation, in the second round",
-   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Phil Taylor won the PDC World Championship 14 times",
+   "quote": "With 14 wins from 25 appearances, Phil Taylor dominated the competition until last winning it in 2013.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
   },
   {
    "seg": [
     2,
-    3,
-    "caption"
+    "title"
    ],
-   "claim": "Match 92 was a round-2 match: Woodhouse (93.35) lost 2:3 to Leung (92.84)",
-   "quote": "|92\n|2\n|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
-  },
-  {
-   "seg": [
-    2,
-    3
-   ],
-   "claim": "Set scores (Woodhouse:Leung): 2:3, 3:0, 1:3, 3:0, 2:4 – Leung won sets 1 and 3, Woodhouse sets 2 and 4, Leung the final set 4-2 in legs",
-   "quote": "[[Man Lok Leung]]''' {{3DartAvg|92,84}}\n|2:3\n|3:0\n|1:3\n|3:0\n|2:4{{FN|3}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Taylor holds the record of 110 match wins and lost only 11 matches at the tournament",
+   "quote": "Most match wins: 110, Phil Taylor, 1994–2018. Taylor has only lost 11 matches at the tournament",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
   },
   {
    "seg": [
     3
    ],
-   "claim": "Footnote 3: extra legs at 2:2 under the two-clear-legs rule (tie-break in the final set)",
-   "quote": "{{FNBox|{{FNZ|3|Zusätzliche Legs beim Stand von 2:2 gemäß ''Two-Clear-Legs''-Regel}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Leung is from Hong Kong",
-   "quote": "making him the only Asian player remaining in the tournament and the first player from Hong Kong to reach the last 32",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "In 2010 Taylor became the first player to average over 100 in all six rounds",
+   "quote": "In 2010 Phil Taylor became the first player to average over 100 in all six rounds of the tournament.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Leung averaged 92.84, Woodhouse 93.35 (Leung's average lower)",
-   "quote": "|{{ENG|#}} [[Luke Woodhouse]] {{3DartAvg|93,35}}\n|2:'''3'''\n|{{CN-HK|#}} '''[[Man Lok Leung]]''' {{3DartAvg|92,84}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Two nine-darters have been thrown in world finals: Adrian Lewis 2011, Michael Smith 2023",
+   "quote": "Two have been made in world finals: firstly by Adrian Lewis in 2011 and then Michael Smith in 2023.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Luke Littler is the youngest world champion, 17 years old when he won his first world title in 2025",
+   "quote": "Youngest World Champion: Luke Littler was 17 years 11 months and 13 days when he won his first world title in 2025.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
   },
   {
    "seg": [
     5
    ],
-   "claim": "The win made Leung the only Asian player remaining in the tournament",
-   "quote": "Man Lok Leung overcame a tie-break situation to beat Luke Woodhouse 3–2, making him the only Asian player remaining in the tournament",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    "caption"
-   ],
-   "claim": "Leung meets Cam Crabtree in round 3 (match 109)",
-   "quote": "|109\n|3\n|{{ENG|#}} [[Cam Crabtree]] {{3DartAvg|}}\n|:\n|{{CN-HK|#}} [[Man Lok Leung]] {{3DartAvg|}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Littler won the title in 2025 and 2026",
+   "quote": "Peter Wright (2020 & 2022) and Luke Littler (2025 & 2026). The one-time winners are the inaugural champion Dennis Priestley (1994)",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Leung beat Woodhouse 3-2 in the second round, winning a final-set decider 4-2 after Woodhouse levelled at 2-2; reached round 3; last Asian player standing",
-   "url": "https://www.irishnews.com/sport/man-lok-leung-stuns-luke-woodhouse-in-pdc-world-darts-championship-at-alexandra-palace-L2ND764WN5BPFB3DROY2S4TYSI/",
-   "found": "Irish News (PA), 23 Dec 2026: Leung won a final-set decider for a 3-2 second-round win after Woodhouse had levelled at 2-2, decider 4-2; Leung is the last Asian player standing and is through to the third round"
+   "claim": "Phil Taylor: 14 PDC world titles, 110 World Championship match wins; first to average over 100 in every round in 2010",
+   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
+   "found": "Flashscore: Taylor won 14 PDC World Championships and 110 World Championship matches over 24 years; in 2010 he was the first player to average over 100 in every round on his way to his 13th title"
   },
   {
-   "claim": "Averages: Leung 92.84, Woodhouse 93.35; second round, 3-2; next opponent Searle/Crabtree winner",
-   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-sensation-naechster-gesetzter-spieler-ausgeschieden",
-   "found": "Sport1, 23 Dec 2026: Leung won 3:2 in sets in round 2 with a 92.84 average, Woodhouse slightly higher at 93.35; Leung faces Ryan Searle or Cam Crabtree in round 3"
+   "claim": "Nine-darters in world finals: Adrian Lewis (2011) and Michael Smith (2023)",
+   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
+   "found": "Flashscore: the final nine-darters were by Adrian Lewis in the 2011 final against Gary Anderson and Michael Smith in the 2023 final against Michael van Gerwen"
+  },
+  {
+   "claim": "Littler youngest world champion at 17 in 2025",
+   "url": "https://www.skysports.com/darts/news/12288/13283241/luke-littler-what-makes-youngest-ever-world-darts-champion-so-special-after-alexandra-palace-triumph",
+   "found": "Sky Sports: Littler was 17 years, 11 months and 13 days old when he beat Michael van Gerwen in the final, the youngest world champion in the sport's history"
+  },
+  {
+   "claim": "Littler won the 2026 World Championship again",
+   "url": "https://www.skysports.com/darts/news/12288/13489993/world-darts-championship-2026-luke-littler-thrashes-gian-van-veen-in-final-to-retain-title-at-alexandra-palace",
+   "found": "Sky Sports: Littler retained the title, beating Gian van Veen 7-1 in the 2026 final"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-27_1100"
+ "slot_key": "2026-12-27_1800"
 }

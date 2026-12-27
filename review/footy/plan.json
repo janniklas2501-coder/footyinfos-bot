@@ -197,7 +197,6 @@
        "id": "d1",
        "team": "def",
        "name": null,
-       "num": null,
        "role": null,
        "start": [
         -11,
@@ -218,7 +217,6 @@
        "id": "d2",
        "team": "def",
        "name": null,
-       "num": null,
        "role": null,
        "start": [
         -5,
@@ -239,7 +237,6 @@
        "id": "d3",
        "team": "def",
        "name": null,
-       "num": null,
        "role": null,
        "start": [
         1,
@@ -260,7 +257,7 @@
        "id": "gk",
        "team": "def",
        "name": null,
-       "num": null,
+       "num": "",
        "role": "keeper",
        "start": [
         0,

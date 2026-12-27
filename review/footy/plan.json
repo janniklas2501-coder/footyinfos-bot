@@ -132,32 +132,6 @@
        "hair": "brown"
       },
       {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        0,
-        7
-       ],
-       "skin": "light",
-       "hair": "black"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        3,
-        10
-       ],
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
        "id": "oblak",
        "team": "def",
        "name": "Jan Oblak",
@@ -301,32 +275,6 @@
        "foot": "right",
        "skin": "light",
        "hair": "black"
-      },
-      {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        2,
-        8
-       ],
-       "skin": "light",
-       "hair": "black"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        20,
-        18
-       ],
-       "skin": "light",
-       "hair": "brown"
       },
       {
        "id": "navas",

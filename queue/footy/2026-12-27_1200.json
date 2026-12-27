@@ -1,0 +1,708 @@
+{
+ "topic": "CL-Finale 2016: Real Madrid – Atlético Madrid 1:1, Real gewinnt im Elfmeterschießen",
+ "title": "Latte, Pfosten, Ronaldo: Das Madrider Derby im CL-Finale 2016 ⚽🏆",
+ "caption": "Ein Madrider Derby im Finale – und am Ende entscheidet ein Pfosten 😱\nVor dem 1:0 stand Abseits – der Schiri sah es erst in der Pause.\nWer war für dich der Held von Mailand?",
+ "hashtags": "#realmadrid #atleticomadrid #championsleague #cl2016 #ronaldo #griezmann",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+ ],
+ "teams": {
+  "A": {
+   "short": "RMA",
+   "name": "Real Madrid",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#2B2B2B"
+  },
+  "B": {
+   "short": "ATM",
+   "name": "Atlético Madrid",
+   "color": "#E3001B",
+   "color2": "#FFFFFF",
+   "shorts": "#0000FF",
+   "socks": "#FF0000",
+   "keeper": "#F2C500"
+  }
+ },
+ "segments": [
+  {
+   "text": "Ein Elfer an den Pfosten entscheidet das Madrider Finale!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "label": "CL-FINALE 2016",
+    "big": "1 : 1",
+    "line": "5:3 im Elfmeterschießen",
+    "reveal_word": "Finale",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "28. Mai 2016, San Siro in Mailand: Real gegen Atlético – wie schon im Finale 2014.",
+   "spoken": "Achtundzwanzigster Mai zweitausendsechzehn, San Siro in Mailand: Real gegen Atlético – wie schon im Finale zweitausendvierzehn.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League – Finale",
+    "headline": "Mailand 2016",
+    "place": "San Siro"
+   }
+  },
+  {
+   "text": "15. Minute: Bale verlängert einen Freistoß von Kroos, Ramos drückt den Ball an Oblak vorbei – 1:0 für Real!",
+   "spoken": "Fünfzehnte Minute: Bale verlängert einen Freistoß von Kroos, Ramos drückt den Ball an Oblak vorbei – eins zu null für Real!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Sergio Ramos",
+     "num": 4
+    },
+    "assist": {
+     "name": "Gareth Bale",
+     "num": 11
+    },
+    "keeper": "Jan Oblak",
+    "target": null,
+    "minute": "15'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "kroos",
+       "team": "att",
+       "name": "Toni Kroos",
+       "num": 8,
+       "role": null,
+       "start": [
+        -24,
+        30
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "bale",
+       "team": "att",
+       "name": "Gareth Bale",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        1,
+        12
+       ],
+       "moves": [
+        [
+         2,
+         9,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "ramos",
+       "team": "att",
+       "name": "Sergio Ramos",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        -2,
+        9
+       ],
+       "moves": [
+        [
+         0,
+         4,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "brown"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        0,
+        7
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        3,
+        10
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "oblak",
+       "team": "def",
+       "name": "Jan Oblak",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "kroos",
+       "at": [
+        -24,
+        30
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "bale",
+       "at": [
+        2,
+        9
+       ],
+       "kind": "header",
+       "height": "high"
+      },
+      {
+       "by": "ramos",
+       "at": [
+        0,
+        4
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.2,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "In der Pause sieht Schiedsrichter Clattenburg die Szene noch mal: Abseits im Aufbau!",
+   "spoken": "In der Pause sieht Schiedsrichter Klättenburg die Szene noch mal: Abseits im Aufbau!",
+   "scene": {
+    "type": "facts",
+    "title": "HALBZEIT",
+    "items": [
+     {
+      "big": "ABSEITS",
+      "sub": "im Aufbau vor dem 1:0",
+      "cue": "Abseits"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann, nach der Pause: Pepe foult Torres – Elfmeter für Atlético! Griezmann schießt … an die Latte!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "LATTE!",
+    "small": "Griezmann-Elfmeter"
+   }
+  },
+  {
+   "text": "79. Minute: Juanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – 1:1!",
+   "spoken": "Neunundsiebzigste Minute: Chuanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – eins zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "key": true,
+    "scorer": {
+     "name": "Yannick Carrasco",
+     "num": 21
+    },
+    "assist": {
+     "name": "Juanfran",
+     "num": 20
+    },
+    "keeper": "Keylor Navas",
+    "target": null,
+    "minute": "79'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "Distanz",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "juanfran",
+       "team": "att",
+       "name": "Juanfran",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        22,
+        28
+       ],
+       "moves": [
+        [
+         27,
+         19,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "carrasco",
+       "team": "att",
+       "name": "Yannick Carrasco",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        -3,
+        12
+       ],
+       "moves": [
+        [
+         1,
+         5,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        2,
+        8
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        20,
+        18
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "navas",
+       "team": "def",
+       "name": "Keylor Navas",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        1,
+        1
+       ],
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "juanfran",
+       "at": [
+        27,
+        19
+       ],
+       "kind": "cross",
+       "height": "low"
+      },
+      {
+       "by": "carrasco",
+       "at": [
+        1,
+        5
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 0.6
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Die Verlängerung bleibt torlos. Elfmeterschießen!",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "1 : 1",
+    "small": "nach Verlängerung"
+   }
+  },
+  {
+   "text": "Vázquez, Griezmann, Marcelo, Gabi, Bale, Saúl – alle sechs treffen. 3:3!",
+   "spoken": "Wasquez, Griezmann, Marcelo, Gabi, Bale, Sa-uhl – alle sechs treffen. Drei zu drei!",
+   "scene": {
+    "type": "facts",
+    "title": "ELFMETER",
+    "items": [
+     {
+      "big": "3 : 3",
+      "sub": "alle sechs Schützen treffen",
+      "cue": "treffen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ramos bringt Real 4:3 nach vorn. Dann kommt Juanfran … und trifft nur den Pfosten!",
+   "spoken": "Ramos bringt Real vier zu drei nach vorn. Dann kommt Chuanfran … und trifft nur den Pfosten!",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lucas Vázquez",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Antoine Griezmann",
+      "num": 7,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Marcelo",
+      "num": 12,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gabi",
+      "num": 14,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Gareth Bale",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Saúl",
+      "num": 17,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Sergio Ramos",
+      "num": 4,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juanfran",
+      "num": 20,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Cristiano Ronaldo",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 6,
+    "to": 8,
+    "key": true
+   }
+  },
+  {
+   "text": "Jetzt Cristiano Ronaldo. Trifft er, ist Real Champion. Er läuft an …",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lucas Vázquez",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Antoine Griezmann",
+      "num": 7,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Marcelo",
+      "num": 12,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gabi",
+      "num": 14,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Gareth Bale",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Saúl",
+      "num": 17,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Sergio Ramos",
+      "num": 4,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juanfran",
+      "num": 20,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Cristiano Ronaldo",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "text": "Drin! 5:3 im Elfmeterschießen – Reals elfter Titel in der Champions League!",
+   "spoken": "Drin! Fünf zu drei im Elfmeterschießen – Reals elfter Titel in der Champions League!",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "TITEL NR. 11",
+    "sub": "5:3 i. E. gegen Atlético"
+   }
+  },
+  {
+   "text": "Und Zidane wird der erste französische Trainer, der die Champions League gewinnt.",
+   "spoken": "Und Sidann wird der erste französische Trainer, der die Champions League gewinnt.",
+   "scene": {
+    "type": "facts",
+    "title": "REKORD",
+    "items": [
+     {
+      "big": "ZIDANE",
+      "sub": "1. Franzose als Sieger-Trainer",
+      "cue": "Zidane"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Wer war für dich der Held von Mailand? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "PFOSTEN",
+    "line2": "TITEL NR. 11",
+    "question": "Dein Held von Mailand?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    11
+   ],
+   "claim": "Juanfran trifft im Elfmeterschießen den Pfosten, Ronaldo macht Reals 11. Titel klar",
+   "quote": "Juanfran missed Atlético's fourth penalty, hitting the post, thus allowing Cristiano Ronaldo to seal Real Madrid's 11th Champions League title.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    1,
+    "caption"
+   ],
+   "claim": "Beide Finalisten aus derselben Stadt (Madrid)",
+   "quote": "It was the second time in the tournament's history that both finalists were from the same city.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    1,
+    7,
+    11
+   ],
+   "claim": "1:1 nach Verlängerung, Real gewinnt 5:3 im Elfmeterschießen",
+   "quote": "Real Madrid won 5–3 on a penalty shoot-out after a 1–1 draw at the end of extra time",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "28. Mai 2016, San Siro Mailand, Real gegen Atlético, Wiederholung des Finales 2014",
+   "quote": "It was played at the San Siro in Milan, Italy, on 28 May 2016, between Spanish teams Real Madrid and Atlético Madrid, in a repeat of the 2014 final.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "15. Minute: Kroos-Freistoß, Bale verlängert, Ramos drückt den Ball an Oblak vorbei",
+   "quote": "In the 15th minute, Toni Kroos sent a free-kick into Atlético's penalty box, which was flicked on by Bale. In the subsequent scramble, Sergio Ramos touched the ball past Oblak to score for Real.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    4,
+    "caption"
+   ],
+   "claim": "Clattenburg sah das Tor in der Pause und erkannte Abseits im Aufbau",
+   "quote": "Watching the goal back at half-time, referee Clattenburg realised that there had been an offside in the build-up to the goal and that it should not have stood.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Nach der Pause (46.) Foul von Pepe an Torres, Elfmeter für Atlético",
+   "quote": "In the 46th minute, Fernando Torres won a penalty kick for Atlético after a foul from behind from Pepe.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Griezmann schießt den Elfmeter an die Latte",
+   "quote": "Griezmann took the penalty but his shot missed the goal, with the ball ricocheting off the crossbar.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "79. Minute: Einwechselspieler Carrasco nach Flanke von Juanfran von rechts aus kurzer Distanz zum 1:1",
+   "quote": "Substitute Yannick Carrasco latched onto a cross by Juanfran from the right to equalise from close range for Atlético in the 79th minute.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Verlängerung torlos, dann Elfmeterschießen",
+   "quote": "After a goalless extra 30 minutes, the game was settled by a penalty shoot-out.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "claim": "Reihenfolge Real: Vázquez 1:0, Marcelo 2:1, Bale 3:2, Ramos 4:3, Ronaldo 5:3",
+   "quote": "{{Straftor}} 1:0 Lucas Vázquez<br /><br />{{Straftor}} 2:1 Marcelo<br /><br />{{Straftor}} 3:2 Gareth Bale<br /><br />{{Straftor}} 4:3 Sergio Ramos",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+  },
+  {
+   "seg": [
+    8,
+    9
+   ],
+   "claim": "Atlético: Griezmann 1:1, Gabi 2:2, Saúl 3:3, Juanfran trifft den Pfosten",
+   "quote": "{{Straftor}} 1:1 Antoine Griezmann<br /><br />{{Straftor}} 2:2 Gabi<br /><br />{{Straftor}} 3:3 Saúl<br /><br />{{Straffehl}} Juanfran trifft den Pfosten",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Ronaldo schießt den letzten Elfmeter zum 5:3",
+   "quote": "{{Straftor}} 4:3 Sergio Ramos<br /><br />{{Straftor}} 5:3 Cristiano Ronaldo",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+  },
+  {
+   "seg": [
+    12
+   ],
+   "claim": "Zidane erster französischer Trainer, der die Champions League gewinnt",
+   "quote": "Real Madrid coach Zidane became the first French coach to win the Champions League",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  }
+ ],
+ "crosscheck": [
+  {
+   "claim": "Ergebnis 1:1 n. V., 5:3 i. E.; Ramos (15.) und Carrasco (79.)",
+   "url": "https://www.uefa.com/uefachampionsleague/match/2015789--real-madrid-vs-atletico/postmatch/report/",
+   "found": "UEFA-Spielbericht: 1:1, Real gewinnt 5:3 im Elfmeterschießen; Ramos trifft nach einer Viertelstunde nach Kroos-Standard, Joker Carrasco gleicht in der 79. aus; Juanfran trifft mit dem achten Schuss den Pfosten, Ronaldo verwandelt den entscheidenden."
+  },
+  {
+   "claim": "Alle Elfmeterschützen in Reihenfolge",
+   "url": "https://www.fourfourtwo.com/us/news/griezmanns-penalty-miss-ronaldos-nerves-steel-key-moments-decided-champions-league-final",
+   "found": "FourFourTwo: Vázquez 1:0, Griezmann 1:1, Marcelo 2:1, Gabi 2:2, Bale 3:2, Saúl 3:3, Ramos 4:3, Juanfran Pfosten, Ronaldo 5:3; Tore Ramos 15., Carrasco 79."
+  },
+  {
+   "claim": "Griezmann verschießt Foulelfmeter (Pepe an Torres) an die Latte",
+   "url": "https://inside.fifa.com/de/news/atletico-scheitert-erneut-knapp-2793009",
+   "found": "FIFA: Nach Foul von Pepe an Torres scheitert Griezmann mit dem Strafstoß an der Latte (Minute dort 48., UEFA 47., Wikipedia 46. für das Foul – Minute daher nicht genannt)."
+  }
+ ],
+ "no_facts": []
+}

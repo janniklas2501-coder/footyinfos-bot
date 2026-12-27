@@ -1,207 +1,550 @@
 {
- "topic": "Europa League 2016: FC Liverpool – Borussia Dortmund 4:3 (Klopps Rückkehr)",
- "title": "1:3 hinten – und dann dreht Liverpool das Spiel! 🤯 Klopp vs. Dortmund 2016",
- "caption": "Klopp trifft auf seinen Ex-Klub – und keiner ahnt, was kommt 😳\nNach 9 Minuten liegt Liverpool schon 0:2 hinten.\nWelches Comeback ist für dich das größte? 👇",
- "hashtags": "#liverpool #dortmund #europaleague #klopp #lovren #fussball",
+ "topic": "CL-Finale 2016: Real Madrid – Atlético Madrid 1:1, Real gewinnt im Elfmeterschießen",
+ "title": "Latte, Pfosten, Ronaldo: Das Madrider Derby im CL-Finale 2016 ⚽🏆",
+ "caption": "Ein Madrider Derby im Finale – und am Ende entscheidet ein Pfosten 😱\nVor dem 1:0 stand Abseits – der Schiri sah es erst in der Pause.\nWer war für dich der Held von Mailand?",
+ "hashtags": "#realmadrid #atleticomadrid #championsleague #cl2016 #ronaldo #griezmann",
  "sources": [
-  "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season",
-  "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase",
-  "https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16",
-  "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp",
-  "https://de.wikipedia.org/wiki/J%C3%BCrgen_Klopp",
-  "https://en.wikipedia.org/wiki/Dejan_Lovren"
+  "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
+  "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
  ],
  "teams": {
   "A": {
-   "short": "LIV",
-   "name": "FC Liverpool",
-   "color": "#C8102E",
+   "short": "RMA",
+   "name": "Real Madrid",
+   "color": "#FFFFFF",
    "color2": null,
-   "shorts": "#C8102E",
-   "socks": "#C8102E",
-   "keeper": "#222222"
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#2B2B2B"
   },
   "B": {
-   "short": "BVB",
-   "name": "Borussia Dortmund",
-   "color": "#FDE100",
-   "color2": null,
-   "shorts": "#111111",
-   "socks": "#FDE100",
-   "keeper": "#2E8B57"
+   "short": "ATM",
+   "name": "Atlético Madrid",
+   "color": "#E3001B",
+   "color2": "#FFFFFF",
+   "shorts": "#0000FF",
+   "socks": "#FF0000",
+   "keeper": "#F2C500"
   }
  },
  "segments": [
   {
-   "text": "Liverpool liegt 1:3 hinten – und gewinnt am Ende noch 4:3!",
-   "spoken": "Liverpool liegt eins zu drei hinten – und gewinnt am Ende noch vier zu drei!",
+   "text": "Ein Elfer an den Pfosten entscheidet das Madrider Finale!",
+   "spoken": null,
    "scene": {
     "type": "hook",
-    "label": "EUROPA LEAGUE",
-    "big": "4 : 3",
-    "line": "Nach 1:3-Rückstand",
-    "reveal_word": "Ende",
-    "icon": null
+    "label": "CL-FINALE 2016",
+    "big": "1 : 1",
+    "line": "5:3 im Elfmeterschießen",
+    "reveal_word": "Finale",
+    "icon": "trophy"
    }
   },
   {
-   "text": "14. April 2016, Anfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.",
-   "spoken": "Vierzehnter April zweitausendsechzehn, Änfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.",
+   "text": "28. Mai 2016, Mailand: Real gegen Atlético – wie schon im Finale 2014.",
+   "spoken": "Achtundzwanzigster Mai zweitausendsechzehn, Mailand: Real gegen Atlético – wie schon im Finale zweitausendvierzehn.",
    "scene": {
     "type": "matchup",
-    "competition": "Europa League 2015/16",
-    "headline": "Anfield 2016",
-    "place": "Anfield"
+    "competition": "Champions League – Finale",
+    "headline": "Mailand 2016",
+    "place": "San Siro"
    }
   },
   {
-   "text": "Das Hinspiel in Dortmund endete 1:1.",
-   "spoken": "Das Hinspiel in Dortmund endete eins zu eins.",
+   "text": "15. Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – 1:0!",
+   "spoken": "Fünfzehnte Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – eins zu null!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Sergio Ramos",
+     "num": 4
+    },
+    "assist": {
+     "name": "Gareth Bale",
+     "num": 11
+    },
+    "keeper": "Jan Oblak",
+    "target": null,
+    "minute": "15'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "kroos",
+       "team": "att",
+       "name": "Toni Kroos",
+       "num": 8,
+       "role": null,
+       "start": [
+        -24,
+        30
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "bale",
+       "team": "att",
+       "name": "Gareth Bale",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        1,
+        12
+       ],
+       "moves": [
+        [
+         2,
+         9,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "ramos",
+       "team": "att",
+       "name": "Sergio Ramos",
+       "num": 4,
+       "role": "scorer",
+       "start": [
+        -2,
+        9
+       ],
+       "moves": [
+        [
+         0,
+         4,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "brown"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        0,
+        7
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        3,
+        10
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "oblak",
+       "team": "def",
+       "name": "Jan Oblak",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "kroos",
+       "at": [
+        -24,
+        30
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "bale",
+       "at": [
+        2,
+        9
+       ],
+       "kind": "header",
+       "height": "high"
+      },
+      {
+       "by": "ramos",
+       "at": [
+        0,
+        4
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.2,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "In der Pause sieht Schiedsrichter Clattenburg die Szene noch mal: Abseits im Aufbau!",
+   "spoken": "In der Pause sieht Schiedsrichter Klättenburg die Szene noch mal: Abseits im Aufbau!",
    "scene": {
     "type": "facts",
-    "title": "HINSPIEL",
+    "title": "HALBZEIT",
     "items": [
      {
-      "big": "1 : 1",
-      "sub": "in Dortmund",
-      "cue": "Hinspiel"
+      "big": "ABSEITS",
+      "sub": "im Aufbau vor dem 1:0",
+      "cue": "Abseits"
      }
     ]
    }
   },
   {
-   "text": "Dann der Schock: 5. Minute Mkhitaryan, 9. Minute Aubameyang – Dortmund führt 2:0!",
-   "spoken": "Dann der Schock: fünfte Minute Mchitarjan, neunte Minute Aubameyang – Dortmund führt zwei zu null!",
+   "text": "Doch dann: Pepe foult Torres – Elfmeter! Griezmann … an die Latte!",
+   "spoken": null,
    "scene": {
-    "type": "goals_list",
-    "score_from": "0:0",
-    "goals": [
-     {
-      "minute": "5'",
-      "scorer": "Henrikh Mkhitaryan",
-      "team": "B"
+    "type": "big_stat",
+    "team": "B",
+    "big": "LATTE!",
+    "small": "Griezmann-Elfmeter"
+   }
+  },
+  {
+   "text": "79. Minute: Juanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – 1:1!",
+   "spoken": "Neunundsiebzigste Minute: Chuanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – eins zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "B",
+    "side": "right",
+    "key": true,
+    "scorer": {
+     "name": "Yannick Carrasco",
+     "num": 21
+    },
+    "assist": {
+     "name": "Juanfran",
+     "num": 20
+    },
+    "keeper": "Keylor Navas",
+    "target": null,
+    "minute": "79'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 1",
+    "goal_word": "Distanz",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "juanfran",
+       "team": "att",
+       "name": "Juanfran",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        22,
+        28
+       ],
+       "moves": [
+        [
+         27,
+         19,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "carrasco",
+       "team": "att",
+       "name": "Yannick Carrasco",
+       "num": 21,
+       "role": "scorer",
+       "start": [
+        -3,
+        12
+       ],
+       "moves": [
+        [
+         1,
+         5,
+         1.6
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        2,
+        8
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        20,
+        18
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "navas",
+       "team": "def",
+       "name": "Keylor Navas",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        1,
+        1
+       ],
+       "skin": "medium",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "juanfran",
+       "at": [
+        27,
+        19
+       ],
+       "kind": "cross",
+       "height": "low"
+      },
+      {
+       "by": "carrasco",
+       "at": [
+        1,
+        5
+       ],
+       "kind": "volley",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 0.6
      },
-     {
-      "minute": "9'",
-      "scorer": "Pierre-Emerick Aubameyang",
-      "team": "B"
-     }
-    ]
+     "result": "goal",
+     "banner": null
+    }
    }
   },
   {
-   "text": "Kurz nach der Pause, 48. Minute: Origi verkürzt.",
-   "spoken": "Kurz nach der Pause, achtundvierzigste Minute: Origi verkürzt.",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "0:2",
-    "goals": [
-     {
-      "minute": "48'",
-      "scorer": "Divock Origi",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Doch dann, 57. Minute: Marco Reus trifft – Dortmund führt 3:1. Liverpool braucht jetzt drei Tore!",
-   "spoken": "Doch dann, siebenundfünfzigste Minute: Marco Reus trifft – Dortmund führt drei zu eins. Liverpool braucht jetzt drei Tore!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "1:2",
-    "goals": [
-     {
-      "minute": "57'",
-      "scorer": "Marco Reus",
-      "team": "B"
-     }
-    ]
-   }
-  },
-  {
-   "text": "66. Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.",
-   "spoken": "Sechsundsechzigste Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "1:3",
-    "goals": [
-     {
-      "minute": "66'",
-      "scorer": "Philippe Coutinho",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "78. Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember 2013!",
-   "spoken": "Achtundsiebzigste Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember zweitausenddreizehn!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "2:3",
-    "goals": [
-     {
-      "minute": "78'",
-      "scorer": "Mamadou Sakho",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt 4:3!",
-   "spoken": "Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt vier zu drei!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "3:3",
-    "goals": [
-     {
-      "minute": "90+1'",
-      "scorer": "Dejan Lovren",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Lovrens erstes Saisontor – Liverpool steht mit 5:4 nach Hin- und Rückspiel im Halbfinale.",
-   "spoken": "Lovrens erstes Saisontor – Liverpool steht mit fünf zu vier nach Hin- und Rückspiel im Halbfinale.",
+   "text": "Die Verlängerung bleibt torlos. Elfmeterschießen!",
+   "spoken": null,
    "scene": {
     "type": "big_stat",
     "team": "A",
-    "big": "5 : 4",
-    "small": "nach Hin- und Rückspiel"
+    "big": "1 : 1",
+    "small": "nach Verlängerung"
    }
   },
   {
-   "text": "Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel 1:3 gegen Sevilla.",
-   "spoken": "Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel eins zu drei gegen Sevilla.",
+   "text": "Vázquez, Griezmann, Marcelo, Gabi, Bale, Saúl – alle sechs treffen. 3:3!",
+   "spoken": "Wasquez, Griezmann, Marcelo, Gabi, Bale, Sa-uhl – alle sechs treffen. Drei zu drei!",
    "scene": {
     "type": "facts",
-    "title": "DANACH",
+    "title": "ELFMETER",
     "items": [
      {
-      "big": "HALBFINALE",
-      "sub": "Villarreal ausgeschaltet",
-      "cue": "Villarreal"
-     },
-     {
-      "big": "1 : 3",
-      "sub": "Finale gegen Sevilla",
-      "cue": "Finale"
+      "big": "3 : 3",
+      "sub": "alle sechs Schützen treffen",
+      "cue": "treffen"
      }
     ]
    }
   },
   {
-   "text": "Klopps verrücktestes Comeback? Schreib's in die Kommentare!",
+   "text": "Ramos trifft zum 4:3. Dann Juanfran … nur der Pfosten!",
+   "spoken": "Ramos trifft zum vier zu drei. Dann Chuanfran … nur der Pfosten!",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lucas Vázquez",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Antoine Griezmann",
+      "num": 7,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Marcelo",
+      "num": 12,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gabi",
+      "num": 14,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Gareth Bale",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Saúl",
+      "num": 17,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Sergio Ramos",
+      "num": 4,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juanfran",
+      "num": 20,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Cristiano Ronaldo",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 6,
+    "to": 8,
+    "key": true
+   }
+  },
+  {
+   "text": "Jetzt Cristiano Ronaldo. Trifft er, ist Real Champion. Er läuft an …",
+   "spoken": null,
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Lucas Vázquez",
+      "num": 18,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Antoine Griezmann",
+      "num": 7,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Marcelo",
+      "num": 12,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gabi",
+      "num": 14,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Gareth Bale",
+      "num": 11,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Saúl",
+      "num": 17,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Sergio Ramos",
+      "num": 4,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Juanfran",
+      "num": 20,
+      "team": "B",
+      "result": "post"
+     },
+     {
+      "name": "Cristiano Ronaldo",
+      "num": 7,
+      "team": "A",
+      "result": "goal"
+     }
+    ],
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "text": "Drin! 5:3 im Elfmeterschießen – Reals elfter Titel in der Champions League!",
+   "spoken": "Drin! Fünf zu drei im Elfmeterschießen – Reals elfter Titel in der Champions League!",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "TITEL NR. 11",
+    "sub": "5:3 i. E. gegen Atlético"
+   }
+  },
+  {
+   "text": "Wer war für dich der Held von Mailand? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "AUS 1:3",
-    "line2": "WIRD 4:3",
-    "question": "Klopps bestes Comeback?"
+    "line1": "PFOSTEN",
+    "line2": "TITEL NR. 11",
+    "question": "Dein Held von Mailand?"
    }
   }
  ],
@@ -210,167 +553,135 @@
    "seg": [
     "title",
     1,
-    6
+    11
    ],
-   "claim": "Liverpool lag 1:3 hinten (Reus 57.) und gewann 4:3",
-   "quote": "Marco Reus put Borussia Dortmund 3–1 up on 57 minutes. With Liverpool requiring three more goals",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
+   "claim": "Juanfran trifft im Elfmeterschießen den Pfosten, Ronaldo macht Reals 11. Titel klar",
+   "quote": "Juanfran missed Atlético's fourth penalty, hitting the post, thus allowing Cristiano Ronaldo to seal Real Madrid's 11th Champions League title.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
-    "title",
     1,
-    2
+    "caption"
    ],
-   "claim": "Rückspiel 14. April 2016 in Anfield gegen Dortmund, Liverpool gewinnt 4:3, Klopps früherer Klub",
-   "quote": "On 14 April, Liverpool fought back from a 3–1 second half deficit in the second leg of their quarter-final match against his former club Dortmund to win 4–3",
-   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+   "claim": "Beide Finalisten aus derselben Stadt (Madrid)",
+   "quote": "It was the second time in the tournament's history that both finalists were from the same city.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    1,
+    7,
+    11
+   ],
+   "claim": "1:1 nach Verlängerung, Real gewinnt 5:3 im Elfmeterschießen",
+   "quote": "Real Madrid won 5–3 on a penalty shoot-out after a 1–1 draw at the end of extra time",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
     2
    ],
-   "claim": "Viertelfinal-Rückspiel Europa League in Anfield",
-   "quote": "On 14 April, Liverpool played Borussia Dortmund in the Europa League quarter-finals second leg at Anfield after a 1–1 away draw in the first leg on 7 April.",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Datum 14. April 2016",
-   "quote": "The first legs were played on 7 April, and the second legs were played on 14 April 2016.",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
+   "claim": "28. Mai 2016, San Siro Mailand, Real gegen Atlético, Wiederholung des Finales 2014",
+   "quote": "It was played at the San Siro in Milan, Italy, on 28 May 2016, between Spanish teams Real Madrid and Atlético Madrid, in a repeat of the 2014 final.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
     3
    ],
-   "claim": "Hinspiel in Dortmund 1:1",
-   "quote": "|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}\n|score      = 1–1\n|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
+   "claim": "15. Minute: Kroos-Freistoß, Bale verlängert, Ramos drückt den Ball an Oblak vorbei",
+   "quote": "In the 15th minute, Toni Kroos sent a free-kick into Atlético's penalty box, which was flicked on by Bale. In the subsequent scramble, Sergio Ramos touched the ball past Oblak to score for Real.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
     4,
     "caption"
    ],
-   "claim": "Nach neun Minuten 0:2",
-   "quote": "The match started horribly for Liverpool with the club trailing 2–0 after nine minutes.",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
-  },
-  {
-   "seg": [
-    4,
-    6
-   ],
-   "claim": "Dortmund-Tore: Mkhitaryan 5., Aubameyang 9., Reus 57.",
-   "quote": "|goals2     =\n*[[Henrikh Mkhitaryan|Mkhitaryan]] {{goal|5}}\n*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|9}}\n*[[Marco Reus|Reus]] {{goal|57}}",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
-  },
-  {
-   "seg": [
-    5,
-    7,
-    8,
-    9
-   ],
-   "claim": "Liverpool-Tore: Origi 48., Coutinho 66., Sakho 78., Lovren 90.+1",
-   "quote": "|goals1     =\n*[[Divock Origi|Origi]] {{goal|48}}\n*[[Philippe Coutinho|Coutinho]] {{goal|66}}\n*[[Mamadou Sakho|Sakho]] {{goal|78}}\n*[[Dejan Lovren|Lovren]] {{goal|90+1}}",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_UEFA_Europa_League_knockout_phase"
+   "claim": "Clattenburg sah das Tor in der Pause und erkannte Abseits im Aufbau",
+   "quote": "Watching the goal back at half-time, referee Clattenburg realised that there had been an offside in the build-up to the goal and that it should not have stood.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
     5
    ],
-   "claim": "Origi verkürzt früh in der zweiten Halbzeit",
-   "quote": "Early in the second half, Divock Origi scored to cut down the deficit",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
+   "claim": "Nach der Pause (46.) Foul von Pepe an Torres, Elfmeter für Atlético",
+   "quote": "In the 46th minute, Fernando Torres won a penalty kick for Atlético after a foul from behind from Pepe.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Griezmann schießt den Elfmeter an die Latte",
+   "quote": "Griezmann took the penalty but his shot missed the goal, with the ball ricocheting off the crossbar.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "79. Minute: Einwechselspieler Carrasco nach Flanke von Juanfran von rechts aus kurzer Distanz zum 1:1",
+   "quote": "Substitute Yannick Carrasco latched onto a cross by Juanfran from the right to equalise from close range for Atlético in the 79th minute.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Coutinho schlenzt von der Strafraumgrenze",
-   "quote": "Philippe Coutinho curled home from the edge of the area",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
+   "claim": "Verlängerung torlos, dann Elfmeterschießen",
+   "quote": "After a goalless extra 30 minutes, the game was settled by a penalty shoot-out.",
+   "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final"
   },
   {
    "seg": [
-    8
-   ],
-   "claim": "Sakho nach Ecke 78., erstes Tor seit Dezember 2013",
-   "quote": "Mamadou Sakho scored his first goal since December 2013 for the club from a corner on 78 minutes",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
-  },
-  {
-   "seg": [
+    8,
     9,
+    10,
+    11
+   ],
+   "claim": "Reihenfolge Real: Vázquez 1:0, Marcelo 2:1, Bale 3:2, Ramos 4:3, Ronaldo 5:3",
+   "quote": "{{Straftor}} 1:0 Lucas Vázquez<br /><br />{{Straftor}} 2:1 Marcelo<br /><br />{{Straftor}} 3:2 Gareth Bale<br /><br />{{Straftor}} 4:3 Sergio Ramos",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+  },
+  {
+   "seg": [
+    8,
+    9
+   ],
+   "claim": "Atlético: Griezmann 1:1, Gabi 2:2, Saúl 3:3, Juanfran trifft den Pfosten",
+   "quote": "{{Straftor}} 1:1 Antoine Griezmann<br /><br />{{Straftor}} 2:2 Gabi<br /><br />{{Straftor}} 3:3 Saúl<br /><br />{{Straffehl}} Juanfran trifft den Pfosten",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
+  },
+  {
+   "seg": [
     10
    ],
-   "claim": "Lovren köpft in der ersten Minute der Nachspielzeit nach Milners Flanke, erstes Saisontor, 5:4 insgesamt",
-   "quote": "in the first minute of injury time, Dejan Lovren headed in his first goal of the season off James Milner's cross to send Liverpool through 5–4 on aggregate",
-   "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Liverpool_F.C._season"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "Einzug ins Halbfinale mit 5:4",
-   "quote": "to win 4–3, advancing to the semi-finals 5–4 on aggregate",
-   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Halbfinale 3:1 gegen Villarreal",
-   "quote": "by beating Villarreal 3–1 on aggregate in the semi-finals of the Europa League",
-   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Finale 1:3 gegen Sevilla in Basel",
-   "quote": "| ORT = [[Basel]] ([[St. Jakob-Park]])\n| DATUM = [[18. Mai]] [[2016]] um 20:45 Uhr ([[UTC+2|MESZ]])\n| ERGEBNIS = '''1:3''' (1:0)",
-   "source": "https://de.wikipedia.org/wiki/UEFA_Europa_League_2015/16"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Finale gegen Sevilla verloren",
-   "quote": "In the final, Liverpool faced Sevilla, losing 3–1 with Daniel Sturridge scoring the opening goal",
-   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
-  },
-  {
-   "seg": [
-    "caption"
-   ],
-   "claim": "Klopps Ex-Klub",
-   "quote": "against his former club Dortmund to win 4–3, advancing to the semi-finals",
-   "source": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Klopp"
+   "claim": "Ronaldo schießt den letzten Elfmeter zum 5:3",
+   "quote": "{{Straftor}} 4:3 Sergio Ramos<br /><br />{{Straftor}} 5:3 Cristiano Ronaldo",
+   "source": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2016"
   }
  ],
  "crosscheck": [
   {
-   "claim": "Endstand 4:3 in Anfield am 14.04.2016, 5:4 nach Hin- und Rückspiel, Halbzeit 0:2",
-   "url": "https://www.lfchistory.net/games/5549",
-   "found": "LFChistory: Liverpool – Dortmund 4:3, Halbzeit 0:2, Gesamt 5:4, Anfield, 14. April 2016, 42.984 Zuschauer, Schiedsrichter Çakır"
+   "claim": "Ergebnis 1:1 n. V., 5:3 i. E.; Ramos (15.) und Carrasco (79.)",
+   "url": "https://www.uefa.com/uefachampionsleague/match/2015789--real-madrid-vs-atletico/postmatch/report/",
+   "found": "UEFA-Spielbericht: 1:1, Real gewinnt 5:3 im Elfmeterschießen; Ramos trifft nach einer Viertelstunde nach Kroos-Standard, Joker Carrasco gleicht in der 79. aus; Juanfran trifft mit dem achten Schuss den Pfosten, Ronaldo verwandelt den entscheidenden."
   },
   {
-   "claim": "Alle Torschützen mit Minuten",
-   "url": "https://www.lfchistory.net/games/5549",
-   "found": "Mkhitaryan 5., Aubameyang 9., Origi 48. (Vorlage Can), Reus 57., Coutinho 66. (Milner), Sakho 78. (Coutinho), Lovren 90.+1 (Milner)"
+   "claim": "Alle Elfmeterschützen in Reihenfolge",
+   "url": "https://www.fourfourtwo.com/us/news/griezmanns-penalty-miss-ronaldos-nerves-steel-key-moments-decided-champions-league-final",
+   "found": "FourFourTwo: Vázquez 1:0, Griezmann 1:1, Marcelo 2:1, Gabi 2:2, Bale 3:2, Saúl 3:3, Ramos 4:3, Juanfran Pfosten, Ronaldo 5:3; Tore Ramos 15., Carrasco 79."
   },
   {
-   "claim": "Torfolge und Lovren als Siegtorschütze in der Nachspielzeit",
-   "url": "https://www.uefa.com/uefaeuropaleague/news/025b-0f051d8427fe-b6ccf4aceb27-1000--full-story-liverpool-4-3-dortmund",
-   "found": "UEFA: Mkhitaryan und Aubameyang in den ersten neun Minuten, Origi kurz nach der Pause, Reus, Coutinho, Sakho, Lovren mit dem Siegtor in der Nachspielzeit"
+   "claim": "Griezmann verschießt Foulelfmeter (Pepe an Torres) an die Latte",
+   "url": "https://inside.fifa.com/de/news/atletico-scheitert-erneut-knapp-2793009",
+   "found": "FIFA: Nach Foul von Pepe an Torres scheitert Griezmann mit dem Strafstoß an der Latte (Minute dort 48., UEFA 47., Wikipedia 46. für das Foul – Minute daher nicht genannt)."
   }
  ],
  "no_facts": [],
  "script_by": "claude",
- "slot_key": "2026-12-26_1900"
+ "slot_key": "2026-12-27_1200"
 }

@@ -1,18 +1,18 @@
-Länge: 72.0 s
+Länge: 72.5 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Liverpool liegt 1:3 hinten – und gewinnt am Ende noch 4:3! | Liverpool liegt eins zu drei hinten – und gewinnt am Ende noch vier zu drei!
-2. 14. April 2016, Anfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund. | Vierzehnter April zweitausendsechzehn, Änfield: Viertelfinal-Rückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex-Klub Dortmund.
-3. Das Hinspiel in Dortmund endete 1:1. | Das Hinspiel in Dortmund endete eins zu eins.
-4. Dann der Schock: 5. Minute Mkhitaryan, 9. Minute Aubameyang – Dortmund führt 2:0! | Dann der Schock: fünfte Minute Mchitarjan, neunte Minute Aubameyang – Dortmund führt zwei zu null!
-5. Kurz nach der Pause, 48. Minute: Origi verkürzt. | Kurz nach der Pause, achtundvierzigste Minute: Origi verkürzt.
-6. Doch dann, 57. Minute: Marco Reus trifft – Dortmund führt 3:1. Liverpool braucht jetzt drei Tore! | Doch dann, siebenundfünfzigste Minute: Marco Reus trifft – Dortmund führt drei zu eins. Liverpool braucht jetzt drei Tore!
-7. 66. Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor. | Sechsundsechzigste Minute: Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor.
-8. 78. Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember 2013! | Achtundsiebzigste Minute, nach einer Ecke: Sakho gleicht aus – sein erstes Liverpool-Tor seit Dezember zweitausenddreizehn!
-9. Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt 4:3! | Erste Minute der Nachspielzeit: James Milner flankt, Dejan Lovren köpft – Liverpool führt vier zu drei!
-10. Lovrens erstes Saisontor – Liverpool steht mit 5:4 nach Hin- und Rückspiel im Halbfinale. | Lovrens erstes Saisontor – Liverpool steht mit fünf zu vier nach Hin- und Rückspiel im Halbfinale.
-11. Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel 1:3 gegen Sevilla. | Dort schlägt Liverpool Villarreal – verliert aber das Finale in Basel eins zu drei gegen Sevilla.
-12. Klopps verrücktestes Comeback? Schreib's in die Kommentare!
+1. Ein Elfer an den Pfosten entscheidet das Madrider Finale!
+2. 28. Mai 2016, Mailand: Real gegen Atlético – wie schon im Finale 2014. | Achtundzwanzigster Mai zweitausendsechzehn, Mailand: Real gegen Atlético – wie schon im Finale zweitausendvierzehn.
+3. 15. Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – 1:0! | Fünfzehnte Minute: Bale verlängert einen Kroos-Freistoß, Ramos drückt ihn an Oblak vorbei – eins zu null!
+4. In der Pause sieht Schiedsrichter Clattenburg die Szene noch mal: Abseits im Aufbau! | In der Pause sieht Schiedsrichter Klättenburg die Szene noch mal: Abseits im Aufbau!
+5. Doch dann: Pepe foult Torres – Elfmeter! Griezmann … an die Latte!
+6. 79. Minute: Juanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – 1:1! | Neunundsiebzigste Minute: Chuanfran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz – eins zu eins!
+7. Die Verlängerung bleibt torlos. Elfmeterschießen!
+8. Vázquez, Griezmann, Marcelo, Gabi, Bale, Saúl – alle sechs treffen. 3:3! | Wasquez, Griezmann, Marcelo, Gabi, Bale, Sa-uhl – alle sechs treffen. Drei zu drei!
+9. Ramos trifft zum 4:3. Dann Juanfran … nur der Pfosten! | Ramos trifft zum vier zu drei. Dann Chuanfran … nur der Pfosten!
+10. Jetzt Cristiano Ronaldo. Trifft er, ist Real Champion. Er läuft an …
+11. Drin! 5:3 im Elfmeterschießen – Reals elfter Titel in der Champions League! | Drin! Fünf zu drei im Elfmeterschießen – Reals elfter Titel in der Champions League!
+12. Wer war für dich der Held von Mailand? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Liverpool liegt 1 zu 3 hinten und gewinnt am Ende noch 4 zu 3. 14. April 2016. Enfield. Viertelfinalrückspiel der Europa League. Klopp trifft mit Liverpool auf seinen Ex -Kluck Dortmund. Das Hinspiel in Dortmund endete 1 zu 1. Dann der Schock. 5. Minute Michitarian. 9. Minute Aubameyang. Dortmund führt 2 zu 0. Kurz nach der Pause. 48. Minute. Origi verkürzt. Doch dann 57. Minute. Marco Reus trifft. Dortmund führt 3 zu 1. Liverpool braucht jetzt 3 Tore. 66. Minute. Coutinho zirkelt den Ball von der Strafraumgrenze ins Tor. 78. Minute. Nach einer Ecke. Sacco gleicht aus. Sein erstes Liverpool -Tor seit Dezember 2013. Erste Minute der Nachspielzeit. James Milner flankt. Dejan Lovren köpft. Liverpool führt 4 zu 3. Lovrens erstes Saison -Tor. Liverpool steckt mit 5 zu 4 nach Hin - und Rückspiel im Halbfinale. Dort schlägt Liverpool via Real. Verliert aber das Finale in Basel 1 zu 3 gegen Sevilla. Klops verrückt es des Comeback. Schreibt es in die Kommentare.
+Ein Elfer an den Pfosten entscheidet das Madridter Finale. 28. Mai 2016, Meyland, Real gegen Atlético, wie schon im Finale 2014. 15. Minute, Bale verlängert einen Großfreistoß, Ramos drückt ihn an Oblak vorbei, 1 -0. In der Pause sieht Schiedsrichter Klettenburg die Szene nochmal, abseits im Aufbau. Doch dann, PPV Torres, 11 Meter, Griezmann, an die Latte. 79. Minute, Juan Fran flankt von rechts, der eingewechselte Carrasco trifft aus kurzer Distanz, 1 -1. Die Verlängerung bleibt torlos, 11 Meter schießen. Vasquez, Griezmann, Marcelo, Gabi, Bale, Saúl, alle 6 treffen, 3 -3. Ramos trifft zum 4 -3, dann Juan Fran, nur der Pfosten. Jetzt Cristiano Ronaldo trifft er, ist Real -Champion, er läuft an, drin, 5 -3 im 11 Meter schießen. Reals 11. Titel in der Champions League. Wer war für dich der Held von Mailand? Schreibt's in die Kommentare.

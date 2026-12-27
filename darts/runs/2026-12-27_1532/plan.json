@@ -1,0 +1,159 @@
+{
+ "topic": "WM-Rekorde: Titel, Averages und Neun-Darter bei der PDC-WM",
+ "mode": "preview",
+ "title": "14 titles, 110 wins: the wildest World Championship records 🎯",
+ "caption": "Phil Taylor's World Championship numbers are unreal 🤯\nLuke Littler was 17 when he won his first world title in 2025.\nComment 1 for Taylor or 2 for Littler 👇",
+ "hashtags": "#darts #philtaylor #lukelittler #worlddartschampionship #pdc",
+ "sources": [
+  "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+ ],
+ "segments": [
+  {
+   "text": "14 world titles. One man: Phil Taylor.",
+   "spoken": "Fourteen world titles. One man: Phil Taylor.",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "14",
+    "line": "PHIL TAYLOR",
+    "reveal_word": "Taylor"
+   }
+  },
+  {
+   "text": "He won 110 matches there and lost only 11.",
+   "spoken": "He won a hundred and ten matches there and lost only eleven.",
+   "scene": {
+    "type": "stat",
+    "top": "MOST MATCH WINS",
+    "big": "110",
+    "small": "ONLY 11 DEFEATS"
+   }
+  },
+  {
+   "text": "In 2010 he was first to average over 100 in all six rounds.",
+   "spoken": "In twenty ten he was first to average over one hundred in all six rounds.",
+   "scene": {
+    "type": "stat",
+    "top": "100+ IN ALL 6 ROUNDS",
+    "big": "2010",
+    "small": "TAYLOR WAS FIRST"
+   }
+  },
+  {
+   "text": "Nine-darters in a final? Two: Adrian Lewis in 2011, Michael Smith in 2023.",
+   "spoken": "Nine-darters in a final? Two: Adrian Lewis in twenty eleven, Michael Smith in twenty twenty-three.",
+   "scene": {
+    "type": "facts",
+    "title": "9-DARTERS IN FINALS",
+    "items": [
+     {
+      "big": "2011",
+      "sub": "Adrian Lewis",
+      "cue": "Lewis"
+     },
+     {
+      "big": "2023",
+      "sub": "Michael Smith",
+      "cue": "Smith"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Luke Littler: youngest world champion, at 17 in 2025.",
+   "spoken": "Luke Littler: youngest world champion, at seventeen, in twenty twenty-five.",
+   "scene": {
+    "type": "stat",
+    "top": "YOUNGEST CHAMPION",
+    "big": "17",
+    "small": "LUKE LITTLER, 2025"
+   }
+  },
+  {
+   "text": "Taylor or Littler? Comment 1 or 2!",
+   "spoken": "Taylor or Littler? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Greatest at the Worlds?",
+    "options": [
+     "Taylor",
+     "Littler"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    "title"
+   ],
+   "claim": "Phil Taylor won 14 PDC world titles",
+   "quote": "Most titles: 14, Phil Taylor. Taylor's two BDO titles take his total to 16, a record across both organisations.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1,
+    "caption"
+   ],
+   "claim": "Phil Taylor won the PDC World Championship 14 times",
+   "quote": "With 14 wins from 25 appearances, Phil Taylor dominated the competition until last winning it in 2013.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    "title"
+   ],
+   "claim": "Taylor holds the record of 110 match wins and lost only 11 matches at the tournament",
+   "quote": "Most match wins: 110, Phil Taylor, 1994–2018. Taylor has only lost 11 matches at the tournament",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "In 2010 Taylor became the first player to average over 100 in all six rounds",
+   "quote": "In 2010 Phil Taylor became the first player to average over 100 in all six rounds of the tournament.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Two nine-darters have been thrown in world finals: Adrian Lewis 2011, Michael Smith 2023",
+   "quote": "Two have been made in world finals: firstly by Adrian Lewis in 2011 and then Michael Smith in 2023.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Luke Littler is the youngest world champion, 17 years old when he won his first world title in 2025",
+   "quote": "Youngest World Champion: Luke Littler was 17 years 11 months and 13 days when he won his first world title in 2025.",
+   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Phil Taylor: 14 PDC world titles, 110 World Championship match wins; first to average over 100 in every round in 2010",
+   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
+   "found": "Flashscore: Taylor won 14 PDC World Championships and 110 World Championship matches over 24 years; in 2010 he was the first player to average over 100 in every round on his way to his 13th title"
+  },
+  {
+   "claim": "Nine-darters in world finals: Adrian Lewis (2011) and Michael Smith (2023)",
+   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
+   "found": "Flashscore: the final nine-darters were by Adrian Lewis in the 2011 final against Gary Anderson and Michael Smith in the 2023 final against Michael van Gerwen"
+  },
+  {
+   "claim": "Littler youngest world champion at 17 in 2025",
+   "url": "https://www.skysports.com/darts/news/12288/13283241/luke-littler-what-makes-youngest-ever-world-darts-champion-so-special-after-alexandra-palace-triumph",
+   "found": "Sky Sports: Littler was 17 years, 11 months and 13 days old when he beat Michael van Gerwen in the final, the youngest world champion in the sport's history"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-27_1800"
+}

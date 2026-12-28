@@ -1,4 +1,4 @@
-Länge: 74.1 s
+Länge: 74.9 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. Leverkusen schießt sich mit 5:0 gegen Bremen zum ersten Meistertitel! | Leverkusen schießt sich mit fünf zu null gegen Bremen zum ersten Meistertitel!
@@ -9,10 +9,10 @@ SOLL (Segmente, Text im Bild | gesprochen):
 6. Doch dann, 60. Minute: Granit Xhaka trifft zum 2:0! | Doch dann, sechzigste Minute: Granit Dschaka trifft zum zwei zu null!
 7. Dann dreht Florian Wirtz auf: Zwischen der 68. und 90. Minute trifft er dreimal! | Dann dreht Florian Wirtz auf: Zwischen der achtundsechzigsten und neunzigsten Minute trifft er dreimal!
 8. Es ist der erste Hattrick seiner Karriere – und der Endstand: 5:0! | Es ist der erste Hattrick seiner Karriere – und der Endstand: fünf zu null!
-9. Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit 1993! | Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit neunzehnhundertdreiundneunzig!
+9. Leverkusen ist zum ersten Mal Deutscher Meister – und das fünf Spieltage vor Schluss!
 10. Und Leverkusen bleibt die ganze Ligasaison ungeschlagen: 28 Siege, 6 Remis – als erstes Team der Bundesliga. | Und Leverkusen bleibt die ganze Ligasaison ungeschlagen: achtundzwanzig Siege, sechs Remis – als erstes Team der Bundesliga.
 11. Im Pokalfinale gegen Kaiserslautern schießt Xhaka dann das einzige Tor – das Double! | Im Pokalfinale gegen Kaiserslautern schießt Dschaka dann das einzige Tor – das Double!
 12. Wer war dein Mann der Saison: Xhaka, Wirtz oder Boniface? Schreib's in die Kommentare! | Wer war dein Mann der Saison: Dschaka, Wirtz oder Bonifass? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Leverkusen schießt sich mit 5 -0 gegen Bremen zum ersten Meister -Titel. 14. April 2024, 29. Spieltag. Bayer Leverkusen empfängt Werder Bremen in der Bay Arena. Seit 11 Jahren heißt der Meister immer Bayern. Leverkusen hat die Schale noch nie geholt. 25. Minute, 11 Meter für Leverkusen. Viktor Bonifast tritt an und verwandelt zum 1 -0. Zur Pause steht es nur 1 -0, doch dann 60. Minute. Grani Czaka trifft zum 2 -0. Dann dreht Florian Wirtz auf. Zwischen der 68. und 90. Minute trifft er 3 -mal. Es ist der erste Headtrick seiner Karriere und der Entstand 5 -0. Leverkusen ist zum ersten Mal deutscher Meister, 5 Spieltage vor Schluss. Der erste große Titel seit 1923. Und Leverkusen bleibt die ganze Ligaseason ungeschlagen. 28 Siege, 6 Remis als erstes Team der Bundesliga. Im Pokalfinale gegen Kaiserslautern schießt Czaka das einzige Tor. Das Double. Wer war dein Mann der Saison? Czaka, Wirtz oder Bonifast? Schreib's in die Kommentare.
+Leverkusen schießt sich mit 5 -0 gegen Bremen zum 1 .Meister -Titel. 14 .April 2024, 29 .Spieltag. Bayer Leverkusen empfängt Werder Bremen in der Bay -Arena. Seit 11 Jahren heißt der Meister immer Bayern. Leverkusen hat die Schale noch nie geholt. 25 .Minute, 11 Meter für Leverkusen. Viktor Bonifast tritt an und verwandelt zum 1 -0. Zur Pause steht es nur 1 -0. Doch dann 60 .Minute, Granit Chaka trifft zum 2 -0. Dann dreht Florian Wirts auf. Zwischen der 68. und 90 .Minute trifft er 3 -mal. Es ist der erste Hedricks seiner Karriere und der Entstand 5 -0. Leverkusen ist zum ersten Mal deutscher Meister und das 5 -Spieltage -Vorschluss. Und Leverkusen bleibt die ganze Liga -Saison ungeschlagen. 28 Siege, 6 Remis als erstes Team der Bundesliga. Im Pokalfinale gegen Kaiserslautern schießt Chaka dann das einzige Tor. Das Double! Wer war dein Mann der Saison? Chaka, Wirts oder Bonifast? Schraub's in die Kommentare!

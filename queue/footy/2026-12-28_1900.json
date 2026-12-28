@@ -41,8 +41,8 @@
    }
   },
   {
-   "text": "17. Juli 1994, Rose Bowl in Pasadena: Brasilien gegen Italien vor 94.194 Zuschauern.",
-   "spoken": "Siebzehnter Juli neunzehnhundertvierundneunzig, Rose Bowl in Pasadena: Brasilien gegen Italien vor vierundneunzigtausendeinhundertvierundneunzig Zuschauern.",
+   "text": "17. Juli 1994 in Pasadena: Brasilien gegen Italien.",
+   "spoken": "Siebzehnter Juli neunzehnhundertvierundneunzig in Pasadena: Brasilien gegen Italien.",
    "scene": {
     "type": "matchup",
     "competition": "WM 1994 – Finale",
@@ -51,8 +51,8 @@
    }
   },
   {
-   "text": "Beide hatten die WM schon dreimal gewonnen – jetzt geht's um Titel Nummer 4.",
-   "spoken": "Beide hatten die WM schon dreimal gewonnen – jetzt geht's um Titel Nummer vier.",
+   "text": "Beide waren schon dreimal Weltmeister.",
+   "spoken": null,
    "scene": {
     "type": "facts",
     "title": "JE 3 TITEL",
@@ -706,14 +706,6 @@
   },
   {
    "seg": [
-    2
-   ],
-   "claim": "94.194 Zuschauer",
-   "quote": "DATUM          = 17. Juli 1994 um 12:30 Uhr | ZUSCHAUER      = 94.194 | SCHIEDSRICHTER = [[Sándor Puhl]]",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1994/Finalrunde"
-  },
-  {
-   "seg": [
     3
    ],
    "claim": "Je drei Titel, Brasilien 1958/1962/1970, Italien 1934/1938/1982",
@@ -722,7 +714,7 @@
   },
   {
    "seg": [
-    3
+    11
    ],
    "claim": "Es geht um den vierten Titel",
    "quote": "The winner would therefore be the first nation to record a fourth World Cup win.",

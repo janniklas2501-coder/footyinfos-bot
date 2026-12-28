@@ -736,5 +736,14 @@
   "buffer_id": "6b312fa07b4f623d927bfaf3",
   "length": 30.8,
   "dry_run": false
+ },
+ "2026-12-28_1100": {
+  "topic": "Match: Beau Greaves – Jack Drayton (round 3)",
+  "title": "From 2-1 down: Beau Greaves beats Jack Drayton 4-2 🎯",
+  "slot": "2026-12-28T11:00:00+01:00",
+  "asset_id": "6b321e3938821d01ad231897",
+  "buffer_id": "6b321e3a71989f398807507b",
+  "length": 31.7,
+  "dry_run": false
  }
 }

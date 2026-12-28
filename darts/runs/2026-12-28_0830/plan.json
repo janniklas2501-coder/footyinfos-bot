@@ -1,0 +1,173 @@
+{
+ "topic": "Match: Beau Greaves – Jack Drayton (round 3)",
+ "mode": "drama",
+ "title": "From 2-1 down: Beau Greaves beats Jack Drayton 4-2 🎯",
+ "caption": "What a run from Beau Greaves 🔥\nShe came from 2-1 down in sets to beat debutant Jack Drayton 4-2 in round 3.\nComment 1 for the Wade win or 2 for the Drayton win 👇",
+ "hashtags": "#darts #beaugreaves #jackdrayton #worlddartschampionship #allypally",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ],
+ "segments": [
+  {
+   "text": "Round 3: Beau Greaves against debutant Jack Drayton.",
+   "spoken": "Round three: Beau Greaves against debutant Jack Drayton.",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "R3",
+    "line": "GREAVES v DRAYTON",
+    "reveal_word": "Drayton"
+   }
+  },
+  {
+   "text": "She beat James Wade 3-0, then came back from two sets down to beat Gabriel Clemens 3-2.",
+   "spoken": "She beat James Wade three-nil, then came back from two sets down to beat Gabriel Clemens three-two.",
+   "scene": {
+    "type": "facts",
+    "title": "ROAD TO ROUND 3",
+    "items": [
+     {
+      "big": "3-0",
+      "sub": "vs James Wade (R1)",
+      "cue": "Wade"
+     },
+     {
+      "big": "3-2",
+      "sub": "vs Gabriel Clemens (R2)",
+      "cue": "Clemens"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Against Drayton she trailed 2-1 in sets. Then she won three sets in a row.",
+   "spoken": "Against Drayton she trailed two sets to one. Then she won three sets in a row.",
+   "scene": {
+    "type": "stat",
+    "top": "AFTER 3 SETS",
+    "big": "2-1",
+    "small": "DRAYTON LEADS"
+   }
+  },
+  {
+   "text": "Greaves wins 4-2, averaging 98.97. She is into round 4!",
+   "spoken": "Greaves wins four-two, averaging ninety-eight point nine seven. She is into round four!",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 3",
+    "p1": {
+     "name": "Beau Greaves",
+     "country": "ENG",
+     "avg": "98.97"
+    },
+    "p2": {
+     "name": "Jack Drayton",
+     "country": "ENG",
+     "avg": "95.86"
+    },
+    "score": "4:2",
+    "winner": "1",
+    "decider": false,
+    "result_word": "wins"
+   }
+  },
+  {
+   "text": "Bigger win: Wade or Drayton? Comment 1 or 2!",
+   "spoken": "Bigger win: Wade or Drayton? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Her bigger win?",
+    "options": [
+     "Vs Wade",
+     "Vs Drayton"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    4,
+    "title",
+    "caption"
+   ],
+   "claim": "Round-3 match: Beau Greaves beat Jack Drayton 4–2, averages 98.97 to 95.86",
+   "quote": "|101\n|3\n|{{ENG|#}} '''[[Beau Greaves]]''' {{3DartAvg|98,97}}\n|'''4''':2\n|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    1,
+    "caption"
+   ],
+   "claim": "Jack Drayton is an English debutant",
+   "quote": "[[Cameron Menzies]] was the first seeded player to be eliminated, with the world number 26 losing 3–0 to English debutant Jack Drayton.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1
+   ],
+   "claim": "Drayton (debutant) went out in the third round",
+   "quote": "* {{flagathlete|[[Jack Drayton]]|ENG}} ''(third round)''",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    5
+   ],
+   "claim": "Greaves beat James Wade 3–0 in her first match",
+   "quote": "[[Beau Greaves]] became the second woman to win a PDC World Championship match, after [[Fallon Sherrock]], with a 3–0 win over eighth seed [[James Wade]].",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "In round 2 Greaves came back from two sets down to beat Gabriel Clemens 3–2",
+   "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Set scores Greaves–Drayton 3:1, 1:3, 0:3 (Drayton leads 2–1), then 3:2, 3:1, 3:0 (three sets in a row)",
+   "quote": "|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1\n|1:3\n|0:3\n|3:2\n|3:1\n|3:0",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Round 3 and round 4 are both played as first to four sets, so the round-3 winner moves into round 4",
+   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Greaves beat Drayton 4-2 with a 98.97 average and reached round 4",
+   "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+   "found": "Sky Sports: Greaves beat debutant Jack Drayton 4-2, averaging 98.97; she won set 1, lost sets 2 and 3 (1-2 behind), then won the rest; first woman to reach the fourth round."
+  },
+  {
+   "claim": "The match was the third round (last 32); winner goes to the last 16",
+   "url": "https://www.vavel.com/en/more-sport/2026/12/27/1285240-beau-greaves-vs-jack-drayton-live-set-by-set-score-180s-and-world-darts-championship-updates.html",
+   "found": "VAVEL live page lists Greaves vs Drayton as the Last 32 match (best of seven sets); the winner advances to the Last 16."
+  },
+  {
+   "claim": "Round 2: 3-2 comeback over Gabriel Clemens after losing the first two sets",
+   "url": "https://www.espn.com.au/darts/story/_/id/50840677/beau-greaves-world-darts-championship",
+   "found": "ESPN: Greaves beat Clemens 3-2 after falling two sets behind, winning nine straight legs, and reached the third round."
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-28_1100"
+}

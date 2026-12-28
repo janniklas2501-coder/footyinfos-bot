@@ -119,46 +119,6 @@
        "hair": "brown"
       },
       {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -9,
-        24
-       ],
-       "moves": [
-        [
-         -7,
-         19,
-         1.2
-        ]
-       ],
-       "skin": "dark",
-       "hair": "black"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -2,
-        23
-       ],
-       "moves": [
-        [
-         -3,
-         17,
-         1.4
-        ]
-       ],
-       "skin": "medium",
-       "hair": "black"
-      },
-      {
        "id": "taffarel",
        "team": "def",
        "name": "Cláudio Taffarel",
@@ -252,26 +212,6 @@
        "hair": "black"
       },
       {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        6,
-        22
-       ],
-       "moves": [
-        [
-         4,
-         24,
-         1.0
-        ]
-       ],
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
        "id": "pagliuca",
        "team": "def",
        "name": "Gianluca Pagliuca",
@@ -328,7 +268,7 @@
     "score_after": "0 : 0",
     "goal_word": "vorbei",
     "goal_text": "TOR!",
-    "key": true,
+    "key": false,
     "play": {
      "actors": [
       {
@@ -364,7 +304,7 @@
        ],
        "moves": [
         [
-         -2,
+         -2.5,
          4,
          1.4
         ]
@@ -374,41 +314,14 @@
        "hair": "black"
       },
       {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        4,
-        6
-       ],
-       "moves": [
-        [
-         3,
-         4,
-         1.2
-        ]
-       ],
-       "skin": "light",
-       "hair": "black"
-      },
-      {
        "id": "pagliuca",
        "team": "def",
        "name": "Gianluca Pagliuca",
        "num": 1,
        "role": "keeper",
        "start": [
-        1,
+        2.5,
         2
-       ],
-       "moves": [
-        [
-         2.5,
-         2,
-         1.2
-        ]
        ],
        "skin": "light",
        "hair": "black"
@@ -427,7 +340,7 @@
       {
        "by": "romario",
        "at": [
-        -2,
+        -2.5,
         4
        ],
        "kind": "shot",

@@ -1,192 +1,116 @@
 {
- "topic": "Bundesliga 2009: VfL Wolfsburg – FC Bayern 5:1 (Grafites Hackentor)",
- "title": "Grafites Hackentor: Als Wolfsburg die Bayern 5:1 abschoss ⚽🐺",
- "caption": "Wolfsburg gegen Bayern – und dann packt Grafite die Hacke aus 🪄\nSein Tor wurde in der ARD-Sportschau zum Tor des Jahres 2009 gewählt.\nWelches Hackentor ist für dich das schönste?",
- "hashtags": "#vflwolfsburg #fcbayern #bundesliga #grafite #dzeko #tordesjahres",
+ "topic": "Bundesliga 2024: Bayer Leverkusen – Werder Bremen 5:0 (ungeschlagen Meister, Xhakas Traumtor)",
+ "title": "Leverkusen 5:0 gegen Bremen: der erste Meistertitel der Vereinsgeschichte 🏆⚽",
+ "caption": "Elf Jahre lang heißt der Meister immer Bayern – bis zu diesem Spiel 🏆\nFlorian Wirtz schnürt hier seinen ersten Hattrick der Karriere.\nWer war für dich der Mann dieser Saison?",
+ "hashtags": "#bayer04 #leverkusen #werderbremen #bundesliga #wirtz #xhaka",
  "sources": [
-  "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season",
-  "https://en.wikipedia.org/wiki/2008%E2%80%9309_FC_Bayern_Munich_season",
-  "https://de.wikipedia.org/wiki/Grafite",
-  "https://en.wikipedia.org/wiki/Grafite",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2008/09"
+  "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2023/24",
+  "https://en.wikipedia.org/wiki/Granit_Xhaka",
+  "https://en.wikipedia.org/wiki/Florian_Wirtz",
+  "https://en.wikipedia.org/wiki/Victor_Boniface"
  ],
  "teams": {
   "A": {
-   "short": "WOB",
-   "name": "VfL Wolfsburg",
-   "color": "#008000",
+   "short": "B04",
+   "name": "Bayer Leverkusen",
+   "color": "#111111",
    "color2": null,
-   "shorts": "#008000",
-   "socks": "#008000",
-   "keeper": "#555555"
+   "shorts": "#111111",
+   "socks": "#111111",
+   "keeper": "#F2C300"
   },
   "B": {
-   "short": "FCB",
-   "name": "FC Bayern",
-   "color": "#DD0000",
+   "short": "SVW",
+   "name": "Werder Bremen",
+   "color": "#1D9053",
    "color2": null,
-   "shorts": "#DD0000",
-   "socks": "#FFFFFF",
-   "keeper": "#2B2B2B"
+   "shorts": "#FFFFFF",
+   "socks": "#1D9053",
+   "keeper": "#555555"
   }
  },
  "segments": [
   {
-   "text": "Wolfsburg zerlegt Bayern 5:1, Grafite trifft sogar mit der Hacke!",
-   "spoken": "Wolfsburg zerlegt Bayern fünf zu eins, Grafite trifft sogar mit der Hacke!",
+   "text": "Leverkusen schießt sich mit 5:0 gegen Bremen zum ersten Meistertitel!",
+   "spoken": "Leverkusen schießt sich mit fünf zu null gegen Bremen zum ersten Meistertitel!",
    "scene": {
     "type": "hook",
-    "label": "BUNDESLIGA 2009",
-    "big": "5 : 1",
-    "line": "Grafites Hackentor",
-    "reveal_word": "Hacke",
-    "icon": null
+    "label": "BUNDESLIGA 2024",
+    "big": "5 : 0",
+    "line": "Erster Meistertitel",
+    "reveal_word": "Meistertitel",
+    "icon": "trophy"
    }
   },
   {
-   "text": "4. April 2009, 26. Spieltag: Wolfsburg empfängt die Bayern in der Volkswagen Arena.",
-   "spoken": "Vierter April zweitausendneun, sechsundzwanzigster Spieltag: Wolfsburg empfängt die Bayern in der Volkswagen Arena.",
+   "text": "14. April 2024, 29. Spieltag: Bayer Leverkusen empfängt Werder Bremen in der BayArena.",
+   "spoken": "Vierzehnter April zweitausendvierundzwanzig, neunundzwanzigster Spieltag: Bayer Leverkusen empfängt Werder Bremen in der BayArena.",
    "scene": {
     "type": "matchup",
-    "competition": "Bundesliga – 26. Spieltag",
-    "headline": "Wolfsburg 2009",
-    "place": "Volkswagen Arena"
+    "competition": "Bundesliga – 29. Spieltag",
+    "headline": "Leverkusen 2024",
+    "place": "BayArena"
    }
   },
   {
-   "text": "Wolfsburgs Trainer Felix Magath setzt vorne auf Grafite und Edin Džeko.",
-   "spoken": "Wolfsburgs Trainer Felix Magath setzt vorne auf Grafite und Edin Dscheko.",
+   "text": "Seit 11 Jahren heißt der Meister immer Bayern. Leverkusen hat die Schale noch nie geholt.",
+   "spoken": "Seit elf Jahren heißt der Meister immer Bayern. Leverkusen hat die Schale noch nie geholt.",
    "scene": {
     "type": "facts",
-    "title": "VFL WOLFSBURG",
+    "title": "AUSGANGSLAGE",
     "items": [
      {
-      "big": "MAGATH",
-      "sub": "Trainer",
-      "cue": "Magath"
+      "big": "11 MEISTERTITEL",
+      "sub": "Bayern in Folge",
+      "cue": "Bayern"
      },
      {
-      "big": "GRAFITE + DŽEKO",
-      "sub": "Das Sturmduo",
-      "cue": "Grafite"
+      "big": "0 MEISTERTITEL",
+      "sub": "Leverkusen bisher",
+      "cue": "Schale"
      }
     ]
    }
   },
   {
-   "text": "In der 44. Minute trifft Christian Gentner zum 1:0, eine Minute später gleicht Luca Toni aus.",
-   "spoken": "In der vierundvierzigsten Minute trifft Christian Gentner zum eins zu null, eine Minute später gleicht Luca Toni aus.",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "0:0",
-    "goals": [
-     {
-      "minute": "44'",
-      "scorer": "Christian Gentner",
-      "team": "A"
-     },
-     {
-      "minute": "45'",
-      "scorer": "Luca Toni",
-      "team": "B"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Doch nach der Pause trifft nur noch Wolfsburg.",
-   "spoken": null,
-   "scene": {
-    "type": "fans",
-    "team": "A",
-    "mood": "cheer",
-    "banner": "VFL WOLFSBURG",
-    "cue_word": "Wolfsburg"
-   }
-  },
-  {
-   "text": "Edin Džeko trifft in der 63. und 66. Minute – 3:1!",
-   "spoken": "Edin Dscheko trifft in der dreiundsechzigsten und sechsundsechzigsten Minute – drei zu eins!",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "1:1",
-    "goals": [
-     {
-      "minute": "63'",
-      "scorer": "Edin Džeko",
-      "team": "A"
-     },
-     {
-      "minute": "66'",
-      "scorer": "Edin Džeko",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "74. Minute: Grafite macht das 4:1.",
-   "spoken": "Vierundsiebzigste Minute: Grafite macht das vier zu eins.",
-   "scene": {
-    "type": "goals_list",
-    "score_from": "3:1",
-    "goals": [
-     {
-      "minute": "74'",
-      "scorer": "Grafite",
-      "team": "A"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Und dann die 77.: Grafite dribbelt an mehreren Verteidigern vorbei und schiebt den Ball ganz langsam mit der Hacke ins Tor!",
-   "spoken": "Und dann die siebenundsiebzigste: Grafite dribbelt an mehreren Verteidigern vorbei und schiebt den Ball ganz langsam mit der Hacke ins Tor!",
+   "text": "25. Minute: Elfmeter für Leverkusen! Victor Boniface tritt an und verwandelt zum 1:0.",
+   "spoken": "Fünfundzwanzigste Minute: Elfmeter für Leverkusen! Victor Bonifass tritt an und verwandelt zum eins zu null.",
    "scene": {
     "type": "goal_replay",
-    "pattern": "solo_run",
+    "pattern": "penalty",
     "team": "A",
-    "side": "left",
+    "side": "right",
     "scorer": {
-     "name": "Grafite",
-     "num": 23
+     "name": "Victor Boniface",
+     "num": 22
     },
     "assist": null,
     "keeper": null,
     "target": null,
-    "minute": "77'",
-    "score_before": "4 : 1",
-    "score_after": "5 : 1",
-    "goal_word": "Tor",
+    "minute": "25'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "verwandelt",
     "goal_text": "TOR!",
     "key": true,
     "play": {
      "actors": [
       {
-       "id": "grafite",
+       "id": "boniface",
        "team": "att",
-       "name": "Grafite",
-       "num": 23,
+       "name": "Victor Boniface",
+       "num": 22,
        "role": "scorer",
        "start": [
-        -14,
-        32
+        0,
+        13
        ],
        "moves": [
         [
-         -9,
-         21,
-         1.2
-        ],
-        [
-         -5,
-         12,
-         2.2
-        ],
-        [
-         -2,
-         5,
-         3.0
+         0,
+         11.4,
+         1.0
         ]
        ],
        "foot": "right",
@@ -194,325 +118,325 @@
        "hair": "black"
       },
       {
+       "id": "gk",
+       "team": "def",
+       "name": null,
+       "role": "keeper",
+       "start": [
+        0,
+        0.3
+       ],
+       "moves": [
+        [
+         -1.5,
+         0.6,
+         1.3
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "m1",
+       "team": "att",
+       "name": null,
+       "role": null,
+       "start": [
+        -8,
+        18
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
        "id": "d1",
        "team": "def",
        "name": null,
        "role": null,
        "start": [
-        -11,
-        26
-       ],
-       "moves": [
-        [
-         -10,
-         23,
-         1.0
-        ]
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "role": null,
-       "start": [
-        -5,
-        17
-       ],
-       "moves": [
-        [
-         -8,
-         15,
-         1.9
-        ]
-       ],
-       "foot": "right",
-       "skin": "medium",
-       "hair": "black"
-      },
-      {
-       "id": "d3",
-       "team": "def",
-       "name": null,
-       "role": null,
-       "start": [
-        3,
-        11
-       ],
-       "moves": [
-        [
-         5,
-         8,
-         2.6
-        ]
+        6,
+        18
        ],
        "foot": "right",
        "skin": "light",
        "hair": "blond"
-      },
-      {
-       "id": "gk",
-       "team": "def",
-       "name": null,
-       "num": "",
-       "role": "keeper",
-       "start": [
-        0,
-        1
-       ],
-       "moves": [
-        [
-         -2,
-         4,
-         2.7
-        ]
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
       }
      ],
      "touches": [
       {
-       "by": "grafite",
+       "by": "boniface",
        "at": [
-        -12,
-        28
+        0,
+        11
        ],
-       "kind": "dribble",
-       "height": "low"
-      },
-      {
-       "by": "grafite",
-       "at": [
-        -6,
-        15
-       ],
-       "kind": "dribble",
-       "height": "low"
-      },
-      {
-       "by": "grafite",
-       "at": [
-        -3,
-        7
-       ],
-       "kind": "dribble",
-       "height": "low"
-      },
-      {
-       "by": "grafite",
-       "at": [
-        -1,
-        4
-       ],
-       "kind": "shot",
+       "kind": "penalty",
        "height": "low"
       }
      ],
      "goal": {
-      "x": 0.8,
-      "h": 0.1
+      "x": 2.6,
+      "h": 0.3
      },
      "result": "goal",
-     "banner": null
+     "banner": "ELFMETER!"
     }
    }
   },
   {
-   "text": "In der ARD-Sportschau wird es Tor des Jahres 2009, beim ersten Puskás-Preis der FIFA Platz drei.",
-   "spoken": "In der ARD-Sportschau wird es Tor des Jahres zweitausendneun, beim ersten Puschkasch-Preis der FIFA Platz drei.",
+   "text": "Zur Pause steht es nur 1:0.",
+   "spoken": "Zur Pause steht es nur eins zu null.",
    "scene": {
-    "type": "facts",
-    "title": "DAS HACKENTOR",
-    "items": [
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "BAYER 04",
+    "cue_word": "Pause"
+   }
+  },
+  {
+   "text": "Doch dann, 60. Minute: Granit Xhaka trifft zum 2:0!",
+   "spoken": "Doch dann, sechzigste Minute: Granit Dschaka trifft zum zwei zu null!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
      {
-      "big": "TOR DES JAHRES",
-      "sub": "ARD-Sportschau 2009",
-      "cue": "Jahres"
-     },
-     {
-      "big": "PLATZ 3",
-      "sub": "Erster Puskás-Preis der FIFA",
-      "cue": "drei"
+      "minute": "60'",
+      "scorer": "Granit Xhaka",
+      "team": "A"
      }
     ]
    }
   },
   {
-   "text": "Bayern ersetzt Trainer Jürgen Klinsmann fünf Spieltage vor Schluss durch Jupp Heynckes.",
-   "spoken": null,
+   "text": "Dann dreht Florian Wirtz auf: Zwischen der 68. und 90. Minute trifft er dreimal!",
+   "spoken": "Dann dreht Florian Wirtz auf: Zwischen der achtundsechzigsten und neunzigsten Minute trifft er dreimal!",
    "scene": {
     "type": "big_stat",
-    "team": "B",
-    "big": "HEYNCKES",
-    "small": "ersetzt Klinsmann"
+    "team": "A",
+    "big": "3 TORE",
+    "small": "Florian Wirtz"
    }
   },
   {
-   "text": "Wolfsburg wird erstmals Deutscher Meister, Grafite mit 28 Toren Torschützenkönig. Mit Džeko trifft er 54-mal – Rekord!",
-   "spoken": "Wolfsburg wird erstmals Deutscher Meister, Grafite mit achtundzwanzig Toren Torschützenkönig. Mit Dscheko trifft er vierundfünfzig Mal – Rekord!",
+   "text": "Es ist der erste Hattrick seiner Karriere – und der Endstand: 5:0!",
+   "spoken": "Es ist der erste Hattrick seiner Karriere – und der Endstand: fünf zu null!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "5:0!",
+    "cue_word": "Endstand"
+   }
+  },
+  {
+   "text": "Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit 1993!",
+   "spoken": "Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit neunzehnhundertdreiundneunzig!",
    "scene": {
     "type": "trophy",
     "team": "A",
-    "title": "MEISTER 2009",
-    "sub": "Erster Titel für den VfL"
+    "title": "MEISTER 2024",
+    "sub": "Erster Titel für Bayer 04"
    }
   },
   {
-   "text": "Schönstes Hackentor der Bundesliga? Schreib's in die Kommentare!",
-   "spoken": null,
+   "text": "Und Leverkusen bleibt die ganze Ligasaison ungeschlagen: 28 Siege, 6 Remis – als erstes Team der Bundesliga.",
+   "spoken": "Und Leverkusen bleibt die ganze Ligasaison ungeschlagen: achtundzwanzig Siege, sechs Remis – als erstes Team der Bundesliga.",
+   "scene": {
+    "type": "facts",
+    "title": "UNGESCHLAGEN",
+    "items": [
+     {
+      "big": "28 SIEGE",
+      "sub": "in 34 Spielen",
+      "cue": "Siege"
+     },
+     {
+      "big": "0 NIEDERLAGEN",
+      "sub": "erstes Team der Bundesliga",
+      "cue": "ungeschlagen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Im Pokalfinale gegen Kaiserslautern schießt Xhaka dann das einzige Tor – das Double!",
+   "spoken": "Im Pokalfinale gegen Kaiserslautern schießt Dschaka dann das einzige Tor – das Double!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "DOUBLE",
+    "small": "Meister + DFB-Pokal"
+   }
+  },
+  {
+   "text": "Wer war dein Mann der Saison: Xhaka, Wirtz oder Boniface? Schreib's in die Kommentare!",
+   "spoken": "Wer war dein Mann der Saison: Dschaka, Wirtz oder Bonifass? Schreib's in die Kommentare!",
    "scene": {
     "type": "outro",
-    "line1": "HACKENTOR",
-    "line2": "GRAFITE 77'",
-    "question": "Schönstes Hackentor?"
+    "line1": "MEISTER 2024",
+    "line2": "BAYER 04",
+    "question": "Dein Mann der Saison?"
    }
   }
  ],
+ "no_facts": [],
  "factcheck": [
   {
    "seg": [
+    "title",
     1,
-    8,
-    "title"
+    9
    ],
-   "claim": "Grafite dribbelt beim 5:1 gegen Bayern an mehreren Verteidigern vorbei und trifft mit langsamem Hackenschuss",
-   "quote": "One of the goals of Wolfsburg's 5–1 against Bayern Munich, when he dribbled past several defenders and then finished with a slow shot with his heel",
-   "source": "https://en.wikipedia.org/wiki/Grafite"
+   "claim": "Leverkusen gewinnt 5:0 gegen Bremen und wird erstmals Meister",
+   "quote": "Following a 5–0 victory over Werder Bremen on 14 April 2024, Bayer Leverkusen won the Bundesliga title for the first time in the club's history.",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 2,
+   "claim": "29. Spieltag, Heimsieg gegen Werder Bremen",
+   "quote": "Durch den 5:0-Heimsieg über Werder Bremen sicherte sich Bayer 04 Leverkusen am 29. Spieltag die erste deutsche Meisterschaft der Vereinsgeschichte",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2023/24"
+  },
+  {
+   "seg": 2,
+   "claim": "14. April 2024",
+   "quote": "Following a 5–0 victory over Werder Bremen on 14 April 2024, Bayer Leverkusen won the Bundesliga title",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 2,
+   "claim": "Heimspiel in der BayArena",
+   "quote": "*[[Leonardo Bittencourt|Bittencourt]] {{yel|47}} |stadium = [[BayArena]] |location = [[Leverkusen]] |attendance = 30,210",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
   },
   {
    "seg": [
-    2,
-    8
-   ],
-   "claim": "Tor zum 5:1-Endstand gegen Bayern am 4. April",
-   "quote": "Im Dezember 2009 wurde sein Tor zum 5:1-Endstand gegen den FC Bayern München am 4. April als Tor des Jahres für den Puskás-Preis der FIFA nominiert.",
-   "source": "https://de.wikipedia.org/wiki/Grafite"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "26. Spieltag, 4. April 2009, Heimspiel Wolfsburg gegen Bayern, Volkswagen Arena",
-   "quote": "|round = 26 |date = 4 April 2009 |time = |team1 = [[VfL Wolfsburg]] |score = 5–1",
-   "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Spielort Volkswagen Arena",
-   "quote": "|goals2 = [[Luca Toni|Toni]] {{goal|45}} |location = [[Wolfsburg]] |stadium = [[Volkswagen Arena]]",
-   "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season"
-  },
-  {
-   "seg": [
+    "caption",
     3
    ],
-   "claim": "Trainer Felix Magath",
-   "quote": "Dieser Erfolg war eng verknüpft mit dem Trainer Felix Magath, der die Niedersachsen schon ein Jahr zuvor als Fünfter in den UEFA-Pokal geführt hatte",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2008/09"
+   "claim": "Seit 11 Jahren immer Bayern Meister",
+   "quote": "Somit gewann nach 11 Jahren wieder ein anderer Verein als Bayern München diesen Titel.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2023/24"
   },
   {
-   "seg": [
-    3,
-    11
-   ],
-   "claim": "Grafite und Džeko als Sturmduo, zusammen 54 Tore, Rekord",
-   "quote": "Zusammen mit Edin Džeko bildete er das beste Sturmduo der Bundesligageschichte; die beiden Angreifer brachen mit insgesamt 54 Toren den bisherigen Torschützenrekord",
-   "source": "https://de.wikipedia.org/wiki/Grafite"
+   "seg": 3,
+   "claim": "Bayerns Serie von elf Titeln in Folge; Leverkusen erstmals Meister",
+   "quote": "die erste deutsche Meisterschaft der Vereinsgeschichte, womit auch Bayern Münchens Serie mit elf Meistertiteln in Folge endete.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2023/24"
   },
   {
    "seg": [
     4,
-    5,
-    6,
+    5
+   ],
+   "claim": "Boniface trifft in der 25. Minute per Elfmeter zum 1:0, nächstes Tor erst in der 60.",
+   "quote": "*[[Victor Boniface|Boniface]] {{goal|25|pen.}} *[[Amine Adli|Adli]] {{yel|31}} *[[Piero Hincapié|Hincapié]] {{yel|47}} *[[Granit Xhaka|Xhaka]] {{goal|60}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 4,
+   "claim": "Boniface erzielt das 1:0 vom Elfmeterpunkt",
+   "quote": "Four days later, he scored the opener from the penalty spot and provided an assist in a 5–0 win against Werder Bremen",
+   "source": "https://en.wikipedia.org/wiki/Victor_Boniface"
+  },
+  {
+   "seg": 4,
+   "claim": "Rückennummer 22 Boniface",
+   "quote": "{{Fs player|other=|no=22|nat=NGA|pos=FW|name=[[Victor Boniface]]}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 6,
+   "claim": "Xhaka trifft in der 60. Minute",
+   "quote": "*[[Granit Xhaka|Xhaka]] {{goal|60}} *[[Florian Wirtz|Wirtz]] {{goal|68||83||90}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 6,
+   "claim": "Xhaka trifft beim 5:0 gegen Bremen",
+   "quote": "On 14 April, Xhaka scored in Leverkusen's 5–0 win over Werder Bremen to clinch the club's first German championship.",
+   "source": "https://en.wikipedia.org/wiki/Granit_Xhaka"
+  },
+  {
+   "seg": [
     7,
     8
    ],
-   "claim": "Tore: Gentner 44., Toni 45., Džeko 63. und 66., Grafite 74. und 77.; nach der Pause nur Wolfsburg",
-   "quote": "|goals1 = [[Christian Gentner|Gentner]] {{goal|44}}<br>[[Edin Džeko|Džeko]] {{goal|63||66}}<br>[[Grafite]] {{goal|74||77}} |goals2 = [[Luca Toni|Toni]] {{goal|45}}",
-   "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season"
+   "claim": "Wirtz trifft dreimal (68., 83., 90.)",
+   "quote": "*[[Florian Wirtz|Wirtz]] {{goal|68||83||90}} |goals2 =",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
   },
   {
    "seg": [
-    9,
-    "caption"
-   ],
-   "claim": "Tor des Jahres 2009 in der ARD-Sportschau",
-   "quote": "Darüber hinaus wurde sein Tor gegen Bayern in der ARD-Sportschau zum Tor des Jahres 2009 gewählt.",
-   "source": "https://de.wikipedia.org/wiki/Grafite"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Erster Puskás-Preis: Grafites Tor auf Platz drei",
-   "quote": "The inaugural Puskás Award went to Cristiano Ronaldo and Grafite's effort was rated third.",
-   "source": "https://en.wikipedia.org/wiki/Grafite"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "Bayern ersetzt Klinsmann fünf Spieltage vor Schluss durch Heynckes",
-   "quote": "die ihren neuen Trainer Jürgen Klinsmann fünf Spieltage vor Schluss durch Jupp Heynckes ersetzt hatten",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2008/09"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Wolfsburg erstmals Deutscher Meister",
-   "quote": "Deutscher Meister wurde erstmals der VfL Wolfsburg, der sich am 34. Spieltag mit einem 5:1-Sieg im Heimspiel gegen Werder Bremen den Titel sicherte.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2008/09"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Grafite mit 28 Toren Torschützenkönig",
-   "quote": "Torschützenkönig wurde Grafite vom Meister VfL Wolfsburg mit 28 Toren.",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2008/09"
-  },
-  {
-   "seg": [
+    "caption",
     8
    ],
-   "claim": "Rückennummer 23 für Grafite",
-   "quote": "{{Fs player|no=23|nat=BRA|pos=FW|name=[[Grafite]]}}",
-   "source": "https://en.wikipedia.org/wiki/2008%E2%80%9309_VfL_Wolfsburg_season"
+   "claim": "Erster Hattrick seiner Karriere",
+   "quote": "On 14 April 2024, Wirtz scored his first career hat-trick, leading his team to a historic 5–0 title-clinching win over Werder Bremen",
+   "source": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+  },
+  {
+   "seg": 8,
+   "claim": "Endstand 5:0",
+   "quote": "|team1 = Bayer Leverkusen |score = 5–0",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 9,
+   "claim": "Fünf Spieltage vor Schluss Meister",
+   "quote": "helping his club to secure the Bundesliga title for the first time with five games to spare.",
+   "source": "https://en.wikipedia.org/wiki/Victor_Boniface"
+  },
+  {
+   "seg": 9,
+   "claim": "Erster großer Titel seit 1993",
+   "quote": "It also marked the club's first major trophy since 1993.",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 10,
+   "claim": "Ungeschlagen, 28 Siege und 6 Unentschieden, erstes Team",
+   "quote": "they became the first team in history to win the Bundesliga without losing a single match, finishing the competition with 28 wins and 6 draws.",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
+  },
+  {
+   "seg": 10,
+   "claim": "34 Ligaspiele ohne Niederlage",
+   "quote": "Bayer 04 Leverkusen absolvierte insgesamt 51 wettbewerbsübergreifende Pflichtspiele (davon alle 34 Ligaspiele sowie alle DFB-Pokalspiele) in Serie ohne Niederlage.",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2023/24"
+  },
+  {
+   "seg": 11,
+   "claim": "Xhaka schießt im Pokalfinale gegen Kaiserslautern das einzige Tor, Double",
+   "quote": "On 25 May, he scored the only goal against Kaiserslautern in the DFB-Pokal final, which granted his club their second ever DFB-Pokal trophy, and secured their invincible double season.",
+   "source": "https://en.wikipedia.org/wiki/Granit_Xhaka"
   }
- ],
- "no_facts": [
-  12
  ],
  "crosscheck": [
   {
-   "claim": "Endstand 5:1 und alle Torschützen mit Minuten",
-   "url": "https://www.sport1.de/?p=3576564",
-   "found": "Sport1: Wolfsburg schlägt Bayern 5:1; Gentner 44. (1:0), Toni gleicht kurz danach aus, Dzeko 63. und 66., Grafite 74. und 77. Das Hackentor: Grafite umkurvt im Strafraum mehrere Bayern-Spieler und trifft mit der Hacke."
+   "claim": "Endstand 5:0, alle Torschützen mit Minuten",
+   "url": "https://www.skysports.com/football/bayer-leverkusen-vs-werder-bremen/report/488583",
+   "found": "Sky Sports: Leverkusen 5:0 gegen Bremen; Boniface 25. (Elfmeter), Xhaka 60., Wirtz 68., 83. und 90."
   },
   {
-   "claim": "Endstand 5:1, Torfolge, Datum 4.4.2009",
-   "url": "https://fcbayern.com/de/news/spielberichte/2009/04/herber-ruckschlag-in-wolfsburg",
-   "found": "FC Bayern: 5:1 (Halbzeit 1:1) am 04.04.2009; Gentner 44., Toni 45., Dzeko 63. und 65. (Wikipedia, Sport1 und UEFA: 66. bzw. 'zweimal in drei Minuten'), Grafite 74. und 77."
+   "claim": "Torfolge und Elfmeter durch Boniface",
+   "url": "https://werder.de/en/latest/news/first-team/2023/24/match-report-leverkusen-140424",
+   "found": "Werder Bremen: 0:5 in der BayArena; Boniface per Elfmeter (Intro 25.), Xhaka 60., Wirtz 68., 84. und 90. (Hattrick). Wirtz' zweites Tor daher ohne Minute erzählt."
   },
   {
-   "claim": "Džeko trifft zweimal binnen drei Minuten nach der Stunde, Grafite 74. und 77.",
-   "url": "https://www.uefa.com/news-media/news/01d8-0e71287bbb46-0f3ce48944b8-1000--rampant-wolfsburg-leave-bayern-reeling",
-   "found": "UEFA: Wolfsburg 5:1 gegen Bayern; Gentner eine Minute vor der Pause, Toni gleicht Sekunden später aus, Dzeko zweimal in drei Minuten nach der Stunde, Grafite 74. und 77."
+   "claim": "Erste Meisterschaft, ungeschlagen, Bayern hatte die letzten 11 Titel geholt",
+   "url": "https://www.skysports.com/football/bayer-leverkusen-vs-werder-bremen/report/488583",
+   "found": "Sky Sports: Leverkusen erstmals in der Vereinsgeschichte Meister, in allen Wettbewerben ungeschlagen; Bayern hatte die letzten 11 Titel gewonnen; fünf Spiele vor Schluss."
   },
   {
-   "claim": "Hackentor nach Dribbling durch mehrere Verteidiger",
-   "url": "https://www.bundesliga.com/en/news/Bundesliga/Grafite-s-golden-moment.jsp",
-   "found": "Bundesliga.com: Grafite lässt vier Bayern-Verteidiger stehen und vollendet mit einem feinen Hackentrick, der Ball rollt langsam über die Linie."
+   "claim": "Boniface-Elfmeter 25., Xhaka, Wirtz-Hattrick, 30.210 Zuschauer",
+   "url": "https://www.bayer04.de/en-us/news/bundesliga/werkself-champions-of-germany-with-five-star-victory",
+   "found": "Bayer 04: Boniface verwandelt Elfmeter (25.), Xhaka trifft mit Distanzschuss, Wirtz dreimal; 30.210 Zuschauer, ausverkauft."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-27_1900"
+ "slot_key": "2026-12-28_1200"
 }

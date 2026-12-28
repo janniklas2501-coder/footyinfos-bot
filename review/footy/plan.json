@@ -135,7 +135,8 @@
        ],
        "foot": "right",
        "skin": "light",
-       "hair": "brown"
+       "hair": "brown",
+       "num": ""
       },
       {
        "id": "m1",

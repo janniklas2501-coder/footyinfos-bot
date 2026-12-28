@@ -1,12 +1,11 @@
-Länge: 30.8 s
+Länge: 31.7 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 14 world titles. One man: Phil Taylor. | Fourteen world titles. One man: Phil Taylor.
-2. He won 110 matches there and lost only 11. | He won a hundred and ten matches there and lost only eleven.
-3. In 2010 he was first to average over 100 in all six rounds. | In twenty ten he was first to average over one hundred in all six rounds.
-4. Nine-darters in a final? Two: Adrian Lewis in 2011, Michael Smith in 2023. | Nine-darters in a final? Two: Adrian Lewis in twenty eleven, Michael Smith in twenty twenty-three.
-5. Luke Littler: youngest world champion, at 17 in 2025. | Luke Littler: youngest world champion, at seventeen, in twenty twenty-five.
-6. Taylor or Littler? Comment 1 or 2! | Taylor or Littler? Comment one or two!
+1. Round 3: Beau Greaves against debutant Jack Drayton. | Round three: Beau Greaves against debutant Jack Drayton.
+2. She beat James Wade 3-0, then came back from two sets down to beat Gabriel Clemens 3-2. | She beat James Wade three-nil, then came back from two sets down to beat Gabriel Clemens three-two.
+3. Against Drayton she trailed 2-1 in sets. Then she won three sets in a row. | Against Drayton she trailed two sets to one. Then she won three sets in a row.
+4. Greaves wins 4-2, averaging 98.97. She is into round 4! | Greaves wins four-two, averaging ninety-eight point nine seven. She is into round four!
+5. Bigger win: Wade or Drayton? Comment 1 or 2! | Bigger win: Wade or Drayton? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-14 world titles. One man. Phil Taylor. He won 110 matches there and lost only 11. In 2010, he was first to average over 100 in all six rounds. Nine datas in a final. Two. Adrian Lewis in 2011. Michael Smith in 2023. Luke Littler, youngest world champion at 17 in 2025. Taylor or Littler? Comment one or two.
+Round three, Beau Greaves against debutant Jack Drayton. She beat James Wade 3 -0, then came back from two sets down to beat Gabrielle Clemens 3 -2. Against Drayton she trailed two sets to one, then she won three sets in a row. Greaves wins 4 -2, averaging 98 .97. She is into round four. Bigger win, Wade or Drayton? Comment one or two.

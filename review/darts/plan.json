@@ -1,83 +1,86 @@
 {
- "topic": "WM-Rekorde: Titel, Averages und Neun-Darter bei der PDC-WM",
- "mode": "preview",
- "title": "14 titles, 110 wins: the wildest World Championship records 🎯",
- "caption": "Phil Taylor's World Championship numbers are unreal 🤯\nLuke Littler was 17 when he won his first world title in 2025.\nComment 1 for Taylor or 2 for Littler 👇",
- "hashtags": "#darts #philtaylor #lukelittler #worlddartschampionship #pdc",
+ "topic": "Match: Beau Greaves – Jack Drayton (round 3)",
+ "mode": "drama",
+ "title": "From 2-1 down: Beau Greaves beats Jack Drayton 4-2 🎯",
+ "caption": "What a run from Beau Greaves 🔥\nShe came from 2-1 down in sets to beat debutant Jack Drayton 4-2 in round 3.\nComment 1 for the Wade win or 2 for the Drayton win 👇",
+ "hashtags": "#darts #beaugreaves #jackdrayton #worlddartschampionship #allypally",
  "sources": [
-  "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
  ],
  "segments": [
   {
-   "text": "14 world titles. One man: Phil Taylor.",
-   "spoken": "Fourteen world titles. One man: Phil Taylor.",
+   "text": "Round 3: Beau Greaves against debutant Jack Drayton.",
+   "spoken": "Round three: Beau Greaves against debutant Jack Drayton.",
    "scene": {
     "type": "hook",
     "top": "WORLD CHAMPIONSHIP",
-    "big": "14",
-    "line": "PHIL TAYLOR",
-    "reveal_word": "Taylor"
+    "big": "R3",
+    "line": "GREAVES v DRAYTON",
+    "reveal_word": "Drayton"
    }
   },
   {
-   "text": "He won 110 matches there and lost only 11.",
-   "spoken": "He won a hundred and ten matches there and lost only eleven.",
-   "scene": {
-    "type": "stat",
-    "top": "MOST MATCH WINS",
-    "big": "110",
-    "small": "ONLY 11 DEFEATS"
-   }
-  },
-  {
-   "text": "In 2010 he was first to average over 100 in all six rounds.",
-   "spoken": "In twenty ten he was first to average over one hundred in all six rounds.",
-   "scene": {
-    "type": "stat",
-    "top": "100+ IN ALL 6 ROUNDS",
-    "big": "2010",
-    "small": "TAYLOR WAS FIRST"
-   }
-  },
-  {
-   "text": "Nine-darters in a final? Two: Adrian Lewis in 2011, Michael Smith in 2023.",
-   "spoken": "Nine-darters in a final? Two: Adrian Lewis in twenty eleven, Michael Smith in twenty twenty-three.",
+   "text": "She beat James Wade 3-0, then came back from two sets down to beat Gabriel Clemens 3-2.",
+   "spoken": "She beat James Wade three-nil, then came back from two sets down to beat Gabriel Clemens three-two.",
    "scene": {
     "type": "facts",
-    "title": "9-DARTERS IN FINALS",
+    "title": "ROAD TO ROUND 3",
     "items": [
      {
-      "big": "2011",
-      "sub": "Adrian Lewis",
-      "cue": "Lewis"
+      "big": "3-0",
+      "sub": "vs James Wade (R1)",
+      "cue": "Wade"
      },
      {
-      "big": "2023",
-      "sub": "Michael Smith",
-      "cue": "Smith"
+      "big": "3-2",
+      "sub": "vs Gabriel Clemens (R2)",
+      "cue": "Clemens"
      }
     ]
    }
   },
   {
-   "text": "Luke Littler: youngest world champion, at 17 in 2025.",
-   "spoken": "Luke Littler: youngest world champion, at seventeen, in twenty twenty-five.",
+   "text": "Against Drayton she trailed 2-1 in sets. Then she won three sets in a row.",
+   "spoken": "Against Drayton she trailed two sets to one. Then she won three sets in a row.",
    "scene": {
     "type": "stat",
-    "top": "YOUNGEST CHAMPION",
-    "big": "17",
-    "small": "LUKE LITTLER, 2025"
+    "top": "AFTER 3 SETS",
+    "big": "2-1",
+    "small": "DRAYTON LEADS"
    }
   },
   {
-   "text": "Taylor or Littler? Comment 1 or 2!",
-   "spoken": "Taylor or Littler? Comment one or two!",
+   "text": "Greaves wins 4-2, averaging 98.97. She is into round 4!",
+   "spoken": "Greaves wins four-two, averaging ninety-eight point nine seven. She is into round four!",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 3",
+    "p1": {
+     "name": "Beau Greaves",
+     "country": "ENG",
+     "avg": "98.97"
+    },
+    "p2": {
+     "name": "Jack Drayton",
+     "country": "ENG",
+     "avg": "95.86"
+    },
+    "score": "4:2",
+    "winner": "1",
+    "decider": false,
+    "result_word": "wins"
+   }
+  },
+  {
+   "text": "Bigger win: Wade or Drayton? Comment 1 or 2!",
+   "spoken": "Bigger win: Wade or Drayton? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Greatest at the Worlds?",
+    "question": "Her bigger win?",
     "options": [
-     "Taylor",
-     "Littler"
+     "Vs Wade",
+     "Vs Drayton"
     ]
    }
   }
@@ -86,74 +89,85 @@
   {
    "seg": [
     1,
-    "title"
+    4,
+    "title",
+    "caption"
    ],
-   "claim": "Phil Taylor won 14 PDC world titles",
-   "quote": "Most titles: 14, Phil Taylor. Taylor's two BDO titles take his total to 16, a record across both organisations.",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "claim": "Round-3 match: Beau Greaves beat Jack Drayton 4–2, averages 98.97 to 95.86",
+   "quote": "|101\n|3\n|{{ENG|#}} '''[[Beau Greaves]]''' {{3DartAvg|98,97}}\n|'''4''':2\n|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
     1,
     "caption"
    ],
-   "claim": "Phil Taylor won the PDC World Championship 14 times",
-   "quote": "With 14 wins from 25 appearances, Phil Taylor dominated the competition until last winning it in 2013.",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "claim": "Jack Drayton is an English debutant",
+   "quote": "[[Cameron Menzies]] was the first seeded player to be eliminated, with the world number 26 losing 3–0 to English debutant Jack Drayton.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1
+   ],
+   "claim": "Drayton (debutant) went out in the third round",
+   "quote": "* {{flagathlete|[[Jack Drayton]]|ENG}} ''(third round)''",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
     2,
-    "title"
+    5
    ],
-   "claim": "Taylor holds the record of 110 match wins and lost only 11 matches at the tournament",
-   "quote": "Most match wins: 110, Phil Taylor, 1994–2018. Taylor has only lost 11 matches at the tournament",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "claim": "Greaves beat James Wade 3–0 in her first match",
+   "quote": "[[Beau Greaves]] became the second woman to win a PDC World Championship match, after [[Fallon Sherrock]], with a 3–0 win over eighth seed [[James Wade]].",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
-    3
+    2
    ],
-   "claim": "In 2010 Taylor became the first player to average over 100 in all six rounds",
-   "quote": "In 2010 Phil Taylor became the first player to average over 100 in all six rounds of the tournament.",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "claim": "In round 2 Greaves came back from two sets down to beat Gabriel Clemens 3–2",
+   "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Set scores Greaves–Drayton 3:1, 1:3, 0:3 (Drayton leads 2–1), then 3:2, 3:1, 3:0 (three sets in a row)",
+   "quote": "|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1\n|1:3\n|0:3\n|3:2\n|3:1\n|3:0",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Two nine-darters have been thrown in world finals: Adrian Lewis 2011, Michael Smith 2023",
-   "quote": "Two have been made in world finals: firstly by Adrian Lewis in 2011 and then Michael Smith in 2023.",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    5,
-    "caption"
-   ],
-   "claim": "Luke Littler is the youngest world champion, 17 years old when he won his first world title in 2025",
-   "quote": "Youngest World Champion: Luke Littler was 17 years 11 months and 13 days when he won his first world title in 2025.",
-   "source": "https://en.wikipedia.org/wiki/PDC_World_Darts_Championship"
+   "claim": "Round 3 and round 4 are both played as first to four sets, so the round-3 winner moves into round 4",
+   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Phil Taylor: 14 PDC world titles, 110 World Championship match wins; first to average over 100 in every round in 2010",
-   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
-   "found": "Flashscore: Taylor won 14 PDC World Championships and 110 World Championship matches over 24 years; in 2010 he was the first player to average over 100 in every round on his way to his 13th title"
+   "claim": "Greaves beat Drayton 4-2 with a 98.97 average and reached round 4",
+   "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+   "found": "Sky Sports: Greaves beat debutant Jack Drayton 4-2, averaging 98.97; she won set 1, lost sets 2 and 3 (1-2 behind), then won the rest; first woman to reach the fourth round."
   },
   {
-   "claim": "Nine-darters in world finals: Adrian Lewis (2011) and Michael Smith (2023)",
-   "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-pdc-world-darts-championship-past-winners-highest-averages-nine-dart-finishes/UJtKmjmo/",
-   "found": "Flashscore: the final nine-darters were by Adrian Lewis in the 2011 final against Gary Anderson and Michael Smith in the 2023 final against Michael van Gerwen"
+   "claim": "The match was the third round (last 32); winner goes to the last 16",
+   "url": "https://www.vavel.com/en/more-sport/2026/12/27/1285240-beau-greaves-vs-jack-drayton-live-set-by-set-score-180s-and-world-darts-championship-updates.html",
+   "found": "VAVEL live page lists Greaves vs Drayton as the Last 32 match (best of seven sets); the winner advances to the Last 16."
   },
   {
-   "claim": "Littler youngest world champion at 17 in 2025",
-   "url": "https://www.skysports.com/darts/news/12288/13283241/luke-littler-what-makes-youngest-ever-world-darts-champion-so-special-after-alexandra-palace-triumph",
-   "found": "Sky Sports: Littler was 17 years, 11 months and 13 days old when he beat Michael van Gerwen in the final, the youngest world champion in the sport's history"
+   "claim": "Round 2: 3-2 comeback over Gabriel Clemens after losing the first two sets",
+   "url": "https://www.espn.com.au/darts/story/_/id/50840677/beau-greaves-world-darts-championship",
+   "found": "ESPN: Greaves beat Clemens 3-2 after falling two sets behind, winning nine straight legs, and reached the third round."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-27_1800"
+ "slot_key": "2026-12-28_1100"
 }

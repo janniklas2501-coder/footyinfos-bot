@@ -1,0 +1,178 @@
+{
+ "topic": "James Wade: The Machine",
+ "mode": "preview",
+ "title": "11 majors, but never a world title: James Wade 🎯",
+ "caption": "11 PDC majors, but never world champion 🤯\nIn the 2014 Masters final Mervyn King missed eight match darts and Wade won 11-10.\nComment 1 for the 2007 Matchplay or 2 for the 2014 Masters 👇",
+ "hashtags": "#darts #jameswade #pdc #worldmatchplay #mastersdarts",
+ "sources": [
+  "https://en.wikipedia.org/wiki/James_Wade"
+ ],
+ "segments": [
+  {
+   "text": "11 majors. Never a world title.",
+   "spoken": "Eleven majors. Never a world title.",
+   "scene": {
+    "type": "hook",
+    "top": "JAMES WADE",
+    "big": "11",
+    "line": "MAJORS · NO WORLD TITLE",
+    "reveal_word": "never"
+   }
+  },
+  {
+   "text": "First major: the 2007 World Matchplay, 18-7 over Terry Jenkins in the final.",
+   "spoken": "First major: the two thousand seven World Matchplay, eighteen-seven over Terry Jenkins in the final.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLD MATCHPLAY 2007",
+    "big": "18-7",
+    "small": "FIRST MAJOR v JENKINS"
+   }
+  },
+  {
+   "text": "2014 Masters final: 9-2 down to Mervyn King. King missed eight match darts. Wade won 11-10!",
+   "spoken": "Twenty fourteen Masters final: nine-two down to Mervyn King. King missed eight match darts. Wade won eleven-ten!",
+   "scene": {
+    "type": "stat",
+    "top": "2014 MASTERS FINAL",
+    "big": "11-10",
+    "small": "FROM 9-2 DOWN v KING"
+   }
+  },
+  {
+   "text": "2012 Worlds semi: 5-1 up on Adrian Lewis. Missed double 18 for the match. Lewis won 6-5.",
+   "spoken": "Twenty twelve Worlds semi: five-one up on Adrian Lewis. Missed double eighteen for the match. Lewis won six-five.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds 2012 · Semi",
+    "p1": {
+     "name": "James Wade",
+     "country": "ENG",
+     "avg": null
+    },
+    "p2": {
+     "name": "Adrian Lewis",
+     "country": "ENG",
+     "avg": null
+    },
+    "score": "5:6",
+    "winner": "2",
+    "decider": false,
+    "result_word": "Lewis"
+   }
+  },
+  {
+   "text": "Best moment: 2007 Matchplay or 2014 Masters? Comment 1 or 2!",
+   "spoken": "Best moment: two thousand seven Matchplay or twenty fourteen Masters? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Wade's best moment?",
+    "options": [
+     "2007 Matchplay",
+     "2014 Masters"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    "title",
+    "caption"
+   ],
+   "claim": "Wade is an eleven-time PDC major winner",
+   "quote": "Wade is a four-time PDC World Championship semi-finalist and eleven-time PDC major winner",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    1,
+    "title",
+    "caption"
+   ],
+   "claim": "Wade has never won a world championship",
+   "quote": "Widely regarded as one of the greatest ever darts players to have never won a world championship",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    2,
+    5
+   ],
+   "claim": "2007 World Matchplay was Wade's first major televised title",
+   "quote": "He then returned to Blackpool for the 2007 World Matchplay and claimed the title – his first major televised tournament success",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "He beat Terry Jenkins 18-7 in the final",
+   "quote": "His 18–7 win over Jenkins in the final saw him move up to world number three.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    3,
+    5,
+    "caption"
+   ],
+   "claim": "2014 Masters final: Wade trailed Mervyn King 9-2, King missed eight match darts, Wade won 11-10",
+   "quote": "to fall 5–0, 6–1, 9–2 and 10–6 behind against Mervyn King, but incredibly King would miss a total of eight match darts, as Wade won the last five legs of the match to defeat King 11–10",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    3,
+    5,
+    "caption"
+   ],
+   "claim": "This Masters was in 2014 (section 2014; semi-final against Taylor at the Masters)",
+   "quote": "Wade beat Taylor in a major event for the second time inside a month in the semi-finals of the Masters 11–9 with an average of 105.56.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "2012 World Championship semi-final: Wade led defending champion Adrian Lewis 5-1",
+   "quote": "He played defending champion Adrian Lewis in the semi-finals and looked to be heading for his first PDC World final as he led 5–1.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Wade missed a dart at double 18 to win the match; Lewis won 6-5 (Wade lost 5-6)",
+   "quote": "Lewis pulled a set back, before Wade had a dart at double 18 to win the match. He missed and it proved to be a pivotal moment",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Final score 5-6 from Wade's view",
+   "quote": "Lewis took the set and reeled off 10 straight legs to complete a sensational comeback 5–6.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "2014 Masters final: Wade beat Mervyn King 11-10 from 9-2 down, King missed eight match darts",
+   "url": "https://www.sportsmole.co.uk/darts/result/wade-storms-back-to-win-masters-title_186184.html",
+   "found": "Sports Mole, 2 Nov 2014: Wade beat King 11-10 after trailing 9-2; King missed eight darts for the match. Sky Sports says the same (9-2 down, eight match darts, 11-10)."
+  },
+  {
+   "claim": "2012 World Championship semi-final: Lewis beat Wade 6-5 from 5-1 down; Wade missed double 18 for the match",
+   "url": "https://www.skysports.com/darts/news/7405848/lewis-edges-wade-epic",
+   "found": "Sky Sports (2 Jan 2012): World Championship semi-final, Wade led 5-1, missed double 18 for the match in set eight, Lewis came back. Irish Examiner gives the final score 6-5 to Lewis."
+  },
+  {
+   "claim": "2007 World Matchplay final: Wade beat Terry Jenkins 18-7",
+   "url": "https://www.irishexaminer.com/sport/arid-30321037.html",
+   "found": "Irish Examiner, 28 July 2007: Wade won the World Matchplay final 18-7 against Terry Jenkins."
+  }
+ ]
+}

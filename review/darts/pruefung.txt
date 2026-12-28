@@ -1,4 +1,4 @@
-Länge: 32.8 s
+Länge: 32.0 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. 11 majors. Never a world title. | Eleven majors. Never a world title.
@@ -8,4 +8,4 @@ SOLL (Segmente, Text im Bild | gesprochen):
 5. Best moment: 2007 Matchplay or 2014 Masters? Comment 1 or 2! | Best moment: two thousand seven Matchplay or twenty fourteen Masters? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-11 majors, never a world title. First major, the 2007 World Match Play, 18 -7 over Terry Jenkins in the final. 2014 Masters final, 9 -2 down to Mervyn King. King missed eight match darts, weight won 11 -10. 2012 World Semi, 5 -1 up on Adrian Lewis. Missed double 18 for the match, Lewis won 6 -5. Best moment, 2007 Match Play or 2014 Masters. Comment one or two.
+11 majors, never a world title. First major, the 2007 world match play. 18 -7 over Terry Jenkins in the final. 2014 Masters final, 9 -2 down, a Mervyn King. King missed 8 match darts. Wade won, 11 -10. 2012 World Semi, 5 -1 up on Adrian Lewis. Missed double 18 for the match, Lewis won 6 -5. Best moment, 2007 match play or 2014 Masters. Comment 1 or 2.

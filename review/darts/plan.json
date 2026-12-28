@@ -43,22 +43,10 @@
    "text": "2012 Worlds semi: 5-1 up on Adrian Lewis. Missed double 18 for the match. Lewis won 6-5.",
    "spoken": "Twenty twelve Worlds semi: five-one up on Adrian Lewis. Missed double eighteen for the match. Lewis won six-five.",
    "scene": {
-    "type": "duel",
-    "label": "Worlds 2012 · Semi",
-    "p1": {
-     "name": "James Wade",
-     "country": "ENG",
-     "avg": null
-    },
-    "p2": {
-     "name": "Adrian Lewis",
-     "country": "ENG",
-     "avg": null
-    },
-    "score": "5:6",
-    "winner": "2",
-    "decider": false,
-    "result_word": "Lewis"
+    "type": "stat",
+    "top": "WORLDS 2012 · SEMI",
+    "big": "5-1",
+    "small": "THEN LEWIS WON 6-5"
    }
   },
   {

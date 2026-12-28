@@ -1,86 +1,75 @@
 {
- "topic": "Match: Beau Greaves – Jack Drayton (round 3)",
- "mode": "drama",
- "title": "From 2-1 down: Beau Greaves beats Jack Drayton 4-2 🎯",
- "caption": "What a run from Beau Greaves 🔥\nShe came from 2-1 down in sets to beat debutant Jack Drayton 4-2 in round 3.\nComment 1 for the Wade win or 2 for the Drayton win 👇",
- "hashtags": "#darts #beaugreaves #jackdrayton #worlddartschampionship #allypally",
+ "topic": "James Wade: The Machine",
+ "mode": "preview",
+ "title": "11 majors, but never a world title: James Wade 🎯",
+ "caption": "11 PDC majors, but never world champion 🤯\nIn the 2014 Masters final Mervyn King missed eight match darts and Wade won 11-10.\nComment 1 for the 2007 Matchplay or 2 for the 2014 Masters 👇",
+ "hashtags": "#darts #jameswade #pdc #worldmatchplay #mastersdarts",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/James_Wade"
  ],
  "segments": [
   {
-   "text": "Round 3: Beau Greaves against debutant Jack Drayton.",
-   "spoken": "Round three: Beau Greaves against debutant Jack Drayton.",
+   "text": "11 majors. Never a world title.",
+   "spoken": "Eleven majors. Never a world title.",
    "scene": {
     "type": "hook",
-    "top": "WORLD CHAMPIONSHIP",
-    "big": "R3",
-    "line": "GREAVES v DRAYTON",
-    "reveal_word": "Drayton"
+    "top": "JAMES WADE",
+    "big": "11",
+    "line": "MAJORS · NO WORLD TITLE",
+    "reveal_word": "never"
    }
   },
   {
-   "text": "She beat James Wade 3-0, then came back from two sets down to beat Gabriel Clemens 3-2.",
-   "spoken": "She beat James Wade three-nil, then came back from two sets down to beat Gabriel Clemens three-two.",
-   "scene": {
-    "type": "facts",
-    "title": "ROAD TO ROUND 3",
-    "items": [
-     {
-      "big": "3-0",
-      "sub": "vs James Wade (R1)",
-      "cue": "Wade"
-     },
-     {
-      "big": "3-2",
-      "sub": "vs Gabriel Clemens (R2)",
-      "cue": "Clemens"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Against Drayton she trailed 2-1 in sets. Then she won three sets in a row.",
-   "spoken": "Against Drayton she trailed two sets to one. Then she won three sets in a row.",
+   "text": "First major: the 2007 World Matchplay, 18-7 over Terry Jenkins in the final.",
+   "spoken": "First major: the two thousand seven World Matchplay, eighteen-seven over Terry Jenkins in the final.",
    "scene": {
     "type": "stat",
-    "top": "AFTER 3 SETS",
-    "big": "2-1",
-    "small": "DRAYTON LEADS"
+    "top": "WORLD MATCHPLAY 2007",
+    "big": "18-7",
+    "small": "FIRST MAJOR v JENKINS"
    }
   },
   {
-   "text": "Greaves wins 4-2, averaging 98.97. She is into round 4!",
-   "spoken": "Greaves wins four-two, averaging ninety-eight point nine seven. She is into round four!",
+   "text": "2014 Masters final: 9-2 down to Mervyn King. King missed eight match darts. Wade won 11-10!",
+   "spoken": "Twenty fourteen Masters final: nine-two down to Mervyn King. King missed eight match darts. Wade won eleven-ten!",
+   "scene": {
+    "type": "stat",
+    "top": "2014 MASTERS FINAL",
+    "big": "11-10",
+    "small": "FROM 9-2 DOWN v KING"
+   }
+  },
+  {
+   "text": "2012 Worlds semi: 5-1 up on Adrian Lewis. Missed double 18 for the match. Lewis won 6-5.",
+   "spoken": "Twenty twelve Worlds semi: five-one up on Adrian Lewis. Missed double eighteen for the match. Lewis won six-five.",
    "scene": {
     "type": "duel",
-    "label": "Worlds · Round 3",
+    "label": "Worlds 2012 · Semi",
     "p1": {
-     "name": "Beau Greaves",
+     "name": "James Wade",
      "country": "ENG",
-     "avg": "98.97"
+     "avg": null
     },
     "p2": {
-     "name": "Jack Drayton",
+     "name": "Adrian Lewis",
      "country": "ENG",
-     "avg": "95.86"
+     "avg": null
     },
-    "score": "4:2",
-    "winner": "1",
+    "score": "5:6",
+    "winner": "2",
     "decider": false,
-    "result_word": "wins"
+    "result_word": "Lewis"
    }
   },
   {
-   "text": "Bigger win: Wade or Drayton? Comment 1 or 2!",
-   "spoken": "Bigger win: Wade or Drayton? Comment one or two!",
+   "text": "Best moment: 2007 Matchplay or 2014 Masters? Comment 1 or 2!",
+   "spoken": "Best moment: two thousand seven Matchplay or twenty fourteen Masters? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Her bigger win?",
+    "question": "Wade's best moment?",
     "options": [
-     "Vs Wade",
-     "Vs Drayton"
+     "2007 Matchplay",
+     "2014 Masters"
     ]
    }
   }
@@ -89,85 +78,103 @@
   {
    "seg": [
     1,
-    4,
     "title",
     "caption"
    ],
-   "claim": "Round-3 match: Beau Greaves beat Jack Drayton 4–2, averages 98.97 to 95.86",
-   "quote": "|101\n|3\n|{{ENG|#}} '''[[Beau Greaves]]''' {{3DartAvg|98,97}}\n|'''4''':2\n|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Wade is an eleven-time PDC major winner",
+   "quote": "Wade is a four-time PDC World Championship semi-finalist and eleven-time PDC major winner",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   },
   {
    "seg": [
     1,
+    "title",
     "caption"
    ],
-   "claim": "Jack Drayton is an English debutant",
-   "quote": "[[Cameron Menzies]] was the first seeded player to be eliminated, with the world number 26 losing 3–0 to English debutant Jack Drayton.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    1
-   ],
-   "claim": "Drayton (debutant) went out in the third round",
-   "quote": "* {{flagathlete|[[Jack Drayton]]|ENG}} ''(third round)''",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Wade has never won a world championship",
+   "quote": "Widely regarded as one of the greatest ever darts players to have never won a world championship",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   },
   {
    "seg": [
     2,
     5
    ],
-   "claim": "Greaves beat James Wade 3–0 in her first match",
-   "quote": "[[Beau Greaves]] became the second woman to win a PDC World Championship match, after [[Fallon Sherrock]], with a 3–0 win over eighth seed [[James Wade]].",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "2007 World Matchplay was Wade's first major televised title",
+   "quote": "He then returned to Blackpool for the 2007 World Matchplay and claimed the title – his first major televised tournament success",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   },
   {
    "seg": [
     2
    ],
-   "claim": "In round 2 Greaves came back from two sets down to beat Gabriel Clemens 3–2",
-   "quote": "After losing the first two sets, Beau Greaves won nine successive legs to produce a 3–2 comeback victory against Gabriel Clemens, progressing to the third round",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "He beat Terry Jenkins 18-7 in the final",
+   "quote": "His 18–7 win over Jenkins in the final saw him move up to world number three.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   },
   {
    "seg": [
     3,
-    "title",
+    5,
     "caption"
    ],
-   "claim": "Set scores Greaves–Drayton 3:1, 1:3, 0:3 (Drayton leads 2–1), then 3:2, 3:1, 3:0 (three sets in a row)",
-   "quote": "|{{ENG|#}} [[Jack Drayton]] {{3DartAvg|95,86}}\n|3:1\n|1:3\n|0:3\n|3:2\n|3:1\n|3:0",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2014 Masters final: Wade trailed Mervyn King 9-2, King missed eight match darts, Wade won 11-10",
+   "quote": "to fall 5–0, 6–1, 9–2 and 10–6 behind against Mervyn King, but incredibly King would miss a total of eight match darts, as Wade won the last five legs of the match to defeat King 11–10",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    3,
+    5,
+    "caption"
+   ],
+   "claim": "This Masters was in 2014 (section 2014; semi-final against Taylor at the Masters)",
+   "quote": "Wade beat Taylor in a major event for the second time inside a month in the semi-finals of the Masters 11–9 with an average of 105.56.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   },
   {
    "seg": [
     4
    ],
-   "claim": "Round 3 and round 4 are both played as first to four sets, so the round-3 winner moves into round 4",
-   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2012 World Championship semi-final: Wade led defending champion Adrian Lewis 5-1",
+   "quote": "He played defending champion Adrian Lewis in the semi-finals and looked to be heading for his first PDC World final as he led 5–1.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Wade missed a dart at double 18 to win the match; Lewis won 6-5 (Wade lost 5-6)",
+   "quote": "Lewis pulled a set back, before Wade had a dart at double 18 to win the match. He missed and it proved to be a pivotal moment",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Final score 5-6 from Wade's view",
+   "quote": "Lewis took the set and reeled off 10 straight legs to complete a sensational comeback 5–6.",
+   "source": "https://en.wikipedia.org/wiki/James_Wade"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Greaves beat Drayton 4-2 with a 98.97 average and reached round 4",
-   "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
-   "found": "Sky Sports: Greaves beat debutant Jack Drayton 4-2, averaging 98.97; she won set 1, lost sets 2 and 3 (1-2 behind), then won the rest; first woman to reach the fourth round."
+   "claim": "2014 Masters final: Wade beat Mervyn King 11-10 from 9-2 down, King missed eight match darts",
+   "url": "https://www.sportsmole.co.uk/darts/result/wade-storms-back-to-win-masters-title_186184.html",
+   "found": "Sports Mole, 2 Nov 2014: Wade beat King 11-10 after trailing 9-2; King missed eight darts for the match. Sky Sports says the same (9-2 down, eight match darts, 11-10)."
   },
   {
-   "claim": "The match was the third round (last 32); winner goes to the last 16",
-   "url": "https://www.vavel.com/en/more-sport/2026/12/27/1285240-beau-greaves-vs-jack-drayton-live-set-by-set-score-180s-and-world-darts-championship-updates.html",
-   "found": "VAVEL live page lists Greaves vs Drayton as the Last 32 match (best of seven sets); the winner advances to the Last 16."
+   "claim": "2012 World Championship semi-final: Lewis beat Wade 6-5 from 5-1 down; Wade missed double 18 for the match",
+   "url": "https://www.skysports.com/darts/news/7405848/lewis-edges-wade-epic",
+   "found": "Sky Sports (2 Jan 2012): World Championship semi-final, Wade led 5-1, missed double 18 for the match in set eight, Lewis came back. Irish Examiner gives the final score 6-5 to Lewis."
   },
   {
-   "claim": "Round 2: 3-2 comeback over Gabriel Clemens after losing the first two sets",
-   "url": "https://www.espn.com.au/darts/story/_/id/50840677/beau-greaves-world-darts-championship",
-   "found": "ESPN: Greaves beat Clemens 3-2 after falling two sets behind, winning nine straight legs, and reached the third round."
+   "claim": "2007 World Matchplay final: Wade beat Terry Jenkins 18-7",
+   "url": "https://www.irishexaminer.com/sport/arid-30321037.html",
+   "found": "Irish Examiner, 28 July 2007: Wade won the World Matchplay final 18-7 against Terry Jenkins."
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-28_1100"
+ "slot_key": "2026-12-28_1800"
 }

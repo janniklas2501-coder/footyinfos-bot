@@ -1,11 +1,11 @@
-Länge: 31.7 s
+Länge: 32.8 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Round 3: Beau Greaves against debutant Jack Drayton. | Round three: Beau Greaves against debutant Jack Drayton.
-2. She beat James Wade 3-0, then came back from two sets down to beat Gabriel Clemens 3-2. | She beat James Wade three-nil, then came back from two sets down to beat Gabriel Clemens three-two.
-3. Against Drayton she trailed 2-1 in sets. Then she won three sets in a row. | Against Drayton she trailed two sets to one. Then she won three sets in a row.
-4. Greaves wins 4-2, averaging 98.97. She is into round 4! | Greaves wins four-two, averaging ninety-eight point nine seven. She is into round four!
-5. Bigger win: Wade or Drayton? Comment 1 or 2! | Bigger win: Wade or Drayton? Comment one or two!
+1. 11 majors. Never a world title. | Eleven majors. Never a world title.
+2. First major: the 2007 World Matchplay, 18-7 over Terry Jenkins in the final. | First major: the two thousand seven World Matchplay, eighteen-seven over Terry Jenkins in the final.
+3. 2014 Masters final: 9-2 down to Mervyn King. King missed eight match darts. Wade won 11-10! | Twenty fourteen Masters final: nine-two down to Mervyn King. King missed eight match darts. Wade won eleven-ten!
+4. 2012 Worlds semi: 5-1 up on Adrian Lewis. Missed double 18 for the match. Lewis won 6-5. | Twenty twelve Worlds semi: five-one up on Adrian Lewis. Missed double eighteen for the match. Lewis won six-five.
+5. Best moment: 2007 Matchplay or 2014 Masters? Comment 1 or 2! | Best moment: two thousand seven Matchplay or twenty fourteen Masters? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Round three, Beau Greaves against debutant Jack Drayton. She beat James Wade 3 -0, then came back from two sets down to beat Gabrielle Clemens 3 -2. Against Drayton she trailed two sets to one, then she won three sets in a row. Greaves wins 4 -2, averaging 98 .97. She is into round four. Bigger win, Wade or Drayton? Comment one or two.
+11 majors, never a world title. First major, the 2007 World Match Play, 18 -7 over Terry Jenkins in the final. 2014 Masters final, 9 -2 down to Mervyn King. King missed eight match darts, weight won 11 -10. 2012 World Semi, 5 -1 up on Adrian Lewis. Missed double 18 for the match, Lewis won 6 -5. Best moment, 2007 Match Play or 2014 Masters. Comment one or two.

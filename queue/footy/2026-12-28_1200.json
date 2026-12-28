@@ -233,8 +233,8 @@
    }
   },
   {
-   "text": "Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit 1993!",
-   "spoken": "Leverkusen ist zum ersten Mal Deutscher Meister, fünf Spieltage vor Schluss. Der erste große Titel seit neunzehnhundertdreiundneunzig!",
+   "text": "Leverkusen ist zum ersten Mal Deutscher Meister – und das fünf Spieltage vor Schluss!",
+   "spoken": null,
    "scene": {
     "type": "trophy",
     "team": "A",
@@ -390,12 +390,6 @@
    "claim": "Fünf Spieltage vor Schluss Meister",
    "quote": "helping his club to secure the Bundesliga title for the first time with five games to spare.",
    "source": "https://en.wikipedia.org/wiki/Victor_Boniface"
-  },
-  {
-   "seg": 9,
-   "claim": "Erster großer Titel seit 1993",
-   "quote": "It also marked the club's first major trophy since 1993.",
-   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season"
   },
   {
    "seg": 10,

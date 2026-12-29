@@ -1,0 +1,185 @@
+{
+ "topic": "Match: Martin Schindler – Krzysztof Ratajski (round 3)",
+ "mode": "drama",
+ "title": "Nine-darter at 2-2! Schindler beats Ratajski 4-2 🎯",
+ "caption": "Nine darts, one leg, one huge moment 🔥\nAt 2-2 in round 3, Martin Schindler hit a nine-darter and beat Krzysztof Ratajski 4-2.\nComment 1 for Schindler or 2 for Ratajski 👇",
+ "hashtags": "#darts #martinschindler #krzysztofratajski #ninedarter #worlddartschampionship",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ],
+ "segments": [
+  {
+   "text": "Round 3: Martin Schindler hits a nine-darter!",
+   "spoken": "Round three: Martin Schindler hits a nine-darter!",
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "9",
+    "line": "SCHINDLER v RATAJSKI",
+    "reveal_word": "nine-darter"
+   }
+  },
+  {
+   "text": "Schindler hits 164 in set 1, but Ratajski's 139 finish puts him 1-0 up.",
+   "spoken": "Schindler hits one-sixty-four in set one, but Ratajski's one-thirty-nine finish puts him one-nil up.",
+   "scene": {
+    "type": "facts",
+    "title": "SET 1",
+    "items": [
+     {
+      "big": "164",
+      "sub": "Schindler finish",
+      "cue": "Schindler"
+     },
+     {
+      "big": "139",
+      "sub": "Ratajski finish, 1-0",
+      "cue": "finish"
+     }
+    ]
+   }
+  },
+  {
+   "text": "At 2-2, Schindler hits a nine-darter to lead 3-2. The 17th in World Championship history!",
+   "spoken": "At two-all, Schindler hits a nine-darter to lead three sets to two. The seventeenth in World Championship history!",
+   "scene": {
+    "type": "stat",
+    "top": "NINE-DARTER · SET 5",
+    "big": "3-2",
+    "small": "SCHINDLER LEADS"
+   }
+  },
+  {
+   "text": "He seals it 4-2 with a 144 checkout, despite Ratajski's 101.96 average.",
+   "spoken": "He seals it four-two with a one-forty-four checkout, despite Ratajski's one-oh-one point nine six average.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 3",
+    "p1": {
+     "name": "Martin Schindler",
+     "country": "GER",
+     "avg": "98.98"
+    },
+    "p2": {
+     "name": "Krzysztof Ratajski",
+     "country": "POL",
+     "avg": "101.96"
+    },
+    "score": "4:2",
+    "winner": "1",
+    "decider": false,
+    "result_word": "seals"
+   }
+  },
+  {
+   "text": "Who played better: Schindler or Ratajski? Comment 1 or 2!",
+   "spoken": "Who played better: Schindler or Ratajski? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who played better?",
+    "options": [
+     "Schindler",
+     "Ratajski"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    4,
+    "title",
+    "caption"
+   ],
+   "claim": "Third-round match: Schindler beat Ratajski 4–2; averages 98.98 vs 101.96",
+   "quote": "|{{DEU|#}} '''[[Martin Schindler]]''' {{3DartAvg|98,98}}\n|'''4''':2\n|{{POL|#}} [[Krzysztof Ratajski]] {{3DartAvg|101,96}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    1,
+    "caption"
+   ],
+   "claim": "Match was in round 3",
+   "quote": "|100\n|3\n|{{DEU|#}} '''[[Martin Schindler]]'''",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    1,
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "Schindler hit a nine-darter during his third-round win over Ratajski",
+   "quote": "hit a [[nine-dart finish]] during his third-round win over [[Krzysztof Ratajski]].",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Schindler hit 164 in the opening set, Ratajski 139 to lead 1–0",
+   "quote": "Martin Schindler hit a 164 finish in the opening set of his match with Krzysztof Ratajski, but Ratajski hit a 139 finish to go 1–0 ahead.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    3,
+    "title",
+    "caption"
+   ],
+   "claim": "At 2–2 the nine-darter gave Schindler a 3–2 lead (set 5)",
+   "quote": "With the pair level at 2–2, Schindler hit a nine-dart finish to take a 3–2 lead.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Set scores 2:3, 3:2, 1:3, 3:0, 3:2, 3:2 (2–2 after four sets, nine-darter set = set 5)",
+   "quote": "|{{POL|#}} [[Krzysztof Ratajski]] {{3DartAvg|101,96}}\n|2:3\n|3:2\n|1:3\n|3:0\n|3:2\n|3:2",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "It was the 17th nine-darter in World Championship history",
+   "quote": "It was the first nine-darter at Alexandra Palace in two years and the 17th in tournament history.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "He completed the 4–2 win with a 144 checkout",
+   "quote": "He then completed a 4–2 victory with a 144 checkout.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  }
+ ],
+ "no_facts": [
+  5
+ ],
+ "crosscheck": [
+  {
+   "claim": "Schindler beat Ratajski 4–2 in the third round",
+   "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
+   "found": "Sportschau: Schindler gewinnt die Drittrundenpartie 4:2 gegen Ratajski"
+  },
+  {
+   "claim": "Third round, Schindler into the last 16",
+   "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101594020/darts-wm-schindler-steht-dank-historischen-neun-darter-im-achtelfinale.html",
+   "found": "t-online: 4:2 gegen Ratajski in Runde 3, Schindler lag 0:1 und 1:2 zurück, Neun-Darter im fünften Satz"
+  },
+  {
+   "claim": "Nine-darter in set 5, the 17th in World Championship history; 164 finish",
+   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/mit-neundarter-schindler-stuermt-ins-achtelfinale",
+   "found": "Sport1: perfektes 501er-Leg im fünften Satz, 17. Neundarter der WM-Geschichte (PDC), 164er-Finish über das Bullseye"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-29_1100"
+}

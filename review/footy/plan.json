@@ -1,116 +1,121 @@
 {
- "topic": "WM-Finale 1994: Brasilien – Italien 0:0, Baggio verschießt im Elfmeterschießen",
- "title": "WM-Finale 1994: 0:0 nach 120 Minuten – dann verschießt Baggio 😱⚽",
- "caption": "Ein WM-Finale ohne ein einziges Tor – und trotzdem unvergesslich 😱\nZum ersten Mal wird eine WM im Elfmeterschießen entschieden.\nWer hätte für dich den letzten Elfer schießen sollen?",
- "hashtags": "#wm1994 #brasilien #italien #baggio #romario #elfmeterschießen",
+ "topic": "WM-Viertelfinale 2022: Niederlande – Argentinien 2:2, Argentinien gewinnt im Elfmeterschießen",
+ "title": "WM 2022: 18 Gelbe, Weghorst-Doppelpack zum 2:2 – dann Elfmeter-Drama 🔥⚽",
+ "caption": "Zwei Tore Rückstand, Nachspielzeit – und dann wird es verrückt 🔥\nSchiri Mateu Lahoz zeigte 18 Gelbe Karten: WM-Rekord.\nWer war für dich der Held dieses Abends?",
+ "hashtags": "#wm2022 #niederlande #argentinien #messi #weghorst #elfmeterschießen",
  "sources": [
-  "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1994/Finalrunde"
+  "https://en.wikipedia.org/wiki/Battle_of_Lusail",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Finalrunde",
+  "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
  ],
  "teams": {
   "A": {
-   "short": "BRA",
-   "name": "Brasilien",
-   "color": "#FFFF00",
+   "short": "NED",
+   "name": "Niederlande",
+   "color": "#F6A52F",
    "color2": null,
-   "shorts": "#246BCE",
-   "socks": "#FFFFFF",
-   "keeper": "#555555"
+   "shorts": "#F6A52F",
+   "socks": "#F6A52F",
+   "keeper": null
   },
   "B": {
-   "short": "ITA",
-   "name": "Italien",
-   "color": "#0000BF",
+   "short": "ARG",
+   "name": "Argentinien",
+   "color": "#FFFFFF",
    "color2": null,
    "shorts": "#FFFFFF",
-   "socks": "#0000BF",
-   "keeper": "#888888"
+   "socks": "#FFFFFF",
+   "keeper": null
   }
  },
  "segments": [
   {
-   "text": "Ein WM-Finale ohne Tor – und trotzdem pures Drama!",
-   "spoken": null,
+   "text": "18 Gelbe Karten, zwei späte Tore und ein Elfmeter-Krimi!",
+   "spoken": "Achtzehn Gelbe Karten, zwei späte Tore und ein Elfmeter-Krimi!",
    "scene": {
     "type": "hook",
-    "label": "WM-FINALE 1994",
-    "big": "0 : 0",
-    "line": "Entscheidung vom Punkt",
-    "reveal_word": "Drama",
-    "icon": "trophy"
+    "label": "WM-VIERTELFINALE",
+    "big": "2 : 2",
+    "line": "Die Schlacht von Lusail",
+    "reveal_word": "Tore",
+    "icon": null
    }
   },
   {
-   "text": "17. Juli 1994 in Pasadena: Brasilien gegen Italien.",
-   "spoken": "Siebzehnter Juli neunzehnhundertvierundneunzig in Pasadena: Brasilien gegen Italien.",
+   "text": "9. Dezember 2022 in Lusail: Niederlande gegen Argentinien.",
+   "spoken": "Neunter Dezember zweitausendzweiundzwanzig in Lusail: Niederlande gegen Argentinien.",
    "scene": {
     "type": "matchup",
-    "competition": "WM 1994 – Finale",
-    "headline": "Pasadena 1994",
-    "place": "Rose Bowl"
+    "competition": "WM 2022 – Viertelfinale",
+    "headline": "Lusail 2022",
+    "place": "Lusail Stadium"
    }
   },
   {
-   "text": "Beide waren schon dreimal Weltmeister.",
-   "spoken": null,
-   "scene": {
-    "type": "facts",
-    "title": "JE 3 TITEL",
-    "items": [
-     {
-      "big": "BRASILIEN",
-      "sub": "1958, 1962, 1970",
-      "cue": "Beide"
-     },
-     {
-      "big": "ITALIEN",
-      "sub": "1934, 1938, 1982",
-      "cue": "dreimal"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Große Chance für Italien: Massaro allein vor Taffarel – doch er schießt ihn direkt an.",
-   "spoken": null,
+   "text": "35. Minute: Messi steckt durch, Molina spitzelt ihn an Noppert vorbei. 1:0 für Argentinien!",
+   "spoken": "Fünfunddreißigste Minute: Messi steckt durch, Molina spitzelt ihn an Noppert vorbei. Eins zu null für Argentinien!",
    "scene": {
     "type": "goal_replay",
-    "pattern": "save",
+    "pattern": "counter",
     "team": "B",
-    "side": "left",
+    "side": "right",
     "scorer": {
-     "name": "Daniele Massaro",
-     "num": 19
+     "name": "Nahuel Molina",
+     "num": 26
     },
-    "assist": null,
-    "keeper": "Cláudio Taffarel",
-    "target": "center",
-    "minute": "",
+    "assist": {
+     "name": "Lionel Messi",
+     "num": 10
+    },
+    "keeper": "Andries Noppert",
+    "target": null,
+    "minute": "35'",
     "score_before": "0 : 0",
-    "score_after": "0 : 0",
-    "goal_word": "direkt",
+    "score_after": "0 : 1",
+    "goal_word": "vorbei",
     "goal_text": "TOR!",
     "play": {
      "actors": [
       {
-       "id": "massaro",
+       "id": "messi",
        "team": "att",
-       "name": "Daniele Massaro",
-       "num": 19,
-       "role": "scorer",
+       "name": "Lionel Messi",
+       "num": 10,
+       "role": "assist",
        "start": [
-        -8,
+        -4,
         30
        ],
        "moves": [
         [
-         -5,
-         20,
-         1.0
+         -3,
+         27,
+         0.8
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "molina",
+       "team": "att",
+       "name": "Nahuel Molina",
+       "num": 26,
+       "role": "scorer",
+       "start": [
+        14,
+        24
+       ],
+       "moves": [
+        [
+         8,
+         14,
+         1.2
         ],
         [
-         -3,
-         13,
+         6,
+         10,
          1.8
         ]
        ],
@@ -119,201 +124,501 @@
        "hair": "brown"
       },
       {
-       "id": "taffarel",
+       "id": "d1",
        "team": "def",
-       "name": "Cláudio Taffarel",
-       "num": 1,
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        5,
+        18
+       ],
+       "moves": [
+        [
+         6,
+         14,
+         1.4
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -2,
+        17
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "noppert",
+       "team": "def",
+       "name": "Andries Noppert",
+       "num": 23,
        "role": "keeper",
        "start": [
         0,
         1
        ],
+       "skin": "light",
+       "hair": "blond",
        "moves": [
         [
-         -1,
          3,
+         5,
          1.8
         ]
-       ],
-       "skin": "light",
-       "hair": "brown"
+       ]
       }
      ],
      "touches": [
       {
-       "by": "massaro",
+       "by": "messi",
        "at": [
-        -5,
-        21
+        -3,
+        27
        ],
-       "kind": "dribble",
+       "kind": "pass",
        "height": "low"
       },
       {
-       "by": "massaro",
+       "by": "molina",
        "at": [
-        -3,
-        13
+        6,
+        10
        ],
        "kind": "shot",
        "height": "low"
       }
      ],
      "goal": {
-      "x": 0,
-      "h": 0.8
+      "x": -1.5,
+      "h": 0.2
      },
-     "result": "saved",
+     "result": "goal",
      "banner": null
     }
    }
   },
   {
-   "text": "Nach der Pause trifft Mauro Silva aus der Distanz nur den Pfosten.",
-   "spoken": null,
+   "text": "73. Minute: Foul an Acuña, Messi verwandelt den Elfmeter – 2:0!",
+   "spoken": "Dreiundsiebzigste Minute: Foul an Akunja, Messi verwandelt den Elfmeter – zwei zu null!",
    "scene": {
     "type": "goal_replay",
-    "pattern": "long_shot",
-    "team": "A",
-    "side": "right",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
     "scorer": {
-     "name": "Mauro Silva",
-     "num": 5
+     "name": "Lionel Messi",
+     "num": 10
     },
     "assist": null,
-    "keeper": "Gianluca Pagliuca",
+    "keeper": "Andries Noppert",
     "target": null,
-    "minute": "",
-    "score_before": "0 : 0",
-    "score_after": "0 : 0",
-    "goal_word": "Pfosten",
+    "minute": "73'",
+    "score_before": "0 : 1",
+    "score_after": "0 : 2",
+    "goal_word": "verwandelt",
     "goal_text": "TOR!",
     "play": {
      "actors": [
       {
-       "id": "silva",
+       "id": "messi",
        "team": "att",
-       "name": "Mauro Silva",
-       "num": 5,
+       "name": "Lionel Messi",
+       "num": 10,
        "role": "scorer",
        "start": [
-        4,
-        34
+        0,
+        13
        ],
        "moves": [
         [
-         3,
-         28,
-         1.0
+         0,
+         11,
+         0.8
         ]
        ],
-       "foot": "right",
-       "skin": "dark",
-       "hair": "black"
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
       },
       {
-       "id": "pagliuca",
+       "id": "noppert",
        "team": "def",
-       "name": "Gianluca Pagliuca",
-       "num": 1,
+       "name": "Andries Noppert",
+       "num": 23,
        "role": "keeper",
        "start": [
         0,
         1
        ],
        "skin": "light",
-       "hair": "black"
+       "hair": "blond"
       }
      ],
      "touches": [
       {
-       "by": "silva",
+       "by": "messi",
        "at": [
-        3,
-        28
+        0,
+        11
        ],
-       "kind": "shot",
-       "height": "high"
+       "kind": "penalty",
+       "height": "low"
       }
      ],
      "goal": {
-      "x": 3.6,
-      "h": 1.4
+      "x": 2.6,
+      "h": 0.4
      },
-     "result": "post",
+     "result": "goal",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Doch dann kommt Weghorst. 83. Minute: Kopfball nach Flanke von Berghuis – nur noch 1:2!",
+   "spoken": "Doch dann kommt Weghorst. Dreiundachtzigste Minute: Kopfball nach Flanke von Berghuis – nur noch eins zu zwei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Wout Weghorst",
+     "num": 19
+    },
+    "assist": {
+     "name": "Steven Berghuis",
+     "num": 11
+    },
+    "keeper": "Emiliano Martínez",
+    "target": null,
+    "minute": "83'",
+    "score_before": "0 : 2",
+    "score_after": "1 : 2",
+    "goal_word": "Kopfball",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "berghuis",
+       "team": "att",
+       "name": "Steven Berghuis",
+       "num": 11,
+       "role": "assist",
+       "start": [
+        24,
+        26
+       ],
+       "moves": [
+        [
+         26,
+         22,
+         0.8
+        ]
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "weghorst",
+       "team": "att",
+       "name": "Wout Weghorst",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        -2,
+        16
+       ],
+       "moves": [
+        [
+         1,
+         9,
+         1.4
+        ]
+       ],
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        0,
+        12
+       ],
+       "moves": [
+        [
+         2,
+         9,
+         1.4
+        ]
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -6,
+        10
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "emi",
+       "team": "def",
+       "name": "Emiliano Martínez",
+       "num": 23,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "berghuis",
+       "at": [
+        26,
+        22
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "weghorst",
+       "at": [
+        1,
+        9
+       ],
+       "kind": "header"
+      }
+     ],
+     "goal": {
+      "x": -1.2,
+      "h": 0.3
+     },
+     "result": "goal",
      "banner": null
     }
    }
   },
   {
-   "text": "Doch dann, Verlängerung: Cafu findet Romário im Fünfmeterraum. Das ganze Tor vor sich – und Romário schießt vorbei!",
-   "spoken": "Doch dann, Verlängerung: Cafu findet Romario im Fünfmeterraum. Das ganze Tor vor sich – und Romario schießt vorbei!",
+   "text": "Nachspielzeit, Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. 2:2!",
+   "spoken": "Nachspielzeit, Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. Zwei zu zwei!",
    "scene": {
-    "type": "big_stat",
+    "type": "goal_replay",
+    "pattern": "tap_in",
     "team": "A",
-    "big": "VORBEI!",
-    "small": "Romário · Verlängerung"
+    "side": "left",
+    "scorer": {
+     "name": "Wout Weghorst",
+     "num": 19
+    },
+    "assist": {
+     "name": "Teun Koopmeiners",
+     "num": 20
+    },
+    "keeper": "Emiliano Martínez",
+    "target": null,
+    "minute": "90+11'",
+    "score_before": "1 : 2",
+    "score_after": "2 : 2",
+    "goal_word": "Mauer",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "koop",
+       "team": "att",
+       "name": "Teun Koopmeiners",
+       "num": 20,
+       "role": "assist",
+       "start": [
+        -2,
+        19
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "weghorst",
+       "team": "att",
+       "name": "Wout Weghorst",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        1,
+        12
+       ],
+       "moves": [
+        [
+         1.5,
+         11,
+         0.9
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "blond"
+      },
+      {
+       "id": "w1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -1,
+        12
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "w2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        3,
+        12
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "emi",
+       "team": "def",
+       "name": "Emiliano Martínez",
+       "num": 23,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "koop",
+       "at": [
+        -2,
+        19
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "weghorst",
+       "at": [
+        1.5,
+        11
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -2.0,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
    }
   },
   {
-   "text": "Nach 120 Minuten: 0:0. Erstmals entscheidet ein Elfmeterschießen die WM. Baresi schießt drüber, Pagliuca hält gegen Márcio Santos.",
-   "spoken": "Nach hundertzwanzig Minuten: null zu null. Erstmals entscheidet ein Elfmeterschießen die WM. Baresi schießt drüber, Paljuka hält gegen Marsio Santos.",
+   "text": "Elfmeterschießen! Emiliano Martínez hält gegen Van Dijk, Messi trifft.",
+   "spoken": "Elfmeterschießen! Emiliano Martines hält gegen Van Dijk, Messi trifft.",
    "scene": {
     "type": "shootout",
     "kicks": [
      {
-      "name": "Franco Baresi",
-      "num": 6,
-      "team": "B",
-      "result": "over"
-     },
-     {
-      "name": "Márcio Santos",
-      "num": 15,
+      "name": "Virgil van Dijk",
+      "num": 4,
       "team": "A",
       "result": "saved"
      },
      {
-      "name": "Demetrio Albertini",
-      "num": 11,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Romário",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Alberico Evani",
-      "num": 17,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Branco",
-      "num": 6,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Daniele Massaro",
-      "num": 19,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Dunga",
-      "num": 8,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Baggio",
+      "name": "Lionel Messi",
       "num": 10,
       "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Steven Berghuis",
+      "num": 11,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Leandro Paredes",
+      "num": 5,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Teun Koopmeiners",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gonzalo Montiel",
+      "num": 4,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Wout Weghorst",
+      "num": 19,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Enzo Fernández",
+      "num": 24,
+      "team": "B",
       "result": "over"
+     },
+     {
+      "name": "Luuk de Jong",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Lautaro Martínez",
+      "num": 22,
+      "team": "B",
+      "result": "goal"
      }
     ],
     "from": 0,
@@ -321,169 +626,185 @@
    }
   },
   {
-   "text": "Albertini, Romário, Evani und Branco treffen: 2:2.",
-   "spoken": "Albertini, Romario, Evani und Branco treffen: zwei zu zwei.",
+   "text": "Martínez hält auch gegen Berghuis, Paredes trifft: Argentinien führt 2:0.",
+   "spoken": "Martines hält auch gegen Berghuis, Paredes trifft: Argentinien führt zwei zu null.",
+   "scene": {
+    "type": "shootout",
+    "kicks": [
+     {
+      "name": "Virgil van Dijk",
+      "num": 4,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Lionel Messi",
+      "num": 10,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Steven Berghuis",
+      "num": 11,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Leandro Paredes",
+      "num": 5,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Teun Koopmeiners",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gonzalo Montiel",
+      "num": 4,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Wout Weghorst",
+      "num": 19,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Enzo Fernández",
+      "num": 24,
+      "team": "B",
+      "result": "over"
+     },
+     {
+      "name": "Luuk de Jong",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Lautaro Martínez",
+      "num": 22,
+      "team": "B",
+      "result": "goal"
+     }
+    ],
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "text": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Enzo Fernández den Matchball! Luuk de Jong: 3:3.",
+   "spoken": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Enzo Fernandes den Matchball! Lük de Jong: drei zu drei.",
    "scene": {
     "type": "facts",
     "title": "ELFMETER",
     "items": [
      {
-      "big": "2 : 2",
-      "sub": "nach 6 Schüssen",
-      "cue": "treffen"
+      "big": "VERSCHOSSEN",
+      "sub": "Enzo Fernández",
+      "cue": "verschießt"
+     },
+     {
+      "big": "3 : 3",
+      "sub": "Luuk de Jong gleicht aus",
+      "cue": "Jong"
      }
     ]
    }
   },
   {
-   "text": "Taffarel hält gegen Massaro. Kapitän Dunga verwandelt – Brasilien führt 3:2!",
-   "spoken": "Taffarel hält gegen Massaro. Kapitän Dunga verwandelt – Brasilien führt drei zu zwei!",
+   "text": "Jetzt Lautaro Martínez. Er legt sich den Ball zurecht, läuft an …",
+   "spoken": "Jetzt Lautaro Martines. Er legt sich den Ball zurecht, läuft an …",
    "scene": {
     "type": "shootout",
     "kicks": [
      {
-      "name": "Franco Baresi",
-      "num": 6,
-      "team": "B",
-      "result": "over"
-     },
-     {
-      "name": "Márcio Santos",
-      "num": 15,
+      "name": "Virgil van Dijk",
+      "num": 4,
       "team": "A",
       "result": "saved"
      },
      {
-      "name": "Demetrio Albertini",
-      "num": 11,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Romário",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Alberico Evani",
-      "num": 17,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Branco",
-      "num": 6,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Daniele Massaro",
-      "num": 19,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Dunga",
-      "num": 8,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Baggio",
+      "name": "Lionel Messi",
       "num": 10,
       "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Steven Berghuis",
+      "num": 11,
+      "team": "A",
+      "result": "saved"
+     },
+     {
+      "name": "Leandro Paredes",
+      "num": 5,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Teun Koopmeiners",
+      "num": 20,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Gonzalo Montiel",
+      "num": 4,
+      "team": "B",
+      "result": "goal"
+     },
+     {
+      "name": "Wout Weghorst",
+      "num": 19,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Enzo Fernández",
+      "num": 24,
+      "team": "B",
       "result": "over"
+     },
+     {
+      "name": "Luuk de Jong",
+      "num": 9,
+      "team": "A",
+      "result": "goal"
+     },
+     {
+      "name": "Lautaro Martínez",
+      "num": 22,
+      "team": "B",
+      "result": "goal"
      }
     ],
-    "from": 6,
-    "to": 8
+    "from": 9,
+    "to": 10
    }
   },
   {
-   "text": "Italien muss treffen. Roberto Baggio tritt an … läuft an …",
-   "spoken": null,
+   "text": "Drin! Argentinien gewinnt 4:3 und steht im Halbfinale.",
+   "spoken": "Drin! Argentinien gewinnt vier zu drei und steht im Halbfinale.",
    "scene": {
-    "type": "fans",
+    "type": "trophy",
     "team": "B",
-    "mood": "sing",
-    "banner": "FORZA ITALIA",
-    "cue_word": "Baggio"
+    "title": "HALBFINALE",
+    "sub": "Sieg im Elfmeterschießen"
    }
   },
   {
-   "text": "Drüber! Baggio jagt den Ball über die Latte – Brasilien ist zum vierten Mal Weltmeister!",
-   "spoken": null,
-   "scene": {
-    "type": "shootout",
-    "kicks": [
-     {
-      "name": "Franco Baresi",
-      "num": 6,
-      "team": "B",
-      "result": "over"
-     },
-     {
-      "name": "Márcio Santos",
-      "num": 15,
-      "team": "A",
-      "result": "saved"
-     },
-     {
-      "name": "Demetrio Albertini",
-      "num": 11,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Romário",
-      "num": 11,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Alberico Evani",
-      "num": 17,
-      "team": "B",
-      "result": "goal"
-     },
-     {
-      "name": "Branco",
-      "num": 6,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Daniele Massaro",
-      "num": 19,
-      "team": "B",
-      "result": "saved"
-     },
-     {
-      "name": "Dunga",
-      "num": 8,
-      "team": "A",
-      "result": "goal"
-     },
-     {
-      "name": "Roberto Baggio",
-      "num": 10,
-      "team": "B",
-      "result": "over"
-     }
-    ],
-    "from": 8,
-    "to": 9
-   }
-  },
-  {
-   "text": "Hättest du an Baggios Stelle geschossen? Schreib's in die Kommentare!",
-   "spoken": null,
+   "text": "Wer war dein Held: Weghorst oder Martínez? Schreib's in die Kommentare!",
+   "spoken": "Wer war dein Held: Weghorst oder Martines? Schreib's in die Kommentare!",
    "scene": {
     "type": "outro",
-    "line1": "WM 1994",
-    "line2": "BRASILIEN",
-    "question": "Hättest du geschossen?"
+    "line1": "WEGHORST",
+    "line2": "ODER MARTÍNEZ?",
+    "question": "Wer war dein Held?"
    }
   }
  ],
@@ -491,231 +812,258 @@
   {
    "seg": [
     "title",
-    1,
-    7
+    1
    ],
-   "claim": "0:0 nach 120 Minuten, erstes WM-Finale per Elfmeterschießen",
-   "quote": "It is to date the only World Cup final to be scoreless after 120 minutes, and the first to be decided by a penalty shoot-out.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    "title",
-    "caption",
-    11
-   ],
-   "claim": "Baggio verschießt den entscheidenden Elfmeter",
-   "quote": "Silver Ball winner Roberto Baggio missed the decisive penalty for Italy.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "17. Juli 1994, Rose Bowl Pasadena",
-   "quote": "took place at the Rose Bowl in Pasadena, California, United States, on July 17, 1994.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Je drei Titel, Brasilien 1958/1962/1970, Italien 1934/1938/1982",
-   "quote": "Brazil had won the title three times before—in 1958, 1962, and 1970—while Italy had also recorded three wins in the 1934, 1938, and 1982 tournaments.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Es geht um den vierten Titel",
-   "quote": "The winner would therefore be the first nation to record a fourth World Cup win.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "Massaro allein vor Taffarel, Schuss direkt auf den Torwart",
-   "quote": "Italy then had one of its best chances of the game when Daniele Massaro beat two defenders and was one-on-one with Taffarel, but his shot was directed straight at the Brazilian goalkeeper.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    4,
-    5,
-    6,
-    7,
-    9
-   ],
-   "claim": "Rückennummern Taffarel 1, Romário 11, Dunga 8, Márcio Santos 15",
-   "quote": "|GK ||'''1''' ||[[Cláudio Taffarel]]",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    4,
-    9
-   ],
-   "claim": "Massaro Nr. 19, Pagliuca Nr. 1",
-   "quote": "|CF ||'''19'''||[[Daniele Massaro]]",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Mauro Silva Distanzschuss an den Pfosten, zweite Halbzeit",
-   "quote": "Silva attempted a top-spin shot from distance which bounced off the goalpost, after which Mazinho also had a chance but Pagliuca was able to stop the ball.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Mauro Silva Nr. 5",
-   "quote": "|CM ||'''5''' ||[[Mauro Silva]]",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Verlängerung: Cafu findet Romário im Fünfmeterraum, Romário schießt am Pfosten vorbei",
-   "quote": "In the second half of extra time, Romário missed a golden chance to hand Brazil the trophy, as Cafu had found him inside the six yard box.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Ganzes Tor vor sich, Schuss am Pfosten vorbei",
-   "quote": "and the entire goal to aim at, the off balance Romário put his shot wide of the post.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "Cafu Nr. 14",
-   "quote": "|DF ||'''14'''||[[Cafu]] || {{yel|87}} || {{subon|21}}",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    7
-   ],
-   "claim": "Baresi schießt über das Tor",
-   "quote": "Italian captain Baresi took the first penalty and blazed his penalty over the bar.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    7
-   ],
-   "claim": "Pagliuca hält gegen Márcio Santos",
-   "quote": "Brazilian center-back Márcio Santos went next, but Pagliuca saved the Brazilian defender's effort low to his right.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Albertini, Romário treffen",
-   "quote": "Demetrio Albertini went next for Italy, scoring his penalty into the top corner. Romário was next for Brazil, and he scored his penalty",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Evani und Branco treffen, 2:2",
-   "quote": "{{Straftor}} 2:2 Branco",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1994/Finalrunde"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Evani trifft",
-   "quote": "Alberico Evani went third for Italy, he scored, putting his penalty high and in the middle, as Taffarel dove to the right.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Taffarel hält gegen Massaro",
-   "quote": "{{Straffehl}} Taffarel hält gegen Massaro",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1994/Finalrunde"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Kapitän Dunga trifft zum 3:2",
-   "quote": "Brazilian captain Dunga was next, and he comfortably placed his shot into the bottom left corner, making it game point.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "3:2 Dunga",
-   "quote": "{{Straftor}} 3:2 Dunga",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1994/Finalrunde"
-  },
-  {
-   "seg": [
-    10
-   ],
-   "claim": "Italien muss treffen, Baggio tritt an",
-   "quote": "With Italy needing to score to keep its dreams alive, talisman Roberto Baggio stepped up to take the penalty.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Baggio schießt über die Latte, Brasiliens vierter Titel",
-   "quote": "Baggio blazed his penalty over the bar, in similar fashion to Baresi, and giving Brazil their fourth title.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+   "claim": "18 Gelbe Karten, WM-Rekord",
+   "quote": "Spanish referee Antonio Mateu Lahoz issued a FIFA World Cup record 18 yellow cards and one red card",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
   },
   {
    "seg": [
     "caption"
    ],
-   "claim": "Erstes Mal per Elfmeterschießen entschieden",
-   "quote": "This was the first time the World Cup was decided on penalties.",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+   "claim": "18 Gelbe Karten = WM-Rekord",
+   "quote": "Mit 18 gelben Karten stellte die Partie einen neuen WM-Rekord auf",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Finalrunde"
+  },
+  {
+   "seg": [
+    "title",
+    1,
+    "caption",
+    10,
+    11
+   ],
+   "claim": "Endstand 2:2 n. V., Argentinien gewinnt 4:3 i. E.",
+   "quote": "the sides could ultimately not be separated and thus entered a penalty shoot-out",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    1
+   ],
+   "claim": "Spitzname Schlacht von Lusail",
+   "quote": "The Battle of Lusail (Arabic: معركة لوسيل, Spanish: Batalla de Lusail, Dutch: De slag van Lusail) is the nickname of a football match",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "9. Dezember 2022, Viertelfinale, Lusail Stadium",
+   "quote": "played in the quarter-finals of the 2022 FIFA World Cup between the Netherlands and Argentina at the Lusail Stadium in Lusail, Qatar on 9 December 2022.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Molina nach 35 Minuten, Pass von Messi, flach an Noppert vorbei",
+   "quote": "opened the score for Argentina after 35 minutes, when he received a through ball in traffic from [[Lionel Messi]] and flicked it low past advancing goalkeeper [[Andries Noppert]]",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    3,
+    4,
+    7
+   ],
+   "claim": "Rückennummern Messi 10, Molina 26, Noppert 23",
+   "quote": "|CF ||'''10'''||[[Lionel Messi]] ([[Captain (association football)|c]]) || {{yel|90+10}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Molina Nr. 26, Noppert Nr. 23",
+   "quote": "|RWB||'''26'''||[[Nahuel Molina]] || || {{suboff|106}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "73. Minute, Acuña gefoult im Strafraum, Messi verwandelt Elfmeter",
+   "quote": "In the 73rd minute, after [[Marcos Acuña]] had been fouled in the penalty area by [[Denzel Dumfries]], Messi scored the resulting penalty to the right of the net",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Weghorst eingewechselt, Kopfball nach Flanke von Berghuis, 83. Minute",
+   "quote": "[[Wout Weghorst]] pulled a goal back just five minutes later, converting a downward header via a cross on the right from [[Steven Berghuis]].",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    5,
+    6
+   ],
+   "claim": "Torminuten Weghorst 83. und 90.+11",
+   "quote": "{{Tor}} 1:2 Weghorst (83.)<br />{{Tor}} 2:2 Weghorst (90.+11')",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Finalrunde"
+  },
+  {
+   "seg": [
+    5,
+    6,
+    8,
+    9
+   ],
+   "claim": "Rückennummern Weghorst 19, Berghuis 11, Koopmeiners 20",
+   "quote": "|MF ||'''11'''||[[Steven Berghuis]] || {{yel|88}} || {{subon|46}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    6,
+    9
+   ],
+   "claim": "Koopmeiners Nr. 20, Weghorst Nr. 19",
+   "quote": "|MF ||'''20'''||[[Teun Koopmeiners]] || || {{subon|46}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Ausgleich in der Nachspielzeit, Freistoß an der Strafraumkante, Koopmeiners spielt direkt zu Weghorst in der Mauer",
+   "quote": "a late Dutch free kick on the edge of Argentina's penalty area was played by [[Teun Koopmeiners]] directly to Weghorst as he stood in a decoy wall",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "Koopmeiners schießt nicht, sondern passt",
+   "quote": "Rather than shooting the ball above or around the Argentine wall, Dutch midfielder Teun Koopmeiners kicked a delicate pass to Weghorst",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    7,
+    8
+   ],
+   "claim": "E. Martínez hält gegen Van Dijk und Berghuis, Argentinien führt 2:0",
+   "quote": "saved both of the Netherlands' first two attempts from [[Virgil van Dijk]] and Berghuis, as Argentina scored twice to earn a 2–0 advantage",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
   },
   {
    "seg": [
     7
    ],
-   "claim": "Elfmeter-Rückennummern Baresi 6, Albertini 11, Evani 17, R. Baggio 10, Branco 6",
-   "quote": "|CB ||'''6''' ||[[Franco Baresi]] ([[Captain (association football)|c]])",
-   "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+   "claim": "Reihenfolge: Van Dijk zuerst, dann Messi trifft",
+   "quote": "Netherlands captain Van Dijk took their first penalty. His shot to the left was blocked by an athletic save from Argentina goalkeeper Emiliano Martínez.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Paredes trifft zum 2:0",
+   "quote": "Paredes would then score to give Argentina a 2–0 advantage after two turns each.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "claim": "Rückennummern Elfmeterschützen ARG: E. Martínez 23, Paredes 5, Montiel 4, Fernández 24, Lautaro 22",
+   "quote": "|MF ||'''5''' ||[[Leandro Paredes]] || {{yel|89}} || {{subon|67}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    7,
+    8
+   ],
+   "claim": "Van Dijk Nr. 4, Emiliano Martínez Nr. 23",
+   "quote": "|CB ||'''4''' ||[[Virgil van Dijk]] ([[Captain (association football)|c]])",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Koopmeiners, Montiel, Weghorst treffen; Fernández verschießt; De Jong 3:3",
+   "quote": "{{Straftor}} 1:2 Koopmeiners<br /><br />{{Straftor}} 2:3 Weghorst<br /><br />{{Straftor}} 3:3 Luuk de Jong",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Finalrunde"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Montiel trifft, Fernández verschießt",
+   "quote": "{{Straftor}} 1:3 Montiel<br /><br />{{Straffehl}} Fernández schießt links neben das Tor",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022/Finalrunde"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Fernández hatte den Matchball (Chance aufs Halbfinale)",
+   "quote": "Fernández was then given a chance to take Argentina to the semi-finals, but his penalty went wide to the left",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "De Jong Nr. 9",
+   "quote": "|FW ||'''9''' ||[[Luuk de Jong]] || || {{subon|64}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  },
+  {
+   "seg": [
+    10,
+    11
+   ],
+   "claim": "Lautaro Martínez trifft zum 4:3, Argentinien im Halbfinale",
+   "quote": "[[Lautaro Martínez]] scored Argentina's subsequent spot kick to end the shoot-out 4–3 in their favour and progress to the semi-finals.",
+   "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Lautaro Nr. 22",
+   "quote": "|FW ||'''22'''||[[Lautaro Martínez]] || || {{subon|82}}",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lusail"
+  }
+ ],
+ "crosscheck": [
+  {
+   "claim": "Endstand 2:2 n. V., 3:4 i. E.",
+   "url": "https://www.skysports.com/football/news/12098/12762817/world-cup-2022-netherlands-2-2-argentina-aet-3-4-on-pens-argentina-survive-dutch-rally-to-win-after-shootout-and-set-up-croatia-semi",
+   "found": "Sky Sports: Netherlands 2-2 Argentina nach Verlängerung, 3-4 im Elfmeterschießen"
+  },
+  {
+   "claim": "Torschützen und Minuten: Molina 35., Messi 73. (Elfmeter), Weghorst 83. und 90.+11",
+   "url": "https://www.skysports.com/football/news/12098/12762817/world-cup-2022-netherlands-2-2-argentina-aet-3-4-on-pens-argentina-survive-dutch-rally-to-win-after-shootout-and-set-up-croatia-semi",
+   "found": "Sky Sports listet Molina 35, Messi 73 (Elfmeter), Weghorst 83 (Kopfball) und 90+11 (Ausgleich)"
+  },
+  {
+   "claim": "Alle Elfmeterschützen: NED Van Dijk (gehalten), Berghuis (gehalten), Koopmeiners, Weghorst, L. de Jong (alle drin); ARG Messi, Paredes, Montiel (drin), Fernández (verschossen), Lautaro Martínez (drin)",
+   "url": "https://www.cbssports.com/soccer/news/world-cup-score-argentina-survive-two-goal-dutch-comeback-advance-to-semifinals-after-shootout/live",
+   "found": "CBS-Liveblog: Martínez hält gegen Van Dijk und Berghuis; Paredes, Koopmeiners, Montiel, Weghorst, De Jong treffen; Fernández verschießt; Lautaro Martínez trifft zum 4:3. Bilanz ARG ✅✅✅X✅, NED XX✅✅✅. (Art des Fehlschusses dort 'Pfosten', bei RTÉ 'wide' – daher im Skript nur 'verschießt'.)"
+  },
+  {
+   "claim": "Elfmeterschießen-Details Van Dijk/Berghuis gehalten, Fernández vorbei, Lautaro entscheidet",
+   "url": "https://www.rte.ie/sport/world-cup-2022/2022/1209/1340897-argentina-survive-dutch-comeback-to-win-on-penalties",
+   "found": "RTÉ: Martínez hält gegen Van Dijk und Berghuis, Messi trifft, Fernández schießt vorbei, De Jong trifft, Lautaro Martínez zum 4:3"
+  },
+  {
+   "claim": "18 Gelbe Karten, WM-Rekord",
+   "url": "https://global.espn.com/football/story/_/id/37634744/netherlands-vs-argentina-world-cup-quarterfinal-sees-record-18-yellow-cards",
+   "found": "ESPN-Schlagzeile: Viertelfinale Niederlande–Argentinien mit Rekord von 18 Gelben Karten"
   }
  ],
  "no_facts": [],
- "crosscheck": [
-  {
-   "claim": "Endstand 0:0 n. V., 3:2 i. E. für Brasilien, Rose Bowl, 94.194 Zuschauer",
-   "url": "https://www.11v11.com/matches/brazil-v-italy-17-july-1994-245173/",
-   "found": "11v11: Brasilien – Italien 0:0 nach Verlängerung, 3:2 im Elfmeterschießen, Rose Bowl Pasadena, 94.194 Zuschauer."
-  },
-  {
-   "claim": "Alle Elfmeterschützen",
-   "url": "https://www.11v11.com/matches/brazil-v-italy-17-july-1994-245173/",
-   "found": "11v11: Italien Baresi (verschossen), Albertini (Tor), Evani (Tor), Massaro (verschossen), R. Baggio (verschossen); Brasilien Márcio Santos (verschossen), Romário, Branco, Dunga (alle Tor)."
-  },
-  {
-   "claim": "Erstes Elfmeterschießen in einem WM-Finale, Baggio über die Latte",
-   "url": "https://www.guinnessworldrecords.com/world-records/484514-first-penalty-shoot-out-in-a-fifa-world-cup-final",
-   "found": "Guinness: erstes Elfmeterschießen eines WM-Finales, 17.7.1994 Rose Bowl, 0:0, Brasilien gewinnt 3:2; Fehlschützen Baresi, Massaro, Baggio. ESPN (id 23439690): Baggio schoss über die Latte."
-  }
- ],
  "script_by": "claude",
- "slot_key": "2026-12-28_1900"
+ "slot_key": "2026-12-29_1200"
 }

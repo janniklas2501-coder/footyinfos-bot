@@ -1,86 +1,73 @@
 {
- "topic": "Match: Martin Schindler – Krzysztof Ratajski (round 3)",
- "mode": "drama",
- "title": "Nine-darter at 2-2! Schindler beats Ratajski 4-2 🎯",
- "caption": "Nine darts, one leg, one huge moment 🔥\nAt 2-2 in round 3, Martin Schindler hit a nine-darter and beat Krzysztof Ratajski 4-2.\nComment 1 for Schindler or 2 for Ratajski 👇",
- "hashtags": "#darts #martinschindler #krzysztofratajski #ninedarter #worlddartschampionship",
+ "topic": "Dave Chisnall: Chizzy",
+ "mode": "preview",
+ "title": "Chizzy stunned Phil Taylor at his first PDC Worlds 🎯",
+ "caption": "He knocked out a 15-time world champion 🎯\nAt the 2017 Worlds, Dave Chisnall threw 21 180s against Gary Anderson.\nComment 1 for beating Taylor or 2 for the 21 180s 👇",
+ "hashtags": "#darts #davechisnall #chizzy #philtaylor #pdcworlds",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/Dave_Chisnall"
  ],
  "segments": [
   {
-   "text": "Round 3: Martin Schindler hits a nine-darter!",
-   "spoken": "Round three: Martin Schindler hits a nine-darter!",
+   "text": "Chizzy beat Phil Taylor at his first PDC Worlds!",
+   "spoken": null,
    "scene": {
     "type": "hook",
-    "top": "WORLD CHAMPIONSHIP",
-    "big": "9",
-    "line": "SCHINDLER v RATAJSKI",
-    "reveal_word": "nine-darter"
+    "top": "DAVE CHISNALL",
+    "big": "2012",
+    "line": "BEAT PHIL TAYLOR",
+    "reveal_word": "Taylor"
    }
   },
   {
-   "text": "Schindler hits 164 in set 1, but Ratajski's 139 finish puts him 1-0 up.",
-   "spoken": "Schindler hits one-sixty-four in set one, but Ratajski's one-thirty-nine finish puts him one-nil up.",
-   "scene": {
-    "type": "facts",
-    "title": "SET 1",
-    "items": [
-     {
-      "big": "164",
-      "sub": "Schindler finish",
-      "cue": "Schindler"
-     },
-     {
-      "big": "139",
-      "sub": "Ratajski finish, 1-0",
-      "cue": "finish"
-     }
-    ]
-   }
-  },
-  {
-   "text": "At 2-2, Schindler hits a nine-darter to lead 3-2. The 17th in World Championship history!",
-   "spoken": "At two-all, Schindler hits a nine-darter to lead three sets to two. The seventeenth in World Championship history!",
+   "text": "2012 Worlds, round 2: Chisnall stuns the 15-time champion 4-1.",
+   "spoken": "Twenty twelve Worlds, round two: Chisnall stuns the fifteen-time champion four-one.",
    "scene": {
     "type": "stat",
-    "top": "NINE-DARTER · SET 5",
-    "big": "3-2",
-    "small": "SCHINDLER LEADS"
+    "top": "WORLDS 2012 · RD 2",
+    "big": "4-1",
+    "small": "V 15-TIME CHAMP TAYLOR"
    }
   },
   {
-   "text": "He seals it 4-2 with a 144 checkout, despite Ratajski's 101.96 average.",
-   "spoken": "He seals it four-two with a one-forty-four checkout, despite Ratajski's one-oh-one point nine six average.",
+   "text": "2015: a 114.17 average to beat James Wade 7-1.",
+   "spoken": "Twenty fifteen: a one-fourteen point one seven average to beat James Wade seven-one.",
    "scene": {
-    "type": "duel",
-    "label": "Worlds · Round 3",
-    "p1": {
-     "name": "Martin Schindler",
-     "country": "GER",
-     "avg": "98.98"
-    },
-    "p2": {
-     "name": "Krzysztof Ratajski",
-     "country": "POL",
-     "avg": "101.96"
-    },
-    "score": "4:2",
-    "winner": "1",
-    "decider": false,
-    "result_word": "seals"
+    "type": "stat",
+    "top": "PREMIER LEAGUE 2015",
+    "big": "114.17",
+    "small": "AVERAGE V JAMES WADE"
    }
   },
   {
-   "text": "Who played better: Schindler or Ratajski? Comment 1 or 2!",
-   "spoken": "Who played better: Schindler or Ratajski? Comment one or two!",
+   "text": "2017 Worlds quarter-final: 21 180s against Anderson, joint highest ever in a PDC match. Still lost 5-3.",
+   "spoken": "Twenty seventeen Worlds quarter-final: twenty-one one-eighties against Anderson, joint highest ever in a PDC match. Still lost five-three.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLDS 2017 · QF",
+    "big": "21",
+    "small": "180s V GARY ANDERSON"
+   }
+  },
+  {
+   "text": "Best PDC Worlds run: the 2021 semi-finals.",
+   "spoken": "Best PDC Worlds run: the twenty twenty-one semi-finals.",
+   "scene": {
+    "type": "stat",
+    "top": "BEST PDC WORLDS RUN",
+    "big": "2021",
+    "small": "SEMI-FINAL V ANDERSON"
+   }
+  },
+  {
+   "text": "Bigger moment: beating Taylor or 21 180s? Comment 1 or 2!",
+   "spoken": "Bigger moment: beating Taylor, or twenty-one one-eighties? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Who played better?",
+    "question": "Bigger Chizzy moment?",
     "options": [
-     "Schindler",
-     "Ratajski"
+     "Beating Taylor",
+     "21 x 180s"
     ]
    }
   }
@@ -89,97 +76,108 @@
   {
    "seg": [
     1,
+    "title"
+   ],
+   "claim": "Dave Chisnall is nicknamed Chizzy",
+   "quote": "Nicknamed \"Chizzy\", he began his career in the British Darts Organisation (BDO)",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": [
+    1,
+    2,
+    "title"
+   ],
+   "claim": "The 2012 edition was his first PDC World Championship",
+   "quote": "Chisnall defeated Mark Dudbridge 3–0 to make the perfect start to his first PDC World Championship at the 2012 edition.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": [
+    1,
+    2,
+    "title",
+    "caption"
+   ],
+   "claim": "He beat 15-time World Champion Phil Taylor 4-1 in the second round",
+   "quote": "He played 15-time World Champion Phil Taylor in the second round and produced a stunning performance to win 4–1",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": 3,
+   "claim": "2015 Premier League: 114.17 average in a 7-1 win over James Wade",
+   "quote": "He then went on to smash his own personal record by defeating James Wade 7–1 with an average of 114.17 in week 10.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": 3,
+   "claim": "This was in the 2015 Premier League",
+   "quote": "In successive Premier League weeks, Chisnall averaged 107.01 in beating Kim Huybrechts 7–4",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": [
     4,
-    "title",
+    6,
     "caption"
    ],
-   "claim": "Third-round match: Schindler beat Ratajski 4–2; averages 98.98 vs 101.96",
-   "quote": "|{{DEU|#}} '''[[Martin Schindler]]''' {{3DartAvg|98,98}}\n|'''4''':2\n|{{POL|#}} [[Krzysztof Ratajski]] {{3DartAvg|101,96}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2017 Worlds quarter-final v Anderson: 21 180s, joint highest ever in a PDC match",
+   "quote": "Chisnall threw 21 180s, the joint highest ever in a PDC match and 33 were hit in total, one short of the record.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
   },
   {
    "seg": [
-    1,
+    4,
     "caption"
    ],
-   "claim": "Match was in round 3",
-   "quote": "|100\n|3\n|{{DEU|#}} '''[[Martin Schindler]]'''",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "It was the 2017 quarter-final against Gary Anderson, who won 5-3",
+   "quote": "reach the quarter-finals of a PDC World Championship for the first time, where he faced reigning two-time champion Gary Anderson.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": 4,
+   "claim": "Anderson won 5-3",
+   "quote": "2017: Quarter-finals (lost to Gary Anderson 3–5)",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  },
+  {
+   "seg": 5,
+   "claim": "Best PDC World Championship performance: 2021 semi-finals",
+   "quote": "with his best performance at the PDC World Championship being reaching the semi-finals at the 2021 edition.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
   },
   {
    "seg": [
-    1,
-    3,
-    "title",
-    "caption"
+    5
    ],
-   "claim": "Schindler hit a nine-darter during his third-round win over Ratajski",
-   "quote": "hit a [[nine-dart finish]] during his third-round win over [[Krzysztof Ratajski]].",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    2
-   ],
-   "claim": "Schindler hit 164 in the opening set, Ratajski 139 to lead 1–0",
-   "quote": "Martin Schindler hit a 164 finish in the opening set of his match with Krzysztof Ratajski, but Ratajski hit a 139 finish to go 1–0 ahead.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    3,
-    "title",
-    "caption"
-   ],
-   "claim": "At 2–2 the nine-darter gave Schindler a 3–2 lead (set 5)",
-   "quote": "With the pair level at 2–2, Schindler hit a nine-dart finish to take a 3–2 lead.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "Set scores 2:3, 3:2, 1:3, 3:0, 3:2, 3:2 (2–2 after four sets, nine-darter set = set 5)",
-   "quote": "|{{POL|#}} [[Krzysztof Ratajski]] {{3DartAvg|101,96}}\n|2:3\n|3:2\n|1:3\n|3:0\n|3:2\n|3:2",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
-  },
-  {
-   "seg": [
-    3
-   ],
-   "claim": "It was the 17th nine-darter in World Championship history",
-   "quote": "It was the first nine-darter at Alexandra Palace in two years and the 17th in tournament history.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "seg": [
-    4
-   ],
-   "claim": "He completed the 4–2 win with a 144 checkout",
-   "quote": "He then completed a 4–2 victory with a 144 checkout.",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "Lost the 2021 semi-final to Gary Anderson",
+   "quote": "Chisnall reached the semi-finals of the 2021 World Championship, his first semi-final appearance at the WDC. He was again defeated by Gary Anderson though, this time 3–6.",
+   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
   }
  ],
- "no_facts": [
-  5
- ],
+ "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Schindler beat Ratajski 4–2 in the third round",
-   "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
-   "found": "Sportschau: Schindler gewinnt die Drittrundenpartie 4:2 gegen Ratajski"
+   "claim": "Chisnall beat Taylor 4-1 in the second round of the 2012 Worlds (played Dec 2011)",
+   "url": "https://www.skysports.com/darts/news/15623/7398569/chisnall-takes-down-taylor",
+   "found": "Sky Sports, 28.12.2011: Taylor verliert in Runde 2 der WM 4-1 gegen Chisnall, der damit auf Andy Hamilton in Runde 3 trifft"
   },
   {
-   "claim": "Third round, Schindler into the last 16",
-   "url": "https://www.t-online.de/sport/mehr-sport/darts/id_101594020/darts-wm-schindler-steht-dank-historischen-neun-darter-im-achtelfinale.html",
-   "found": "t-online: 4:2 gegen Ratajski in Runde 3, Schindler lag 0:1 und 1:2 zurück, Neun-Darter im fünften Satz"
+   "claim": "2017 quarter-final: Chisnall hit 21 180s (equalled record), Anderson won 5-3",
+   "url": "https://globaldarts.de/globalDartsEN/turniere/Turniere2017/pdcwm17/pdcwm13.html",
+   "found": "PDC-Bericht (Spiegel): Chisnall egalisiert mit 21 Maximums den Rekord, 33 insgesamt, Anderson gewinnt 5-3; Daily Mail (pressreader) bestätigt 21 und 5-3"
   },
   {
-   "claim": "Nine-darter in set 5, the 17th in World Championship history; 164 finish",
-   "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/mit-neundarter-schindler-stuermt-ins-achtelfinale",
-   "found": "Sport1: perfektes 501er-Leg im fünften Satz, 17. Neundarter der WM-Geschichte (PDC), 164er-Finish über das Bullseye"
+   "claim": "114.17 average in 7-1 win over James Wade, Premier League 2015",
+   "url": "https://globaldarts.de/globalDartsEN/Turniere/Turniere2015/Premier15/premier10.html",
+   "found": "PDC-Bericht Premier League Woche 10 Sheffield 2015: Chisnall 7-1 gegen Wade mit 114.17 Average"
+  },
+  {
+   "claim": "Anderson beat Chisnall 6-3 in the 2021 semi-final",
+   "url": "https://www.rte.ie/sport/darts/2021/0102/1187395-anderson-into-fifth-pdc-final-where-gerwyn-price-awaits",
+   "found": "RTÉ: Anderson schlägt Chisnall 6-3 und zieht ins Finale ein"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-29_1100"
+ "slot_key": "2026-12-29_1800"
 }

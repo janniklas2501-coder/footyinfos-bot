@@ -42,8 +42,8 @@
    }
   },
   {
-   "text": "9. Dezember 2022 in Lusail: Niederlande gegen Argentinien.",
-   "spoken": "Neunter Dezember zweitausendzweiundzwanzig in Lusail: Niederlande gegen Argentinien.",
+   "text": "9. Dezember 2022, Lusail: Niederlande gegen Argentinien.",
+   "spoken": "Neunter Dezember zweitausendzweiundzwanzig, Lusail: Niederlande gegen Argentinien.",
    "scene": {
     "type": "matchup",
     "competition": "WM 2022 – Viertelfinale",
@@ -52,8 +52,8 @@
    }
   },
   {
-   "text": "35. Minute: Messi steckt durch, Molina spitzelt ihn an Noppert vorbei. 1:0 für Argentinien!",
-   "spoken": "Fünfunddreißigste Minute: Messi steckt durch, Molina spitzelt ihn an Noppert vorbei. Eins zu null für Argentinien!",
+   "text": "35. Minute: Messi steckt durch, Molina trifft – 1:0 für Argentinien!",
+   "spoken": "Fünfunddreißigste Minute: Messi steckt durch, Molina trifft – eins zu null für Argentinien!",
    "scene": {
     "type": "goal_replay",
     "pattern": "counter",
@@ -72,7 +72,7 @@
     "minute": "35'",
     "score_before": "0 : 0",
     "score_after": "0 : 1",
-    "goal_word": "vorbei",
+    "goal_word": "trifft",
     "goal_text": "TOR!",
     "play": {
      "actors": [
@@ -417,8 +417,8 @@
    }
   },
   {
-   "text": "Dann, tief in der Nachspielzeit: Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. 2:2!",
-   "spoken": "Dann, tief in der Nachspielzeit: Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. Zwei zu zwei!",
+   "text": "In der Nachspielzeit: Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. 2:2!",
+   "spoken": "In der Nachspielzeit: Freistoß. Koopmeiners schießt nicht – er passt zu Weghorst in der Mauer. Zwei zu zwei!",
    "scene": {
     "type": "goal_replay",
     "pattern": "tap_in",
@@ -685,8 +685,8 @@
    }
   },
   {
-   "text": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Enzo Fernández den Matchball! Luuk de Jong: 3:3.",
-   "spoken": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Enzo Fernandes den Matchball! Lük de Jong: drei zu drei.",
+   "text": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Fernández den Matchball! Luuk de Jong: 3:3.",
+   "spoken": "Koopmeiners, Montiel, Weghorst treffen. Dann verschießt Fernandes den Matchball! Lük de Jong: drei zu drei.",
    "scene": {
     "type": "facts",
     "title": "ELFMETER",
@@ -786,8 +786,8 @@
    }
   },
   {
-   "text": "Wer war dein Held: Weghorst oder Martínez? Schreib's in die Kommentare!",
-   "spoken": "Wer war dein Held: Weghorst oder Martines? Schreib's in die Kommentare!",
+   "text": "Dein Held: Weghorst oder Martínez? Schreib's in die Kommentare!",
+   "spoken": "Dein Held: Weghorst oder Martines? Schreib's in die Kommentare!",
    "scene": {
     "type": "outro",
     "line1": "WEGHORST",

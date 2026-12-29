@@ -1,11 +1,11 @@
-Länge: 32.0 s
+Länge: 33.7 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 11 majors. Never a world title. | Eleven majors. Never a world title.
-2. First major: the 2007 World Matchplay, 18-7 over Terry Jenkins in the final. | First major: the two thousand seven World Matchplay, eighteen-seven over Terry Jenkins in the final.
-3. 2014 Masters final: 9-2 down to Mervyn King. King missed eight match darts. Wade won 11-10! | Twenty fourteen Masters final: nine-two down to Mervyn King. King missed eight match darts. Wade won eleven-ten!
-4. 2012 Worlds semi: 5-1 up on Adrian Lewis. Missed double 18 for the match. Lewis won 6-5. | Twenty twelve Worlds semi: five-one up on Adrian Lewis. Missed double eighteen for the match. Lewis won six-five.
-5. Best moment: 2007 Matchplay or 2014 Masters? Comment 1 or 2! | Best moment: two thousand seven Matchplay or twenty fourteen Masters? Comment one or two!
+1. Round 3: Martin Schindler hits a nine-darter! | Round three: Martin Schindler hits a nine-darter!
+2. Schindler hits 164 in set 1, but Ratajski's 139 finish puts him 1-0 up. | Schindler hits one-sixty-four in set one, but Ratajski's one-thirty-nine finish puts him one-nil up.
+3. At 2-2, Schindler hits a nine-darter to lead 3-2. The 17th in World Championship history! | At two-all, Schindler hits a nine-darter to lead three sets to two. The seventeenth in World Championship history!
+4. He seals it 4-2 with a 144 checkout, despite Ratajski's 101.96 average. | He seals it four-two with a one-forty-four checkout, despite Ratajski's one-oh-one point nine six average.
+5. Who played better: Schindler or Ratajski? Comment 1 or 2! | Who played better: Schindler or Ratajski? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-11 majors, never a world title. First major, the 2007 world match play. 18 -7 over Terry Jenkins in the final. 2014 Masters final, 9 -2 down, a Mervyn King. King missed 8 match darts. Wade won, 11 -10. 2012 World Semi, 5 -1 up on Adrian Lewis. Missed double 18 for the match, Lewis won 6 -5. Best moment, 2007 match play or 2014 Masters. Comment 1 or 2.
+Round 3! Martin Schindler hits a 9 data! Schindler hits 164 in set 1, but Ratajski's 1 -39 finish puts him 1 -0 up. At 2 all, Schindler hits a 9 data to lead 3 sets to 2, the 17th in world championship history. He seals it 4 -2 with a 1 -44 checkout despite Ratajski's 101 .96 average. Who played better? Schindler or Ratajski? Comment 1 or 2.

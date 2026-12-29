@@ -1,0 +1,600 @@
+{
+ "topic": "Premier League 1996: FC Liverpool – Newcastle United 4:3",
+ "title": "7 Tore, Siegtor in der Nachspielzeit: Liverpool – Newcastle 4:3 (1996) ⚽🔥",
+ "caption": "Oft genannt als bestes Premier-League-Spiel aller Zeiten 🔥\nLiverpool kam auf 29 Schüsse, Newcastle auf 12.\nWelches PL-Spiel war für dich noch spektakulärer?",
+ "hashtags": "#liverpool #newcastle #premierleague #collymore #fowler #lfc",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29",
+  "https://www.lfchistory.net/SeasonArchive/Game/2061"
+ ],
+ "teams": {
+  "A": {
+   "short": "LIV",
+   "name": "Liverpool",
+   "color": "#C80815",
+   "color2": null,
+   "shorts": "#C80815",
+   "socks": "#C80815",
+   "keeper": null
+  },
+  "B": {
+   "short": "NEW",
+   "name": "Newcastle United",
+   "color": "#FFFFFF",
+   "color2": "#000000",
+   "shorts": "#000000",
+   "socks": "#000000",
+   "keeper": null
+  }
+ },
+ "segments": [
+  {
+   "text": "7 Tore, Siegtreffer in der Nachspielzeit – das Spiel des Jahrzehnts!",
+   "spoken": "Sieben Tore, Siegtreffer in der Nachspielzeit – das Spiel des Jahrzehnts!",
+   "scene": {
+    "type": "hook",
+    "label": "PREMIER LEAGUE 1996",
+    "big": "4 : 3",
+    "line": "Match of the Decade",
+    "reveal_word": "Jahrzehnts",
+    "icon": null
+   }
+  },
+  {
+   "text": "3. April 1996, Anfield: Liverpool empfängt Newcastle. Beide können noch Meister werden.",
+   "spoken": "Dritter April neunzehnhundertsechsundneunzig, Anfield: Liverpool empfängt Newcastle. Beide können noch Meister werden.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Premier League 1995/96",
+    "headline": "Anfield 1996",
+    "place": "Anfield"
+   }
+  },
+  {
+   "text": "Newcastle führte fast die ganze Saison – jetzt ist aber Manchester United vorn.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "PLATZ 1 WEG",
+    "small": "Man United zieht vorbei"
+   }
+  },
+  {
+   "text": "2. Minute: Fowler köpft nach Collymores Flanke. Ferdinand gleicht in der 10. aus, Ginola trifft in der 14. – Newcastle führt!",
+   "spoken": "Zweite Minute: Fowler köpft nach Kollimors Flanke. Ferdinand gleicht in der zehnten aus, Ginola trifft in der vierzehnten – Newcastle führt!",
+   "scene": {
+    "type": "facts",
+    "title": "ERSTE HALBZEIT",
+    "items": [
+     {
+      "big": "2' FOWLER",
+      "sub": "Kopfball nach Collymore-Flanke",
+      "cue": "Fowler"
+     },
+     {
+      "big": "10' FERDINAND",
+      "sub": "Ausgleich für Newcastle",
+      "cue": "Ferdinand"
+     },
+     {
+      "big": "14' GINOLA",
+      "sub": "Newcastle führt",
+      "cue": "Ginola"
+     }
+    ]
+   }
+  },
+  {
+   "text": "55. Minute: McManaman bedient Fowler, sein zweites Tor. In der 57. trifft Asprilla mit dem Außenrist – Newcastle wieder vorn!",
+   "spoken": "Fünfundfünfzigste Minute: Mäcmänaman bedient Fowler, sein zweites Tor. In der siebenundfünfzigsten trifft Asprilla mit dem Außenrist – Newcastle wieder vorn!",
+   "scene": {
+    "type": "facts",
+    "title": "ZWEITE HALBZEIT",
+    "items": [
+     {
+      "big": "55' FOWLER",
+      "sub": "Vorlage McManaman",
+      "cue": "Fowler"
+     },
+     {
+      "big": "57' ASPRILLA",
+      "sub": "Außenrist – Newcastle vorn",
+      "cue": "Asprilla"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Liverpool drückt weiter: McAteer flankt, Collymore schießt an Srníček vorbei – Ausgleich!",
+   "spoken": "Liverpool drückt weiter: Mäcäitier flankt, Kollimor schießt an Srnitschek vorbei – Ausgleich!",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "3 : 3",
+    "small": "Collymore gleicht aus"
+   }
+  },
+  {
+   "text": "Alles riecht nach Remis. Doch dann, Nachspielzeit: Der eingewechselte Rush und Barnes spielen Doppelpass um Doppelpass.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "90+2'",
+    "small": "Nachspielzeit"
+   }
+  },
+  {
+   "text": "Barnes passt nach links zu Collymore – und der trifft ins kurze Eck. 4:3!",
+   "spoken": "Barnes passt nach links zu Kollimor – und der trifft ins kurze Eck. Vier zu drei!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "counter",
+    "team": "A",
+    "side": "left",
+    "key": true,
+    "scorer": {
+     "name": "Stan Collymore",
+     "num": 8
+    },
+    "assist": {
+     "name": "John Barnes",
+     "num": 10
+    },
+    "keeper": "Pavel Srníček",
+    "target": null,
+    "minute": "90+2'",
+    "score_before": "3 : 3",
+    "score_after": "4 : 3",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "rush",
+       "team": "att",
+       "name": "Ian Rush",
+       "num": 9,
+       "role": null,
+       "start": [
+        3,
+        30
+       ],
+       "moves": [
+        [
+         2,
+         25,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "barnes",
+       "team": "att",
+       "name": "John Barnes",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        -4,
+        32
+       ],
+       "moves": [
+        [
+         -3,
+         24,
+         1.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "collymore",
+       "team": "att",
+       "name": "Stan Collymore",
+       "num": 8,
+       "role": "scorer",
+       "start": [
+        -22,
+        24
+       ],
+       "moves": [
+        [
+         -18,
+         15,
+         1.8
+        ]
+       ],
+       "foot": "right",
+       "skin": "medium",
+       "hair": "black"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "role": null,
+       "start": [
+        -12,
+        16
+       ],
+       "moves": [
+        [
+         -14,
+         13,
+         1.8
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "role": null,
+       "start": [
+        2,
+        18
+       ],
+       "moves": [
+        [
+         0,
+         17,
+         1.5
+        ]
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "srnicek",
+       "team": "def",
+       "name": "Pavel Srníček",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "moves": [
+        [
+         -2.5,
+         1.5,
+         2.2
+        ]
+       ],
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "barnes",
+       "at": [
+        -4,
+        32
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "rush",
+       "at": [
+        2,
+        26
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "barnes",
+       "at": [
+        -3,
+        24
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "collymore",
+       "at": [
+        -18,
+        15
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -3.0,
+      "h": 0.4
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Die Kop jubelt, Newcastle-Trainer Kevin Keegan sackt über der Werbebande zusammen.",
+   "spoken": "Die Kop jubelt, Newcastle-Trainer Kevin Kiegan sackt über der Werbebande zusammen.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "THE KOP",
+    "cue_word": "jubelt"
+   }
+  },
+  {
+   "text": "Am Ende wird Newcastle nur Zweiter – 4 Punkte hinter Manchester United.",
+   "spoken": "Am Ende wird Newcastle nur Zweiter – vier Punkte hinter Manchester United.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "PLATZ 2",
+    "small": "4 Pkt. hinter Man United"
+   }
+  },
+  {
+   "text": "2003 wird sie zum Match of the Decade der Premier League gewählt.",
+   "spoken": "Zweitausenddrei wird sie zum Match of the Decade der Premier League gewählt.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "10 SEASONS",
+    "sub": "Match of the Decade"
+   }
+  },
+  {
+   "text": "Bestes Premier-League-Spiel aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "LIVERPOOL",
+    "line2": "NEWCASTLE",
+    "question": "Bestes PL-Spiel ever?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    8
+   ],
+   "claim": "Endstand 4:3 für Liverpool, Siegtor Collymore in der Nachspielzeit",
+   "quote": "Liverpool won the match, scoring four goals to Newcastle's three. The winning goal was scored by striker Stan Collymore in the second minute of stoppage time.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    1,
+    11,
+    "caption"
+   ],
+   "claim": "Match of the Decade 2003 / oft bestes PL-Spiel",
+   "quote": "In 2003, the game was awarded the Match of the Decade award on behalf of the Premier League, which was celebrating its tenth anniversary.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    "caption"
+   ],
+   "claim": "oft als bestes Premier-League-Spiel genannt",
+   "quote": "The match is often cited as the best Premier League game ever played.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    "caption"
+   ],
+   "claim": "Schüsse 29 zu 12",
+   "quote": "!scope=row|Total shots |29 |12",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "3. April 1996, Anfield, beide mit Titelchance",
+   "quote": "On 3 April 1996, Liverpool faced Newcastle United in a Premier League fixture at Anfield, during the 1995–96 season.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "beide konnten noch Meister werden",
+   "quote": "both clubs had lost their previous fixtures but still had a chance of winning the league",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    3
+   ],
+   "claim": "Newcastle fast die ganze Saison Tabellenführer, Führung an Man United verloren",
+   "quote": "surrendering their lead of the league to Manchester United after spending virtually all of the season top of the table",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "2. Minute: Collymore flankt, Fowler köpft",
+   "quote": "Stan Collymore, who received the ball from the left wing by Jamie Redknapp, produced a cross inside the penalty box for Robbie Fowler to head in at the far post",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Torminuten Fowler 2, 55; Collymore 90+2; Ferdinand 10; Ginola 14; Asprilla 57",
+   "quote": "*[[Robbie Fowler|Fowler]] {{goal|2||55}} *[[Stan Collymore|Collymore]] {{goal|67||90+2}} |goals2 = *[[Les Ferdinand|Ferdinand]] {{goal|10}} *[[David Ginola|Ginola]] {{goal|14}} *[[Faustino Asprilla|Asprilla]] {{goal|57}}",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Ferdinand gleicht in der 10. aus, Ginola trifft in der 14.",
+   "quote": "Newcastle striker Les Ferdinand scored the equaliser in the tenth minute and winger David Ginola added a second for Newcastle four minutes later.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "McManaman bereitet Fowlers zweites Tor vor",
+   "quote": "running at the Newcastle defence in their penalty box and picking out a pass to Fowler, who scored his second goal of the match.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Asprilla in der 57. mit dem Außenrist, Newcastle wieder vorn",
+   "quote": "Asprilla, put through by Robert Lee, scored with the outside of his right boot.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Asprilla 57. Minute, Führung Newcastle",
+   "quote": "Fowler scored early in the second half to equalise but Faustino Asprilla restored their goal advantage in the 57th minute.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "McAteer flankt, Collymore schießt an Srníček vorbei zum Ausgleich",
+   "quote": "Liverpool continued to press forward and in the 67th minute levelled the score again; McAteer's curling cross confused the Newcastle defence and reached Collymore, who took a shot past goalkeeper",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Unentschieden zeichnete sich ab; Nachspielzeit Doppelpässe Rush/Barnes",
+   "quote": "As the match looked likely to end in a draw, in stoppage time Rush and John Barnes began to play a series of one-twos towards the Newcastle 18-yard box.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    7
+   ],
+   "claim": "Rush eingewechselt",
+   "quote": "Liverpool defender Rob Jones was swapped for striker Ian Rush",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Barnes passt zu Collymore links, Schuss ins kurze Eck an Srníček vorbei",
+   "quote": "Barnes passed the ball to Collymore who was in space on the left flank; Collymore kicked it inside the near post past Srníček to score his second goal of the game",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummer Collymore 8",
+   "quote": "|CF ||'''8'''||{{flagicon|ENG}} [[Stan Collymore]]",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummer Barnes 10",
+   "quote": "|CM ||'''10'''||{{flagicon|ENG}} [[John Barnes (footballer)|John Barnes]]",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummer Rush 9",
+   "quote": "|FW ||'''9'''||{{flagicon|WAL}} [[Ian Rush]] || || {{subon|85}}",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummer Srníček 1",
+   "quote": "|GK ||'''1'''||{{flagicon|CZE}} [[Pavel Srníček]]",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Jubel auf der Kop, Keegan sackt über der Werbebande zusammen",
+   "quote": "which prompted jubilant scenes on the Kop. In contrast, Keegan slumped over the advertising hoardings in distress.",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Keegan Trainer von Newcastle",
+   "quote": "Newcastle manager Kevin Keegan made one change to the team after their previous match",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "Newcastle Zweiter, 4 Punkte hinter Man United",
+   "quote": "Newcastle finished second in the league that season, four points behind Manchester United",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Wahl durch Publikum und Experten, 10 Seasons Awards",
+   "quote": "As part of the Premier League's \"10 Seasons Awards\" to commemorate the first ten years of the competition",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  },
+  {
+   "seg": [
+    "title"
+   ],
+   "claim": "7 Tore, 4:3, 1996",
+   "quote": "On 3 April 1996, Liverpool faced Newcastle United in a Premier League fixture at Anfield",
+   "source": "https://en.wikipedia.org/wiki/Liverpool_F.C._4%E2%80%933_Newcastle_United_F.C._%281996%29"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Endstand 4:3, 3. April 1996, Anfield",
+   "url": "https://www.lfchistory.net/SeasonArchive/Game/2061",
+   "found": "LFChistory: Liverpool 4-3 Newcastle United, Mittwoch 3. April 1996, Anfield, 40.702 Zuschauer, Halbzeit 1-2."
+  },
+  {
+   "claim": "Torschützen und Minuten: Fowler 2./55., Ferdinand 10., Ginola 14., Asprilla 57., Collymore Ausgleich + Siegtor in der Nachspielzeit",
+   "url": "https://www.lfchistory.net/SeasonArchive/Game/2061",
+   "found": "LFChistory: Fowler 2' und 55', Ferdinand 10', Ginola 14', Asprilla 57', Collymore 67' und Siegtor (als 90' geführt). Collymores Ausgleichsminute ist strittig (Sporting Life/Sky: 68.) – deshalb im Video ohne Minute."
+  },
+  {
+   "claim": "Fowler nach 2 Min., Ginola 14., Fowler 55., Siegtor Collymore in der Nachspielzeit",
+   "url": "https://www.sportinglife.com/football/news/on-this-day-collymore-closing-in/178878",
+   "found": "Sporting Life: Fowler nach zwei Minuten, Ferdinand acht Minuten später, Ginola 14. Minute, Fowler 55., Asprilla wenige Minuten danach, Collymore gleicht aus und trifft in der Nachspielzeit zum 4:3."
+  },
+  {
+   "claim": "Siegtor in der 2. Minute der Nachspielzeit nach Pass von Barnes, Fowler-Kopfball nach Collymore-Flanke",
+   "url": "https://www.skysports.com/football/news/11095/11968140/liverpool-4-3-newcastle-stan-collymore-winner-dents-premiership-hopes-for-toon-after-thriller",
+   "found": "Sky Sports: Fowler köpft früh nach Collymores Flanke, Collymore gleicht nach McAteers Flanke aus und trifft in der zweiten Minute der Nachspielzeit nach Barnes' Zuspiel an Srnicek vorbei."
+  }
+ ]
+}

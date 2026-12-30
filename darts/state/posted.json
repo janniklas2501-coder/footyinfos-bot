@@ -781,5 +781,14 @@
   "buffer_id": "6b34c150ee76f8b08e616269",
   "length": 30.6,
   "dry_run": false
+ },
+ "2026-12-30_1800": {
+  "topic": "Warum 501 und Doppel-Aus? Die Regeln kurz erklärt",
+  "title": "Darts rules explained: 501 down to a double 🎯",
+  "slot": "2026-12-30T18:00:00+01:00",
+  "asset_id": "6b35243d35c3e8495654835e",
+  "buffer_id": "6b35243e897ea2906691d3a1",
+  "length": 30.5,
+  "dry_run": false
  }
 }

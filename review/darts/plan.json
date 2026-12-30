@@ -60,8 +60,8 @@
    }
   },
   {
-   "text": "So the biggest finish is 170: treble 20, treble 20, bull!",
-   "spoken": "So the biggest finish is one hundred and seventy: treble twenty, treble twenty, bull!",
+   "text": "So the biggest finish is 170: triple 20, triple 20, bull!",
+   "spoken": "So the biggest finish is one hundred and seventy: triple twenty, triple twenty, bullseye!",
    "scene": {
     "type": "board",
     "darts": [
@@ -71,9 +71,9 @@
     ],
     "score_from": null,
     "cues": [
-     "treble",
-     "treble",
-     "bull"
+     "triple",
+     "triple",
+     "bullseye"
     ],
     "end_text": "CHECK!"
    }
@@ -177,6 +177,14 @@
    ],
    "claim": "Nine-darter: minimum darts for a 501 leg is nine",
    "quote": "The minimum number of thrown darts required to complete a leg of 501 is nine.",
+   "source": "https://en.wikipedia.org/wiki/Darts"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Triple 20 is the treble area of the 20 (T20)",
+   "quote": "The highest score possible with three darts is 180, commonly known as a \"ton 80\" (100 points is called a ton), obtained when all three darts land in the triple 20.",
    "source": "https://en.wikipedia.org/wiki/Darts"
   }
  ],

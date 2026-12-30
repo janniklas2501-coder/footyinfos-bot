@@ -55,11 +55,15 @@
    "text": "Die Fans zeigen: „Again 1966“ – Italiens Aus gegen Nordkorea.",
    "spoken": "Die Fans zeigen: „Ägän neunzehnhundertsechsundsechzig“ – Italiens Aus gegen Nordkorea.",
    "scene": {
-    "type": "fans",
-    "team": "A",
-    "mood": "sing",
-    "banner": "AGAIN 1966",
-    "cue_word": "Fans"
+    "type": "facts",
+    "title": "VOR DEM SPIEL",
+    "items": [
+     {
+      "big": "AGAIN 1966",
+      "sub": "Karten-Choreo der Fans",
+      "cue": "Fans"
+     }
+    ]
    }
   },
   {
@@ -69,7 +73,7 @@
     "type": "big_stat",
     "team": "B",
     "big": "GEHALTEN!",
-    "small": "Buffon pariert Ahns Elfer"
+    "small": "Buffon hält Ahns Elfer"
    }
   },
   {
@@ -116,7 +120,7 @@
     "goals": [
      {
       "minute": "88'",
-      "scorer": "Seol Ki-hyeon",
+      "scorer": "Seol",
       "team": "A"
      }
     ]
@@ -152,11 +156,11 @@
     "side": "left",
     "key": true,
     "scorer": {
-     "name": "Ahn Jung-hwan",
+     "name": "Ahn",
      "num": 19
     },
     "assist": {
-     "name": "Lee Young-pyo",
+     "name": "Lee",
      "num": 10
     },
     "keeper": "Gianluigi Buffon",
@@ -165,13 +169,13 @@
     "score_before": "1 : 1",
     "score_after": "2 : 1",
     "goal_word": "Eck",
-    "goal_text": "GOLDEN GOAL!",
+    "goal_text": "TOR!",
     "play": {
      "actors": [
       {
        "id": "lee",
        "team": "att",
-       "name": "Lee Young-pyo",
+       "name": "Lee",
        "num": 10,
        "role": "assist",
        "start": [
@@ -192,7 +196,7 @@
       {
        "id": "ahn",
        "team": "att",
-       "name": "Ahn Jung-hwan",
+       "name": "Ahn",
        "num": 19,
        "role": "scorer",
        "start": [

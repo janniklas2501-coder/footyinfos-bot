@@ -1,18 +1,18 @@
-Länge: 69.5 s
+Länge: 69.9 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 7 Tore, Siegtreffer in der Nachspielzeit – das Spiel des Jahrzehnts! | Sieben Tore, Siegtreffer in der Nachspielzeit – das Spiel des Jahrzehnts!
-2. 3. April 1996, Anfield: Liverpool empfängt Newcastle. Beide können noch Meister werden. | Dritter April neunzehnhundertsechsundneunzig, Anfield: Liverpool empfängt Newcastle. Beide können noch Meister werden.
-3. Newcastle führte fast die ganze Saison – jetzt ist aber Manchester United vorn.
-4. 2. Minute: Fowler köpft nach Collymores Flanke. Ferdinand gleicht in der 10. aus, Ginola trifft in der 14. – Newcastle führt! | Zweite Minute: Fowler köpft nach Kollimors Flanke. Ferdinand gleicht in der zehnten aus, Ginola trifft in der vierzehnten – Newcastle führt!
-5. 55. Minute: McManaman bedient Fowler, sein zweites Tor. In der 57. trifft Asprilla mit dem Außenrist – Newcastle wieder vorn! | Fünfundfünfzigste Minute: Mäcmänaman bedient Fowler, sein zweites Tor. In der siebenundfünfzigsten trifft Asprilla mit dem Außenrist – Newcastle wieder vorn!
-6. Liverpool drückt weiter: McAteer flankt, Collymore schießt an Srníček vorbei – Ausgleich! | Liverpool drückt weiter: Mäcäitier flankt, Kollimor schießt an Srnitschek vorbei – Ausgleich!
-7. Alles riecht nach Remis. Doch dann, Nachspielzeit: Der eingewechselte Rush und Barnes spielen Doppelpass um Doppelpass.
-8. Barnes passt nach links zu Collymore – und der trifft ins kurze Eck. 4:3! | Barnes passt nach links zu Kollimor – und der trifft ins kurze Eck. Vier zu drei!
-9. Die Kop jubelt, Newcastle-Trainer Kevin Keegan sackt über der Werbebande zusammen. | Die Kop jubelt, Newcastle-Trainer Kevin Kiegan sackt über der Werbebande zusammen.
-10. Am Ende wird Newcastle nur Zweiter – 4 Punkte hinter Manchester United. | Am Ende wird Newcastle nur Zweiter – vier Punkte hinter Manchester United.
-11. 2003 wird sie zum Match of the Decade der Premier League gewählt. | Zweitausenddrei wird sie zum Match of the Decade der Premier League gewählt.
-12. Bestes Premier-League-Spiel aller Zeiten? Schreib's in die Kommentare!
+1. Golden Goal in der Verlängerung – und Italien fliegt raus!
+2. 18. Juni 2002, Daejeon: Gastgeber Südkorea gegen den dreimaligen Weltmeister Italien. | Achtzehnter Juni zweitausendzwei, Tädschon: Gastgeber Südkorea gegen den dreimaligen Weltmeister Italien.
+3. Die Fans zeigen: „Again 1966“ – Italiens Aus gegen Nordkorea. | Die Fans zeigen: „Ägän neunzehnhundertsechsundsechzig“ – Italiens Aus gegen Nordkorea.
+4. Früh Elfmeter für Südkorea – doch Buffon hält den flachen Schuss von Ahn! | Früh Elfmeter für Südkorea – doch Buffon hält den flachen Schuss von An!
+5. 18. Minute: Totti bringt die Ecke, Vieri köpft ein. Italien führt! | Achtzehnte Minute: Totti bringt die Ecke, Vieri köpft ein. Italien führt!
+6. Danach wird's hart: Vieri bricht Kim Tae-young die Nase, Zambrotta muss auf der Trage raus. | Danach wird's hart: Vieri bricht Kim Täjong die Nase, Zambrotta muss auf der Trage raus.
+7. Doch dann, 88. Minute: Panucci klärt schlecht, Seol trifft volley mit links – Ausgleich! | Doch dann, achtundachtzigste Minute: Panutschi klärt schlecht, Sol trifft volley mit links – Ausgleich!
+8. Verlängerung mit Golden Goal: Wer trifft, gewinnt sofort. Dann zeigt Schiri Moreno Totti Gelb-Rot – angeblich eine Schwalbe.
+9. Kurz darauf trifft Tommasi – doch die Fahne geht hoch: Abseits!
+10. 117. Minute: Lee Young-pyo flankt, Ahn steigt höher als Maldini und köpft ins Eck. Golden Goal! | Hundertsiebzehnte Minute: Li Jongpjo flankt, An steigt höher als Maldini und köpft ins Eck. Golden Goal!
+11. Südkorea im Viertelfinale. Und Ahns Klub Perugia? Dessen Besitzer will ihn wegen dieses Tors loswerden! | Südkorea im Viertelfinale. Und Ans Klub Perudscha? Dessen Besitzer will ihn wegen dieses Tors loswerden!
+12. Fairer Sieg oder Schiri-Skandal? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Sieben Tore, Siegtreffer in der Nachspielzeit, das Spiel des Jahrzehnts. Dritter April 1996, Anfield, Liverpool empfängt Newcastle. Beide können noch Meister werden. Newcastle führte fast die ganze Saison, jetzt ist aber Manchester United vorn. Zweite Minute, Fowler köpft nach Collimonts Flanke. Ferdinand gleicht in der Zehnten aus, Ginola trifft in der vierzehnten, Newcastle führt. 55. Minute, Mac Manaman bedient Fowler, sein zweites Tor. In der 57. trifft Asbrilla mit dem Außenrist, Newcastle wieder vorn. Liverpool drückt weiter, Macke Thier flankt, Collimont schießt an Schringicek vorbei, Ausgleich. Alles riecht nach Remy, doch dann, Nachspielzeit, der eingewechselte Rush und Barnes spielen Doppelpass und Doppelpass. Barnes passt nach links zu Collimont und der trifft ins kurze Eck, vier zu drei. Die Kop jubelt, Newcastle -Trainer Kevin Keegan sakt über der Werbebande zusammen. Am Ende wird Newcastle nur zweiter, vier Punkte hinter Manchester United. 2003 wird sie zum Match of the Decade der Premier League gewählt. Bestes Premier League -Spiel aller Zeiten? Schreibt es in die Kommentare.
+Golden Goal in der Verlängerung und Italien fliegt raus. 18. Juni 2002, Teijon, Gastgeber Südkorea gegen den dreimaligen Weltmeister Italien. Die Fans zeigen, again 1966, Italiens aus gegen Nordkorea. Früh elf Meter für Südkorea, doch Buffon hält den flachen Schuss von an. 18. Minute, Totti bringt die Ecke, Vieri köpft ein, Italien führt. Danach wird's hart. Vieri bricht Kim Teijon die Nase, Zambrotter muss auf der Trage raus. Doch dann, 88. Minute, Panucci klärt schlecht. Sol trifft Wolli mit links, Ausgleich. Verlängerung mit Golden Goal. Wer trifft, gewinnt sofort. Dann zeigt Ciri Moreno -Totti gelb rot, angeblich eine Schwalbe. Kurz darauf trifft Tomasi, doch die Fahne geht hoch, abseits. 117. Minute, Lyon Pio flangt, ansteigt höher als Maldini und köpft ins Eck. Golden Goal, Südkorea im Viertelfinale. Und Ans Klub Perruccia, dessen Besitzer will ihn wegen dieses Tors loswerden. Ferasik oder Ciri -Skandal? Schreibt's in die Kommentare.

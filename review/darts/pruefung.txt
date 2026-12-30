@@ -1,11 +1,12 @@
-Länge: 30.6 s
+Länge: 29.9 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Michael van Gerwen is out of the Worlds!
-2. Round 3: Ryan Joyce wins the first three sets against the three-time world champion. | Round three: Ryan Joyce wins the first three sets against the three-time world champion.
-3. Then Van Gerwen hits back and wins two sets in a row. Joyce leads only 3-2. | Then Van Gerwen hits back and wins two sets in a row. Joyce leads only three-two.
-4. But Joyce takes set 6 and wins 4-2, averaging 92.29 to Van Gerwen's 89.99. | But Joyce takes set six and wins four-two, averaging ninety-two point two nine to Van Gerwen's eighty-nine point nine nine.
-5. Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment 1 or 2! | Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment one or two!
+1. 501, down to exactly zero. | Five hundred and one, down to exactly zero.
+2. Three darts per turn, and every point comes off your score.
+3. The catch: your last dart must hit a double or the bullseye.
+4. Go below zero or leave 1: bust! Your score resets to the start of the turn. | Go below zero or leave one: bust! Your score resets to the start of the turn.
+5. So the biggest finish is 170: treble 20, treble 20, bull! | So the biggest finish is one hundred and seventy: treble twenty, treble twenty, bull!
+6. Your dream: Big Fish or nine-darter? Comment 1 or 2! | Your dream: Big Fish or nine-darter? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Michael van Goerwen is out of the world! Round 3, Ryan Joyce wins the first three sets against the three -time world champion. Then van Goerwen hits back and wins two sets in a row. Joyce leads only three -two. But Joyce takes set six and wins four -two, averaging 92 .29 to van Goerwen's 89 .99. Next up for Joyce Dave Chisnell, who wins Joyce or Chisnell, coming one or two.
+501 down to exactly 0, 3 darts per turn and every point comes off your score. The catch, your last dart, must hit a double or the bullseye. Go below 0 or leave 1, bust, your score resets to the start of the turn. So the biggest finish, he's 170, 20, 20, 20, Bull! Your dream, big fish or 9 -data, comment 1 or 2.

@@ -1,73 +1,76 @@
 {
- "topic": "Dave Chisnall: Chizzy",
- "mode": "preview",
- "title": "Chizzy stunned Phil Taylor at his first PDC Worlds 🎯",
- "caption": "He knocked out a 15-time world champion 🎯\nAt the 2017 Worlds, Dave Chisnall threw 21 180s against Gary Anderson.\nComment 1 for beating Taylor or 2 for the 21 180s 👇",
- "hashtags": "#darts #davechisnall #chizzy #philtaylor #pdcworlds",
+ "topic": "Match: Michael van Gerwen – Ryan Joyce (round 3)",
+ "mode": "drama",
+ "title": "Ryan Joyce knocks Michael van Gerwen out of the Worlds 🎯",
+ "caption": "3-0 up… then the fightback 😱\nRyan Joyce beat Michael van Gerwen 4-2 in round 3 of the Worlds.\nJoyce v Chisnall next: comment 1 for Joyce or 2 for Chisnall 👇",
+ "hashtags": "#darts #ryanjoyce #michaelvangerwen #pdcworlds #allypally",
  "sources": [
-  "https://en.wikipedia.org/wiki/Dave_Chisnall"
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
  ],
  "segments": [
   {
-   "text": "Chizzy beat Phil Taylor at his first PDC Worlds!",
+   "text": "Michael van Gerwen is out of the Worlds!",
    "spoken": null,
    "scene": {
     "type": "hook",
-    "top": "DAVE CHISNALL",
-    "big": "2012",
-    "line": "BEAT PHIL TAYLOR",
-    "reveal_word": "Taylor"
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "OUT",
+    "line": "MVG BEATEN IN ROUND 3",
+    "reveal_word": "out"
    }
   },
   {
-   "text": "2012 Worlds, round 2: Chisnall stuns the 15-time champion 4-1.",
-   "spoken": "Twenty twelve Worlds, round two: Chisnall stuns the fifteen-time champion four-one.",
+   "text": "Round 3: Ryan Joyce wins the first three sets against the three-time world champion.",
+   "spoken": "Round three: Ryan Joyce wins the first three sets against the three-time world champion.",
    "scene": {
     "type": "stat",
-    "top": "WORLDS 2012 · RD 2",
-    "big": "4-1",
-    "small": "V 15-TIME CHAMP TAYLOR"
+    "top": "WORLDS · ROUND 3",
+    "big": "3-0",
+    "small": "JOYCE LEADS VAN GERWEN"
    }
   },
   {
-   "text": "2015: a 114.17 average to beat James Wade 7-1.",
-   "spoken": "Twenty fifteen: a one-fourteen point one seven average to beat James Wade seven-one.",
+   "text": "Then Van Gerwen hits back and wins two sets in a row. Joyce leads only 3-2.",
+   "spoken": "Then Van Gerwen hits back and wins two sets in a row. Joyce leads only three-two.",
    "scene": {
     "type": "stat",
-    "top": "PREMIER LEAGUE 2015",
-    "big": "114.17",
-    "small": "AVERAGE V JAMES WADE"
+    "top": "FIGHTBACK",
+    "big": "3-2",
+    "small": "JOYCE STILL AHEAD"
    }
   },
   {
-   "text": "2017 Worlds quarter-final: 21 180s against Anderson, joint highest ever in a PDC match. Still lost 5-3.",
-   "spoken": "Twenty seventeen Worlds quarter-final: twenty-one one-eighties against Anderson, joint highest ever in a PDC match. Still lost five-three.",
+   "text": "But Joyce takes set 6 and wins 4-2, averaging 92.29 to Van Gerwen's 89.99.",
+   "spoken": "But Joyce takes set six and wins four-two, averaging ninety-two point two nine to Van Gerwen's eighty-nine point nine nine.",
    "scene": {
-    "type": "stat",
-    "top": "WORLDS 2017 · QF",
-    "big": "21",
-    "small": "180s V GARY ANDERSON"
+    "type": "duel",
+    "label": "Worlds · Round 3",
+    "p1": {
+     "name": "Michael van Gerwen",
+     "country": "NED",
+     "avg": "89.99"
+    },
+    "p2": {
+     "name": "Ryan Joyce",
+     "country": "ENG",
+     "avg": "92.29"
+    },
+    "score": "2:4",
+    "winner": "2",
+    "decider": false,
+    "result_word": "wins"
    }
   },
   {
-   "text": "Best PDC Worlds run: the 2021 semi-finals.",
-   "spoken": "Best PDC Worlds run: the twenty twenty-one semi-finals.",
-   "scene": {
-    "type": "stat",
-    "top": "BEST PDC WORLDS RUN",
-    "big": "2021",
-    "small": "SEMI-FINAL V ANDERSON"
-   }
-  },
-  {
-   "text": "Bigger moment: beating Taylor or 21 180s? Comment 1 or 2!",
-   "spoken": "Bigger moment: beating Taylor, or twenty-one one-eighties? Comment one or two!",
+   "text": "Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment 1 or 2!",
+   "spoken": "Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Bigger Chizzy moment?",
+    "question": "Who wins next?",
     "options": [
-     "Beating Taylor",
-     "21 x 180s"
+     "Joyce",
+     "Chisnall"
     ]
    }
   }
@@ -78,106 +81,68 @@
     1,
     "title"
    ],
-   "claim": "Dave Chisnall is nicknamed Chizzy",
-   "quote": "Nicknamed \"Chizzy\", he began his career in the British Darts Organisation (BDO)",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+   "claim": "Van Gerwen (sixth seed) was eliminated in the third round",
+   "quote": "{{seeds|6|8}} {{flagathlete|[[Michael van Gerwen]]|NED}} ''(third round)''",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "seg": [
     1,
     2,
-    "title"
-   ],
-   "claim": "The 2012 edition was his first PDC World Championship",
-   "quote": "Chisnall defeated Mark Dudbridge 3–0 to make the perfect start to his first PDC World Championship at the 2012 edition.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": [
-    1,
-    2,
+    3,
+    4,
     "title",
     "caption"
    ],
-   "claim": "He beat 15-time World Champion Phil Taylor 4-1 in the second round",
-   "quote": "He played 15-time World Champion Phil Taylor in the second round and produced a stunning performance to win 4–1",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": 3,
-   "claim": "2015 Premier League: 114.17 average in a 7-1 win over James Wade",
-   "quote": "He then went on to smash his own personal record by defeating James Wade 7–1 with an average of 114.17 in week 10.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": 3,
-   "claim": "This was in the 2015 Premier League",
-   "quote": "In successive Premier League weeks, Chisnall averaged 107.01 in beating Kim Huybrechts 7–4",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+   "claim": "Round 3 match: Van Gerwen 2, Joyce 4; averages 89.99 and 92.29; sets 1:3, 2:3, 1:3, 3:1, 3:1, 2:3",
+   "quote": "|112 |3 |{{NLD|#}} [[Michael van Gerwen]] {{3DartAvg|89,99}} |2:'''4''' |{{ENG|#}} '''[[Ryan Joyce]]''' {{3DartAvg|92,29}} |1:3 |2:3 |1:3 |3:1 |3:1 |2:3",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
-    4,
-    6,
+    2
+   ],
+   "claim": "Van Gerwen is a three-time world champion",
+   "quote": "Three-time world champion [[Michael van Gerwen]] was taken to deciding legs in the first two sets of his match with Portuguese debutant José Marquês",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    4
+   ],
+   "claim": "The third round is played as best of seven sets",
+   "quote": "The third round (best of seven sets) is taking place from 27 to 29 December 2026.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
     "caption"
    ],
-   "claim": "2017 Worlds quarter-final v Anderson: 21 180s, joint highest ever in a PDC match",
-   "quote": "Chisnall threw 21 180s, the joint highest ever in a PDC match and 33 were hit in total, one short of the record.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": [
-    4,
-    "caption"
-   ],
-   "claim": "It was the 2017 quarter-final against Gary Anderson, who won 5-3",
-   "quote": "reach the quarter-finals of a PDC World Championship for the first time, where he faced reigning two-time champion Gary Anderson.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": 4,
-   "claim": "Anderson won 5-3",
-   "quote": "2017: Quarter-finals (lost to Gary Anderson 3–5)",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": 5,
-   "claim": "Best PDC World Championship performance: 2021 semi-finals",
-   "quote": "with his best performance at the PDC World Championship being reaching the semi-finals at the 2021 edition.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Lost the 2021 semi-final to Gary Anderson",
-   "quote": "Chisnall reached the semi-finals of the 2021 World Championship, his first semi-final appearance at the WDC. He was again defeated by Gary Anderson though, this time 3–6.",
-   "source": "https://en.wikipedia.org/wiki/Dave_Chisnall"
+   "claim": "Joyce plays Dave Chisnall next (last 16)",
+   "quote": "|120 |AF |{{ENG|#}} [[Ryan Joyce]] {{3DartAvg|}} |: |{{ENG|#}} [[Dave Chisnall]] {{3DartAvg|}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Chisnall beat Taylor 4-1 in the second round of the 2012 Worlds (played Dec 2011)",
-   "url": "https://www.skysports.com/darts/news/15623/7398569/chisnall-takes-down-taylor",
-   "found": "Sky Sports, 28.12.2011: Taylor verliert in Runde 2 der WM 4-1 gegen Chisnall, der damit auf Andy Hamilton in Runde 3 trifft"
+   "claim": "Joyce beat Van Gerwen 4-2 in the third round after leading 3-0; MVG pulled back to 3-2",
+   "url": "https://dartsplanet.tv/world-darts-championship-2027-day-16-cross-greaves-joyce-mvg/",
+   "found": "Darts Planet TV (Tag 16): Drittrundenspiel, Joyce gewinnt 4-2 nach 3-0-Führung, MVG kommt auf 3-2 heran; Averages Joyce 92.29, MVG 89.99; nächster Gegner Dave Chisnall am 30.12. (Abend)"
   },
   {
-   "claim": "2017 quarter-final: Chisnall hit 21 180s (equalled record), Anderson won 5-3",
-   "url": "https://globaldarts.de/globalDartsEN/turniere/Turniere2017/pdcwm17/pdcwm13.html",
-   "found": "PDC-Bericht (Spiegel): Chisnall egalisiert mit 21 Maximums den Rekord, 33 insgesamt, Anderson gewinnt 5-3; Daily Mail (pressreader) bestätigt 21 und 5-3"
+   "claim": "Result 4-2 in sets, averages 92.29 v 89.99, played 29 Dec 2026 in round 3",
+   "url": "https://time.news/michael-van-gerwen-loses-ryan-joyce-missing-four-match/",
+   "found": "time.news: Dritte Runde, 29.12.2026, Joyce führt 3-0, MVG gewinnt Satz 4 und 5, Joyce gewinnt Satz 6 zum 4-2; Averages 89.99 (MVG) und 92.29 (Joyce)"
   },
   {
-   "claim": "114.17 average in 7-1 win over James Wade, Premier League 2015",
-   "url": "https://globaldarts.de/globalDartsEN/Turniere/Turniere2015/Premier15/premier10.html",
-   "found": "PDC-Bericht Premier League Woche 10 Sheffield 2015: Chisnall 7-1 gegen Wade mit 114.17 Average"
-  },
-  {
-   "claim": "Anderson beat Chisnall 6-3 in the 2021 semi-final",
-   "url": "https://www.rte.ie/sport/darts/2021/0102/1187395-anderson-into-fifth-pdc-final-where-gerwyn-price-awaits",
-   "found": "RTÉ: Anderson schlägt Chisnall 6-3 und zieht ins Finale ein"
+   "claim": "Joyce meets Chisnall in the last 16",
+   "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
+   "found": "Sky Sports: Joyce v Chisnall in der Abendsession am Mittwoch (Achtelfinale); Drittrunden-Aus für Van Gerwen"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-29_1800"
+ "slot_key": "2026-12-30_1100"
 }

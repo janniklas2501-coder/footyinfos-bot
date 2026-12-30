@@ -1,12 +1,11 @@
-Länge: 36.7 s
+Länge: 30.6 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Chizzy beat Phil Taylor at his first PDC Worlds!
-2. 2012 Worlds, round 2: Chisnall stuns the 15-time champion 4-1. | Twenty twelve Worlds, round two: Chisnall stuns the fifteen-time champion four-one.
-3. 2015: a 114.17 average to beat James Wade 7-1. | Twenty fifteen: a one-fourteen point one seven average to beat James Wade seven-one.
-4. 2017 Worlds quarter-final: 21 180s against Anderson, joint highest ever in a PDC match. Still lost 5-3. | Twenty seventeen Worlds quarter-final: twenty-one one-eighties against Anderson, joint highest ever in a PDC match. Still lost five-three.
-5. Best PDC Worlds run: the 2021 semi-finals. | Best PDC Worlds run: the twenty twenty-one semi-finals.
-6. Bigger moment: beating Taylor or 21 180s? Comment 1 or 2! | Bigger moment: beating Taylor, or twenty-one one-eighties? Comment one or two!
+1. Michael van Gerwen is out of the Worlds!
+2. Round 3: Ryan Joyce wins the first three sets against the three-time world champion. | Round three: Ryan Joyce wins the first three sets against the three-time world champion.
+3. Then Van Gerwen hits back and wins two sets in a row. Joyce leads only 3-2. | Then Van Gerwen hits back and wins two sets in a row. Joyce leads only three-two.
+4. But Joyce takes set 6 and wins 4-2, averaging 92.29 to Van Gerwen's 89.99. | But Joyce takes set six and wins four-two, averaging ninety-two point two nine to Van Gerwen's eighty-nine point nine nine.
+5. Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment 1 or 2! | Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Chizzie beat Phil Taylor at his first PDC World's 2012 World's round 2. Chiznall stuns the 15 -time champion 4 -1. 2015 a 1 -1 4 .17 average to beat James Wade 7 -1. 2017 World's quarter -final 21 -1 80s against Anderson. Joint highest ever in a PDC match, still lost 5 -3. Best PDC World's run, the 2021 semi -finals. Bigger moment, beating Taylor or 21 -1 80s. Comment 1 -2.
+Michael van Goerwen is out of the world! Round 3, Ryan Joyce wins the first three sets against the three -time world champion. Then van Goerwen hits back and wins two sets in a row. Joyce leads only three -two. But Joyce takes set six and wins four -two, averaging 92 .29 to van Goerwen's 89 .99. Next up for Joyce Dave Chisnell, who wins Joyce or Chisnell, coming one or two.

@@ -262,15 +262,12 @@
     "pattern": "counter",
     "team": "B",
     "side": "left",
-    "key": true,
+    "key": false,
     "scorer": {
      "name": "Thierry Henry",
      "num": 14
     },
-    "assist": {
-     "name": "Alexander Hleb",
-     "num": null
-    },
+    "assist": null,
     "keeper": "Víctor Valdés",
     "target": "center",
     "score_before": "0 : 1",
@@ -279,20 +276,6 @@
     "goal_text": "GEHALTEN!",
     "play": {
      "actors": [
-      {
-       "id": "hleb",
-       "team": "att",
-       "name": "Alexander Hleb",
-       "num": null,
-       "role": "assist",
-       "start": [
-        -14,
-        34
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      },
       {
        "id": "henry",
        "team": "att",
@@ -357,12 +340,12 @@
      ],
      "touches": [
       {
-       "by": "hleb",
+       "by": "henry",
        "at": [
-        -14,
-        34
+        -2,
+        32
        ],
-       "kind": "pass",
+       "kind": "dribble",
        "height": "low"
       },
       {
@@ -580,7 +563,7 @@
     "type": "big_stat",
     "team": "A",
     "big": "2 : 1",
-    "small": "Belletti, Vorlage Larsson"
+    "small": "Belletti trifft!"
    }
   },
   {

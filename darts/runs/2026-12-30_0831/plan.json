@@ -1,0 +1,148 @@
+{
+ "topic": "Match: Michael van Gerwen – Ryan Joyce (round 3)",
+ "mode": "drama",
+ "title": "Ryan Joyce knocks Michael van Gerwen out of the Worlds 🎯",
+ "caption": "3-0 up… then the fightback 😱\nRyan Joyce beat Michael van Gerwen 4-2 in round 3 of the Worlds.\nJoyce v Chisnall next: comment 1 for Joyce or 2 for Chisnall 👇",
+ "hashtags": "#darts #ryanjoyce #michaelvangerwen #pdcworlds #allypally",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+ ],
+ "segments": [
+  {
+   "text": "Michael van Gerwen is out of the Worlds!",
+   "spoken": null,
+   "scene": {
+    "type": "hook",
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "OUT",
+    "line": "MVG BEATEN IN ROUND 3",
+    "reveal_word": "out"
+   }
+  },
+  {
+   "text": "Round 3: Ryan Joyce wins the first three sets against the three-time world champion.",
+   "spoken": "Round three: Ryan Joyce wins the first three sets against the three-time world champion.",
+   "scene": {
+    "type": "stat",
+    "top": "WORLDS · ROUND 3",
+    "big": "3-0",
+    "small": "JOYCE LEADS VAN GERWEN"
+   }
+  },
+  {
+   "text": "Then Van Gerwen hits back and wins two sets in a row. Joyce leads only 3-2.",
+   "spoken": "Then Van Gerwen hits back and wins two sets in a row. Joyce leads only three-two.",
+   "scene": {
+    "type": "stat",
+    "top": "FIGHTBACK",
+    "big": "3-2",
+    "small": "JOYCE STILL AHEAD"
+   }
+  },
+  {
+   "text": "But Joyce takes set 6 and wins 4-2, averaging 92.29 to Van Gerwen's 89.99.",
+   "spoken": "But Joyce takes set six and wins four-two, averaging ninety-two point two nine to Van Gerwen's eighty-nine point nine nine.",
+   "scene": {
+    "type": "duel",
+    "label": "Worlds · Round 3",
+    "p1": {
+     "name": "Michael van Gerwen",
+     "country": "NED",
+     "avg": "89.99"
+    },
+    "p2": {
+     "name": "Ryan Joyce",
+     "country": "ENG",
+     "avg": "92.29"
+    },
+    "score": "2:4",
+    "winner": "2",
+    "decider": false,
+    "result_word": "wins"
+   }
+  },
+  {
+   "text": "Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment 1 or 2!",
+   "spoken": "Next up for Joyce: Dave Chisnall. Who wins: Joyce or Chisnall? Comment one or two!",
+   "scene": {
+    "type": "outro",
+    "question": "Who wins next?",
+    "options": [
+     "Joyce",
+     "Chisnall"
+    ]
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    "title"
+   ],
+   "claim": "Van Gerwen (sixth seed) was eliminated in the third round",
+   "quote": "{{seeds|6|8}} {{flagathlete|[[Michael van Gerwen]]|NED}} ''(third round)''",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    1,
+    2,
+    3,
+    4,
+    "title",
+    "caption"
+   ],
+   "claim": "Round 3 match: Van Gerwen 2, Joyce 4; averages 89.99 and 92.29; sets 1:3, 2:3, 1:3, 3:1, 3:1, 2:3",
+   "quote": "|112 |3 |{{NLD|#}} [[Michael van Gerwen]] {{3DartAvg|89,99}} |2:'''4''' |{{ENG|#}} '''[[Ryan Joyce]]''' {{3DartAvg|92,29}} |1:3 |2:3 |1:3 |3:1 |3:1 |2:3",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "Van Gerwen is a three-time world champion",
+   "quote": "Three-time world champion [[Michael van Gerwen]] was taken to deciding legs in the first two sets of his match with Portuguese debutant José Marquês",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    2,
+    4
+   ],
+   "claim": "The third round is played as best of seven sets",
+   "quote": "The third round (best of seven sets) is taking place from 27 to 29 December 2026.",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+  },
+  {
+   "seg": [
+    5,
+    "caption"
+   ],
+   "claim": "Joyce plays Dave Chisnall next (last 16)",
+   "quote": "|120 |AF |{{ENG|#}} [[Ryan Joyce]] {{3DartAvg|}} |: |{{ENG|#}} [[Dave Chisnall]] {{3DartAvg|}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Joyce beat Van Gerwen 4-2 in the third round after leading 3-0; MVG pulled back to 3-2",
+   "url": "https://dartsplanet.tv/world-darts-championship-2027-day-16-cross-greaves-joyce-mvg/",
+   "found": "Darts Planet TV (Tag 16): Drittrundenspiel, Joyce gewinnt 4-2 nach 3-0-Führung, MVG kommt auf 3-2 heran; Averages Joyce 92.29, MVG 89.99; nächster Gegner Dave Chisnall am 30.12. (Abend)"
+  },
+  {
+   "claim": "Result 4-2 in sets, averages 92.29 v 89.99, played 29 Dec 2026 in round 3",
+   "url": "https://time.news/michael-van-gerwen-loses-ryan-joyce-missing-four-match/",
+   "found": "time.news: Dritte Runde, 29.12.2026, Joyce führt 3-0, MVG gewinnt Satz 4 und 5, Joyce gewinnt Satz 6 zum 4-2; Averages 89.99 (MVG) und 92.29 (Joyce)"
+  },
+  {
+   "claim": "Joyce meets Chisnall in the last 16",
+   "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
+   "found": "Sky Sports: Joyce v Chisnall in der Abendsession am Mittwoch (Achtelfinale); Drittrunden-Aus für Van Gerwen"
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-30_1100"
+}

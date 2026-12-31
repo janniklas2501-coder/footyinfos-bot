@@ -231,88 +231,20 @@ VfB Stuttgart won 6–1 on aggregate, and therefore both clubs remained in their
 == External links ==
 Official website
 
-### 2022–23 Borussia Dortmund season (en, abgerufen 2026-12-31)
-URL: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_Dortmund_season
-
- ===
-
-
-=== Out ===
-
-
-== Pre-season and friendlies ==
-  Win
-  Draw
-  Loss
-  Fixtures
-
-
-=== Pre-season ===
-
-
-=== Mid-season ===
-
-
-=== Club vs Country ===
-
-
-== Competitions ==
-
-
-=== Overall record ===
-
-
-=== Bundesliga ===
-
-
-==== League table ====
-
-
-==== Results summary ====
-
-
-==== Results by round ====
-
-
-==== Matches ====
-The league fixtures were announced on 17 June 2022.
-
-
-=== DFB-Pokal ===
-
-
-=== UEFA Champions League ===
-
-
-==== Group stage ====
-
-The group stage draw was held on 25 August 2022.
-
-
-==== Knockout phase ====
-
-
-===== Round of 16 =====
-
-
-== Statistics ==
-
-
-=== Appearances and goals ===
-
-
-=== Goalscorers ===
-
-
-=== Assists ===
-
-
-== References ==
-
 ### 2022–23 Borussia Dortmund season (en, Wikitext, abgerufen 2026-12-31)
 URL: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_Dortmund_season
 
-s League|UEFA Champions League]] |fm3=6 September 2022|lm3=7 March 2023|sr3=Group stage|fp3=Round of 16|w3=3|d3=3|l3=2|f3=11|a3=7|
+mi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|result = L 
+}}
+
+==Competitions==
+===Overall record===
+{{Fb overview2
+|c=2
+|c1=[[2022–23 Bundesliga|Bundesliga]] |fm1=6 August 2022|lm1=27 May 2023|sr1=Matchday 1|fp1=2nd|w1=22|d1=5|l1=7|f1=83|a1=44|
+|c2=[[2022–23 DFB-Pokal|DFB-Pokal]] |fm2=29 July 2022|lm2=5 April 2023|sr2=First round|fp2=Quarter-finals|w2=3|d2=0|l2=1|f2=7|a2=3|
+|c3=[[2022–23 UEFA Champions League|UEFA Champions League]] |fm3=6 September 2022|lm3=7 March 2023|sr3=Group stage|fp3=Round of 16|w3=3|d3=3|l3=2|f3=11|a3=7|
 |s=[https://www.soccerway.com/team/dortmund/nP1i5US1/ Soccerway]
 }}
 
@@ -857,15 +789,282 @@ The league fixtures were announced on 17 June 2022.
 |referee = [[Martin Petersen]]
 |result = W
 }}
-{{Football box collapsible
-|round = 23
-|date = 3 March 2023
-|time = 20:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = Borussia Dortmund
-|score = 2–1
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F23-spieltag%2Fborussia-dortmund-rb-leipzig-2339045
-|team2 = [[RB Leipzig]]
-|goals1 =
-*[[Marco Reus|Reus]] {{goal|21|pen.}}
-*[[Salih Özcan|Özcan]] {{yel|29}}
-*[
+{{Football box collap
+
+### Fußball-Bundesliga 2022/23 (de, Wikitext, abgerufen 2026-12-31)
+URL: https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2022/23
+
+px;"
+|-
+|style="vertical-align:top; word-break:break-all;word-wrap:break-word;"|
+<div class="center">'''Tabellenführer'''</div>
+<timeline>
+ImageSize = width:160 height:700#> hier bis auf 700 erhöhen (34. Spieltag), Empfehlung: (Spieltag + 4) x 20, maximal 700 <#
+PlotArea = left:40 right:0 bottom:5 top:10
+
+DateFormat = x.y
+Period     = from:0.5 till:34.5#> hier bis zu 34.5 erweitern (34. Spieltag), Empfehlung: Spieltag + 3.5 <#
+TimeAxis   = orientation:vertical
+ScaleMajor = unit:year increment:1 start:1
+
+Colors =
+
+  id:mehrfach         value:rgb(0.86,0.86,0.86)
+  id:augsburg_wap     value:rgb(0.00,0.38,0.21)
+  id:bayern_wap       value:rgb(0.87,0.00,0.16)
+  id:bochum_wap       value:rgb(0.00,0.38,0.70)
+  id:dortmund_wap     value:rgb(0.99,0.89,0.00)
+  id:frankfurt_wap    value:rgb(0.00,0.00,0.00)
+  id:freiburg_wap     value:rgb(0.00,0.00,0.00)
+  id:fuerth_wap       value:rgb(0.17,0.64,0.24)
+  id:gladbach_wap     value:rgb(0.00,0.00,0.00)
+  id:hertha_wap       value:rgb(0.00,0.30,0.62)
+  id:hoffenheim_wap   value:rgb(0.07,0.38,0.71)
+  id:koeln_wap        value:rgb(0.89,0.13,0.09)
+  id:leipzig_wap      value:rgb(0.59,0.14,0.23)
+  id:leverkusen_wap   value:rgb(0.89,0.13,0.13)
+  id:mainz_wap        value:rgb(1   ,0.00,0.00)
+  id:stuttgart_wap    value:rgb(1   ,0.87,0.00)
+  id:union_wap        value:rgb(0.59,0.14,0.23)
+  id:wolfsburg_wap    value:rgb(0.32,0.65,0.00)
+
+PlotData=
+  bar:Leaders width:25 mark:(line,white) align:left fontsize:S
+
+  from:0.5  till:4.5    shift:(25,-5) color:bayern_wap    text:Bayern München
+  from:4.5  till:5.5    shift:(25,-5) color:freiburg_wap  text:Freiburg
+  from:5.5  till:12.5   shift:(25,-5) color:union_wap     text:Union Berlin
+  from:12.5 till:24.5   shift:(25,-5) color:bayern_wap    text:Bayern München
+  from:24.5 till:25.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
+  from:25.5 till:28.5   shift:(25,-5) color:bayern_wap    text:Bayern München
+  from:28.5 till:29.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
+  from:29.5 till:32.5   shift:(25,-5) color:bayern_wap    text:Bayern München
+  from:32.5 till:33.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
+  from:33.5 till:34.5   shift:(25,-5) color:bayern_wap    text:Bayern München
+
+</timeline>
+|style="vertical-align:top; word-break:break-all;word-wrap:break-word;"|
+<div class="center">'''Tabellenletzter'''</div>
+<timeline>
+ImageSize = width:160 height:700#> hier bis auf 100 erhöhen (34. Spieltag), Empfehlung: (Spieltag + 4) x 20, maximal 700 <#
+PlotArea = left:40 right:0 bottom:5 top:10
+DateFormat = x.y
+Period     = from:0.5 till:34.5#> hier bis zu 34.5 erweitern (34. Spieltag), Empfehlung: Spieltag + 3.5 <#
+TimeAxis   = orientation:vertical
+ScaleMajor = unit:year increment:1 start:1
+
+Colors =
+
+  id:mehrfach         value:rgb(0.86,0.86,0.86)
+  id:augsburg_wap     value:rgb(0.00,0.38,0.21)
+  id:bayern_wap       value:rgb(0.87,0.00,0.16)
+  id:bochum_wap       value:rgb(0.00,0.38,0.70)
+  id:dortmund_wap     value:rgb(0.99,0.89,0.00)
+  id:frankfurt_wap    value:rgb(0.00,0.00,0.00)
+  id:freiburg_wap     value:rgb(0.00,0.00,0.00)
+  id:fuerth_wap       value:rgb(0.17,0.64,0.24)
+  id:gladbach_wap     value:rgb(0.00,0.00,0.00)
+  id:hertha_wap       value:rgb(0.00,0.30,0.62)
+  id:hoffenheim_wap   value:rgb(0.08,0.39,0.71)
+  id:koeln_wap        value:rgb(0.89,0.13,0.09)
+  id:leipzig_wap      value:rgb(0.59,0.14,0.23)
+  id:leverkusen_wap   value:rgb(0.89,0.13,0.13)
+  id:mainz_wap        value:rgb(1   ,0.00,0.00)
+  id:schalke_wap      value:rgb(0.00,0.00,1   )
+  id:stuttgart_wap    value:rgb(0.98,0.37,0.31)
+  id:union_wap        value:rgb(0.59,0.14,0.23)
+  id:wolfsburg_wap    value:rgb(0.32,0.65,0.00)
+
+PlotData=
+  bar:Leaders width:25 mark:(line,white) align:left fontsize:S
+
+  from:0.5    till:1.5    shift:(25,-5) color:frankfurt_wap   text:Frankfurt
+  from:1.5    till:2.5    shift:(25,-5) color:leverkusen_wap  text:Leverkusen
+  from:2.5    till:10.5   shift:(25,-5) color:skyblue         text:Bochum
+  from:10.5   till:22.5   shift:(25,-5) color:schalke_wap     text:Schalke
+  from:22.5   till:23.5   shift:(25,-5) color:skyblue         text:Bochum
+  from:23.5   till:24.5   shift:(25,-5) color:hoffenheim_wap  text:Hoffenheim
+  from:24.5   till:26.5   shift:(25,-5) color:stuttgart_wap   text:Stuttgart
+  from:26.5   till:27.5   shift:(25,-5) color:schalke_wap     text:Schalke
+  from:27.5   till:34.5   shift:(25,-5) color:hertha_wap      text:Hertha BSC
+
+</timeline>
+|}
+
+=== Abschlusstabelle {{Anker|Tabelle}} ===
+{{Fußballtabelle/Kopf|nosort=|Extra1=Anm.}}
+{{Fußballtabelle/Zeile|Farbe=ccffcc|Rang=1 |S=21|U=8 |N=5 |ET=92|GT=38|Verein=[[FC Bayern München]] (M)}}|| M/CL
+{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=2 |S=22|U=5 |N=7 |ET=83|GT=44|Verein=[[Borussia Dortmund]]}} || rowspan="3" | CL
+{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=3 |S=20|U=6 |N=8 |ET=64|GT=41|Verein=[[RB Leipzig]] (P)}}
+{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=4 |S=18|U=8 |N=8 |ET=51|GT=38|Verein=[[1. FC Union Berlin]]}}
+{{Fußballtabelle/Zeile|Farbe=ffc7a3|Rang=5 |S=17|U=8 |N=9 |ET=51|GT=44|Verein=[[SC Freiburg]]}} || rowspan="2" | EL
+{{Fußballtabelle/Zeile|Farbe=ffc7a3|Rang=6 |S=14|U=8 |N=12|ET=57|GT=49|Verein=[[Bayer 04 Leverkusen]]}}
+{{Fußballtabelle/Zeile|Farbe=ffdac2|Rang=7 |S=13|U=11|N=10|ET=58|GT=52|Verein=[[Eintracht Frankfurt]]}} || (ECL)
+{{Fußballtabelle/Zeile|Rang=8 |S=13|U=10|N=11|ET=57|GT=48|Verein=[[VfL Wolfsburg]]}} || rowspan="8"|
+{{Fußballtabelle/Zeile|Rang=9 |S=12|U=10 |N=12|ET=54|GT=55|Verein=[[1. FSV Mainz 05]]}}
+{{Fußballtabelle/Zeile|Rang=10|S=11|U=10|N=13|ET=52|GT=55|Verein=[[Borussia Mönchengladbach]]}}
+{{Fußballtabelle/Zeile|Rang=11|S=10|U=12|N=12|ET=49|GT=54|Verein=[[1. FC Köln]]}}
+{{Fußballtabelle/Zeile|Rang=12|S=10|U=6 |N=18|ET=48|GT=57|Verein=[[TSG 1899 Hoffenheim]]}}
+{{Fußballtabelle/Zeile|Rang=13|S=10|U=6 |N=18|ET=51|GT=64|Verein=[[Werder Bremen]] (N)}}
+{{Fußballtabelle/Zeile|Rang=14|S=10 |U=5 |N=19|ET=40|GT=72|Verein=[[VfL Bochum]]}}
+{{Fußballtabelle/Zeile|Rang=15|S=9 |U=7 |N=18|ET=42|GT=63|Verein=[[FC Augsburg]]}}
+{{Fußballtabelle/Zeile|Farbe=fffccc|Rang=16|S=7 |U=12|N=15|ET=45|GT=57|Verein=[[VfB Stuttgart]]}} || ({{gefallen}})
+{{Fußballtabelle/Zeile|Farbe=ffcccc|Rang=17|S=7 |U=10|N=17|ET=35|GT=71|Verein=[[FC Schalke 04]] (N)}} || rowspan="2" | {{gefallen}}
+{{Fußballtabelle/Zeile|Farbe=ffcccc|Rang=18|S=7 |U=8 |N=19|ET=42|GT=69|Verein=[[Hertha BSC]] (R)}}
+{{Fußballtabelle/Ende|Spalten=10|Stand=Saisonende<ref>[https://www.bundesliga.com/de/bundesliga/tabelle ''Tabelle.''] In: ''bundesliga.com''. Abgerufen am 27. Mai 2023.</ref>}}
+{|
+| colspan="2"| ''Zum Saisonende 2021/22:''
+|-
+| (M) || [[Fußball-Bundesliga 2021/22|Deutscher Meister]]
+|-
+| (P) || [[DFB-Pokal 2021/22|DFB-Pokal-Sieger]]
+|-
+| (R) || Sieger der [[Fußball-Bundesliga 2021/22#Relegation|Relegation]]
+|-
+| (N) || Aufsteiger aus der [[2. Fußball-Bundesliga 2021/22|2. Bundesliga]]
+|-
+| colspan="2"| ''Zum Saisonende 2022/23:''
+|-
+| M || [[Deutsche Fußballmeisterschaft|Deutscher Meister]]
+|-
+| CL || Teilnahme an der [[UEFA Champions League 2023/24]]
+|-
+| EL || Teilnahme an der [[UEFA Europa League 2023/24]]
+|-
+| (ECL) || Teilnahme an den [[UEFA Europa Conference League 2023/24#Play-offs|Play-offs]] zur [[UEFA Europa Conference League 2023/24]]
+|-
+| ({{gefallen}}) || Teilnahme an den [[#Relegation|Relegationsspielen]] gegen den Dritten der [[2. Fußball-Bundesliga 2022/23|2. Bundesliga 2022/23]]
+|-
+| {{gefallen}} || Abstieg in die [[2. Fußball-Bundesliga 2023/24|2. Bundesliga 2023/24]]
+|}
+
+=== Kreuztabelle ===
+Die Kreuztabelle stellt die Ergebnisse aller Spiele dieser Saison dar. Die Heimmannschaft ist in der linken Spalte, die Gastmannschaft in der oberen Zeile aufgelistet.
+{| class="wikitable" style="text-align:center"
+|-
+! 2022/23
+![[Datei:FC Bayern München logo (2017).svg|22px|FC Bayern München]]
+![[Datei:Borussia Dortmund logo.svg|22px|Borussia Dortmund]]
+![[Datei:Bayer Leverkusen Logo.svg|28px|Bayer 04 Leverkusen]]
+![[Datei:2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png|22px|RB Leipzig]]
+![[Datei:1. FC Union Berlin Logo.svg|28px|1. FC Union Berlin]]
+![[Datei:SC Freiburg Logo.svg|22px|SC Freiburg]]
+![[Datei:1. FC Koeln Logo 2014–.svg|22px|1. FC Köln]]
+![[Datei:Logo Mainz 05.svg|22px|1. FSV Mainz 05]]
+![[Datei:Logo TSG Hoffenheim.svg|22px|TSG 1899 Hoffenheim]]
+![[Datei:Borussia Mönchengladbach logo.svg|22px|Borussia Mönchengladbach]]
+![[Datei:Logo Eintracht Frankfurt 1998.svg|22px|Vereinswappen von Eintracht Frankfurt]]
+![[Datei:Logo-VfL-Wolfsburg.svg|28px|VfL Wolfsburg]]
+![[Datei:VfL Bochum logo.svg|22px|VfL Bochum]]
+![[Datei:Logo FC Augsburg.svg|22px|FC Augsburg]]
+![[Datei:VfB Stuttgart 1893 Logo.svg|22px|VfB Stuttgart]]
+![[Datei:Hertha BSC Logo 2012.svg|22px|Hertha BSC]]
+![[Datei:FC Schalke 04 Logo.svg|22px|FC Schalke 04]]
+![[Datei:SV-Werder-Bremen-Logo.svg|22px|Werder Bremen]]
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[FC Bayern München]]
+| class="hintergrundfarbe5" | || 4:2 || 4:0 || 1:3 || 3:0 || 5:0 || 1:1 || 6:2 || 1:1|| 1:1 || 1:1 || 2:0 || 3:0 || 5:3 || 2:2 || 2:0|| 6:0|| 6:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Borussia Dortmund]]
+| 2:2
+| class="hintergrundfarbe5" | || 1:0 || 2:1 || 2:1 || 5:1 || 6:1 || 2:2|| 1:0 || 5:2|| 4:0|| 6:0|| 3:0 || 4:3 || 5:0 || 4:1 || 1:0 || 2:3
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Bayer 04 Leverkusen]]
+| 2:1|| 0:2
+| class="hintergrundfarbe5" | || 2:0|| 5:0 || 2:3 || 1:2 || 2:3 || 0:3 || 2:2 || 3:1 || 2:2 || 2:0 || 1:2 || 2:0 || 4:1 || 4:0 || 1:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[RB Leipzig]]
+| 1:1|| 3:0 || 2:0
+| class="hintergrundfarbe5" | || 1:2 || 3:1 || 2:2 || 0:3 || 1:0 || 3:0 || 2:1 || 2:0 || 4:0 || 3:2|| 2:1 || 3:2 || 4:2|| 2:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[1. FC Union Berlin]]
+| 1:1 || 2:0 || 0:0|| 2:1
+| class="hintergrundfarbe5" | || 4:2|| 0:0 || 2:1 || 3:1 || 2:1 || 2:0 || 2:0 || 1:1|| 2:2 || 3:0 || 3:1 || 0:0 || 1:0
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[SC Freiburg]]
+| 0:1 || 1:3 || 1:1 || 0:1 || 4:1
+| class="hintergrundfarbe5" | || 2:0 || 2:1 || 2:1 || 0:0 || 1:1 || 2:0 || 1:0 || 3:1 || 2:1 || 1:1 || 4:0|| 2:0
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[1. FC Köln]]
+| 1:2|| 3:2 || 1:2 || 0:0 || 0:1 || 0:1
+| class="hintergrundfarbe5" | || 1:1||1:1 || 0:0 || 3:0 || 0:2 || 0:2 || 3:2 || 0:0 || 5:2|| 3:1 || 7:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[1. FSV Mainz 05]]
+| 3:1|| 1:2 || 0:3 || 1:1 || 0:0 || 1:1 || 5:0
+| class="hintergrundfarbe5" | || 1:0 || 4:0 || 1:1 || 0:3 || 5:2 || 3:1 || 1:4 || 1:1 || 2:3|| 2:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[TSG 1899 Hoffenheim]]
+| 0:2|| 0:1 || 1:3 || 1:3 || 4:2 || 0:0 || 1:3|| 4:1
+| class="hintergrundfarbe5" | || 1:4 || 3:1 || 1:2 || 3:2 || 1:0 || 2:2 || 3:1 || 2:0 || 1:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Borussia Mönchengladbach]]
+| 3:2 || 4:2 || 2:3 || 3:0 || 0:1|| 0:0 || 5:2 || 0:1 || 3:1
+| class="hintergrundfarbe5" | || 1:3 || 2:0 || 2:0 || 2:0|| 3:1 || 1:0 || 0:0 || 2:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Eintracht Frankfurt]]
+| 1:6 || 1:2 || 5:1 || 4:0 || 2:0 || 2:1|| 1:1 || 3:0|| 4:2 || 1:1
+| class="hintergrundfarbe5" | || 0:1 || 1:1 || 1:1 || 1:1 || 3:0 || 3:0 || 2:0
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[VfL Wolfsburg]]
+| 2:4 || 2:0 || 0:0|| 0:3 || 1:1 || 6:0 || 2:4 || 3:0 || 2:1|| 2:2 || 2:2
+| class="hintergrundfarbe5" | || 4:0 || 2:2 || 3:2 || 1:2|| 0:0 || 2:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[VfL Bochum]]
+| 0:7|| 1:1|| 3:0|| 1:0 || 2:1 || 0:2 || 1:1 || 1:2 || 5:2 || 2:1 || 3:0 || 1:5
+| class="hintergrundfarbe5" | || 3:2|| 2:3 || 3:1 || 0:2 || 0:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[FC Augsburg]]
+| 1:0 || 0:3 || 1:0 || 3:3 || 1:0 || 0:4 || 1:3 || 1:2 || 1:0 || 1:0 || 1:2 || 1:1 || 0:1
+| class="hintergrundfarbe5" | || 1:1|| 0:2 || 1:1 || 2:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[VfB Stuttgart]]
+| 1:2 || 3:3|| 1:1|| 1:1 || 0:1 || 0:1 || 3:0 || 1:1 || 1:1|| 2:1 || 1:3 || 0:1 || 4:1 || 2:1
+| class="hintergrundfarbe5" | || 2:1 || 1:1 || 0:2
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Hertha BSC]]
+| 2:3 || 0:1 || 2:2 || 0:1 || 0:2 || 2:2 || 2:0 || 1:1 || 1:1 || 4:1 || 1:1 || 0:5 || 1:1 || 2:0 || 2:1
+| class="hintergrundfarbe5" | || 2:1 || 2:4
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[FC Schalke 04]]
+| 0:2 || 2:2 || 0:3 || 1:6 || 1:6 || 0:2 || 0:0 || 1:0 || 0:3 || 2:2 || 2:2 || 0:0 || 3:1 || 2:3 || 2:1 || 5:2
+| class="hintergrundfarbe5" | || 2:1
+|-
+| style="text-align:left" class="hintergrundfarbe5" | [[Werder Bremen]]
+| 1:2 || 0:2 || 2:3 || 1:2 || 1:2 || 1:2|| 1:1 || 0:2 || 1:2 || 5:1 || 3:4 || 2:1 || 3:0 || 0:1 || 2:2 || 1:0 || 2:1
+| class="hintergrundfarbe5" |
+|- class="sortbottom hintergrundfarbe5"
+| colspan="19" style="text-align:right; font-size:small" | Stand: Saisonende<ref>[https://www.bundesliga.com/de/bundesliga/spieltag/2022-2023/34 ''Spielplan.''] In: ''bundesliga.com.'' Abgerufen am 29. Mai 2023.</ref>
+|}
+
+=== Relegation ===
+Die beiden Relegationsspiele zwischen dem 16. der Bundesliga (VfB Stuttgart) und dem Dritten der 2. Bundesliga ([[Hamburger SV]]) fanden am 1. und 5. Juni 2023 statt.
+{{OneLegStart|Datum=1|1=200|8=Tore}}
+{{OneLegResult| '''[[VfB Stuttgart]]''' || 3:0 (1:0) | [[Hamburger SV]] | 6=1. Juni 2023 | 9=1:0 [[Konstantinos Mavropanos|Mavropanos]] (1.), 2:0 [[Josha Vagnoman|Vagnoman]] (51.), 3:0 [[Serhou Guirassy|Guirassy]] (54.)}}
+{{OneLegResult| Hamburger SV || 1:3 (1:0) | '''VfB Stuttgart''' | 6=5. Juni 2023 | 9=1:0 [[Sonny Kittel|Kittel]] (6.), 1:1 [[Enzo Millot|Millot]] (48.), 1:2 Millot (64.), 1:3 [[Silas (Fußballspieler)|Silas]] (90.+7')
+}}
+{{OneLegResult| '''VfB Stuttgart''' || 6:1 | Hamburger SV | 6=Gesamt | 9=&nbsp;}}
+|}
+Damit schaffte der VfB Stuttgart den Klassenerhalt in der Bundesliga, der Hamburger SV verblieb in der 2. Bundesliga.
+
+=== Tabellenverlauf ===
+Verlegte Partien werden entsprechend der ursprünglichen Terminierung dargestellt, damit an allen Spieltagen für jede Mannschaft die gleiche Anzahl an Spielen berücksichtigt wird.
+{| class="wikitable sortable zebra" style="text-align:center"
+|- class="hintergrundfarbe5"
+! rowspan="2" class="unsortable"|
+! class="unsortable"| 1 !! class="unsortable" | 2 !! class="unsortable" | 3 !! class="unsortable" | 4 !! class="unsortable" | 5 !! class="unsortable" | 6 !! class="unsortable" | 7 !! class="unsortable" | 8 !! class="unsortable" | 9 !! class="unsortable" | 10 !! class="unsortable" | 11 !! class="unsortable" | 12 !! class="unsortable" | 13 !! class="unsortable" | 14 !! class="unsortable" | 15 !! class="unsortable" | 16 !! class="unsortable" | 17 !! class="unsortable" | 18 !! class="unsortable" | 19 !! class="unsortable" | 20 !! class="unsortable" | 21 !! class="unsortable" | 22 !! class="unsortable" | 23 !! class="unsortable" | 24 !! class="unsortable" | 25 !! class="unsortable" | 26 !! class="unsortable" | 27 !! class="unsortable" | 28 !! class="unsortable" | 29 !! class="unsortable" | 30 !! class="unsortable" | 31 !! class="unsortable" | 32 !! class="unsortable" | 33 !! class="unsortable" | 34
+|- class="hintergrundfarbe5"
+! style="height:20px"| !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !!
+|-
+| class="hintergrundfarbe5" | [[Datei:FC Bayern München logo (2017).svg|25px|FC Bayern München]]
+| style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1'''|| style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1'''
+|-
+| class="hintergrundfarbe5" | [[Datei:Borussia Dortmund logo.svg|x22px|Borussia Dortmund]]
+| 7 || style="background:#ccccff"| 2 || 7 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 2 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 2 || style="background:#ccccff"| 4 || style="background:#ccccff"| 4 || 8 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 4 || style="background:#ccccff"| 4 || style="background:#ffdac2"| 6 || style="background:#ffdac2"| 6 || style="background:#ffdac2"| 6 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 4 || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1'''|| style="background:#ccccff"| 2
+|-
+| class="hintergrundfarbe5" | [[Datei:2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png|22px|RB Leipzig]]
+| 10 || 11 || 11 || 9 || 11 || 10 || 12 || 11 || 11 || 10 || 8 || style="background:#ffdac2" | 6 || style="background:#ffdac2" | 6 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3
+|-
+| class="hintergrundfarbe5" | [[Datei:1. FC Union Berlin Logo.svg|x15px|1. FC Union Berlin]]
+| style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ccccff" | 4 || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1'''|| style="background:#ccffcc" | '''1'''|| style="background:#ccffcc" | '''1'''|| style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4
+|-
+| class="hintergrundfarbe5" | [[Datei:SC Freiburg Logo.svg|x22px|SC Freiburg]]

@@ -378,5 +378,14 @@
   "buffer_id": "6b34d21b131484acae6ed474",
   "length": 68.1,
   "dry_run": false
+ },
+ "2026-12-31_1200": {
+  "topic": "Bundesliga 2023: Borussia Dortmund – Mainz 05 2:2 (Meisterschaft am letzten Spieltag verspielt)",
+  "title": "Ein Sieg fehlte zum Titel 😱 Dortmund gegen Mainz am letzten Spieltag",
+  "slot": "2026-12-31T12:00:00+01:00",
+  "asset_id": "6b362329d4a4df948b05dae6",
+  "buffer_id": "6b36232b2d966fc1e31ad3f2",
+  "length": 75.7,
+  "dry_run": false
  }
 }

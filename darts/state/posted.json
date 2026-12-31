@@ -790,5 +790,14 @@
   "buffer_id": "6b35243e897ea2906691d3a1",
   "length": 30.5,
   "dry_run": false
+ },
+ "2026-12-31_1100": {
+  "topic": "Match: Ryan Joyce – Dave Chisnall (round 4)",
+  "title": "3-0 up, then pegged back: Joyce vs Chisnall went the distance 😱",
+  "slot": "2026-12-31T11:00:00+01:00",
+  "asset_id": "6b3614a22a84d7a271210d10",
+  "buffer_id": "6b3614a3897ea29066f6116b",
+  "length": 30.5,
+  "dry_run": false
  }
 }

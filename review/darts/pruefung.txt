@@ -1,12 +1,12 @@
-Länge: 30.5 s
+Länge: 33.8 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 501, down to exactly zero. | Five hundred and one, down to exactly zero.
-2. Three darts per turn, and every point comes off your score.
-3. The catch: your last dart must hit a double or the bullseye.
-4. Go below zero or leave 1: bust! Your score resets to the start of the turn. | Go below zero or leave one: bust! Your score resets to the start of the turn.
-5. So the biggest finish is 170: triple 20, triple 20, bull! | So the biggest finish is one hundred and seventy: triple twenty, triple twenty, bullseye!
-6. Your dream: Big Fish or nine-darter? Comment 1 or 2! | Your dream: Big Fish or nine-darter? Comment one or two!
+1. Ryan Joyce led 3-0. Then came the comeback. | Ryan Joyce led three sets to nil. Then came the comeback.
+2. Fourth round at the Worlds. Joyce, who knocked out Michael van Gerwen, takes the first three sets against Dave Chisnall.
+3. But Chisnall hits back with three sets in a row. All square!
+4. Deciding set. Joyce takes it 5-3 and wins the match four sets to three! | Deciding set. Joyce takes it five legs to three and wins the match four sets to three!
+5. Next up for Joyce: Alan Soutar in the quarter-finals.
+6. Who reaches the semi-finals: Joyce or Soutar? Comment 1 or 2! | Who reaches the semi-finals: Joyce or Soutar? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-501 down to exactly zero three darts per turn and every point comes off your score the catch your last dart must hit a double or the bullseye go below zero or leave one bust you score resets to the start of the turn so the biggest finish is 170 triple 20 triple 20 bullseye your dream big fish or knowing data comment one or two
+Ryan Joyce led three sets to nil, then came the comeback. Fourth round at the Worlds, Joyce, who knocked out Michael van Goerwen, takes the first three sets against Dave Chisnell. But Chisnell hits back with three sets in a row, all square, deciding set. Joyce takes it five legs to three and wins the match four sets to three. Next up for Joyce, Alan Soutar in the quarter -finals, who reaches the semi -finals. Joyce or Soutar, comment one or two.

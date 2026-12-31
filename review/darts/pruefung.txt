@@ -1,4 +1,4 @@
-Länge: 31.3 s
+Länge: 30.5 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
 1. Ryan Joyce led 3-0. Then came the comeback. | Ryan Joyce led three sets to nil. Then came the comeback.
@@ -9,4 +9,4 @@ SOLL (Segmente, Text im Bild | gesprochen):
 6. Who reaches the semi-finals: Joyce or Soutar? Comment 1 or 2! | Who reaches the semi-finals: Joyce or Soutar? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Ryan Joyce led three sets to nil, then came the comeback, fourth round at the Worlds. Joyce, who knocked out Michael van Goerwen, takes the first three sets against Dave Chisnell, but Chisnell hits back with three sets in a row. All square, deciding set, Joyce takes it five legs to three and wins the match four sets to three. Next up for Joyce, Alan Soutar in the quarterfinals, who reaches the semi -finals. Joyce or Soutar, comment one or two.
+Ryan Joyce led three sets to nil, then came the comeback, fourth round at the Worlds. Joyce, who knocked out Michael van Goerwen, takes the first three sets against Dave Chisnell. But Chisnell hits back with three sets in a row, all square, deciding set. Joyce takes it five legs to three and wins the match four sets to three. Next up for Joyce, Alan Sutar in the quarterfinals, who reaches the semi -finals. Joyce or Sutar, comment one or two.

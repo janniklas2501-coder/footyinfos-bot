@@ -1,0 +1,613 @@
+{
+ "topic": "CL-Finale 2006: FC Barcelona – FC Arsenal 2:1 (Lehmanns Rote Karte)",
+ "title": "Rot nach 18 Minuten – und Arsenal führt trotzdem 😱 CL-Finale 2006",
+ "caption": "Arsenal in Unterzahl – und plötzlich ganz nah am Henkelpott 😱\nJens Lehmann flog als erster Spieler in einem Europapokal-Finale vom Platz.\nWar die Rote Karte richtig?",
+ "hashtags": "#championsleague #cl2006 #fcbarcelona #arsenal #lehmann #larsson",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final",
+  "https://de.wikipedia.org/wiki/UEFA_Champions_League_2005/06"
+ ],
+ "teams": {
+  "A": {
+   "short": "BAR",
+   "name": "FC Barcelona",
+   "color": "#002EC4",
+   "color2": "#A60027",
+   "shorts": "#A60027",
+   "socks": "#002EC4",
+   "keeper": "#2E9E4F"
+  },
+  "B": {
+   "short": "ARS",
+   "name": "FC Arsenal",
+   "color": "#FDDA00",
+   "color2": null,
+   "shorts": "#2B2B2B",
+   "socks": "#2B2B2B",
+   "keeper": "#6A2C91"
+  }
+ },
+ "segments": [
+  {
+   "text": "Torwart fliegt nach 18 Minuten – trotzdem führt sein Team!",
+   "spoken": "Torwart fliegt nach achtzehn Minuten – trotzdem führt sein Team!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-FINALE 2006",
+    "big": "2 : 1",
+    "line": "Lehmanns Rote Karte",
+    "reveal_word": "trotzdem",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "17. Mai 2006, Stade de France: Barcelona gegen Arsenal – Arsenals erstes Endspiel der Königsklasse.",
+   "spoken": "Siebzehnter Mai zweitausendsechs, Stade de France: Barcelona gegen Arsenal – Arsenals erstes Endspiel der Königsklasse.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Paris 2006",
+    "place": "Stade de France"
+   }
+  },
+  {
+   "text": "Arsenals Abwehr: nur 2 Gegentore in 12 Spielen bis zum Finale.",
+   "spoken": "Arsenals Abwehr: nur zwei Gegentore in zwölf Spielen bis zum Finale.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "2 TORE",
+    "small": "kassiert in 12 Spielen"
+   }
+  },
+  {
+   "text": "18. Minute: Lehmann bringt Eto'o außerhalb des Strafraums zu Fall.",
+   "spoken": "Achtzehnte Minute: Lehmann bringt Etoo außerhalb des Strafraums zu Fall.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "ROT",
+    "small": "für Jens Lehmann"
+   }
+  },
+  {
+   "text": "Rot! Der erste Platzverweis in einem Europapokal-Finale. Pires muss für Ersatzkeeper Almunia raus.",
+   "spoken": "Rot! Der erste Platzverweis in einem Europapokal-Finale. Piräs muss für Ersatzkeeper Almunia raus.",
+   "scene": {
+    "type": "facts",
+    "title": "PLATZVERWEIS",
+    "items": [
+     {
+      "big": "PREMIERE",
+      "sub": "Erste Rote Karte im Finale",
+      "cue": "erste"
+     },
+     {
+      "big": "PIRES RAUS",
+      "sub": "Almunia kommt ins Tor",
+      "cue": "Almunia"
+     }
+    ]
+   }
+  },
+  {
+   "text": "37. Minute: Freistoß Henry, Campbell köpft ein! Arsenal führt – in Unterzahl.",
+   "spoken": "Siebenunddreißigste Minute: Freistoß Ohnri, Kämbell köpft ein! Arsenal führt – in Unterzahl.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Sol Campbell",
+     "num": 23
+    },
+    "assist": {
+     "name": "Thierry Henry",
+     "num": 14
+    },
+    "keeper": "Víctor Valdés",
+    "target": null,
+    "minute": "37'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "köpft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "henry",
+       "team": "att",
+       "name": "Thierry Henry",
+       "num": 14,
+       "role": "assist",
+       "start": [
+        24,
+        28
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "bald"
+      },
+      {
+       "id": "campbell",
+       "team": "att",
+       "name": "Sol Campbell",
+       "num": 23,
+       "role": "scorer",
+       "start": [
+        3,
+        14
+       ],
+       "moves": [
+        [
+         1.5,
+         8,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "puyol",
+       "team": "def",
+       "name": "Carles Puyol",
+       "num": 5,
+       "role": null,
+       "start": [
+        2,
+        10
+       ],
+       "moves": [
+        [
+         1,
+         8.5,
+         1.0
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "marquez",
+       "team": "def",
+       "name": "Rafael Márquez",
+       "num": 4,
+       "role": null,
+       "start": [
+        -3,
+        9
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "valdes",
+       "team": "def",
+       "name": "Víctor Valdés",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.8
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "henry",
+       "at": [
+        24,
+        28
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "campbell",
+       "at": [
+        1.5,
+        8
+       ],
+       "kind": "header"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 1.3
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
+   }
+  },
+  {
+   "text": "Arsenal rettet die Führung in die Pause, Eto'o trifft nur den Pfosten.",
+   "spoken": "Arsenal rettet die Führung in die Pause, Etoo trifft nur den Pfosten.",
+   "scene": {
+    "type": "fans",
+    "team": "B",
+    "mood": "sing",
+    "banner": "HALBZEIT",
+    "cue_word": "Pause"
+   }
+  },
+  {
+   "text": "61. Minute: Larsson kommt. Dann läuft Henry allein auf Valdés zu – und vergibt das mögliche 2:0.",
+   "spoken": "Einundsechzigste Minute: Larsson kommt. Dann läuft Ohnri allein auf Valdes zu – und vergibt das mögliche zwei zu null.",
+   "scene": {
+    "type": "facts",
+    "title": "61. MINUTE",
+    "items": [
+     {
+      "big": "LARSSON",
+      "sub": "kommt für van Bommel",
+      "cue": "Larsson"
+     },
+     {
+      "big": "HENRY",
+      "sub": "allein vor Valdés: vergeben",
+      "cue": "Henry"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann: 76. Minute. Iniesta auf Larsson, der legt direkt ab – Eto'o trifft zum 1:1!",
+   "spoken": "Doch dann: sechsundsiebzigste Minute. Iniesta auf Larsson, der legt direkt ab – Etoo trifft zum eins zu eins!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "tap_in",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Samuel Eto'o",
+     "num": 9
+    },
+    "assist": {
+     "name": "Henrik Larsson",
+     "num": 7
+    },
+    "keeper": "Manuel Almunia",
+    "target": null,
+    "minute": "76'",
+    "score_before": "0 : 1",
+    "score_after": "1 : 1",
+    "goal_word": "trifft",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "iniesta",
+       "team": "att",
+       "name": "Andrés Iniesta",
+       "num": 24,
+       "role": null,
+       "start": [
+        -12,
+        32
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "larsson",
+       "team": "att",
+       "name": "Henrik Larsson",
+       "num": 7,
+       "role": "assist",
+       "start": [
+        -7,
+        20
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "bald"
+      },
+      {
+       "id": "etoo",
+       "team": "att",
+       "name": "Samuel Eto'o",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        -15,
+        22
+       ],
+       "moves": [
+        [
+         -10,
+         9,
+         1.4
+        ]
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "toure",
+       "team": "def",
+       "name": "Kolo Touré",
+       "num": 28,
+       "role": null,
+       "start": [
+        -5,
+        15
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "campbellD",
+       "team": "def",
+       "name": "Sol Campbell",
+       "num": 23,
+       "role": null,
+       "start": [
+        -1,
+        13
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "almunia",
+       "team": "def",
+       "name": "Manuel Almunia",
+       "num": 24,
+       "role": "keeper",
+       "start": [
+        0,
+        0.8
+       ],
+       "moves": [
+        [
+         -2,
+         1.5,
+         1.4
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "iniesta",
+       "at": [
+        -12,
+        32
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "larsson",
+       "at": [
+        -7,
+        20
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "etoo",
+       "at": [
+        -10,
+        9
+       ],
+       "kind": "shot",
+       "height": "low"
+      }
+     ],
+     "goal": {
+      "x": -3.0,
+      "h": 0.3
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti – der trifft durch Almunias Beine zum 2:1!",
+   "spoken": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti – der trifft durch Almunias Beine zum zwei zu eins!",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "cheer",
+    "banner": "2:1 BARÇA",
+    "cue_word": "Beine"
+   }
+  },
+  {
+   "text": "Barcelonas zweiter Europapokal. Henry sagt: Den Unterschied machte Larsson.",
+   "spoken": "Barcelonas zweiter Europapokal. Ohnri sagt: Den Unterschied machte Larsson.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "CHAMPIONS",
+    "sub": "2. Europapokal für Barça"
+   }
+  },
+  {
+   "text": "Rot für Lehmann: richtig oder zu hart? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "Barça 2:1",
+    "line2": "Arsenal",
+    "question": "Rot – richtig?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    4,
+    5,
+    "caption"
+   ],
+   "claim": "Lehmann nach 18 Minuten vom Platz, erster Platzverweis in einem Europapokal-Finale, Foul an Eto'o außerhalb des Strafraums",
+   "quote": "With 18 minutes played, Lehmann became the first player to be sent off in a European Cup final after he brought down Samuel Eto'o outside the Arsenal box.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    "title",
+    1,
+    6
+   ],
+   "claim": "Arsenal ging trotz Unterzahl durch Campbell in Führung",
+   "quote": "Despite this setback, Arsenal took the lead through Sol Campbell towards the end of the first half.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": [
+    1,
+    10,
+    12
+   ],
+   "claim": "Endstand 2:1 für Barcelona, Belletti mit dem Siegtor",
+   "quote": "Barcelona equalised through Samuel Eto'o near the end of the second half, and a few minutes later, Juliano Belletti scored to give Barcelona a 2–1 victory.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 2,
+   "claim": "17. Mai 2006, Stade de France, Barcelona gegen Arsenal",
+   "quote": "between Barcelona of Spain and Arsenal of England at the Stade de France in Saint-Denis, Paris, France, on Wednesday, 17 May 2006.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 2,
+   "claim": "Arsenals erstes Finale im Europapokal der Landesmeister/Champions League",
+   "quote": "It was the first time Arsenal had appeared in the European Cup final, which also made them the first club from London to do so.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 3,
+   "claim": "Arsenal nur 2 Gegentore in 12 Spielen vor dem Finale",
+   "quote": "Neither side had been beaten en route to the final, with Arsenal only conceding two goals in their 12 matches before the final",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 5,
+   "claim": "Pires musste für Ersatztorwart Almunia raus",
+   "quote": "Arsenal substituted Robert Pires for Manuel Almunia, their substitute goalkeeper. The free-kick was sent wide by Ronaldinho.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 6,
+   "claim": "37. Minute: Campbell köpft nach Henry-Freistoß ein, in Unterzahl",
+   "quote": "In the 37th minute Arsenal overcame their numerical disadvantage to score when Sol Campbell headed in from a Thierry Henry free-kick following Carles Puyol's foul on Emmanuel Eboué.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 6,
+   "claim": "Rückennummern Campbell 23, Henry 14, Valdés 1, Puyol 5, Márquez 4",
+   "quote": "GK ||'''1''' ||{{flagicon|ESP}} [[Víctor Valdés]]",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 7,
+   "claim": "Arsenal hielt die Führung bis zur Pause, Eto'o traf nach Almunias Parade den Pfosten",
+   "quote": "Arsenal held onto their lead for the remainder of the half. Barcelona's best chance came from Eto'o, whose shot hit the post via a save from Almunia.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 8,
+   "claim": "Larsson kam nach 61 Minuten für van Bommel",
+   "quote": "After 61 minutes, Barcelona substituted Van Bommel for Larsson.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 8,
+   "claim": "Henry vergab allein vor Valdés die Chance zum 2:0",
+   "quote": "Deco regarded Henry missing a chance to make it 2–0 to Arsenal when through one-on-one with Valdés with just over 20 minutes remaining",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 9,
+   "claim": "Iniesta auf Larsson, direkte Ablage, Eto'o gleicht aus",
+   "quote": "Next, Iniesta sent a pass through the inside-left channel to Larsson whose one-touch, right-footed lay-off quickly released Eto'o to equalise for Barcelona.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 9,
+   "claim": "Eto'o traf in der 76. Minute zum 1:1",
+   "quote": "HEIM TORE =<br />{{Tor}} 1:1 Samuel Eto’o (76.)",
+   "source": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2005/06"
+  },
+  {
+   "seg": 10,
+   "claim": "Doppelpass Larsson–Belletti, Belletti trifft durch Almunias Beine",
+   "quote": "Larsson was again the provider, playing a one-two with Belletti in the inside-right channel, before the Brazilian full-back shot right-footed through Almunia's legs",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 10,
+   "claim": "Belletti war eingewechselt (Joker)",
+   "quote": "Following this attack, Oleguer was replaced by Juliano Belletti, and Arsenal replaced Cesc Fàbregas with Mathieu Flamini.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 11,
+   "claim": "Barcelonas zweiter Europapokal-Triumph",
+   "quote": "Barcelona captain Carles Puyol collected the trophy from UEFA president Lennart Johansson as Barcelona celebrated their second European Cup triumph.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 11,
+   "claim": "Henry: Larsson machte den Unterschied",
+   "quote": "You have to remember that Barcelona is a team. It's not Eto'o, it's not Ronaldinho. On Wednesday, the man who made the difference was Henrik Larsson.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  },
+  {
+   "seg": "caption",
+   "claim": "Arsenal in Unterzahl, Rote Karte gegen Lehmann",
+   "quote": "Much of the discussion after the match centred around referee Terje Hauge's decision to send off Lehmann.",
+   "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final"
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Endstand Barcelona 2:1 Arsenal",
+   "url": "https://www.uefa.com/uefachampionsleague/news/0254-0d7b9bda7048-f02946ac9dba-1000--barca-comeback-denies-arsenal/",
+   "found": "UEFA-Spielbericht: FC Barcelona gewinnt 2:1 gegen Arsenal."
+  },
+  {
+   "claim": "Torschützen: Campbell 37., Eto'o 76., Belletti (Minute in den Quellen 80/81 uneinheitlich – daher ohne Minute erzählt)",
+   "url": "https://www.uefa.com/uefachampionsleague/news/0254-0d7b9bda7048-f02946ac9dba-1000--barca-comeback-denies-arsenal/",
+   "found": "UEFA: Campbell köpft in der 37. Minute nach Henry-Freistoß ein; Eto'o trifft 14 Minuten vor Schluss (=76.) nach Larsson-Vorarbeit; Belletti 9 Minuten vor Schluss nach Larsson-Zuspiel."
+  },
+  {
+   "claim": "Torminuten zweite Quelle",
+   "url": "https://www.espn.com/soccer/report/_/gameId/197123",
+   "found": "ESPN listet Eto'o 76', Belletti 80', Campbell 37' – Belletti-Minute weicht von UEFA (81.) ab, darum nicht genannt."
+  },
+  {
+   "claim": "Lehmann Rote Karte 18. Minute nach Foul an Eto'o",
+   "url": "https://www.uefa.com/uefachampionsleague/news/0254-0d7b9bda7048-f02946ac9dba-1000--barca-comeback-denies-arsenal/",
+   "found": "UEFA: In der 18. Minute wird Eto'o am Strafraumrand von Lehmann gefällt, Rote Karte."
+  }
+ ],
+ "script_by": "claude",
+ "slot_key": "2026-12-31_1900"
+}

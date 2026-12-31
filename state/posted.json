@@ -387,5 +387,14 @@
   "buffer_id": "6b36232b2d966fc1e31ad3f2",
   "length": 75.7,
   "dry_run": false
+ },
+ "2026-12-31_1900": {
+  "topic": "CL-Finale 2006: FC Barcelona – FC Arsenal 2:1 (Lehmanns Rote Karte)",
+  "title": "Rot nach 18 Minuten – und Arsenal führt trotzdem 😱 CL-Finale 2006",
+  "slot": "2026-12-31T19:00:00+01:00",
+  "asset_id": "6b36849935c3e84956570ef2",
+  "buffer_id": "6b36849a5ba8f613238dbd93",
+  "length": 70.8,
+  "dry_run": false
  }
 }

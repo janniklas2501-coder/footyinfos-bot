@@ -37,7 +37,7 @@
     "label": "LETZTER SPIELTAG",
     "big": "2 : 2",
     "line": "Meisterschaft verspielt",
-    "reveal_word": "schiefgehen?",
+    "reveal_word": "Meister",
     "icon": "trophy"
    }
   },
@@ -113,8 +113,8 @@
    }
   },
   {
-   "text": "Dortmund vergibt zahlreiche Großchancen. Erst in der 69. Minute verkürzt Guerreiro auf 1:2.",
-   "spoken": "Dortmund vergibt zahlreiche Großchancen. Erst in der neunundsechzigsten Minute verkürzt Gerreiro auf eins zu zwei.",
+   "text": "69. Minute: Guerreiro verkürzt auf 1:2 – nach zahlreichen vergebenen Großchancen.",
+   "spoken": "Neunundsechzigste Minute: Gerreiro verkürzt auf eins zu zwei – nach zahlreichen vergebenen Großchancen.",
    "scene": {
     "type": "goals_list",
     "score_from": "0:2",

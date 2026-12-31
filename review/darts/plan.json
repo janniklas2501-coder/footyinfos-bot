@@ -1,89 +1,74 @@
 {
- "topic": "Match: Ryan Joyce – Dave Chisnall (round 4)",
- "mode": "drama",
- "title": "3-0 up, then pegged back: Joyce vs Chisnall went the distance 😱",
- "caption": "3 sets up… and still a deciding set 😱\nRyan Joyce beat Dave Chisnall four sets to three in the fourth round at the Worlds.\nComment 1 for Joyce or 2 for Soutar 👇",
- "hashtags": "#darts #ryanjoyce #davechisnall #worlddartschampionship #pdc",
+ "topic": "Premier League Darts: Die Darts-Tour durch Europa",
+ "mode": "preview",
+ "title": "17 nights, 5 countries: Premier League Darts 2026 on tour 🎯",
+ "caption": "Darts on tour across Europe 🎯\nIn 2026 Antwerp hosted a Premier League night for the first time.\nComment 1 for Berlin or 2 for Rotterdam 👇",
+ "hashtags": "#premierleaguedarts #lukelittler #gerwynprice #jonnyclayton #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/Premier_League_Darts",
+  "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
  ],
  "segments": [
   {
-   "text": "Ryan Joyce led 3-0. Then came the comeback.",
-   "spoken": "Ryan Joyce led three sets to nil. Then came the comeback.",
+   "text": "17 nights. 5 countries. Darts on tour!",
+   "spoken": "Seventeen nights. Five countries. Darts on tour!",
    "scene": {
     "type": "hook",
-    "top": "WORLD CHAMPIONSHIP",
-    "big": "3-0",
-    "line": "THEN THE COMEBACK",
-    "reveal_word": "comeback"
+    "top": "PREMIER LEAGUE 2026",
+    "big": "17",
+    "line": "NIGHTS IN 5 COUNTRIES",
+    "reveal_word": "countries"
    }
   },
   {
-   "text": "Fourth round at the Worlds. Joyce, who knocked out Michael van Gerwen, takes the first three sets against Dave Chisnall.",
-   "spoken": null,
-   "scene": {
-    "type": "facts",
-    "title": "JOYCE STARTS FAST",
-    "items": [
-     {
-      "big": "3-0",
-      "sub": "SET 1 TO JOYCE",
-      "cue": "Joyce"
-     },
-     {
-      "big": "3-1",
-      "sub": "SET 2 TO JOYCE",
-      "cue": "knocked"
-     },
-     {
-      "big": "3-1",
-      "sub": "SET 3 TO JOYCE",
-      "cue": "three"
-     }
-    ]
-   }
-  },
-  {
-   "text": "But Chisnall hits back with three sets in a row. All square!",
-   "spoken": null,
+   "text": "In 2026, Antwerp joined for the first time. Gerwyn Price won there, beating Michael van Gerwen 6-3.",
+   "spoken": "In twenty twenty-six, Antwerp joined for the first time. Gerwyn Price won there, beating Michael van Gerwen six-three.",
    "scene": {
     "type": "stat",
-    "top": "CHISNALL HITS BACK",
-    "big": "3-3",
-    "small": "SETS 4, 5 AND 6"
+    "top": "NIGHT 2 · ANTWERP",
+    "big": "6-3",
+    "small": "PRICE BEATS VAN GERWEN"
    }
   },
   {
-   "text": "Deciding set. Joyce takes it 5-3 and wins the match four sets to three!",
-   "spoken": "Deciding set. Joyce takes it five legs to three and wins the match four sets to three!",
+   "text": "Dublin: Littler trailed Price 5-0 in the final, then won 6-5!",
+   "spoken": "Dublin: Littler trailed Price five-nil in the final, then won six-five!",
    "scene": {
     "type": "stat",
-    "top": "DECIDING SET",
-    "big": "4-3",
-    "small": "JOYCE TAKES SET 7, 5-3"
+    "top": "NIGHT 7 · DUBLIN",
+    "big": "6-5",
+    "small": "LITTLER FROM 5-0 DOWN"
    }
   },
   {
-   "text": "Next up for Joyce: Alan Soutar in the quarter-finals.",
-   "spoken": null,
+   "text": "Berlin: Littler hit two 170 checkouts to beat Van Gerwen 6-4.",
+   "spoken": "Berlin: Littler hit two one-seventy checkouts to beat Van Gerwen six-four.",
    "scene": {
     "type": "stat",
-    "top": "QUARTER-FINAL",
-    "big": "NEXT",
-    "small": "JOYCE VS ALAN SOUTAR"
+    "top": "NIGHT 8 · BERLIN",
+    "big": "2x 170",
+    "small": "LITTLER BEATS VAN GERWEN"
    }
   },
   {
-   "text": "Who reaches the semi-finals: Joyce or Soutar? Comment 1 or 2!",
-   "spoken": "Who reaches the semi-finals: Joyce or Soutar? Comment one or two!",
+   "text": "Rotterdam: the Dutch crowd booed Littler, and Jonny Clayton beat him 6-4 to win the night.",
+   "spoken": "Rotterdam: the Dutch crowd booed Littler, and Jonny Clayton beat him six-four to win the night.",
+   "scene": {
+    "type": "stat",
+    "top": "NIGHT 11 · ROTTERDAM",
+    "big": "6-4",
+    "small": "CLAYTON BEATS LITTLER"
+   }
+  },
+  {
+   "text": "Best darts night out: Berlin or Rotterdam? Comment 1 or 2!",
+   "spoken": "Best darts night out: Berlin or Rotterdam? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Who reaches the semis?",
+    "question": "Best darts night out?",
     "options": [
-     "Joyce",
-     "Soutar"
+     "Berlin",
+     "Rotterdam"
     ]
    }
   }
@@ -92,78 +77,93 @@
   {
    "seg": [
     1,
-    2,
-    3,
-    4,
-    "title",
-    "caption"
+    "title"
    ],
-   "claim": "Ryan Joyce beat Dave Chisnall 4-3 in sets in the last 16 (AF), averages 94.66 vs 92.20",
-   "quote": "|120\n|AF\n|{{ENG|#}} '''[[Ryan Joyce]]''' {{3DartAvg|94,66}}\n|'''4''':3\n|{{ENG|#}} [[Dave Chisnall]] {{3DartAvg|92,20}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
-  },
-  {
-   "seg": [
-    1,
-    2,
-    3,
-    4,
-    "caption"
-   ],
-   "claim": "Set by set: Joyce won sets 1-3 (3:0, 3:1, 3:1), Chisnall won sets 4-6 (1:3 each), Joyce won set 7 5:3",
-   "quote": "[[Dave Chisnall]] {{3DartAvg|92,20}}\n|3:0\n|3:1\n|3:1\n|1:3\n|1:3\n|1:3\n|5:3{{FN|3}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2026 Premier League had 17 nights in the UK, Ireland, Germany, the Netherlands and Belgium (5 countries)",
+   "quote": "The 2026 Premier League consisted of 17 nights, held in cities across the United Kingdom, Ireland, Germany, the Netherlands and Belgium.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
   },
   {
    "seg": [
     2,
-    4,
-    "title",
     "caption"
    ],
-   "claim": "The match was in the fourth round (Chisnall eliminated in the fourth round)",
-   "quote": "{{seeds|33}} {{flagathlete|[[Dave Chisnall]]|ENG}} ''(fourth round)''",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "2026: Antwerp included for the first time",
+   "quote": "The 2026 edition marked the introduction of Belgium to the schedule, with a night in Antwerp being included for the first time.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
   },
   {
-   "seg": [
-    2
-   ],
-   "claim": "Joyce beat Michael van Gerwen 4-2 in round 3",
-   "quote": "|112\n|3\n|{{NLD|#}} [[Michael van Gerwen]] {{3DartAvg|89,99}}\n|2:'''4'''\n|{{ENG|#}} '''[[Ryan Joyce]]''' {{3DartAvg|92,29}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "seg": 2,
+   "claim": "Night 2 in Antwerp: Price won the night, beating Van Gerwen 6-3",
+   "quote": "In the Premier League's first visit to [[Antwerp]] on night two, [[Gerwyn Price]] reached the final following 6–5 victories over Van Veen and Clayton",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
   },
   {
-   "seg": [
-    5,
-    "caption"
-   ],
-   "claim": "Joyce plays Alan Soutar in the quarter-final (VF)",
-   "quote": "|121\n|VF\n|{{SCO|#}} [[Alan Soutar]] {{3DartAvg|}}\n|:\n|{{ENG|#}} [[Ryan Joyce]] {{3DartAvg|}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "seg": 2,
+   "claim": "Price beat Van Gerwen 6-3 to win the Antwerp night",
+   "quote": "Price won the night by defeating Van Gerwen 6–3.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
   },
   {
-   "seg": [
-    4
-   ],
-   "claim": "Seven sets were the maximum (round 4 is first to four sets), so set 7 was the decider",
-   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier, im Viertelfinale fünf",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "seg": 3,
+   "claim": "Night 7 Dublin: Littler came back from 5-0 down to beat Price 6-5 in the final",
+   "quote": "Littler survived a total of eight match darts—three from Van Gerwen and five from Price—to win the night, staging a comeback from 5–0 down to defeat Price 6–5 in the final.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
+  },
+  {
+   "seg": 3,
+   "claim": "Night 7 was in Dublin",
+   "quote": "Ahead of the seventh week in Dublin, the PDC announced that Gian van Veen had withdrawn from the night",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
+  },
+  {
+   "seg": 4,
+   "claim": "Night 8 Berlin: Littler beat Van Gerwen 6-4 in the final with two 170 checkouts",
+   "quote": "Littler surpassed Clayton at the top of the table by beating Van Gerwen 6–4 in the night's final, where Littler hit two 170 checkouts.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
+  },
+  {
+   "seg": 4,
+   "claim": "Night 8 was in Berlin",
+   "quote": "On night eight in Berlin, Rock earned his first win of the tournament, defeating Clayton 6–3 in the quarter-finals",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
+  },
+  {
+   "seg": 5,
+   "claim": "Night 11 Rotterdam: boos from the Dutch crowd for Littler, Clayton beat Littler 6-4 to win the night",
+   "quote": "Despite boos from the Dutch crowd on night eleven in Rotterdam, Littler reached the final following wins over Price and Luke Humphries",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
+  },
+  {
+   "seg": 5,
+   "claim": "Clayton beat Littler 6-4 to win night 11",
+   "quote": "Clayton defeated Littler 6–4 to win the night and establish a five-point lead over second-placed Littler.",
+   "source": "https://en.wikipedia.org/wiki/2026_Premier_League_Darts"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Joyce beat Chisnall 4-3 in the fourth round; averages 94.66 vs 92.20; last leg of the decider 5-3 to Joyce",
-   "url": "https://news.bet365.com/en-gb/article/ryan-joyce-v-dave-chisnall-stats-averages-180s-highest-checkout/2026123023375630890",
-   "found": "bet365: Joyce 4-3 Chisnall in der vierten Runde, Joyce zieht ins Viertelfinale ein; Averages Joyce 94.66, Chisnall 92.20; Zeitleiste endet im 7. Satz bei 5-3 Legs für Joyce"
+   "claim": "Antwerp night 2: Price beat Van Gerwen 6-3 in the final, first Premier League night in Belgium/Antwerp",
+   "url": "https://www.sportinglife.com/darts/news/darts-results-gerwyn-price-beats-michael-van-gerwen-in-night-two-final/230356",
+   "found": "Sporting Life: Price schlägt Van Gerwen 6-3 im Finale von Abend 2 in Antwerpen; erster Premier-League-Abend in Belgien bzw. Antwerpen"
   },
   {
-   "claim": "Joyce led 3-0, Chisnall came back, Joyce won the deciding set; next opponent Alan Soutar in the quarter-finals",
-   "url": "https://www.mkfm.com/news/sport/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback/",
-   "found": "MKFM (Sky-Sports-Bericht): Joyce führte 3-0 in Sätzen, Chisnall kam zurück und führte sogar im 7. Satz, Joyce gewann den Entscheidungssatz und damit das Match 4-3; nächster Gegner im Viertelfinale am Freitag: Alan Soutar"
+   "claim": "Dublin night 7: Littler from 5-0 down beat Price 6-5 in the final",
+   "url": "https://www.sportinglife.com/darts/news/darts-results-luke-littler-comes-from-5-0-down-to-beat-gerwyn-price-on-night-seven-of-the-premier-league/231008",
+   "found": "Sporting Life: Finale Abend 7 Littler 6-5 Price, Littler lag 5-0 zurück"
+  },
+  {
+   "claim": "Berlin night 8: Littler beat Van Gerwen 6-4 in the final with two 170 checkouts",
+   "url": "https://www.sportinglife.com/darts/news/darts-results-luke-littler-wins-night-eight-of-the-premier-league-with-a-stunning-big-fish-checkout-against-michael-van-gerwen/231126",
+   "found": "Sporting Life: Littler schlägt Van Gerwen 6-4 im Finale von Abend 8 in Berlin, mit zwei 170er-Checkouts"
+  },
+  {
+   "claim": "Rotterdam night 11: Littler booed, Clayton won the final 6-4",
+   "url": "https://africa.espn.com/darts/story/_/id/48507006/premier-league-darts-luke-littler-night-11-final-jonny-clayton",
+   "found": "ESPN: Littler wurde den ganzen 11. Abend ausgebuht; Clayton gewann das Finale 6-4 (Sporting Life bestätigt 6-4)"
   }
  ],
  "script_by": "claude",
- "slot_key": "2026-12-31_1100"
+ "slot_key": "2026-12-31_1800"
 }

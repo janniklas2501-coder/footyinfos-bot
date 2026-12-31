@@ -59,22 +59,10 @@
    "text": "Deciding set. Joyce takes it 5-3 and wins the match four sets to three!",
    "spoken": "Deciding set. Joyce takes it five legs to three and wins the match four sets to three!",
    "scene": {
-    "type": "duel",
-    "label": "Worlds · Round 4",
-    "p1": {
-     "name": "Ryan Joyce",
-     "country": "ENG",
-     "avg": "94.66"
-    },
-    "p2": {
-     "name": "Dave Chisnall",
-     "country": "ENG",
-     "avg": "92.20"
-    },
-    "score": "4:3",
-    "winner": "1",
-    "decider": true,
-    "result_word": "wins"
+    "type": "stat",
+    "top": "DECIDING SET",
+    "big": "4-3",
+    "small": "JOYCE TAKES SET 7, 5-3"
    }
   },
   {

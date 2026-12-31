@@ -799,5 +799,14 @@
   "buffer_id": "6b3614a3897ea29066f6116b",
   "length": 30.5,
   "dry_run": false
+ },
+ "2026-12-31_1800": {
+  "topic": "Premier League Darts: Die Darts-Tour durch Europa",
+  "title": "17 nights, 5 countries: Premier League Darts 2026 on tour 🎯",
+  "slot": "2026-12-31T18:00:00+01:00",
+  "asset_id": "6b36756e35c3e8495656eeee",
+  "buffer_id": "6b36756fe2ea5b48365c63d9",
+  "length": 34.4,
+  "dry_run": false
  }
 }

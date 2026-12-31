@@ -41,8 +41,8 @@
    }
   },
   {
-   "text": "17. Mai 2006, Stade de France: Barcelona gegen Arsenal. Für Arsenal ist es das erste Endspiel der Königsklasse.",
-   "spoken": "Siebzehnter Mai zweitausendsechs, Stade de France: Barcelona gegen Arsenal. Für Arsenal ist es das erste Endspiel der Königsklasse.",
+   "text": "17. Mai 2006, Stade de France: Barcelona gegen Arsenal – Arsenals erstes Endspiel der Königsklasse.",
+   "spoken": "Siebzehnter Mai zweitausendsechs, Stade de France: Barcelona gegen Arsenal – Arsenals erstes Endspiel der Königsklasse.",
    "scene": {
     "type": "matchup",
     "competition": "Champions League",
@@ -230,8 +230,8 @@
    }
   },
   {
-   "text": "Arsenal rettet die Führung in die Pause. Eto'o trifft nach Almunias Parade nur den Pfosten.",
-   "spoken": "Arsenal rettet die Führung in die Pause. Etoo trifft nach Almunias Parade nur den Pfosten.",
+   "text": "Arsenal rettet die Führung in die Pause, Eto'o trifft nur den Pfosten.",
+   "spoken": "Arsenal rettet die Führung in die Pause, Etoo trifft nur den Pfosten.",
    "scene": {
     "type": "fans",
     "team": "B",
@@ -241,8 +241,8 @@
    }
   },
   {
-   "text": "61. Minute: Barcelona bringt Henrik Larsson. Später läuft Henry allein auf Valdés zu – und vergibt das mögliche 2:0.",
-   "spoken": "Einundsechzigste Minute: Barcelona bringt Henrik Larsson. Später läuft Ohnri allein auf Valdes zu – und vergibt das mögliche zwei zu null.",
+   "text": "61. Minute: Larsson kommt. Dann läuft Henry allein auf Valdés zu – und vergibt das mögliche 2:0.",
+   "spoken": "Einundsechzigste Minute: Larsson kommt. Dann läuft Ohnri allein auf Valdes zu – und vergibt das mögliche zwei zu null.",
    "scene": {
     "type": "facts",
     "title": "61. MINUTE",
@@ -424,8 +424,8 @@
    }
   },
   {
-   "text": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti, der trifft durch Almunias Beine. 2:1 für Barcelona!",
-   "spoken": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti, der trifft durch Almunias Beine. Zwei zu eins für Barcelona!",
+   "text": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti – der trifft durch Almunias Beine zum 2:1!",
+   "spoken": "Kurz darauf wieder Larsson: Doppelpass mit Joker Belletti – der trifft durch Almunias Beine zum zwei zu eins!",
    "scene": {
     "type": "fans",
     "team": "A",
@@ -435,8 +435,8 @@
    }
   },
   {
-   "text": "Barcelona holt seinen zweiten Europapokal. Und Henry sagt: Den Unterschied machte Henrik Larsson.",
-   "spoken": "Barcelona holt seinen zweiten Europapokal. Und Ohnri sagt: Den Unterschied machte Henrik Larsson.",
+   "text": "Barcelonas zweiter Europapokal. Henry sagt: Den Unterschied machte Larsson.",
+   "spoken": "Barcelonas zweiter Europapokal. Ohnri sagt: Den Unterschied machte Larsson.",
    "scene": {
     "type": "trophy",
     "team": "A",

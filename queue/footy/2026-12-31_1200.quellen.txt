@@ -234,837 +234,632 @@ Official website
 ### 2022–23 Borussia Dortmund season (en, Wikitext, abgerufen 2026-12-31)
 URL: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_Dortmund_season
 
-mi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
-|result = L 
-}}
-
-==Competitions==
-===Overall record===
-{{Fb overview2
-|c=2
-|c1=[[2022–23 Bundesliga|Bundesliga]] |fm1=6 August 2022|lm1=27 May 2023|sr1=Matchday 1|fp1=2nd|w1=22|d1=5|l1=7|f1=83|a1=44|
-|c2=[[2022–23 DFB-Pokal|DFB-Pokal]] |fm2=29 July 2022|lm2=5 April 2023|sr2=First round|fp2=Quarter-finals|w2=3|d2=0|l2=1|f2=7|a2=3|
-|c3=[[2022–23 UEFA Champions League|UEFA Champions League]] |fm3=6 September 2022|lm3=7 March 2023|sr3=Group stage|fp3=Round of 16|w3=3|d3=3|l3=2|f3=11|a3=7|
-|s=[https://www.soccerway.com/team/dortmund/nP1i5US1/ Soccerway]
-}}
-
-===Bundesliga===
-{{main|2022–23 Bundesliga}}
-
-====League table====
-{{2022–23 Bundesliga table|showteam=DOR}}
-
-====Results summary====
-{{Fb_rs |hw=14 |hd=2 |hl=1 |hgf=55 |hga=17 |aw=8 |ad=3 |al=6 |agf=28 |aga=27}}
-{{Fb_rs footer |s=[https://www.dfb.de/bundesliga/spieltagtabelle/ DFB] |date=February 2023}}
-
-====Results by round====
-{{#invoke:sports rbr table|table|legendpos=b
-| header=Round
-| label1=Ground
-| res1=H/A/H/A/H/A/H/A/H/A/H/A/H/A/A/H/A/A/H/A/H/A/H/A/H/A/H/A/H/A/H/H/A/H
-| label2=Result
-| res2=W/W/L/W/W/L/W/L/D/L/W/W/W/L/L/W/W/W/W/W/W/W/W/D/W/L/W/D/W/D/W/W/W/D
-| label3=Position
-| pos3=7/2/7/5/2/5/2/4/4/8/5/4/4/6/6/6/5/4/3/3/2/2/2/2/1/2/2/2/1/2/2/2/1/2
-| color_W=green2|text_W=Win
-| color_D=yellow2|text_D=Draw
-| color_L=red2|text_L=Loss
-| text_H=Home|text_A=Away
-| color1=gold|color_2-4=green1|color_5–6=blue1|color_7=yellow1|color_16=red2|color_17–18=red1
-| source=[https://www.dfb.de/bundesliga/spieltagtabelle/ DFB]
-}}
-
-====Matches====
-The league fixtures were announced on 17 June 2022.
-
-{{Football box collapsible
-|round = 1
-|date = 6 August 2022
-|time = 18:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
-|score = 1–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F1-spieltag%2Fborussia-dortmund-bayer-04-leverkusen-2338773
-|team2 = [[Bayer 04 Leverkusen|Bayer Leverkusen]]
-|goals1 =
-*[[Marco Reus|Reus]] {{goal|10}}
-*[[Thorgan Hazard|Hazard]] {{yel|43}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{yel|72}}
-|goals2 =
-*[[Jonathan Tah|Tah]] {{yel|27}}
-*[[Exequiel Palacios|Palacios]] {{yel|37}}
-*[[Piero Hincapié|Hincapié]] {{yel|56}}
-*[[Lukáš Hrádecký|Hrádecký]] {{sent off|0|90+2}}
-*[[Mitchel Bakker|Bakker]] {{yel|90+5}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = [[Felix Brych]]
-|result = W
-}}
-{{Football box collapsible
-|round = 2
-|date = 12 August 2022
-|time = 20:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[SC Freiburg]]
-|score = 1–3 
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F2-spieltag%2Fsc-freiburg-borussia-dortmund-2338784
-|team2 = Borussia Dortmund
-|goals1 = 
-*[[Michael Gregoritsch|Gregoritsch]] {{goal|35}}
-*[[Daniel-Kofi Kyereh|Kyereh]] {{yel|86}}
-|goals2 =
-*[[Thomas Meunier|Meunier]] {{yel|33}}
-*[[Jude Bellingham|Bellingham]] {{yel|60}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{yel|67}}
-*[[Jamie Bynoe-Gittens|Bynoe-Gittens]] {{goal|77}}
-*[[Youssoufa Moukoko|Moukoko]] {{goal|84}}
-*[[Marius Wolf|Wolf]] {{goal|88}}
-|stadium = [[SC-Stadion]]
-|location = [[Freiburg im Breisgau|Freiburg]]
-|attendance = 34,700
+4}}
+*[[Julian Brandt|Brandt]] {{goal|90+3}}
+|stadium = [[Augsburg Arena|WWK Arena]]
+|location = [[Augsburg]]
+|attendance = 30,660
 |referee = [[Tobias Welz]]
-|result = W 
-}}
-{{Football box collapsible
-|round = 3
-|date = 20 August 2022
-|time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
-|score = 2–3
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F3-spieltag%2Fborussia-dortmund-werder-bremen-2338790
-|team2 = [[SV Werder Bremen|Werder Bremen]]
-|goals1 = 
-*[[Anthony Modeste (French footballer)|Modeste]] {{yel|39}}
-*[[Emre Can|Can]] {{yel|42}}
-*[[Julian Brandt|Brandt]] {{goal|45+2}}
-*[[Raphaël Guerreiro|Guerreiro]] {{goal|77}}
-*[[Marius Wolf|Wolf]] {{yel|83}}
-*[[Marco Reus|Reus]] {{yel|90+1}}
-|goals2 =
-*[[Niclas Füllkrug|Füllkrug]] {{yel|29}}
-*[[Lee Buchanan (footballer)|Buchanan]] {{goal|89}}
-*[[Niklas Schmidt|Schmidt]] {{goal|90+3}}
-*[[Oliver Burke|Burke]] {{goal|90+5}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = Florian Badstübner
-|result = L
-}}
-{{Football box collapsible
-|round = 4
-|date = 27 August 2022
-|time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[Hertha BSC]]
-|score = 0–1 
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F4-spieltag%2Fhertha-bsc-borussia-dortmund-2338805
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Marco Richter|Richter]] {{yel|90+2}}
-|goals2 =
-*[[Anthony Modeste (French footballer)|Modeste]] {{goal|32}}
-|stadium = [[Olympiastadion (Berlin)|Olympiastadion]]
-|location = [[Berlin]]
-|attendance = 62,142
-|referee = [[Tobias Stieler]]
-|result =W 
-}}
-{{Football box collapsible
-|round = 5
-|date = 2 September 2022
-|time = 20:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
-|score = 1–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F5-spieltag%2Fborussia-dortmund-tsg-hoffenheim-2338816
-|team2 = [[TSG 1899 Hoffenheim|1899 Hoffenheim]]
-|goals1 = 
-*[[Marco Reus|Reus]] {{goal|16}}, {{yel|57}}
-*[[Jude Bellingham|Bellingham]] {{yel|57}}
-*[[Mats Hummels|Hummels]] {{yel|76}}
-|goals2 =
-*[[Robert Skov|Skov]] {{yel|35}}
-*[[Kevin Vogt|Vogt]] {{yel|57}}
-*[[Ozan Kabak|Kabak]] {{yel|64}}
-*[[Andrej Kramarić|Kramarić]] {{yel|80}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 79,300 
-|referee = [[Daniel Siebert (referee)|Daniel Siebert]]
 |result = W
 }}
 {{Football box collapsible
-|round = 6
-|date = 10 September 2022
+|round = 34
+|date = 27 May 2023
 |time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[RB Leipzig]]
-|score = 3–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F6-spieltag%2Frb-leipzig-borussia-dortmund-2338818
+|team1 = Borussia Dortmund
+|score = 2–2
+|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=/datencenter/bundesliga/2022-23/32&spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F34-spieltag%2Fborussia-dortmund-1-fsv-mainz-05-2339144
+|team2 = [[1. FSV Mainz 05|Mainz 05]]
+|goals1 =
+*[[Sébastien Haller|Haller]] {{penmiss}} {{small|19'}}
+*[[Raphaël Guerreiro|Guerreiro]] {{yel|40}}, {{goal|69}}
+*[[Niklas Süle|Süle]] {{goal|90+6}}
+|goals2 =
+*[[Andreas Hanche-Olsen|Hanche-Olsen]] {{goal|15}}
+*[[Karim Onisiwo|Onisiwo]] {{goal|24}}
+*[[Edimilson Fernandes|Fernandes]] {{yel|71}}
+|stadium = [[Westfalenstadion|Signal Iduna Park]]
+|location = [[Dortmund]]
+|attendance = 81,365
+|referee = [[Marco Fritz]] 
+|result = D
+}}
+
+===DFB-Pokal===
+{{main|2022–23 DFB-Pokal}}
+
+{{Football box collapsible
+|round = [[2022–23 DFB-Pokal#First round|First round]]
+|date = 29 July 2022
+|time = 20:46 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1 = [[TSV 1860 Munich|1860 Munich]]
+|score = 0–3
+|report = https://www.dfb.de/dfb-pokal/spieltag/?spieledb_path=%2Fdatencenter%2Fdfb-pokal%2F2022-23%2F1-runde%2Ftsv-1860-muenchen-borussia-dortmund-2338943
 |team2 = Borussia Dortmund
 |goals1 =
-*[[Willi Orbán|Orbán]] {{goal|6}}
-*[[Dominik Szoboszlai|Szoboszlai]] {{goal|45}}
-*[[Konrad Laimer|Laimer]] {{yel|75}}
-*[[Amadou Haidara|Haidara]] {{goal|84}}
-*[[David Raum|Raum]] {{yel|89}}
+*[[Christopher Lannert|Lannert]] {{yel|12}}
+*[[Niklas Lang|Lang]] {{yel|74}}
 |goals2 =
-*[[Thomas Meunier|Meunier]] {{yel|58}}
+*[[Donyell Malen|Malen]] {{goal|8}}
+*[[Jude Bellingham|Bellingham]] {{goal|31}}
+*[[Karim Adeyemi|Adeyemi]] {{goal|35}}
+|stadium = [[Grünwalder Stadion]]
+|location = [[Munich]]
+|attendance = 15,000
+|referee = Benjamin Brand
+|result = W
+}}
+{{Football box collapsible
+|round = [[2022–23 DFB-Pokal#Second round|Second round]]
+|date = 19 October 2022
+|time = 18:00 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1 = [[Hannover 96]]
+|score = 0–2
+|report = https://www.dfb.de/dfb-pokal/spieltag/?spieledb_path=%2Fdatencenter%2Fdfb-pokal%2F2022-23%2F2-runde%2Fhannover-96-borussia-dortmund-2349233
+|team2 = Borussia Dortmund
+|goals1 =
+*[[Fabian Kunze|Kunze]] {{yel|35}}
+*[[Max Besuschkow|Besuschkow]] {{yel|67}}
+|goals2 =
+*[[Bright Arrey-Mbi|Arrey-Mbi]] {{goal|11|o.g.}}
+*[[Thorgan Hazard|Hazard]] {{yel|38}}
+*[[Jude Bellingham|Bellingham]] {{goal|71|pen.}}
+*[[Emre Can|Can]] {{yel|75}}
+*[[Karim Adeyemi|Adeyemi]] {{sentoff|0|85}}
+|stadium = [[Niedersachsenstadion]]
+|location = [[Hannover]]
+|attendance = 49,000
+|referee = [[Sven Jablonski]]
+|result = W
+}}
+{{Football box collapsible
+|round = [[2022–23 DFB-Pokal#Round of 16|Round of 16]]
+|date = 8 February 2023
+|time = 20:45 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
+|team1 = [[VfL Bochum]]
+|score = 1–2
+|report = https://www.dfb.de/dfb-pokal/spieltag/?spieledb_path=/de/competitions/dfb-pokal/seasons/2022-23/matchday/achtelfinale&spieledb_path=%2Fdatencenter%2Fdfb-pokal%2F2022-23%2Fachtelfinale%2Fvfl-bochum-borussia-dortmund-2350394
+|team2 = Borussia Dortmund
+|goals1 =
+*[[Saidy Janko|Janko]] {{yel|39}}
+*[[Kevin Stöger|Stöger]] {{yel|44}}, {{goal|64|pen.}}
+*[[Christopher Antwi-Adjei|Antwi-Adjei]] {{yel|76}}
+*[[Manuel Riemann|Riemann]] {{yel|90+7}}
+|goals2 =
+*[[Emre Can|Can]] {{goal|45}}
+*[[Marco Reus|Reus]] {{goal|70}}
+|stadium = [[Ruhrstadion]]
+|location = [[Bochum]]
+|attendance = 26,000
+|referee = [[Tobias Stieler]]
+|result = W
+}}
+{{Football box collapsible
+|round = [[2022–23 DFB-Pokal#Quarter-finals|Quarter-finals]]
+|date = 5 April 2023
+|time = 20:45 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1 = [[RB Leipzig]]
+|score = 2–0
+|report = https://www.dfb.de/dfb-pokal-der-maenner/spieltag/?spieledb_path=/de/competitions/dfb-pokal/seasons/2022-23/matchday/viertelfinale&spieledb_path=%2Fdatencenter%2Fdfb-pokal%2F2022-23%2Fviertelfinale%2Frb-leipzig-borussia-dortmund-2351457
+|team2 = Borussia Dortmund
+|goals1 =
+*[[Timo Werner|Werner]] {{goal|22}}
+*[[David Raum|Raum]] {{yel|58}}
+*[[Dominik Szoboszlai|Szoboszlai]] {{yel|90+5}}
+*[[Willi Orbán|Orbán]] {{goal|90+8}}
+|goals2 =
+*[[Julian Ryerson|Ryerson]] {{yel|40}}
+*[[Jude Bellingham|Bellingham]] {{yel|85}}
+*[[Donyell Malen|Malen]] {{yel|90+2}}
+*[[Mats Hummels|Hummels]] {{yel|90+6}}
 |stadium = [[Red Bull Arena (Leipzig)|Red Bull Arena]]
 |location = [[Leipzig]]
 |attendance = 47,069
-|referee = [[Sven Jablonski]]
+|referee = [[Felix Brych]]
 |result = L
 }}
+
+===UEFA Champions League===
+{{main|2022–23 UEFA Champions League}}
+
+====Group stage====
+{{main|2022–23 UEFA Champions League group stage#Group G}}
+The group stage draw was held on 25 August 2022.<ref>{{cite web|url=https://www.uefa.com/uefachampionsleague/draws/2023/2001673/ |title=UEFA Champions League group stage draw |publisher=UEFA |date=25 August 2022 |access-date=25 August 2022}}</ref>
+
+{{2022–23 UEFA Champions League group tables|Group G|show_matches=yes|showteam=DOR}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|1]]
+|date       = 6 September 2022
+|time       = 18:45 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 3–0 
+|report     = https://www.uefa.com/uefachampionsleague/match/2035653/ 
+|team2      = {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Marco Reus|Reus]] {{goal|35}}
+*[[Raphaël Guerreiro|Guerreiro]] {{goal|42}}
+*[[Jude Bellingham|Bellingham]] {{goal|83}}
+|goals2     = 
+*[[Davit Khocholava|Khocholava]] {{yel|27}}
+*[[Lukas Lerager|Lerager]] {{yel|61}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], Germany
+|attendance = 70,700
+|referee    = [[François Letexier]] ([[French Football Federation|France]]) 
+|result     = W 
+}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|2]]
+|date       = 14 September 2022
+|time       = 21:00 [[British Summer Time|BST]] ([[UTC+01:00|UTC+1]])
+|team1      = [[Manchester City F.C.|Manchester City]] {{fbaicon|ENG}}
+|score      = 2–1 
+|report     = https://www.uefa.com/uefachampionsleague/match/2035669/ 
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     =
+*[[Rodri (footballer, born 1996)|Rodri]] {{yel|53}}
+*[[John Stones|Stones]] {{goal|80}}
+*[[Erling Haaland|Haaland]] {{goal|84}}
+*[[Phil Foden|Foden]] {{yel|90+4}}
+|goals2     =
+*[[Jude Bellingham|Bellingham]] {{goal|56}}
+*[[Donyell Malen|Malen]] {{yel|79}}
+*[[Salih Özcan|Özcan]] {{yel|88}}
+*[[Thomas Meunier|Meunier]] {{yel|90+4}}
+|stadium    = [[City of Manchester Stadium]]
+|location   = [[Manchester]], England
+|attendance = 50,441
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]]) 
+|result     = L 
+}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|3]]
+|date       = 5 October 2022
+|time       = 21:00 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 1–4
+|report     = https://www.uefa.com/uefachampionsleague/match/2035686/
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     = 
+*[[Nemanja Gudelj|Gudelj]] {{yel|3}}
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|51}}
+*[[Erik Lamela|Lamela]] {{yel|68}}
+*[[Kike Salas|Salas]] {{yel|90+1}}
+|goals2     = 
+*[[Raphaël Guerreiro|Guerreiro]] {{goal|6}}
+*[[Jude Bellingham|Bellingham]] {{goal|41}}
+*[[Karim Adeyemi|Adeyemi]] {{goal|43}}
+*[[Salih Özcan|Özcan]] {{yel|69}}
+*[[Julian Brandt|Brandt]] {{goal|75}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]]
+|location   = [[Seville]], Spain
+|attendance = 34,598
+|referee    = Maurizio Mariani ([[Italian Football Federation|Italy]])
+|result     = W
+}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|4]]
+|date       = 11 October 2022
+|time       = 21:00 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 1–1
+|report     = https://www.uefa.com/uefachampionsleague/match/2035702/
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     = 
+*[[Jude Bellingham|Bellingham]] {{goal|35}}
+*[[Salih Özcan|Özcan]] {{yel|90}}
+|goals2     = 
+*[[Tanguy Nianzou|Nianzou]] {{goal|18}}
+*[[Nemanja Gudelj|Gudelj]] {{yel|84}}
+*[[José Ángel Carmona|Carmona]] {{yel|90}}
+*[[Yassine Bounou|Bounou]] {{yel|90+4}}
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], Germany
+|attendance = 81,000
+|referee    = [[Srđan Jovanović (referee)|Srđan Jovanović]] ([[Football Association of Serbia|Serbia]])
+|result     = D
+}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|5]]
+|date       = 25 October 2022
+|time       = 21:00 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 0–0
+|report     = https://www.uefa.com/uefachampionsleague/match/2035718/
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     = 
+*[[Mats Hummels|Hummels]] {{yel|87}}
+|goals2     = 
+*[[João Cancelo|Cancelo]] {{yel|7}}
+*[[Julián Álvarez (footballer)|Álvarez]] {{yel|31}}
+*[[Riyad Mahrez|Mahrez]] {{penmiss}} {{small|58'}}
+*[[İlkay Gündoğan|Gündoğan]] {{yel|59}}
+*[[Manuel Akanji|Akanji]] {{yel|72}} 
+|stadium    = [[Westfalenstadion]]
+|location   = [[Dortmund]], Germany
+|attendance = 81,000 
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]]) 
+|result     = D
+}}
+{{footballbox collapsible
+|round      = [[2022–23 UEFA Champions League group stage#|6]]
+|date       = 2 November 2022
+|time       = 21:00 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–1
+|report     = https://www.uefa.com/uefachampionsleague/match/2035734/
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     = 
+*[[Hákon Arnar Haraldsson|Haraldsson]] {{goal|41}}
+*[[Denis Vavro|Vavro]] {{yel|47}}
+*[[Lukas Lerager|Lerager]] {{yel|66}}
+|goals2     = 
+*[[Thorgan Hazard|Hazard]] {{goal|23}}
+*[[Anthony Modeste (French footballer)|Modeste]] {{yel|45+2}}
+*[[Emre Can|Can]] {{yel|84}}
+|stadium    = [[Parken Stadium]]
+|location   = [[Copenhagen]], Denmark
+|attendance = 31,900
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|result     = D
+}}
+
+====Knockout phase====
+{{main|2022–23 UEFA Champions League knockout phase}}
+
+=====Round of 16=====
+
 {{Football box collapsible
-|round = [[Revierderby|7]]
-|date = 17 September 2022
-|time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
+|round = [[2022–23 UEFA Champions League knockout phase#Round of 16|First leg]]
+|date = 15 February 2023
+|time = 21:00 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
+|team1 = Borussia Dortmund {{fbaicon|GER}}
 |score = 1–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F7-spieltag%2Fborussia-dortmund-fc-schalke-04-2338826
-|team2 = [[FC Schalke 04|Schalke 04]]
+|report = https://www.uefa.com/uefachampionsleague/match/2036585/
+|team2 = {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
 |goals1 =
-*[[Anthony Modeste (French footballer)|Modeste]] {{yel|45}}
-*[[Youssoufa Moukoko|Moukoko]] {{goal|79}}
-*[[Karim Adeyemi|Adeyemi]] {{yel|83}}
-*[[Emre Can|Can]] {{yel|85}}
-|goals2 =
-*[[Sepp van den Berg|Van den Berg]] {{yel|20}}
-*[[Simon Terodde|Terodde]] {{yel|39}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,100
-|referee = [[Felix Brych]]
-|result = W
-}}
-{{Football box collapsible
-|round = 8
-|date = 1 October 2022
-|time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[1. FC Köln]]
-|score = 3–2
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F8-spieltag%2F1-fc-koeln-borussia-dortmund-2338838
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Timo Hübers|Hübers]] {{yel|21}}
-*[[Ondrej Duda|Duda]] {{yel|25}}
-*[[Florian Kainz|Kainz]] {{goal|53}}
-*[[Steffen Tigges|Tigges]] {{goal|56}}
-*[[Dejan Ljubičić|Ljubičić]] {{goal|71}}
-*[[Kingsley Schindler|Schindler]] {{yel|79}}
-*[[Denis Huseinbasic|Huseinbasic]] {{yel|90}}
-|goals2 =
-*[[Karim Adeyemi|Adeyemi]] {{yel|23}}
-*[[Raphaël Guerreiro|Guerreiro]] {{yel|29}}
-*[[Julian Brandt|Brandt]] {{goal|31}}
-*[[Niklas Süle|Süle]] {{yel|36}}
-*[[Benno Schmitz|Schmitz]] {{goal|78|o.g.}}
-|stadium = [[RheinEnergieStadion]]
-|location = [[Cologne]]
-|attendance = 50,000
-|referee = [[Harm Osmers]]
-|result = L
-}}
-{{Football box collapsible
-|round = [[Der Klassiker|9]]
-|date = 8 October 2022
-|time = 18:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
-|score = 2–2
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=/datencenter/bundesliga/2022-23/9&spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F9-spieltag%2Fborussia-dortmund-bayern-muenchen-2338844
-|team2 = [[FC Bayern Munich|Bayern Munich]]
-|goals1 =
-*[[Jude Bellingham|Bellingham]] {{yel|14}}
-*[[Emre Can|Can]] {{yel|40}}
-*[[Youssoufa Moukoko|Moukoko]] {{goal|74}}
-*[[Karim Adeyemi|Adeyemi]] {{yel|90+2}}
-*[[Anthony Modeste (French footballer)|Modeste]] {{goal|90+5}}
-|goals2 =
-*[[Marcel Sabitzer|Sabitzer]] {{yel|2}}
-*[[Matthijs de Ligt|De Ligt]] {{yel|11}}
-*[[Leon Goretzka|Goretzka]] {{goal|33}}, {{yel|57}}
-*[[Leroy Sané|Sané]] {{goal|53}}, {{yel|90+2}}
-*[[Kingsley Coman|Coman]] {{sentoff|2|77|90}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = [[Deniz Aytekin]]
-|result = D
-}}
-{{Football box collapsible
-|round = 10
-|date = 16 October 2022
-|time = 17:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[1. FC Union Berlin|Union Berlin]]
-|score = 2–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=/datencenter/bundesliga/2022-23/9&spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F10-spieltag%2F1-fc-union-berlin-borussia-dortmund-2338855
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Janik Haberer|Haberer]] {{goal|8||21}}
-*[[Timo Baumgartl|Baumgartl]] {{yel|16}}
-|goals2 =
-*[[Salih Özcan|Özcan]] {{yel|29}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{yel|55}}
-|stadium = [[Stadion An der Alten Försterei]]
-|location = [[Berlin]]
-|attendance = 22,012
-|referee = [[Tobias Stieler]]
-|result = L
-}}
-{{Football box collapsible
-|round = 11
-|date = 22 October 2022
-|time = 15:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = Borussia Dortmund
-|score = 5–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F11-spieltag%2Fborussia-dortmund-vfb-stuttgart-2338862
-|team2 = [[VfB Stuttgart]]
-|goals1 =
-*[[Jude Bellingham|Bellingham]] {{goal|2||53}}
-*[[Niklas Süle|Süle]] {{goal|13}}
-*[[Giovanni Reyna|Reyna]] {{goal|44}}
-*[[Salih Özcan|Özcan]] {{yel|45+1}}
-*[[Mats Hummels|Hummels]] {{yel|66}}
-*[[Youssoufa Moukoko|Moukoko]] {{goal|72}}
-|goals2 =
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = Daniel Schlager
-|result = W
-}}
-{{Football box collapsible
-|round = 12
-|date = 29 October 2022
-|time = 18:30 [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]])
-|team1 = [[Eintracht Frankfurt]]
-|score = 1–2
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F12-spieltag%2Feintracht-frankfurt-borussia-dortmund-2338875
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Luca Pellegrini (footballer, born 1999)|Pellegrini]] {{yel|16}}
-*[[Daichi Kamada|Kamada]] {{goal|26}}
-*[[Jesper Lindstrøm|Lindstrøm]] {{yel|59}}
-*[[Sebastian Rode|Rode]] {{yel|90+2}}
-*[[Tuta (footballer, born 1999)|Tuta]] {{yel|90+5}}
-*[[Kevin Trapp|Trapp]] {{yel|90+5}}
-|goals2 =
-*[[Julian Brandt|Brandt]] {{goal|20}}
-*[[Jude Bellingham|Bellingham]] {{goal|52}}, {{yel|90+5}}
-*[[Salih Özcan|Özcan]] {{yel|66}}
-*[[Emre Can|Can]] {{yel|70}}
-*[[Mats Hummels|Hummels]] {{yel|81}}
-*[[Giovanni Reyna|Reyna]] {{yel|90+5}}
-|stadium = [[Waldstadion (Frankfurt)|Deutsche Bank Park]]
-|location = [[Frankfurt]] 
-|attendance = 50,000
-|referee = [[Sascha Stegemann]]
-|result = W
-}}
-{{Football box collapsible
-|round = 13
-|date = 5 November 2022
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = Borussia Dortmund
-|score = 3–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F13-spieltag%2Fborussia-dortmund-vfl-bochum-2338880
-|team2 = [[VfL Bochum]]
-|goals1 =
-*[[Youssoufa Moukoko|Moukoko]] {{goal|8||45+2}}
-*[[Giovanni Reyna|Reyna]] {{goal|12|pen.}}
-*[[Salih Özcan|Özcan]] {{yel|79}}
-|goals2 =
-*[[Cristian Gamboa|Gamboa]] {{yel|54}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = [[Tobias Stieler]]
-|result = W
-}}
-{{Football box collapsible
-|round = 14
-|date = 8 November 2022
-|time = 18:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[VfL Wolfsburg]]
-|score = 2–0
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F14-spieltag%2Fvfl-wolfsburg-borussia-dortmund-2338894
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Micky van de Ven|Van de Ven]] {{goal|6}}
-*[[Felix Nmecha|F. Nmecha]] {{yel|45+1}}
-*[[Omar Marmoush|Marmoush]] {{yel|54}}
-*[[Lukas Nmecha|L. Nmecha]] {{yel|76}}, {{goal|90+1}}
-|goals2 =
-*[[Mats Hummels|Hummels]] {{yel|84}}
-*[[Anthony Modeste (French footballer)|Modeste]] {{yel|90+4}}
-|stadium = [[Volkswagen Arena]]
-|location = [[Wolfsburg]]
-|attendance = 28,675
-|referee = [[Christian Dingert]]
-|result = L
-}}
-{{Football box collapsible
-|round = 15
-|date = 11 November 2022
-|time = 20:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[Borussia Mönchengladbach]]
-|score = 4–2
-|report = https://www.dfb.de/bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F15-spieltag%2Fborussia-moenchengladbach-borussia-dortmund-2338902
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Jonas Hofmann|Hofmann]] {{goal|4}}
-*[[Lars Stindl|Stindl]] {{yel|9}}
-*[[Ramy Bensebaini|Bensebaini]] {{goal|26}}
-*[[Marcus Thuram|Thuram]] {{goal|30}}
-*[[Kouadio Koné|Koné]] {{goal|46}}
-|goals2 =
-*[[Julian Brandt|Brandt]] {{goal|19}}
-*[[Mats Hummels|Hummels]] {{yel|25}}
-*[[Raphaël Guerreiro|Guerreiro]] {{yel|34}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{goal|40}}
-|stadium = [[Borussia-Park]]
-|location = [[Mönchengladbach]]
-|attendance = 54,042 
-|referee = Sven Jablonski 
-|result = L
-}}
-{{Football box collapsible
-|round = 16
-|date = 22 January 2023
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = Borussia Dortmund
-|score = 4–3
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F16-spieltag%2Fborussia-dortmund-fc-augsburg-2338907
-|team2 = [[FC Augsburg]]
-|goals1 =
-*[[Jude Bellingham|Bellingham]] {{goal|29}}, {{yel|84}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{goal|42}}
-*[[Jamie Bynoe-Gittens|Bynoe-Gittens]] {{goal|75}}
-*[[Giovanni Reyna|Reyna]] {{goal|78}} 
-|goals2 =
-*[[Arne Maier|Maier]] {{goal|40}}
-*[[Mads Valentin|Valentin]] {{yel|45}}
-*[[Ermedin Demirović|Demirović]] {{goal|45+1}}
-*[[Irvin Cardona|Cardona]] {{yel|54}}
-*[[Fredrik Jensen (footballer, born 1997)|Jensen]] {{yel|69}}
-*[[David Čolina|Čolina]] {{goal|77}}
-*[[Arne Engels|Engels]] {{yel|90+2}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = Frank Willenborg
-|result = W
-}}
-{{Football box collapsible
-|round = 17
-|date = 25 January 2023
-|time = 18:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[1. FSV Mainz 05|Mainz 05]]
-|score = 1–2
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=/datencenter/bundesliga/2022-23/17&spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F17-spieltag%2F1-fsv-mainz-05-borussia-dortmund-2338919
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Lee Jae-sung]] {{goal|2}}, {{yel|34}}
-*[[Edimilson Fernandes|Fernandes]] {{yel|76}}
-|goals2 =
-*[[Julian Ryerson|Ryerson]] {{goal|4}}
-*[[Giovanni Reyna|Reyna]] {{goal|90+3}}
-|stadium = [[Mewa Arena]]
-|location = [[Mainz]]
-|attendance = 31,500
-|referee = [[Sascha Stegemann]]
-|result = W
-}}
-{{Football box collapsible
-|round = 18
-|date = 29 January 2023
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[Bayer 04 Leverkusen|Bayer Leverkusen]]
-|score = 0–2 
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=/datencenter/bundesliga/2022-23/17&spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F18-spieltag%2Fbayer-04-leverkusen-borussia-dortmund-2339001
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Edmond Tapsoba|Tapsoba]] {{yel|28}}
-*[[Florian Wirtz|Wirtz]] {{yel|60}}
-|goals2 =
-*[[Karim Adeyemi|Adeyemi]] {{goal|33}}, {{yel|34}}
-*[[Edmond Tapsoba|Tapsoba]] {{goal|53|o.g.}}
-*[[Salih Özcan|Özcan]] {{yel|60}}
-*[[Anthony Modeste (French footballer)|Modeste]] {{yel|84}}
+*[[Jude Bellingham|Bellingham]] {{yel|49}}
+*[[Emre Can|Can]] {{yel|53}}
+*[[Karim Adeyemi|Adeyemi]] {{goal|63}}, {{yel|77}}
+*[[Salih Özcan|Özcan]] {{yel|85}}
 *[[Julian Ryerson|Ryerson]] {{yel|90}}
-|stadium = [[BayArena]]
-|location = [[Leverkusen]]
-|attendance = 30,210
-|referee = [[Tobias Welz]]
-|result = W 
-}}
-{{Football box collapsible
-|round = 19
-|date = 4 February 2023
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = Borussia Dortmund
-|score = 5–1
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F19-spieltag%2Fborussia-dortmund-sc-freiburg-2339009
-|team2 = [[SC Freiburg]]
-|goals1 =
-*[[Raphaël Guerreiro|Guerreiro]] {{yel|23}}
-*[[Nico Schlotterbeck|Schlotterbeck]] {{goal|26}}
-*[[Karim Adeyemi|Adeyemi]] {{yel|27}}, {{goal|48}}
-*[[Julian Brandt|Brandt]] {{yel|35}}
-*[[Sébastien Haller|Haller]] {{goal|51}}
-*[[Julian Brandt|Brandt]] {{goal|69}}
-*[[Giovanni Reyna|Reyna]] {{goal|82}}
+*[[Niklas Süle|Süle]] {{yel|90}}
 |goals2 =
-*[[Kiliann Sildillia|Sildillia]] {{sentoff|2|15|17}}
-*[[Lucas Höler|Höler]] {{goal|45}}
-*[[Daniel-Kofi Kyereh|Kyereh]] {{yel|56}}
-*[[Michael Gregoritsch|Gregoritsch]] {{yel|78}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
+*[[Reece James (footballer, born 1999)|James]] {{yel|9}}
+*[[Thiago Silva]] {{yel|16}}
+*[[Hakim Ziyech|Ziyech]] {{yel|72}}
+*[[Mason Mount|Mount]] {{yel|90}}
+|stadium = [[Westfalenstadion]]
+|location = [[Dortmund]], Germany
 |attendance = 81,365
-|referee = Robert Schröder
+|referee = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
 |result = W
 }}
 {{Football box collapsible
-|round = 20
-|date = 11 February 2023
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[SV Werder Bremen|Werder Bremen]]
-|score = 0–2
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F20-spieltag%2Fwerder-bremen-borussia-dortmund-2339026
-|team2 = Borussia Dortmund
+|round = [[2022–23 UEFA Champions League knockout phase#Round of 16|Second leg]]
+|date = 7 March 2023
+|time = 20:10 [[Greenwich Mean Time|GMT]] ([[UTC+00:00|UTC+0]])
+|team1 = [[Chelsea F.C.|Chelsea]] {{fbaicon|ENG}}
+|score = 2–0
+|aggregatescore = 2–1
+|report = https://www.uefa.com/uefachampionsleague/match/2036591/
+|team2 = {{fbaicon|GER}} Borussia Dortmund
 |goals1 =
-*[[Leonardo Bittencourt|Bittencourt]] {{yel|35}}
+*[[Raheem Sterling|Sterling]] {{goal|43}}
+*[[Kai Havertz|Havertz]] {{goal|53|pen.}}
+*[[Kepa Arrizabalaga|Arrizabalaga]] {{yel|65}}
+*[[Enzo Fernández|Fernández]] {{yel|77}}
+*[[Ben Chilwell|Chilwell]] {{yel|90+2}}
+*[[Marc Cucurella|Cucurella]] {{yel|90+6}}
 |goals2 =
-*[[Jamie Bynoe-Gittens|Bynoe-Gittens]] {{goal|67}}
-*[[Julian Brandt|Brandt]] {{goal|85}}
-|stadium = [[Weserstadion]]
-|location = [[Bremen]]
-|attendance = 42,100
-|referee = [[Felix Brych]]
-|result = W
+*[[Niklas Süle|Süle]] {{yel|41}}
+*[[Marius Wolf|Wolf]] {{yel|90+2}}
+*[[Jude Bellingham|Bellingham]] {{yel|90+8}}
+|stadium = [[Stamford Bridge (stadium)|Stamford Bridge]]
+|location = [[London]], England
+|attendance = 38,882
+|referee = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|result = L
+|note = The match was originally scheduled to kick-off at 20:00 GMT, but was delayed by ten minutes due to the late arrival of the bus to the stadium carrying Borussia Dortmund's team.
 }}
-{{Football box collapsible
-|round = 21
-|date = 19 February 2023
-|time = 17:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = Borussia Dortmund
-|score = 4–1 
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F21-spieltag%2Fborussia-dortmund-hertha-bsc-2339027
-|team2 = [[Hertha BSC]]
-|goals1 =
-*[[Karim Adeyemi|Adeyemi]] {{goal|27}}
-*[[Donyell Malen|Malen]] {{goal|32}}
-*[[Julian Ryerson|Ryerson]] {{yel|58}}
-*[[Marco Reus|Reus]] {{goal|76}}
-*[[Julian Brandt|Brandt]] {{goal|90}}
-|goals2 =
-*[[Lucas Tousart|Tousart]] {{goal|46}}
-*[[Tolga Ciğerci|Ciğerci]] {{yel|58}}
-*[[Agustín Rogel|Rogel]] {{yel|75}}
-|stadium = [[Westfalenstadion|Signal Iduna Park]]
-|location = [[Dortmund]]
-|attendance = 81,365
-|referee = [[Harm Osmers]]
-|result = W 
-}}
-{{Football box collapsible
-|round = 22
-|date = 25 February 2023
-|time = 15:30 [[Central European Time|CET]] ([[UTC+01:00|UTC+1]])
-|team1 = [[TSG 1899 Hoffenheim|1899 Hoffenheim]]
-|score = 0–1
-|report = https://www.dfb.de/maenner-bundesliga/spieltagtabelle/?spieledb_path=%2Fdatencenter%2Fbundesliga%2F2022-23%2F22-spieltag%2Ftsg-hoffenheim-borussia-dortmund-2339041
-|team2 = Borussia Dortmund
-|goals1 =
-*[[Ozan Kabak|Kabak]] {{yel|27}}
-*[[Oliver Baumann|Baumann]] {{yel|57}}
-*[[Kevin Vogt|Vogt]] {{yel|90+3}}
-|goals2 =
-*[[Julian Brandt|Brandt]] {{goal|43}}
-*[[Jude Bellingham|Bellingham]] {{yel|70}}
-|stadium = [[Rhein-Neckar-Arena]]
-|location = [[Sinsheim]]
-|attendance = 30,150
-|referee = [[Martin Petersen]]
-|result = W
-}}
-{{Football box collap
 
-### Fußball-Bundesliga 2022/23 (de, Wikitext, abgerufen 2026-12-31)
-URL: https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga_2022/23
-
-px;"
+==Statistics==
+===Appearances and goals===
+{{Efs start|[[2022–23 Bundesliga|Bundesliga]]|[[2022–23 DFB-Pokal|DFB-Pokal]]|[[2022–23 UEFA Champions League|Champions League]]}}
 |-
-|style="vertical-align:top; word-break:break-all;word-wrap:break-word;"|
-<div class="center">'''Tabellenführer'''</div>
-<timeline>
-ImageSize = width:160 height:700#> hier bis auf 700 erhöhen (34. Spieltag), Empfehlung: (Spieltag + 4) x 20, maximal 700 <#
-PlotArea = left:40 right:0 bottom:5 top:10
-
-DateFormat = x.y
-Period     = from:0.5 till:34.5#> hier bis zu 34.5 erweitern (34. Spieltag), Empfehlung: Spieltag + 3.5 <#
-TimeAxis   = orientation:vertical
-ScaleMajor = unit:year increment:1 start:1
-
-Colors =
-
-  id:mehrfach         value:rgb(0.86,0.86,0.86)
-  id:augsburg_wap     value:rgb(0.00,0.38,0.21)
-  id:bayern_wap       value:rgb(0.87,0.00,0.16)
-  id:bochum_wap       value:rgb(0.00,0.38,0.70)
-  id:dortmund_wap     value:rgb(0.99,0.89,0.00)
-  id:frankfurt_wap    value:rgb(0.00,0.00,0.00)
-  id:freiburg_wap     value:rgb(0.00,0.00,0.00)
-  id:fuerth_wap       value:rgb(0.17,0.64,0.24)
-  id:gladbach_wap     value:rgb(0.00,0.00,0.00)
-  id:hertha_wap       value:rgb(0.00,0.30,0.62)
-  id:hoffenheim_wap   value:rgb(0.07,0.38,0.71)
-  id:koeln_wap        value:rgb(0.89,0.13,0.09)
-  id:leipzig_wap      value:rgb(0.59,0.14,0.23)
-  id:leverkusen_wap   value:rgb(0.89,0.13,0.13)
-  id:mainz_wap        value:rgb(1   ,0.00,0.00)
-  id:stuttgart_wap    value:rgb(1   ,0.87,0.00)
-  id:union_wap        value:rgb(0.59,0.14,0.23)
-  id:wolfsburg_wap    value:rgb(0.32,0.65,0.00)
-
-PlotData=
-  bar:Leaders width:25 mark:(line,white) align:left fontsize:S
-
-  from:0.5  till:4.5    shift:(25,-5) color:bayern_wap    text:Bayern München
-  from:4.5  till:5.5    shift:(25,-5) color:freiburg_wap  text:Freiburg
-  from:5.5  till:12.5   shift:(25,-5) color:union_wap     text:Union Berlin
-  from:12.5 till:24.5   shift:(25,-5) color:bayern_wap    text:Bayern München
-  from:24.5 till:25.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
-  from:25.5 till:28.5   shift:(25,-5) color:bayern_wap    text:Bayern München
-  from:28.5 till:29.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
-  from:29.5 till:32.5   shift:(25,-5) color:bayern_wap    text:Bayern München
-  from:32.5 till:33.5   shift:(25,-5) color:dortmund_wap  text:Dortmund
-  from:33.5 till:34.5   shift:(25,-5) color:bayern_wap    text:Bayern München
-
-</timeline>
-|style="vertical-align:top; word-break:break-all;word-wrap:break-word;"|
-<div class="center">'''Tabellenletzter'''</div>
-<timeline>
-ImageSize = width:160 height:700#> hier bis auf 100 erhöhen (34. Spieltag), Empfehlung: (Spieltag + 4) x 20, maximal 700 <#
-PlotArea = left:40 right:0 bottom:5 top:10
-DateFormat = x.y
-Period     = from:0.5 till:34.5#> hier bis zu 34.5 erweitern (34. Spieltag), Empfehlung: Spieltag + 3.5 <#
-TimeAxis   = orientation:vertical
-ScaleMajor = unit:year increment:1 start:1
-
-Colors =
-
-  id:mehrfach         value:rgb(0.86,0.86,0.86)
-  id:augsburg_wap     value:rgb(0.00,0.38,0.21)
-  id:bayern_wap       value:rgb(0.87,0.00,0.16)
-  id:bochum_wap       value:rgb(0.00,0.38,0.70)
-  id:dortmund_wap     value:rgb(0.99,0.89,0.00)
-  id:frankfurt_wap    value:rgb(0.00,0.00,0.00)
-  id:freiburg_wap     value:rgb(0.00,0.00,0.00)
-  id:fuerth_wap       value:rgb(0.17,0.64,0.24)
-  id:gladbach_wap     value:rgb(0.00,0.00,0.00)
-  id:hertha_wap       value:rgb(0.00,0.30,0.62)
-  id:hoffenheim_wap   value:rgb(0.08,0.39,0.71)
-  id:koeln_wap        value:rgb(0.89,0.13,0.09)
-  id:leipzig_wap      value:rgb(0.59,0.14,0.23)
-  id:leverkusen_wap   value:rgb(0.89,0.13,0.13)
-  id:mainz_wap        value:rgb(1   ,0.00,0.00)
-  id:schalke_wap      value:rgb(0.00,0.00,1   )
-  id:stuttgart_wap    value:rgb(0.98,0.37,0.31)
-  id:union_wap        value:rgb(0.59,0.14,0.23)
-  id:wolfsburg_wap    value:rgb(0.32,0.65,0.00)
-
-PlotData=
-  bar:Leaders width:25 mark:(line,white) align:left fontsize:S
-
-  from:0.5    till:1.5    shift:(25,-5) color:frankfurt_wap   text:Frankfurt
-  from:1.5    till:2.5    shift:(25,-5) color:leverkusen_wap  text:Leverkusen
-  from:2.5    till:10.5   shift:(25,-5) color:skyblue         text:Bochum
-  from:10.5   till:22.5   shift:(25,-5) color:schalke_wap     text:Schalke
-  from:22.5   till:23.5   shift:(25,-5) color:skyblue         text:Bochum
-  from:23.5   till:24.5   shift:(25,-5) color:hoffenheim_wap  text:Hoffenheim
-  from:24.5   till:26.5   shift:(25,-5) color:stuttgart_wap   text:Stuttgart
-  from:26.5   till:27.5   shift:(25,-5) color:schalke_wap     text:Schalke
-  from:27.5   till:34.5   shift:(25,-5) color:hertha_wap      text:Hertha BSC
-
-</timeline>
-|}
-
-=== Abschlusstabelle {{Anker|Tabelle}} ===
-{{Fußballtabelle/Kopf|nosort=|Extra1=Anm.}}
-{{Fußballtabelle/Zeile|Farbe=ccffcc|Rang=1 |S=21|U=8 |N=5 |ET=92|GT=38|Verein=[[FC Bayern München]] (M)}}|| M/CL
-{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=2 |S=22|U=5 |N=7 |ET=83|GT=44|Verein=[[Borussia Dortmund]]}} || rowspan="3" | CL
-{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=3 |S=20|U=6 |N=8 |ET=64|GT=41|Verein=[[RB Leipzig]] (P)}}
-{{Fußballtabelle/Zeile|Farbe=ccccff|Rang=4 |S=18|U=8 |N=8 |ET=51|GT=38|Verein=[[1. FC Union Berlin]]}}
-{{Fußballtabelle/Zeile|Farbe=ffc7a3|Rang=5 |S=17|U=8 |N=9 |ET=51|GT=44|Verein=[[SC Freiburg]]}} || rowspan="2" | EL
-{{Fußballtabelle/Zeile|Farbe=ffc7a3|Rang=6 |S=14|U=8 |N=12|ET=57|GT=49|Verein=[[Bayer 04 Leverkusen]]}}
-{{Fußballtabelle/Zeile|Farbe=ffdac2|Rang=7 |S=13|U=11|N=10|ET=58|GT=52|Verein=[[Eintracht Frankfurt]]}} || (ECL)
-{{Fußballtabelle/Zeile|Rang=8 |S=13|U=10|N=11|ET=57|GT=48|Verein=[[VfL Wolfsburg]]}} || rowspan="8"|
-{{Fußballtabelle/Zeile|Rang=9 |S=12|U=10 |N=12|ET=54|GT=55|Verein=[[1. FSV Mainz 05]]}}
-{{Fußballtabelle/Zeile|Rang=10|S=11|U=10|N=13|ET=52|GT=55|Verein=[[Borussia Mönchengladbach]]}}
-{{Fußballtabelle/Zeile|Rang=11|S=10|U=12|N=12|ET=49|GT=54|Verein=[[1. FC Köln]]}}
-{{Fußballtabelle/Zeile|Rang=12|S=10|U=6 |N=18|ET=48|GT=57|Verein=[[TSG 1899 Hoffenheim]]}}
-{{Fußballtabelle/Zeile|Rang=13|S=10|U=6 |N=18|ET=51|GT=64|Verein=[[Werder Bremen]] (N)}}
-{{Fußballtabelle/Zeile|Rang=14|S=10 |U=5 |N=19|ET=40|GT=72|Verein=[[VfL Bochum]]}}
-{{Fußballtabelle/Zeile|Rang=15|S=9 |U=7 |N=18|ET=42|GT=63|Verein=[[FC Augsburg]]}}
-{{Fußballtabelle/Zeile|Farbe=fffccc|Rang=16|S=7 |U=12|N=15|ET=45|GT=57|Verein=[[VfB Stuttgart]]}} || ({{gefallen}})
-{{Fußballtabelle/Zeile|Farbe=ffcccc|Rang=17|S=7 |U=10|N=17|ET=35|GT=71|Verein=[[FC Schalke 04]] (N)}} || rowspan="2" | {{gefallen}}
-{{Fußballtabelle/Zeile|Farbe=ffcccc|Rang=18|S=7 |U=8 |N=19|ET=42|GT=69|Verein=[[Hertha BSC]] (R)}}
-{{Fußballtabelle/Ende|Spalten=10|Stand=Saisonende<ref>[https://www.bundesliga.com/de/bundesliga/tabelle ''Tabelle.''] In: ''bundesliga.com''. Abgerufen am 27. Mai 2023.</ref>}}
-{|
-| colspan="2"| ''Zum Saisonende 2021/22:''
+! colspan=16 style=background:#dcdcdc; text-align:center| Goalkeepers
+{{Efs player|no= 1|name=[[Gregor Kobel]]|pos=GK|nat=SUI                                                       |27   |0 |4    |0 |4    |0 }}
+{{Efs player|no=33|name=[[Alexander Meyer (footballer, born 1991)|Alexander Meyer]]|pos=GK|nat=GER            |7    |0 |0    |0 |4+1  |0 }}
+{{Efs player|no=35|name=[[Marcel Lotka]]|pos=GK|nat=POL                                                       |0    |0 |0    |0 |0    |0 }}
+{{Efs player|no=38|name=[[Luca Unbehaun]]|pos=GK|nat=GER                                                      |0    |0 |0    |0 |0    |0 }}
 |-
-| (M) || [[Fußball-Bundesliga 2021/22|Deutscher Meister]]
+! colspan=16 style=background:#dcdcdc; text-align:center| Defenders
+{{Efs player|no= 2|name=[[Mateu Morey]]|pos=DF|nat=ESP                                                        |0    |0 |0    |0 |0    |0 }}
+{{Efs player|no= 4|name=[[Nico Schlotterbeck]]|pos=DF|nat=GER                                                 |27+1 |4 |2+1  |0 |6+2  |0 }}
+{{Efs player|no=13|name=[[Raphaël Guerreiro]]|pos=DF|nat=POR                                                  |26+1 |4 |3    |0 |5+1  |2 }}
+{{Efs player|no=14|name=[[Nico Schulz]]|pos=DF|nat=GER                                                        |0    |0 |0    |0 |0    |0 }}
+{{Efs player|no=15|name=[[Mats Hummels]]|pos=DF|nat=GER                                                       |24+6 |1 |2+2  |0 |4    |0 }}
+{{Efs player|no=24|name=[[Thomas Meunier]]|pos=DF|nat=BEL                                                     |7+3  |0 |2    |0 |4    |0 }}
+{{Efs player|no=25|name=[[Niklas Süle]]|pos=DF|nat=GER                                                        |23+6 |2 |4    |0 |7+1  |0 }} 
+{{Efs player|no=26|name=[[Julian Ryerson]]|pos=DF|nat=NOR                                                     |17   |1 |2    |0 |0+1  |0 }}
+{{Efs player|no=30|name=[[Felix Passlack]]|pos=DF|nat=GER                                                     |0+3  |0 |0+1  |0 |1    |0 }}
+{{Efs player|no=36|name=[[Tom Rothe]]|pos=DF|nat=GER                                                          |0+2  |0 |0    |0 |1+2  |0 }}
+{{Efs player|no=44|name=[[Soumaïla Coulibaly (footballer, born 2003)|Soumaila Coulibaly]]|pos=DF|nat=FRA      |0+1  |0 |0    |0 |0+1  |0 }}
 |-
-| (P) || [[DFB-Pokal 2021/22|DFB-Pokal-Sieger]]
+! colspan=16 style=background:#dcdcdc; text-align:center| Midfielders
+{{Efs player|no= 6|name=[[Salih Özcan]]|pos=MF|nat=TUR                                                        |17+9 |0 |3    |0 |7    |0 }}
+{{Efs player|no= 7|name=[[Giovanni Reyna]]|pos=MF|nat=USA                                                     |4+18 |7 |0+2  |0 |3+3  |0 }}
+{{Efs player|no= 8|name=[[Mahmoud Dahoud]]|pos=MF|nat=GER                                                     |4+5  |0 |1    |0 |0    |0 }}
+{{Efs player|no=17|name=[[Marius Wolf]]|pos=MF|nat=GER                                                        |17+8 |1 |2+1  |0 |2+2  |0 }}
+{{Efs player|no=19|name=[[Julian Brandt]]|pos=MF|nat=GER                                                      |29+3 |9 |3    |0 |6+1  |1 }}
+{{Efs player|no=22|name=[[Jude Bellingham]]|pos=MF|nat=ENG                                                    |30+1 |8 |2+2  |2 |7    |4 }}
+{{Efs player|no=23|name=[[Emre Can]]|pos=MF|nat=GER                                                           |20+7 |2 |3+1  |1 |6+1  |0 }}
+{{Efs player|no=32|name=[[Abdoulaye Kamara]]|pos=MF|nat=GUI                                                   |0    |0 |0    |0 |0    |0 }}
+{{Efs player|no=42|name=[[Göktan Gürpüz]]|pos=MF|nat=TUR                                                      |0    |0 |0    |0 |0    |0 }}
+{{Efs player|no=47|name=[[Antonios Papadopoulos (footballer)|Antonios Papadopoulos]]|pos=MF|nat=GER                                              |0+1  |0 |0    |0 |0+2  |0 }}
 |-
-| (R) || Sieger der [[Fußball-Bundesliga 2021/22#Relegation|Relegation]]
+! colspan=16 style=background:#dcdcdc; text-align:center| Forwards
+{{Efs player|no= 9|name=[[Sébastien Haller]]|pos=FW|nat=CIV                                                   |15+4 |9 |1    |0 |2    |0 }}
+{{Efs player|no=11|name=[[Marco Reus]]|pos=FW|nat=GER                                                         |14+11|6 |2+1  |1 |3    |1 }}
+{{Efs player|no=16|name=[[Julien Duranville]]|pos=FW|nat=BEL                                                  |0+1  |0 |0    |0 |0    |0 }}
+{{Efs player|no=18|name=[[Youssoufa Moukoko]]|pos=FW|nat=GER                                                  |11+15|7 |2+1  |0 |2+4  |0 }}
+{{Efs player|no=20|name=[[Anthony Modeste (French footballer)|Anthony Modeste]]|pos=FW|nat=FRA                |7+12 |2 |0+2  |0 |4+3  |0 }}
+{{Efs player|no=21|name=[[Donyell Malen]]|pos=FW|nat=NED                                                      |22+4 |9 |3    |1 |2+4  |0 }}
+{{Efs player|no=27|name=[[Karim Adeyemi]]|pos=FW|nat=GER                                                      |20+4 |6 |1+1  |1 |5+1  |2 }}
+{{Efs player|no=43|name=[[Jamie Bynoe-Gittens]]|pos=FW|nat=ENG                                                |4+11 |3 |1+2  |0 |0+2  |0 }}
+{{Efs player|no=46|name=[[Marco Pašalić]]|pos=FW|nat=CRO                                                      |0+1  |0 |0    |0 |0    |0 }}
+{{Efs player|no=49|name=[[Justin Njinmah]]|pos=FW|nat=GER                                                     |0+1  |0 |0    |0 |0    |0 }}
 |-
-| (N) || Aufsteiger aus der [[2. Fußball-Bundesliga 2021/22|2. Bundesliga]]
-|-
-| colspan="2"| ''Zum Saisonende 2022/23:''
-|-
-| M || [[Deutsche Fußballmeisterschaft|Deutscher Meister]]
-|-
-| CL || Teilnahme an der [[UEFA Champions League 2023/24]]
-|-
-| EL || Teilnahme an der [[UEFA Europa League 2023/24]]
-|-
-| (ECL) || Teilnahme an den [[UEFA Europa Conference League 2023/24#Play-offs|Play-offs]] zur [[UEFA Europa Conference League 2023/24]]
-|-
-| ({{gefallen}}) || Teilnahme an den [[#Relegation|Relegationsspielen]] gegen den Dritten der [[2. Fußball-Bundesliga 2022/23|2. Bundesliga 2022/23]]
-|-
-| {{gefallen}} || Abstieg in die [[2. Fußball-Bundesliga 2023/24|2. Bundesliga 2023/24]]
-|}
+! colspan=16 style=background:#dcdcdc; text-align:center| Players transferred out during the season
+{{Efs player|no=10|name=[[Thorgan Hazard]]|pos=MF|nat=BEL                                                     |2+12 |0 |1+1  |0 |3+2  |1 }}
+{{Fb cs footer|s=[[#Competitions|Competitions]]|date=March 2023}}
 
-=== Kreuztabelle ===
-Die Kreuztabelle stellt die Ergebnisse aller Spiele dieser Saison dar. Die Heimmannschaft ist in der linken Spalte, die Gastmannschaft in der oberen Zeile aufgelistet.
+===Goalscorers===
 {| class="wikitable" style="text-align:center"
 |-
-! 2022/23
-![[Datei:FC Bayern München logo (2017).svg|22px|FC Bayern München]]
-![[Datei:Borussia Dortmund logo.svg|22px|Borussia Dortmund]]
-![[Datei:Bayer Leverkusen Logo.svg|28px|Bayer 04 Leverkusen]]
-![[Datei:2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png|22px|RB Leipzig]]
-![[Datei:1. FC Union Berlin Logo.svg|28px|1. FC Union Berlin]]
-![[Datei:SC Freiburg Logo.svg|22px|SC Freiburg]]
-![[Datei:1. FC Koeln Logo 2014–.svg|22px|1. FC Köln]]
-![[Datei:Logo Mainz 05.svg|22px|1. FSV Mainz 05]]
-![[Datei:Logo TSG Hoffenheim.svg|22px|TSG 1899 Hoffenheim]]
-![[Datei:Borussia Mönchengladbach logo.svg|22px|Borussia Mönchengladbach]]
-![[Datei:Logo Eintracht Frankfurt 1998.svg|22px|Vereinswappen von Eintracht Frankfurt]]
-![[Datei:Logo-VfL-Wolfsburg.svg|28px|VfL Wolfsburg]]
-![[Datei:VfL Bochum logo.svg|22px|VfL Bochum]]
-![[Datei:Logo FC Augsburg.svg|22px|FC Augsburg]]
-![[Datei:VfB Stuttgart 1893 Logo.svg|22px|VfB Stuttgart]]
-![[Datei:Hertha BSC Logo 2012.svg|22px|Hertha BSC]]
-![[Datei:FC Schalke 04 Logo.svg|22px|FC Schalke 04]]
-![[Datei:SV-Werder-Bremen-Logo.svg|22px|Werder Bremen]]
+!width=15|{{Tooltip|Rank|Rank}}
+!width=15|{{Tooltip|Pos.|Position}}
+!width=15|{{Tooltip|No.|Squad number}}
+!width=15|{{Tooltip|Nat.|Nationality}}
+!width=145|Player
+!width=120|'''[[2022–23 Bundesliga|Bundesliga]]'''
+!width=120|'''[[2022–23 DFB-Pokal|DFB-Pokal]]'''
+!width=150|'''[[2022–23 UEFA Champions League|Champions League]]'''
+!width=120|Total
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[FC Bayern München]]
-| class="hintergrundfarbe5" | || 4:2 || 4:0 || 1:3 || 3:0 || 5:0 || 1:1 || 6:2 || 1:1|| 1:1 || 1:1 || 2:0 || 3:0 || 5:3 || 2:2 || 2:0|| 6:0|| 6:1
+!1
+|[[Midfielder|MF]]
+|22
+|{{flagicon|ENG}}
+|[[Jude Bellingham]]
+|8
+|2
+|4
+|'''14'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[Borussia Dortmund]]
-| 2:2
-| class="hintergrundfarbe5" | || 1:0 || 2:1 || 2:1 || 5:1 || 6:1 || 2:2|| 1:0 || 5:2|| 4:0|| 6:0|| 3:0 || 4:3 || 5:0 || 4:1 || 1:0 || 2:3
+!rowspan=2|2
+|[[Midfielder|MF]]
+|19
+|{{flagicon|GER}}
+|[[Julian Brandt]]
+|9
+|0
+|1
+|'''10'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[Bayer 04 Leverkusen]]
-| 2:1|| 0:2
-| class="hintergrundfarbe5" | || 2:0|| 5:0 || 2:3 || 1:2 || 2:3 || 0:3 || 2:2 || 3:1 || 2:2 || 2:0 || 1:2 || 2:0 || 4:1 || 4:0 || 1:1
+|[[Forward (association football)|FW]]
+|21
+|{{flagicon|NED}}
+|[[Donyell Malen]]
+|9
+|1
+|0
+|'''10'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[RB Leipzig]]
-| 1:1|| 3:0 || 2:0
-| class="hintergrundfarbe5" | || 1:2 || 3:1 || 2:2 || 0:3 || 1:0 || 3:0 || 2:1 || 2:0 || 4:0 || 3:2|| 2:1 || 3:2 || 4:2|| 2:1
+!rowspan=2|4
+|[[Forward (association football)|FW]]
+|9
+|{{flagicon|CIV}}
+|[[Sébastien Haller]]
+|9
+|0
+|0
+|'''9'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[1. FC Union Berlin]]
-| 1:1 || 2:0 || 0:0|| 2:1
-| class="hintergrundfarbe5" | || 4:2|| 0:0 || 2:1 || 3:1 || 2:1 || 2:0 || 2:0 || 1:1|| 2:2 || 3:0 || 3:1 || 0:0 || 1:0
+|[[Forward (association football)|FW]]
+|27
+|{{flagicon|GER}}
+|[[Karim Adeyemi]]
+|6
+|1
+|2
+|'''9'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[SC Freiburg]]
-| 0:1 || 1:3 || 1:1 || 0:1 || 4:1
-| class="hintergrundfarbe5" | || 2:0 || 2:1 || 2:1 || 0:0 || 1:1 || 2:0 || 1:0 || 3:1 || 2:1 || 1:1 || 4:0|| 2:0
+!6
+|[[Forward (association football)|FW]]
+|11
+|{{flagicon|GER}}
+|[[Marco Reus]]
+|6
+|1
+|1
+|'''8'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[1. FC Köln]]
-| 1:2|| 3:2 || 1:2 || 0:0 || 0:1 || 0:1
-| class="hintergrundfarbe5" | || 1:1||1:1 || 0:0 || 3:0 || 0:2 || 0:2 || 3:2 || 0:0 || 5:2|| 3:1 || 7:1
+!rowspan=2|7
+|[[Forward (association football)|FW]]
+|18
+|{{flagicon|GER}}
+|[[Youssoufa Moukoko]]
+|7
+|0
+|0
+|'''7'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[1. FSV Mainz 05]]
-| 3:1|| 1:2 || 0:3 || 1:1 || 0:0 || 1:1 || 5:0
-| class="hintergrundfarbe5" | || 1:0 || 4:0 || 1:1 || 0:3 || 5:2 || 3:1 || 1:4 || 1:1 || 2:3|| 2:2
+|[[Midfielder|MF]]
+|7
+|{{flagicon|USA}}
+|[[Giovanni Reyna]]
+|7
+|0
+|0
+|'''7'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[TSG 1899 Hoffenheim]]
-| 0:2|| 0:1 || 1:3 || 1:3 || 4:2 || 0:0 || 1:3|| 4:1
-| class="hintergrundfarbe5" | || 1:4 || 3:1 || 1:2 || 3:2 || 1:0 || 2:2 || 3:1 || 2:0 || 1:2
+!9
+|[[Defender (association football)|DF]]
+|13
+|{{flagicon|POR}}
+|[[Raphaël Guerreiro]]
+|4
+|0
+|2
+|'''6'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[Borussia Mönchengladbach]]
-| 3:2 || 4:2 || 2:3 || 3:0 || 0:1|| 0:0 || 5:2 || 0:1 || 3:1
-| class="hintergrundfarbe5" | || 1:3 || 2:0 || 2:0 || 2:0|| 3:1 || 1:0 || 0:0 || 2:2
+!10
+|[[Defender (association football)|DF]]
+|4
+|{{flagicon|GER}}
+|[[Nico Schlotterbeck]]
+|4
+|0
+|0
+|'''4'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[Eintracht Frankfurt]]
-| 1:6 || 1:2 || 5:1 || 4:0 || 2:0 || 2:1|| 1:1 || 3:0|| 4:2 || 1:1
-| class="hintergrundfarbe5" | || 0:1 || 1:1 || 1:1 || 1:1 || 3:0 || 3:0 || 2:0
+!rowspan=2|11
+|[[Midfielder|MF]]
+|23
+|{{flagicon|GER}}
+|[[Emre Can]]
+|2
+|1
+|0
+|'''3'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[VfL Wolfsburg]]
-| 2:4 || 2:0 || 0:0|| 0:3 || 1:1 || 6:0 || 2:4 || 3:0 || 2:1|| 2:2 || 2:2
-| class="hintergrundfarbe5" | || 4:0 || 2:2 || 3:2 || 1:2|| 0:0 || 2:2
+|[[Forward (association football)|FW]]
+|43
+|{{flagicon|ENG}}
+|[[Jamie Bynoe-Gittens]]
+|3
+|0
+|0
+|'''3'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[VfL Bochum]]
-| 0:7|| 1:1|| 3:0|| 1:0 || 2:1 || 0:2 || 1:1 || 1:2 || 5:2 || 2:1 || 3:0 || 1:5
-| class="hintergrundfarbe5" | || 3:2|| 2:3 || 3:1 || 0:2 || 0:2
+!rowspan="2"|13
+|[[Forward (association football)|FW]]
+|20
+|{{flagicon|FRA}}
+|[[Anthony Modeste (French footballer)|Anthony Modeste]]
+|2
+|0
+|0
+|'''2'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[FC Augsburg]]
-| 1:0 || 0:3 || 1:0 || 3:3 || 1:0 || 0:4 || 1:3 || 1:2 || 1:0 || 1:0 || 1:2 || 1:1 || 0:1
-| class="hintergrundfarbe5" | || 1:1|| 0:2 || 1:1 || 2:1
+|[[Defender (association football)|DF]]
+|25
+|{{flagicon|GER}}
+|[[Niklas Süle]]
+|2
+|0
+|0
+|'''2'''
 |-
-| style="text-align:left" class="hintergrundfarbe5" | [[VfB Stuttgart]]
-| 1:2 || 3:3|| 1:1|| 1:1 || 0:1 || 0:1 || 3:0 || 1:1 || 1:1|| 2:1 || 1:3 || 0:1 || 4:1 || 2:1
-| class="hintergrundfarbe5" | || 2:1 || 1:1 || 0:2
-|-
-| style="text-align:left" class="hintergrundfarbe5" | [[Hertha BSC]]
-| 2:3 || 0:1 || 2:2 || 0:1 || 0:2 || 2:2 || 2:0 || 1:1 || 1:1 || 4:1 || 1:1 || 0:5 || 1:1 || 2:0 || 2:1
-| class="hintergrundfarbe5" | || 2:1 || 2:4
-|-
-| style="text-align:left" class="hintergrundfarbe5" | [[FC Schalke 04]]
-| 0:2 || 2:2 || 0:3 || 1:6 || 1:6 || 0:2 || 0:0 || 1:0 || 0:3 || 2:2 || 2:2 || 0:0 || 3:1 || 2:3 || 2:1 || 5:2
-| class="hintergrundfarbe5" | || 2:1
-|-
-| style="text-align:left" class="hintergrundfarbe5" | [[Werder Bremen]]
-| 1:2 || 0:2 || 2:3 || 1:2 || 1:2 || 1:2|| 1:1 || 0:2 || 1:2 || 5:1 || 3:4 || 2:1 || 3:0 || 0:1 || 2:2 || 1:0 || 2:1
-| class="hintergrundfarbe5" |
-|- class="sortbottom hintergrundfarbe5"
-| colspan="19" style="text-align:right; font-size:small" | Stand: Saisonende<ref>[https://www.bundesliga.com/de/bundesliga/spieltag/2022-2023/34 ''Spielplan.''] In: ''bundesliga.com.'' Abgerufen am 29. Mai 2023.</ref>
-|}
+!rowspan="4"|15
+|[[Midfielder
 
-=== Relegation ===
-Die beiden Relegationsspiele zwischen dem 16. der Bundesliga (VfB Stuttgart) und dem Dritten der 2. Bundesliga ([[Hamburger SV]]) fanden am 1. und 5. Juni 2023 statt.
-{{OneLegStart|Datum=1|1=200|8=Tore}}
-{{OneLegResult| '''[[VfB Stuttgart]]''' || 3:0 (1:0) | [[Hamburger SV]] | 6=1. Juni 2023 | 9=1:0 [[Konstantinos Mavropanos|Mavropanos]] (1.), 2:0 [[Josha Vagnoman|Vagnoman]] (51.), 3:0 [[Serhou Guirassy|Guirassy]] (54.)}}
-{{OneLegResult| Hamburger SV || 1:3 (1:0) | '''VfB Stuttgart''' | 6=5. Juni 2023 | 9=1:0 [[Sonny Kittel|Kittel]] (6.), 1:1 [[Enzo Millot|Millot]] (48.), 1:2 Millot (64.), 1:3 [[Silas (Fußballspieler)|Silas]] (90.+7')
-}}
-{{OneLegResult| '''VfB Stuttgart''' || 6:1 | Hamburger SV | 6=Gesamt | 9=&nbsp;}}
-|}
-Damit schaffte der VfB Stuttgart den Klassenerhalt in der Bundesliga, der Hamburger SV verblieb in der 2. Bundesliga.
+### 2022–23 Borussia Dortmund season (en, abgerufen 2026-12-31)
+URL: https://en.wikipedia.org/wiki/2022%E2%80%9323_Borussia_Dortmund_season
 
-=== Tabellenverlauf ===
-Verlegte Partien werden entsprechend der ursprünglichen Terminierung dargestellt, damit an allen Spieltagen für jede Mannschaft die gleiche Anzahl an Spielen berücksichtigt wird.
-{| class="wikitable sortable zebra" style="text-align:center"
-|- class="hintergrundfarbe5"
-! rowspan="2" class="unsortable"|
-! class="unsortable"| 1 !! class="unsortable" | 2 !! class="unsortable" | 3 !! class="unsortable" | 4 !! class="unsortable" | 5 !! class="unsortable" | 6 !! class="unsortable" | 7 !! class="unsortable" | 8 !! class="unsortable" | 9 !! class="unsortable" | 10 !! class="unsortable" | 11 !! class="unsortable" | 12 !! class="unsortable" | 13 !! class="unsortable" | 14 !! class="unsortable" | 15 !! class="unsortable" | 16 !! class="unsortable" | 17 !! class="unsortable" | 18 !! class="unsortable" | 19 !! class="unsortable" | 20 !! class="unsortable" | 21 !! class="unsortable" | 22 !! class="unsortable" | 23 !! class="unsortable" | 24 !! class="unsortable" | 25 !! class="unsortable" | 26 !! class="unsortable" | 27 !! class="unsortable" | 28 !! class="unsortable" | 29 !! class="unsortable" | 30 !! class="unsortable" | 31 !! class="unsortable" | 32 !! class="unsortable" | 33 !! class="unsortable" | 34
-|- class="hintergrundfarbe5"
-! style="height:20px"| !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !! !!
-|-
-| class="hintergrundfarbe5" | [[Datei:FC Bayern München logo (2017).svg|25px|FC Bayern München]]
-| style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1''' || style="background:#ccffcc"| '''1'''|| style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1'''
-|-
-| class="hintergrundfarbe5" | [[Datei:Borussia Dortmund logo.svg|x22px|Borussia Dortmund]]
-| 7 || style="background:#ccccff"| 2 || 7 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 2 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 2 || style="background:#ccccff"| 4 || style="background:#ccccff"| 4 || 8 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 4 || style="background:#ccccff"| 4 || style="background:#ffdac2"| 6 || style="background:#ffdac2"| 6 || style="background:#ffdac2"| 6 || style="background:#ffc7a3"| 5 || style="background:#ccccff"| 4 || style="background:#ccccff"| 3 || style="background:#ccccff"| 3 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1''' || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccccff"| 2 || style="background:#ccffcc"| '''1'''|| style="background:#ccccff"| 2
-|-
-| class="hintergrundfarbe5" | [[Datei:2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 0881 by Stepro 2.png|22px|RB Leipzig]]
-| 10 || 11 || 11 || 9 || 11 || 10 || 12 || 11 || 11 || 10 || 8 || style="background:#ffdac2" | 6 || style="background:#ffdac2" | 6 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ffc7a3" | 5 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3
-|-
-| class="hintergrundfarbe5" | [[Datei:1. FC Union Berlin Logo.svg|x15px|1. FC Union Berlin]]
-| style="background:#ccccff" | 3 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ccccff" | 4 || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1''' || style="background:#ccffcc" | '''1'''|| style="background:#ccffcc" | '''1'''|| style="background:#ccffcc" | '''1'''|| style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ffc7a3" | 5 || style="background:#ccccff" | 3 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 2 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 3 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4 || style="background:#ccccff" | 4
-|-
-| class="hintergrundfarbe5" | [[Datei:SC Freiburg Logo.svg|x22px|SC Freiburg]]
+The 2022–23 season was the 114th season in the existence of Borussia Dortmund and the club's 47th consecutive season in the top flight of German football. In addition to the domestic league, they participated in this season's editions of the DFB-Pokal and UEFA Champions League.
+The season was the first since 2007–08 without Marcel Schmelzer, who retired after the 2021–22 campaign.
+
+
+== Players ==
+
+
+=== First team squad ===
+As of 31 January 2023
+
+Note: Flags indicate national team as defined under FIFA eligibility rules; some limited exceptions apply. Players may hold more than one non-FIFA nationality.
+
+
+=== Out on loan ===
+
+Note: Flags indicate national team as defined under FIFA eligibility rules; some limited exceptions apply. Players may hold more than one non-FIFA nationality.
+
+
+== Transfers ==
+
+
+=== In ===
+
+
+=== Out ===
+
+
+== Pre-season and friendlies ==
+  Win
+  Draw
+  Loss
+  Fixtures
+
+
+=== Pre-season ===
+
+
+=== Mid-season ===
+
+
+=== Club vs Country ===
+
+
+== Competitions ==
+
+
+=== Overall record ===
+
+
+=== Bundesliga ===
+
+
+==== League table ====
+
+
+==== Results summary ====
+
+
+==== Results by round ====
+
+
+==== Matches ====
+The league fixtures were announced on 17 June 2022.
+
+
+=== DFB-Pokal ===
+
+
+=== UEFA Champions League ===
+
+
+==== Group stage ====
+
+The group stage draw was held on 25 August 2022.
+
+
+==== Knockout phase ====
+
+
+===== Round of 16 =====
+
+
+== Statistics ==
+
+
+=== Appearances and goals ===
+
+
+=== Goalscorers ===
+
+
+=== Assists ===
+
+
+== References ==

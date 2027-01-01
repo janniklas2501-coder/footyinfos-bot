@@ -1,19 +1,18 @@
-Länge: 73.9 s
+Länge: 76.9 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 87. Minute, Bayern führt – dann trifft ein Joker doppelt! | Siebenundachtzigste Minute, Bayern führt – dann trifft ein Joker doppelt!
-2. 8. Mai 2024, Santiago Bernabéu: Real Madrid gegen Bayern, Halbfinal-Rückspiel. | Achter Mai zweitausendvierundzwanzig, Santiago Bernabéu: Real Madrid gegen Bayern, Halbfinal-Rückspiel.
-3. Hinspiel in München: 2:2. Sané und Kane für Bayern, Vinícius Júnior doppelt für Real. | Hinspiel in München: zwei zu zwei. Sanee und Kähn für Bayern, Winissius Schunior doppelt für Real.
-4. Alles offen. Im Rückspiel: 76.579 Fans im Bernabéu. | Alles offen. Im Rückspiel: über sechsundsiebzigtausend Fans im Bernabéu.
-5. 68. Minute: Alphonso Davies trifft – sein erstes Champions-League-Tor! Bayern führt 1:0. | Achtundsechzigste Minute: Alphonso Dejvis trifft – sein erstes Champions-League-Tor! Bayern führt eins zu null.
-6. Doch Real bringt einen Joker: Joselu. In Deutschland geboren, nur ausgeliehen. | Doch Real bringt einen Joker: Chosélu. In Deutschland geboren, nur ausgeliehen.
-7. 87. Minute: Real liegt immer noch 0:1 hinten. | Siebenundachtzigste Minute: Real liegt immer noch null zu eins hinten.
-8. 88. Minute: Joselu! Der Ausgleich zum 1:1! | Achtundachtzigste Minute: Chosélu! Der Ausgleich zum eins zu eins!
-9. Nachspielzeit: wieder Joselu! Real dreht das Spiel – 2:1! | Nachspielzeit: wieder Chosélu! Real dreht das Spiel – zwei zu eins!
-10. Insgesamt 4:3 für Real. Zum vierten Mal in Folge wirft Madrid die Bayern raus. | Insgesamt vier zu drei für Real. Zum vierten Mal in Folge wirft Madrid die Bayern raus.
-11. Bayern bleibt erstmals seit 2011/12 ohne Titel. | Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel.
-12. Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15. | Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn.
-13. Bester Joker-Auftritt aller Zeiten? Schreib's in die Kommentare!
+1. Buchmacher-Quote bis 150:1 – und trotzdem Europameister! | Buchmacher-Quote bis hundertfünfzig zu eins – und trotzdem Europameister!
+2. 4. Juli 2004, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland. | Vierter Juli zweitausendvier, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland.
+3. Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal 2:1 geschlagen. | Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal zwei zu eins geschlagen.
+4. Dabei hatte Griechenland vor dieser EM noch nie ein Spiel bei einem großen Turnier gewonnen.
+5. 62.865 Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück. | Zweiundsechzigtausend Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.
+6. 13. Minute: Nikopolidis pariert gegen Miguel. Zur Pause 0:0 – laut Guardian „langweilig“. | Dreizehnte Minute: Nikopolidis pariert gegen Miguel. Zur Pause null zu null – laut Guardian „langweilig“.
+7. Doch dann, 57. Minute: Griechenland bekommt seine erste Ecke des Spiels. | Doch dann, siebenundfünfzigste Minute: Griechenland bekommt seine erste Ecke des Spiels.
+8. Basinas bringt sie rein, Charisteas köpft aus rund 7 Metern wuchtig an Ricardo vorbei. Griechenland führt! | Basinas bringt sie rein, Charisteas köpft aus rund sieben Metern wuchtig an Ricardo vorbei. Griechenland führt!
+9. Portugal sucht den Ausgleich. 74. Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte! | Portugal sucht den Ausgleich. Vierundsiebzigste Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte!
+10. Griechenland hält durch: 1:0! Der erste Titel – bei erst der zweiten EM-Teilnahme. | Griechenland hält durch: eins zu null! Der erste Titel – bei erst der zweiten EM-Teilnahme.
+11. Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Zagorakis: Spieler des Turniers. | Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Sagorakis: Spieler des Turniers.
+12. Die größte Sensation der EM-Geschichte? Schreib's in die Kommentare!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-87. Minute, Bayern führt, dann trifft ein Joker doppelt! 8. Mai 2024, Santiago Bernabéu, Real Madrid gegen Bayern, Halbfinalrückspiel. Hinspiel in München, 2 -2. Sané und Kane für Bayern, Vini Schuss -Chiniot doppelt für Real. Alles offen. Im Rückspiel über 76 .000 Fans im Bernabéu. 68. Minute, Alfonso Davies trifft, sein erstes Champions -League -Tor. Bayern führt 1 -0. Doch Real bringt einen Joker, Josélu. In Deutschland geboren, nur ausgeliehen. 87. Minute, Real liegt immer noch 0 -1 hinten. 88. Minute, Josélu, der Ausgleich zum 1 -1. Nach Spielzeit, wieder Josélu. Real dreht das Spiel, 2 -1. Insgesamt 4 -3 für Real. Zum vierten Mal in Folge wirft Madrid die Bayern raus. Bayern bleibt erst mal seit 2011 -12 ohne Titel. Real gewinnt das Finale in Wembley 2 -0 gegen Dortmund. Titel Nummer 15. Bester Joker -Auftritt aller Zeiten? Schreib's in die Kommentare!
+Buchmacherquote bis 150 zu 1 und trotzdem Europameister. Vierter Juli 2004, EM -Finale im Estadio da Luz in Lissabon. Gastgeber Portugal gegen Griechenland. Pikant, schon im Eröffnungsspiel, hatte Griechenland Portugal 2 zu 1 geschlagen. Dabei hatte Griechenland vor dieser EM noch nie ein Spiel bei einem großen Turnier gewonnen. 62 .000 Fans, Portugal mit Figo, Ronaldo und Deco. Griechenland zieht sich sofort in die Abwehr zurück. 13. Minute, Nikopolides pariert gegen Miguel. Zur Pause 0 zu 0, laut Guardian, langweilig. Doch dann, 57. Minute, Griechenland bekommt seine erste Ecke des Spiels. Basinas bringt sie rein, Caris Theas köft aus rund 7 Metern wuchtig an Riccardo vorbei. Griechenland führt. Portugal sucht den Ausgleich. 74. Minute, Ronaldo läuft allein aufs Tor zu und schießt über die Latte. Griechenland hält durch, 1 zu 0. Der erste Titel bei erst der 2. EM -Teilnahme. Trainer Otto Rehagel, der erste, der ein fremdes Land zum EM -Titel führt. Kapitän Sagorakis, Spieler des Turniers. Die größte Sensation der EM -Geschichte? Schreibt es in die Kommentare.

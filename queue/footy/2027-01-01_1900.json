@@ -1,0 +1,516 @@
+{
+ "topic": "EM-Finale 2004: Portugal – Griechenland 0:1 (Griechenlands Märchen)",
+ "title": "Quote bis 150:1 – und trotzdem Europameister 🇬🇷 EM-Finale 2004",
+ "caption": "Vor 2004 hatte dieser Außenseiter nie ein Turnierspiel gewonnen 😳\nIm Eröffnungsspiel hatte Griechenland den Gastgeber schon 2:1 geschlagen.\nWar das die größte Sensation der EM-Geschichte?",
+ "hashtags": "#em2004 #griechenland #portugal #charisteas #rehhagel #fußball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
+  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2004/Finalrunde"
+ ],
+ "teams": {
+  "A": {
+   "short": "POR",
+   "name": "Portugal",
+   "color": "#DF000F",
+   "color2": null,
+   "shorts": "#108040",
+   "socks": "#DF000F",
+   "keeper": "#2B2B2B"
+  },
+  "B": {
+   "short": "GRE",
+   "name": "Griechenland",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#2B2B2B"
+  }
+ },
+ "segments": [
+  {
+   "text": "Buchmacher-Quote bis 150:1 – und trotzdem Europameister!",
+   "spoken": "Buchmacher-Quote bis hundertfünfzig zu eins – und trotzdem Europameister!",
+   "scene": {
+    "type": "hook",
+    "label": "EM-FINALE 2004",
+    "big": "0 : 1",
+    "line": "Griechenlands Märchen",
+    "reveal_word": "Europameister",
+    "icon": "trophy"
+   }
+  },
+  {
+   "text": "4. Juli 2004, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland.",
+   "spoken": "Vierter Juli zweitausendvier, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland.",
+   "scene": {
+    "type": "matchup",
+    "competition": "EM-Finale",
+    "headline": "Lissabon 2004",
+    "place": "Estádio da Luz"
+   }
+  },
+  {
+   "text": "Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal 2:1 geschlagen.",
+   "spoken": "Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal zwei zu eins geschlagen.",
+   "scene": {
+    "type": "facts",
+    "title": "REVANCHE",
+    "items": [
+     {
+      "big": "SIEG GRE",
+      "sub": "2:1 im Eröffnungsspiel",
+      "cue": "geschlagen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dabei hatte Griechenland vor dieser EM noch nie ein Spiel bei einem großen Turnier gewonnen.",
+   "spoken": null,
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0 SIEGE",
+    "small": "vor 2004 bei Turnieren"
+   }
+  },
+  {
+   "text": "62.865 Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
+   "spoken": "Zweiundsechzigtausend Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
+   "scene": {
+    "type": "fans",
+    "team": "A",
+    "mood": "sing",
+    "banner": "FORÇA PORTUGAL",
+    "cue_word": "Fans"
+   }
+  },
+  {
+   "text": "13. Minute: Nikopolidis pariert gegen Miguel. Zur Pause 0:0 – laut Guardian „langweilig“.",
+   "spoken": "Dreizehnte Minute: Nikopolidis pariert gegen Miguel. Zur Pause null zu null – laut Guardian „langweilig“.",
+   "scene": {
+    "type": "facts",
+    "title": "1. HALBZEIT",
+    "items": [
+     {
+      "big": "13'",
+      "sub": "Nikopolidis pariert",
+      "cue": "pariert"
+     },
+     {
+      "big": "0 : 0",
+      "sub": "zur Pause",
+      "cue": "Pause"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch dann, 57. Minute: Griechenland bekommt seine erste Ecke des Spiels.",
+   "spoken": "Doch dann, siebenundfünfzigste Minute: Griechenland bekommt seine erste Ecke des Spiels.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "57'",
+    "small": "1. Ecke für Griechenland"
+   }
+  },
+  {
+   "text": "Basinas bringt sie rein, Charisteas köpft aus rund 7 Metern wuchtig an Ricardo vorbei. Griechenland führt!",
+   "spoken": "Basinas bringt sie rein, Charisteas köpft aus rund sieben Metern wuchtig an Ricardo vorbei. Griechenland führt!",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "B",
+    "side": "right",
+    "scorer": {
+     "name": "Angelos Charisteas",
+     "num": 9
+    },
+    "assist": {
+     "name": "Angelos Basinas",
+     "num": 6
+    },
+    "keeper": "Ricardo",
+    "target": null,
+    "minute": "57'",
+    "score_before": "0 : 0",
+    "score_after": "0 : 1",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "basinas",
+       "team": "att",
+       "name": "Angelos Basinas",
+       "num": 6,
+       "role": "assist",
+       "start": [
+        33.5,
+        0.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "charisteas",
+       "team": "att",
+       "name": "Angelos Charisteas",
+       "num": 9,
+       "role": "scorer",
+       "start": [
+        3,
+        12
+       ],
+       "moves": [
+        [
+         1,
+         7.5,
+         1.2
+        ]
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        2,
+        9
+       ],
+       "moves": [
+        [
+         1.5,
+         7,
+         1.2
+        ]
+       ],
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "d2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -3,
+        8
+       ],
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "ricardo",
+       "team": "def",
+       "name": "Ricardo",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "basinas",
+       "at": [
+        33.5,
+        0.5
+       ],
+       "kind": "cross",
+       "height": "high"
+      },
+      {
+       "by": "charisteas",
+       "at": [
+        1,
+        7.5
+       ],
+       "kind": "header"
+      }
+     ],
+     "goal": {
+      "x": 1.2,
+      "h": 1.2
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Portugal sucht den Ausgleich. 74. Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte!",
+   "spoken": "Portugal sucht den Ausgleich. Vierundsiebzigste Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte!",
+   "scene": {
+    "type": "facts",
+    "title": "AUSGLEICH?",
+    "items": [
+     {
+      "big": "74'",
+      "sub": "Ronaldo schießt drüber",
+      "cue": "Latte"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Griechenland hält durch: 1:0! Der erste Titel – bei erst der zweiten EM-Teilnahme.",
+   "spoken": "Griechenland hält durch: eins zu null! Der erste Titel – bei erst der zweiten EM-Teilnahme.",
+   "scene": {
+    "type": "trophy",
+    "team": "B",
+    "title": "EM-SIEGER",
+    "sub": "Griechenland 2004"
+   }
+  },
+  {
+   "text": "Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Zagorakis: Spieler des Turniers.",
+   "spoken": "Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Sagorakis: Spieler des Turniers.",
+   "scene": {
+    "type": "facts",
+    "title": "HELDEN",
+    "items": [
+     {
+      "big": "REHHAGEL",
+      "sub": "erster EM-Titel mit fremdem Land",
+      "cue": "Rehhagel"
+     },
+     {
+      "big": "ZAGORAKIS",
+      "sub": "Spieler des Turniers",
+      "cue": "Zagorakis"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Die größte Sensation der EM-Geschichte? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "GRIECHENLAND",
+    "line2": "EM 2004",
+    "question": "Größte EM-Sensation?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1
+   ],
+   "claim": "Buchmacherquote 150:1 vor dem Turnier",
+   "quote": "their pre-tournament odds, which were as long as 150–1 with some bookmakers",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    1,
+    "title",
+    "caption",
+    10
+   ],
+   "claim": "Griechenland gewinnt das Finale 1:0 und damit den ersten Titel",
+   "quote": "Greece held on to complete a shock 1–0 victory, winning their first title in just their second ever tournament appearance.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    2
+   ],
+   "claim": "4. Juli 2004, Estádio da Luz Lissabon, Gastgeber Portugal",
+   "quote": "The match was played at the Estádio da Luz in Lisbon, Portugal, on 4 July 2004, and was contested by Portugal, the tournament's hosts, and underdogs Greece",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    3,
+    "caption"
+   ],
+   "claim": "Griechenland schlug Portugal im Eröffnungsspiel 2:1",
+   "quote": "played each other in the opening game, with Greece winning 2–1 in what BBC Sport labelled a \"shock defeat\" for the hosts",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    4
+   ],
+   "claim": "Griechenland hatte nie zuvor ein Spiel bei einem großen Turnier gewonnen",
+   "quote": "May cited Greece's record of never having previously won a match at a major event",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "62.865 Zuschauer",
+   "quote": "with 62,865 spectators in attendance",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Griechenland zieht sich in die Abwehr zurück, Portugal hat die Initiative",
+   "quote": "characterised the opening as Greece \"[retreating] quickly into defence in typical style, leaving Portugal to take the early initiative\"",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    5
+   ],
+   "claim": "Figo, Ronaldo und Deco spielen für Portugal",
+   "quote": "Portugal made several early runs towards the Greek goal, first through Pauleta, who lost the ball to a tackle by Zagorakis, and then through Ronaldo, Deco and Figo",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "13. Minute Parade Nikopolidis gegen Miguel",
+   "quote": "Nikopolidis had to make the first save of the match in the 13th minute when he tipped behind a low shot on goal by Miguel.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    6
+   ],
+   "claim": "0:0 zur Pause, Guardian: langweilig",
+   "quote": "That was the last action of the half, which finished 0–0, as Barry Glendenning of The Guardian described the game thus far as \"dull\".",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    7,
+    8
+   ],
+   "claim": "57. Minute erste Ecke Griechenlands, Basinas tritt sie",
+   "quote": "Greece won their first corner of the match on 57 minutes, which Basinas took, sending the ball into the Portuguese penalty area.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Charisteas köpft aus rund 7 m wuchtig an Ricardo vorbei zur Führung",
+   "quote": "It was met by Charisteas around 8 yards (7 m) from goal; he sent a powerful header past Ricardo to give Greece the lead.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummern Basinas 6 und Charisteas 9",
+   "quote": "|CM ||'''6''' ||[[Angelos Basinas]] || {{yel|45+2}}\n|-\n|RW ||'''9''' ||[[Angelos Charisteas]]",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "74. Minute Ronaldo allein vor dem Tor, Schuss über die Latte",
+   "quote": "Ronaldo had what McNulty described as his best chance of the match on 74 minutes, when he was through on goal with only the goalkeeper to beat.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Ronaldo schießt über die Latte",
+   "quote": "when Nikopolidis ran towards him, he hit his shot over the crossbar",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    9
+   ],
+   "claim": "Portugal sucht den Ausgleich",
+   "quote": "Ronaldo had a chance to equalise shortly after the Greece goal",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Rehhagel erster Trainer, der ein fremdes Land zum EM-Titel führt",
+   "quote": "Otto Rehhagel became the first person to coach a nation other than his own to victory in the UEFA European Championship",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Zagorakis Spieler des Turniers",
+   "quote": "Zagorakis was named as man of the match, and was also given the player-of-the-tournament award by UEFA",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    11
+   ],
+   "claim": "Zagorakis Kapitän",
+   "quote": "[[Theodoros Zagorakis]] {{Kapitän}}, [[Stelios Giannakopoulos]] (76. [[Stylianos Venetidis]]) – [[Angelos Charisteas]]",
+   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2004/Finalrunde"
+  },
+  {
+   "seg": [
+    8
+   ],
+   "claim": "Rückennummer Ricardo 1",
+   "quote": "|GK ||'''1''' ||[[Ricardo (footballer, born 1976)|Ricardo]]\n|-\n|RB ||'''13'''||[[Miguel Monteiro|Miguel]]",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    10
+   ],
+   "claim": "zweite EM-Teilnahme (einzige vorherige 1980)",
+   "quote": "Greece's only prior appearance in a European Championship was in 1980, when they were eliminated in the group phase.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  },
+  {
+   "seg": [
+    "caption",
+    4
+   ],
+   "claim": "vor 2004 nie ein Spiel bei großem Turnier gewonnen (1980 Vorrunde, 1994 alle Gruppenspiele verloren)",
+   "quote": "Their only other major tournament appearance was at the 1994 FIFA World Cup, in which they also failed to qualify for the knockouts, losing all of their group games.",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+  }
+ ],
+ "no_facts": [
+  12
+ ],
+ "crosscheck": [
+  {
+   "claim": "Ergebnis Portugal – Griechenland 0:1, Finale 4. Juli 2004, Estádio da Luz",
+   "url": "https://www.11v11.com/matches/portugal-v-greece-04-july-2004-253488/",
+   "found": "11v11: Greece 1-0 Portugal, EM-Finale am 4. Juli 2004 im Estádio da Luz, Lissabon, 62.865 Zuschauer, Schiedsrichter Markus Merk"
+  },
+  {
+   "claim": "Einziger Torschütze Charisteas, 57. Minute",
+   "url": "https://www.11v11.com/matches/portugal-v-greece-04-july-2004-253488/",
+   "found": "11v11 nennt als einziges Tor Angelos Charisteas in der 57. Minute"
+  },
+  {
+   "claim": "Tor per Kopf nach Ecke von Basinas",
+   "url": "https://uefa.com/uefaeuro/history/news/0254-0d7b673abd33-d04e3bb2cd62-1000--greece-crowned-kings-of-europe-after-euro-2004-final-win-ag",
+   "found": "UEFA: Ecke von Angelos Basinas von rechts, Charisteas köpft aus kurzer Distanz ein kurz nach Wiederanpfiff; Trainer Rehhagel bzw. Scolari"
+  }
+ ]
+}

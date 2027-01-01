@@ -1,0 +1,352 @@
+{
+ "topic": "CL-Halbfinale 2024: Real Madrid – FC Bayern 2:1 (Joselu-Doppelpack in drei Minuten)",
+ "title": "Bayern führt in der 87. Minute – dann kommt Joselu 😱 CL-Halbfinale 2024",
+ "caption": "Bayern führte in Madrid – bis ein Joker kam 😱\nDoppelpacker Joselu ist in Deutschland geboren.\nWer war der beste Joker, den du je gesehen hast?",
+ "hashtags": "#championsleague #realmadrid #fcbayern #joselu #cl2024 #halbfinale",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase",
+  "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season",
+  "https://en.wikipedia.org/wiki/Joselu",
+  "https://de.wikipedia.org/wiki/Joselu",
+  "https://en.wikipedia.org/wiki/Alphonso_Davies",
+  "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Bayern_Munich_season",
+  "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+ ],
+ "teams": {
+  "A": {
+   "short": "RMA",
+   "name": "Real Madrid",
+   "color": "#FFFFFF",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#FFFFFF",
+   "keeper": "#2B2B2B"
+  },
+  "B": {
+   "short": "FCB",
+   "name": "FC Bayern",
+   "color": "#DC052D",
+   "color2": null,
+   "shorts": "#DC052D",
+   "socks": "#DC052D",
+   "keeper": "#2B2B2B"
+  }
+ },
+ "segments": [
+  {
+   "text": "87. Minute, Bayern führt – dann trifft ein Joker doppelt!",
+   "spoken": "Siebenundachtzigste Minute, Bayern führt – dann trifft ein Joker doppelt!",
+   "scene": {
+    "type": "hook",
+    "label": "CL-HALBFINALE 2024",
+    "big": "2 : 1",
+    "line": "Joselu-Doppelpack",
+    "reveal_word": "trifft",
+    "icon": null
+   }
+  },
+  {
+   "text": "8. Mai 2024, Santiago Bernabéu: Real Madrid gegen Bayern München, Halbfinal-Rückspiel der Champions League.",
+   "spoken": "Achter Mai zweitausendvierundzwanzig, Santiago Bernabéu: Real Madrid gegen Bayern München, Halbfinal-Rückspiel der Champions League.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Champions League",
+    "headline": "Madrid 2024",
+    "place": "Santiago Bernabéu"
+   }
+  },
+  {
+   "text": "Das erste „Europäische Clásico“ seit der Saison 2017/18.",
+   "spoken": "Das erste „Europäische Clásico“ seit der Saison zweitausendsiebzehn-achtzehn.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "CLÁSICO",
+    "small": "erstmals seit 2017/18"
+   }
+  },
+  {
+   "text": "Hinspiel in München: 2:2. Sané und Kane für Bayern, Vinícius Júnior doppelt für Real.",
+   "spoken": "Hinspiel in München: zwei zu zwei. Sanee und Kähn für Bayern, Winissius Schunior doppelt für Real.",
+   "scene": {
+    "type": "facts",
+    "title": "HINSPIEL",
+    "items": [
+     {
+      "big": "2 : 2",
+      "sub": "in München",
+      "cue": "München"
+     },
+     {
+      "big": "SANÉ + KANE",
+      "sub": "treffen für Bayern",
+      "cue": "Kane"
+     },
+     {
+      "big": "VINÍCIUS 2×",
+      "sub": "trifft doppelt für Real",
+      "cue": "doppelt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alles offen. Im Rückspiel: 76.579 Fans im Bernabéu.",
+   "spoken": "Alles offen. Im Rückspiel: sechsundsiebzigtausendfünfhundertneunundsiebzig Fans im Bernabéu.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "76.579",
+    "small": "Zuschauer im Bernabéu"
+   }
+  },
+  {
+   "text": "68. Minute: Alphonso Davies trifft – sein erstes Champions-League-Tor! Bayern führt 1:0.",
+   "spoken": "Achtundsechzigste Minute: Alphonso Dejvis trifft – sein erstes Champions-League-Tor! Bayern führt eins zu null.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:0",
+    "goals": [
+     {
+      "minute": "68'",
+      "scorer": "Alphonso Davies",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Doch Real bringt einen Joker: Joselu. In Deutschland geboren, nur ausgeliehen.",
+   "spoken": "Doch Real bringt einen Joker: Chosélu. In Deutschland geboren, nur ausgeliehen.",
+   "scene": {
+    "type": "facts",
+    "title": "DER JOKER",
+    "items": [
+     {
+      "big": "DEUTSCHLAND",
+      "sub": "sein Geburtsland",
+      "cue": "Deutschland"
+     },
+     {
+      "big": "LEIHSPIELER",
+      "sub": "Leihe bis 30. Juni 2024",
+      "cue": "ausgeliehen"
+     }
+    ]
+   }
+  },
+  {
+   "text": "87. Minute: Real liegt immer noch 0:1 hinten.",
+   "spoken": "Siebenundachtzigste Minute: Real liegt immer noch null zu eins hinten.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0 : 1",
+    "small": "nach 87 Minuten"
+   }
+  },
+  {
+   "text": "88. Minute: Joselu! Der Ausgleich zum 1:1!",
+   "spoken": "Achtundachtzigste Minute: Chosélu! Der Ausgleich zum eins zu eins!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "0:1",
+    "goals": [
+     {
+      "minute": "88'",
+      "scorer": "Joselu",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Und in der Nachspielzeit schon wieder Joselu! Real dreht das Spiel – 2:1!",
+   "spoken": "Und in der Nachspielzeit schon wieder Chosélu! Real dreht das Spiel – zwei zu eins!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:1",
+    "goals": [
+     {
+      "minute": "90+1'",
+      "scorer": "Joselu",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Insgesamt 4:3 für Real. Zum vierten Mal in Folge wirft Madrid die Bayern raus.",
+   "spoken": "Insgesamt vier zu drei für Real. Zum vierten Mal in Folge wirft Madrid die Bayern raus.",
+   "scene": {
+    "type": "big_stat",
+    "team": "A",
+    "big": "4 : 3",
+    "small": "nach Hin- und Rückspiel"
+   }
+  },
+  {
+   "text": "Bayern bleibt erstmals seit 2011/12 ohne Titel. Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15 in der Königsklasse.",
+   "spoken": "Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel. Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn in der Königsklasse.",
+   "scene": {
+    "type": "trophy",
+    "team": "A",
+    "title": "TITEL NR. 15",
+    "sub": "Finale 2:0 gg. Dortmund"
+   }
+  },
+  {
+   "text": "Bester Joker-Auftritt aller Zeiten? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "JOSELU",
+    "line2": "2 TORE",
+    "question": "Bester Joker aller Zeiten?"
+   }
+  }
+ ],
+ "no_facts": [
+  13
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    "title",
+    1,
+    8
+   ],
+   "claim": "Bayern führte bis zur 87. Minute (Real 0:1 hinten)",
+   "quote": "On 8 May, Madrid faced Bayern Munich in the reverse leg of the Champions League semi-finals at the Santiago Bernabéu. Trailing 0–1 in the 87th minute",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"
+  },
+  {
+   "seg": [
+    1,
+    "caption",
+    7
+   ],
+   "claim": "Joselu kam als Einwechselspieler (Joker) und schoss beide Tore",
+   "quote": "erzielte er im Rückspiel gegen den FC Bayern München nach seiner Einwechslung beide Tore zum 2:1-Sieg",
+   "source": "https://de.wikipedia.org/wiki/Joselu"
+  },
+  {
+   "seg": 2,
+   "claim": "Rückspiel am 8. Mai 2024 im Bernabéu",
+   "quote": "Start date|2024|5|8|df=y}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "seg": 2,
+   "claim": "Halbfinal-Rückspiel im Bernabéu",
+   "quote": "faced Bayern Munich in the reverse leg of the Champions League semi-finals at the Santiago Bernabéu",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"
+  },
+  {
+   "seg": 3,
+   "claim": "Erstes Europäisches Clásico seit 2017/18",
+   "quote": "Madrid were drawn against German champions Bayern Munich, the first \"European Clásico\" since the 2017–18 UEFA Champions League season",
+   "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 4,
+   "claim": "Hinspiel in München 2:2, Sané und Kane für Bayern, Vinícius doppelt",
+   "quote": "In the first leg at the Allianz Arena, a Vinícius double cancelled goals coming from Leroy Sané and Harry Kane for the hosts for a 2–2 draw",
+   "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 5,
+   "claim": "76.579 Zuschauer im Rückspiel",
+   "quote": "|attendance = 76,579<ref>{{UEFA match attendance|2040503|Real Madrid vs. Bayern Munich|date=8 May 2024",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "seg": 6,
+   "claim": "Davies trifft in der 68. Minute",
+   "quote": "|goals2 = *[[Alphonso Davies|Davies]] {{goal|68}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "seg": 6,
+   "claim": "Davies' erstes CL-Tor, Bayern führt 1:0 in Madrid",
+   "quote": "he scored his first Champions League goal in the semi-final second leg, which granted his team a 1–0 away lead against Real Madrid",
+   "source": "https://en.wikipedia.org/wiki/Alphonso_Davies"
+  },
+  {
+   "seg": [
+    7,
+    "caption"
+   ],
+   "claim": "Joselu in Deutschland geboren",
+   "quote": "Born in Germany, Joselu played for Spain at multiple youth levels, and made his debut for the senior national team in 2023.",
+   "source": "https://en.wikipedia.org/wiki/Joselu"
+  },
+  {
+   "seg": 7,
+   "claim": "Joselu nur ausgeliehen bis 30. Juni 2024",
+   "quote": "Real Madrid announced the return of Joselu on a loan deal until 30 June 2024, with an option to buy at the end of the season",
+   "source": "https://en.wikipedia.org/wiki/Joselu"
+  },
+  {
+   "seg": [
+    9,
+    10
+   ],
+   "claim": "Joselu trifft in der 88. und 90.+1 Minute, Endstand 2:1",
+   "quote": "|score = 2–1 |team2 = {{fbaicon|GER}} Bayern Munich |goals1 = *[[Joselu]] {{goal|88||90+1}}",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
+  },
+  {
+   "seg": 10,
+   "claim": "Real gewinnt 2:1",
+   "quote": "Joselu's double in the closing minutes of the game stunned the visitors to bring his team to a 2–1 victory in the match and 4–3 on aggregate",
+   "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 11,
+   "claim": "4:3 insgesamt, Bayern zum vierten Mal in Folge raus",
+   "quote": "a late brace from Joselu gave his team a 2–1 win in the match and 4–3 on aggregate to send Real to the final for the sixth time in eleven years, knocking the German side out for the fourth time in a row",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"
+  },
+  {
+   "seg": 12,
+   "claim": "Bayern erste titellose Saison seit 2011/12",
+   "quote": "Eliminations in the DFL-Supercup, DFB-Pokal and Champions League ensured the club's first trophyless season since the 2011–12 campaign.",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Bayern_Munich_season"
+  },
+  {
+   "seg": 12,
+   "claim": "Rekord: 15. Titel im Europapokal/Champions League",
+   "quote": "With the win, Real Madrid secured their record-extending 15th European Cup/Champions League title, and their sixth in the previous eleven seasons.",
+   "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
+  },
+  {
+   "seg": 12,
+   "claim": "Finale in Wembley gegen Dortmund 2:0, 15. Titel",
+   "quote": "the Champions League final at the Wembley Stadium against Borussia Dortmund. A header from Carvajal and a strike from Vinícius late in the second half prevailed Los Blancos to a 2–0 win, as they clinched a record-extending 15th European Cup",
+   "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"
+  }
+ ],
+ "crosscheck": [
+  {
+   "claim": "Hinspiel Bayern – Real 2:2, Tore Sané und Kane für Bayern, zweimal Vinícius Júnior für Real",
+   "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-bayern-rm-30-04-2024",
+   "found": "Spielbericht von Real Madrid: 2:2 in München, Vinícius 24. und 83. (Elfmeter), Sané 53., Kane (Elfmeter; dort 56., Wikipedia 57. – Minute deshalb im Video weggelassen)"
+  },
+  {
+   "claim": "Rückspiel Real Madrid – Bayern 2:1, Tore: Davies 68., Joselu 88. und 90.+1, insgesamt 4:3",
+   "url": "https://www.uefa.com/uefachampionsleague/news/028d-1ad79abc3529-95537ff37e0b-1000--report-joselu-double-takes-real-madrid-to-wembley/",
+   "found": "UEFA-Spielbericht: Real Madrid 2:1 Bayern, Davies 68., Joselu 88. (nach nicht festgehaltenem Vinícius-Schuss von Neuer) und 90.+1 (nach Rüdiger-Hereingabe); Real 4:3 nach Hin- und Rückspiel; Joselu eingewechselt"
+  },
+  {
+   "claim": "Endstand 2:1, Torschützen Davies und zweimal Joselu, Gesamtergebnis 4:3",
+   "url": "https://fcbayern.com/en/news/matchreports/2024/05/match-report-champions-league-real-madrid-v-fc-bayern-080524",
+   "found": "FC-Bayern-Spielbericht: 2:1 für Real, Davies 68., Joselu 88. und 90., Real im Finale mit 4:3 insgesamt"
+  },
+  {
+   "claim": "Joselu Nr. 14 traf in der 88. und 90.+1, Davies Nr. 19 in der 68. Minute",
+   "url": "https://www.uefa.com/newsfiles/UCL/2024/2040503_TS.pdf",
+   "found": "UEFA-Statistikbogen zum Spiel 2040503: Real Madrid 2:1 Bayern, Joselu 88. und 90.+1, Davies 68."
+  }
+ ]
+}

@@ -77,7 +77,7 @@
   },
   {
    "text": "62.865 Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
-   "spoken": "Zweiundsechzigtausend Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
+   "spoken": "Zweiundsechzigtausendachthundertfünfundsechzig Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
    "scene": {
     "type": "fans",
     "team": "A",
@@ -176,39 +176,6 @@
        "foot": "right",
        "skin": "light",
        "hair": "black"
-      },
-      {
-       "id": "d1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        2,
-        9
-       ],
-       "moves": [
-        [
-         1.5,
-         7,
-         1.2
-        ]
-       ],
-       "skin": "light",
-       "hair": "black"
-      },
-      {
-       "id": "d2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -3,
-        8
-       ],
-       "skin": "light",
-       "hair": "brown"
       },
       {
        "id": "ricardo",

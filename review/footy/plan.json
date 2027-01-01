@@ -175,8 +175,18 @@
    }
   },
   {
-   "text": "Bayern bleibt erstmals seit 2011/12 ohne Titel. Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15.",
-   "spoken": "Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel. Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn.",
+   "text": "Bayern bleibt erstmals seit 2011/12 ohne Titel.",
+   "spoken": "Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel.",
+   "scene": {
+    "type": "big_stat",
+    "team": "B",
+    "big": "0 TITEL",
+    "small": "erstmals seit 2011/12"
+   }
+  },
+  {
+   "text": "Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15.",
+   "spoken": "Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn.",
    "scene": {
     "type": "trophy",
     "team": "A",
@@ -196,7 +206,7 @@
   }
  ],
  "no_facts": [
-  12
+  13
  ],
  "factcheck": [
   {
@@ -298,13 +308,13 @@
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Bayern_Munich_season"
   },
   {
-   "seg": 11,
+   "seg": 12,
    "claim": "Rekord: 15. Titel im Europapokal/Champions League",
    "quote": "With the win, Real Madrid secured their record-extending 15th European Cup/Champions League title, and their sixth in the previous eleven seasons.",
    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
   },
   {
-   "seg": 11,
+   "seg": 12,
    "claim": "Finale in Wembley gegen Dortmund 2:0, 15. Titel",
    "quote": "the Champions League final at the Wembley Stadium against Borussia Dortmund. A header from Carvajal and a strike from Vinícius late in the second half prevailed Los Blancos to a 2–0 win, as they clinched a record-extending 15th European Cup",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"

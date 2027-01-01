@@ -46,23 +46,13 @@
    }
   },
   {
-   "text": "8. Mai 2024, Santiago Bernabéu: Real Madrid gegen Bayern München, Halbfinal-Rückspiel der Champions League.",
-   "spoken": "Achter Mai zweitausendvierundzwanzig, Santiago Bernabéu: Real Madrid gegen Bayern München, Halbfinal-Rückspiel der Champions League.",
+   "text": "8. Mai 2024, Santiago Bernabéu: Real Madrid gegen Bayern, Halbfinal-Rückspiel.",
+   "spoken": "Achter Mai zweitausendvierundzwanzig, Santiago Bernabéu: Real Madrid gegen Bayern, Halbfinal-Rückspiel.",
    "scene": {
     "type": "matchup",
     "competition": "Champions League",
     "headline": "Madrid 2024",
     "place": "Santiago Bernabéu"
-   }
-  },
-  {
-   "text": "Das erste „Europäische Clásico“ seit der Saison 2017/18.",
-   "spoken": "Das erste „Europäische Clásico“ seit der Saison zweitausendsiebzehn-achtzehn.",
-   "scene": {
-    "type": "big_stat",
-    "team": "A",
-    "big": "CLÁSICO",
-    "small": "erstmals seit 2017/18"
    }
   },
   {
@@ -92,7 +82,7 @@
   },
   {
    "text": "Alles offen. Im Rückspiel: 76.579 Fans im Bernabéu.",
-   "spoken": "Alles offen. Im Rückspiel: sechsundsiebzigtausendfünfhundertneunundsiebzig Fans im Bernabéu.",
+   "spoken": "Alles offen. Im Rückspiel: über sechsundsiebzigtausend Fans im Bernabéu.",
    "scene": {
     "type": "big_stat",
     "team": "A",
@@ -161,8 +151,8 @@
    }
   },
   {
-   "text": "Und in der Nachspielzeit schon wieder Joselu! Real dreht das Spiel – 2:1!",
-   "spoken": "Und in der Nachspielzeit schon wieder Chosélu! Real dreht das Spiel – zwei zu eins!",
+   "text": "Nachspielzeit: wieder Joselu! Real dreht das Spiel – 2:1!",
+   "spoken": "Nachspielzeit: wieder Chosélu! Real dreht das Spiel – zwei zu eins!",
    "scene": {
     "type": "goals_list",
     "score_from": "1:1",
@@ -186,8 +176,8 @@
    }
   },
   {
-   "text": "Bayern bleibt erstmals seit 2011/12 ohne Titel. Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15 in der Königsklasse.",
-   "spoken": "Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel. Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn in der Königsklasse.",
+   "text": "Bayern bleibt erstmals seit 2011/12 ohne Titel. Real gewinnt das Finale in Wembley 2:0 gegen Dortmund – Titel Nummer 15.",
+   "spoken": "Bayern bleibt erstmals seit zweitausendelf-zwölf ohne Titel. Real gewinnt das Finale in Wembley zwei zu null gegen Dortmund – Titel Nummer fünfzehn.",
    "scene": {
     "type": "trophy",
     "team": "A",
@@ -207,14 +197,14 @@
   }
  ],
  "no_facts": [
-  13
+  12
  ],
  "factcheck": [
   {
    "seg": [
     "title",
     1,
-    8
+    7
    ],
    "claim": "Bayern führte bis zur 87. Minute (Real 0:1 hinten)",
    "quote": "On 8 May, Madrid faced Bayern Munich in the reverse leg of the Champions League semi-finals at the Santiago Bernabéu. Trailing 0–1 in the 87th minute",
@@ -224,7 +214,7 @@
    "seg": [
     1,
     "caption",
-    7
+    6
    ],
    "claim": "Joselu kam als Einwechselspieler (Joker) und schoss beide Tore",
    "quote": "erzielte er im Rückspiel gegen den FC Bayern München nach seiner Einwechslung beide Tore zum 2:1-Sieg",
@@ -244,37 +234,31 @@
   },
   {
    "seg": 3,
-   "claim": "Erstes Europäisches Clásico seit 2017/18",
-   "quote": "Madrid were drawn against German champions Bayern Munich, the first \"European Clásico\" since the 2017–18 UEFA Champions League season",
-   "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
-  },
-  {
-   "seg": 4,
    "claim": "Hinspiel in München 2:2, Sané und Kane für Bayern, Vinícius doppelt",
    "quote": "In the first leg at the Allianz Arena, a Vinícius double cancelled goals coming from Leroy Sané and Harry Kane for the hosts for a 2–2 draw",
    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
   },
   {
-   "seg": 5,
+   "seg": 4,
    "claim": "76.579 Zuschauer im Rückspiel",
    "quote": "|attendance = 76,579<ref>{{UEFA match attendance|2040503|Real Madrid vs. Bayern Munich|date=8 May 2024",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
   },
   {
-   "seg": 6,
+   "seg": 5,
    "claim": "Davies trifft in der 68. Minute",
    "quote": "|goals2 = *[[Alphonso Davies|Davies]] {{goal|68}}",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
   },
   {
-   "seg": 6,
+   "seg": 5,
    "claim": "Davies' erstes CL-Tor, Bayern führt 1:0 in Madrid",
    "quote": "he scored his first Champions League goal in the semi-final second leg, which granted his team a 1–0 away lead against Real Madrid",
    "source": "https://en.wikipedia.org/wiki/Alphonso_Davies"
   },
   {
    "seg": [
-    7,
+    6,
     "caption"
    ],
    "claim": "Joselu in Deutschland geboren",
@@ -282,46 +266,46 @@
    "source": "https://en.wikipedia.org/wiki/Joselu"
   },
   {
-   "seg": 7,
+   "seg": 6,
    "claim": "Joselu nur ausgeliehen bis 30. Juni 2024",
    "quote": "Real Madrid announced the return of Joselu on a loan deal until 30 June 2024, with an option to buy at the end of the season",
    "source": "https://en.wikipedia.org/wiki/Joselu"
   },
   {
    "seg": [
-    9,
-    10
+    8,
+    9
    ],
    "claim": "Joselu trifft in der 88. und 90.+1 Minute, Endstand 2:1",
    "quote": "|score = 2–1 |team2 = {{fbaicon|GER}} Bayern Munich |goals1 = *[[Joselu]] {{goal|88||90+1}}",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_UEFA_Champions_League_knockout_phase"
   },
   {
-   "seg": 10,
+   "seg": 9,
    "claim": "Real gewinnt 2:1",
    "quote": "Joselu's double in the closing minutes of the game stunned the visitors to bring his team to a 2–1 victory in the match and 4–3 on aggregate",
    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
   },
   {
-   "seg": 11,
+   "seg": 10,
    "claim": "4:3 insgesamt, Bayern zum vierten Mal in Folge raus",
    "quote": "a late brace from Joselu gave his team a 2–1 win in the match and 4–3 on aggregate to send Real to the final for the sixth time in eleven years, knocking the German side out for the fourth time in a row",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"
   },
   {
-   "seg": 12,
+   "seg": 11,
    "claim": "Bayern erste titellose Saison seit 2011/12",
    "quote": "Eliminations in the DFL-Supercup, DFB-Pokal and Champions League ensured the club's first trophyless season since the 2011–12 campaign.",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_FC_Bayern_Munich_season"
   },
   {
-   "seg": 12,
+   "seg": 11,
    "claim": "Rekord: 15. Titel im Europapokal/Champions League",
    "quote": "With the win, Real Madrid secured their record-extending 15th European Cup/Champions League title, and their sixth in the previous eleven seasons.",
    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final"
   },
   {
-   "seg": 12,
+   "seg": 11,
    "claim": "Finale in Wembley gegen Dortmund 2:0, 15. Titel",
    "quote": "the Champions League final at the Wembley Stadium against Borussia Dortmund. A header from Carvajal and a strike from Vinícius late in the second half prevailed Los Blancos to a 2–0 win, as they clinched a record-extending 15th European Cup",
    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Real_Madrid_CF_season"

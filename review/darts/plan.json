@@ -34,22 +34,10 @@
    "text": "But Soutar takes the next 3 sets, including the decider. He wins 4 sets to 3!",
    "spoken": "But Soutar takes the next three sets, including the decider. He wins four sets to three!",
    "scene": {
-    "type": "duel",
-    "label": "Worlds · Round 4",
-    "p1": {
-     "name": "Alan Soutar",
-     "country": "SCO",
-     "avg": "91.04"
-    },
-    "p2": {
-     "name": "Cam Crabtree",
-     "country": "ENG",
-     "avg": "96.92"
-    },
-    "score": "4:3",
-    "winner": "1",
-    "decider": true,
-    "result_word": "wins"
+    "type": "stat",
+    "top": "WORLDS · ROUND 4",
+    "big": "4-3",
+    "small": "SOUTAR WINS THE DECIDER"
    }
   },
   {

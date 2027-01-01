@@ -396,5 +396,14 @@
   "buffer_id": "6b36849a5ba8f613238dbd93",
   "length": 70.8,
   "dry_run": false
+ },
+ "2027-01-01_1200": {
+  "topic": "CL-Halbfinale 2024: Real Madrid – FC Bayern 2:1 (Joselu-Doppelpack in drei Minuten)",
+  "title": "Bayern führt in der 87. Minute – dann kommt Joselu 😱 CL-Halbfinale 2024",
+  "slot": "2027-01-01T12:00:00+01:00",
+  "asset_id": "6b3774a900d17fdba37e94bb",
+  "buffer_id": "6b3774aa392b2fb2d39cccb3",
+  "length": 73.9,
+  "dry_run": false
  }
 }

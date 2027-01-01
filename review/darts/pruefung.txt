@@ -1,11 +1,11 @@
-Länge: 31.9 s
+Länge: 32.0 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. 3 sets to 1 down. Then this happened! | Three sets to one down. Then this happened!
-2. World Championship, round 4. Cam Crabtree leads Alan Soutar by 3 sets to 1. First to 4 wins. | World Championship, round four. Cam Crabtree leads Alan Soutar by three sets to one. First to four wins.
-3. But Soutar takes the next 3 sets, including the decider. He wins 4 sets to 3! | But Soutar takes the next three sets, including the decider. He wins four sets to three!
-4. And he did it with a 91.04 average, while Crabtree averaged 96.92. | And he did it with a ninety-one point oh four average, while Crabtree averaged ninety-six point nine two.
-5. Quarter-final next: Soutar or Ryan Joyce? Comment 1 or 2! | Quarter-final next: Soutar or Ryan Joyce? Comment one or two!
+1. Simon Whitlock, the Wizard: two World Championship finals!
+2. 2008: he lost the BDO World final 7-5 to Mark Webster. 2010: the PDC World final 7-3 to Phil Taylor. | Two thousand and eight: he lost the BDO World final seven-five to Mark Webster. Twenty-ten: the PDC World final seven-three to Phil Taylor.
+3. His first major title came in 2012: the European Championship, 11-5 against Wes Newton. | His first major title came in twenty-twelve: the European Championship, eleven-five against Wes Newton.
+4. In 2022 he won the World Cup of Darts with Damon Heta, a first for Australia. | In twenty-twenty-two he won the World Cup of Darts with Damon Heta, a first for Australia.
+5. Bigger moment: the Euro title or the World Cup? Comment 1 or 2! | Bigger moment: the Euro title or the World Cup? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Three sets to one down then this happened world championship round four Cam Crabtree leads Alan Sutar by three sets to one first to four wins But Sutar takes the next three sets including the decider He wins four sets to three and he did it with a 91 .04 average while Crabtree average 96 .92 quarterfinal next Sutar or Ryan Joyce comment one or two
+Simon Whitlock. The Wizard. Two World Championship Finals. 2008. He lost the BDO World Final 75 to Mark Webster. 2010. The PDC World Final 73 to Phil Taylor. His first major title came in 2012. The European Championship. 11 -5 against Wes Newton. In 2022, he won the World Cup of Darts with Damon Heater, a first for Australia. Bigger moment. The Euro title or the World Cup? Comment one or two.

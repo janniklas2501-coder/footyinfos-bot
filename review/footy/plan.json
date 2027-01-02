@@ -1,218 +1,194 @@
 {
- "topic": "EM-Finale 2004: Portugal – Griechenland 0:1 (Griechenlands Märchen)",
- "title": "Quote bis 150:1 – und trotzdem Europameister 🇬🇷 EM-Finale 2004",
- "caption": "Vor 2004 hatte dieser Außenseiter nie ein Turnierspiel gewonnen 😳\nIm Eröffnungsspiel hatte Griechenland den Gastgeber schon 2:1 geschlagen.\nWar das die größte Sensation der EM-Geschichte?",
- "hashtags": "#em2004 #griechenland #portugal #charisteas #rehhagel #fußball",
+ "topic": "Premier League 2011: Manchester United – FC Arsenal 8:2",
+ "title": "8:2 gegen Arsenal – Rooney-Hattrick in Old Trafford 😳 Premier League 2011",
+ "caption": "Nach diesem Spiel nannte Arsène Wenger das Ergebnis „demütigend“ 😳\nSo viele Gegentore kassierte Arsenal zuletzt 1896.\nWar das Arsenals schwärzester Tag?",
+ "hashtags": "#premierleague #manutd #arsenal #rooney #oldtrafford #fußball",
  "sources": [
-  "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
-  "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2004/Finalrunde"
+  "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C.",
+  "https://de.wikipedia.org/wiki/Premier_League_2011/12",
+  "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401"
  ],
  "teams": {
   "A": {
-   "short": "POR",
-   "name": "Portugal",
-   "color": "#DF000F",
-   "color2": null,
-   "shorts": "#108040",
-   "socks": "#DF000F",
-   "keeper": "#2B2B2B"
-  },
-  "B": {
-   "short": "GRE",
-   "name": "Griechenland",
-   "color": "#FFFFFF",
+   "short": "MUN",
+   "name": "Manchester United",
+   "color": "#E20E0E",
    "color2": null,
    "shorts": "#FFFFFF",
-   "socks": "#FFFFFF",
-   "keeper": "#2B2B2B"
+   "socks": "#000000",
+   "keeper": "#808080"
+  },
+  "B": {
+   "short": "ARS",
+   "name": "FC Arsenal",
+   "color": "#000040",
+   "color2": null,
+   "shorts": "#000040",
+   "socks": "#409FFF",
+   "keeper": "#808080"
   }
  },
  "segments": [
   {
-   "text": "Buchmacher-Quote bis 150:1 – und trotzdem Europameister!",
-   "spoken": "Buchmacher-Quote bis hundertfünfzig zu eins – und trotzdem Europameister!",
+   "text": "8:2! Der Tag, an dem Arsenal unterging.",
+   "spoken": "Acht zu zwei! Der Tag, an dem Arsenal unterging.",
    "scene": {
     "type": "hook",
-    "label": "EM-FINALE 2004",
-    "big": "0 : 1",
-    "line": "Griechenlands Märchen",
-    "reveal_word": "Europameister",
-    "icon": "trophy"
+    "label": "PREMIER LEAGUE",
+    "big": "8 : 2",
+    "line": "Arsenals Debakel",
+    "reveal_word": "unterging",
+    "icon": null
    }
   },
   {
-   "text": "4. Juli 2004, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland.",
-   "spoken": "Vierter Juli zweitausendvier, EM-Finale im Estádio da Luz in Lissabon: Gastgeber Portugal gegen Griechenland.",
+   "text": "28. August 2011, 75.448 Zuschauer in Old Trafford.",
+   "spoken": "Achtundzwanzigster August zweitausendelf, fünfundsiebzigtausendvierhundertachtundvierzig Zuschauer in Old Trafford.",
    "scene": {
     "type": "matchup",
-    "competition": "EM-Finale",
-    "headline": "Lissabon 2004",
-    "place": "Estádio da Luz"
+    "competition": "Premier League",
+    "headline": "Manchester 2011",
+    "place": "Old Trafford"
    }
   },
   {
-   "text": "Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal 2:1 geschlagen.",
-   "spoken": "Pikant: Schon im Eröffnungsspiel hatte Griechenland Portugal zwei zu eins geschlagen.",
+   "text": "Arsenal fehlen Gervinho, Frimpong und Song. Rechts hinten: der 19-jährige Jenkinson.",
+   "spoken": "Arsenal fehlen Gervinho, Frimpong und Song. Rechts hinten: der neunzehnjährige Jenkinson.",
    "scene": {
     "type": "facts",
-    "title": "REVANCHE",
+    "title": "PERSONALNOT",
     "items": [
      {
-      "big": "SIEG GRE",
-      "sub": "2:1 im Eröffnungsspiel",
-      "cue": "geschlagen"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Dabei hatte Griechenland vor dieser EM noch nie ein Spiel bei einem großen Turnier gewonnen.",
-   "spoken": null,
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "0 SIEGE",
-    "small": "vor 2004 bei Turnieren"
-   }
-  },
-  {
-   "text": "62.865 Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
-   "spoken": "Zweiundsechzigtausendachthundertfünfundsechzig Fans. Portugal mit Figo, Ronaldo und Deco – Griechenland zieht sich sofort in die Abwehr zurück.",
-   "scene": {
-    "type": "fans",
-    "team": "A",
-    "mood": "sing",
-    "banner": "FORÇA PORTUGAL",
-    "cue_word": "Fans"
-   }
-  },
-  {
-   "text": "13. Minute: Nikopolidis pariert gegen Miguel. Zur Pause 0:0 – laut Guardian „langweilig“.",
-   "spoken": "Dreizehnte Minute: Nikopolidis pariert gegen Miguel. Zur Pause null zu null – laut Guardian „langweilig“.",
-   "scene": {
-    "type": "facts",
-    "title": "1. HALBZEIT",
-    "items": [
-     {
-      "big": "13'",
-      "sub": "Nikopolidis pariert",
-      "cue": "pariert"
+      "big": "3 FEHLEN",
+      "sub": "Gervinho, Frimpong, Song",
+      "cue": "Song"
      },
      {
-      "big": "0 : 0",
-      "sub": "zur Pause",
-      "cue": "Pause"
+      "big": "19 JAHRE",
+      "sub": "Jenkinson rechts hinten",
+      "cue": "Jenkinson"
      }
     ]
    }
   },
   {
-   "text": "Doch dann, 57. Minute: Griechenland bekommt seine erste Ecke des Spiels.",
-   "spoken": "Doch dann, siebenundfünfzigste Minute: Griechenland bekommt seine erste Ecke des Spiels.",
-   "scene": {
-    "type": "big_stat",
-    "team": "B",
-    "big": "57'",
-    "small": "1. Ecke für Griechenland"
-   }
-  },
-  {
-   "text": "Basinas bringt sie rein, Charisteas köpft aus rund 7 Metern wuchtig an Ricardo vorbei. Griechenland führt!",
-   "spoken": "Basinas bringt sie rein, Charisteas köpft aus rund sieben Metern wuchtig an Ricardo vorbei. Griechenland führt!",
+   "text": "22. Minute: Anderson löffelt den Ball nach vorn, Welbeck köpft an Szczęsny vorbei – 1:0.",
+   "spoken": "Zweiundzwanzigste Minute: Anderson löffelt den Ball nach vorn, Welbeck köpft an Schtschensny vorbei – eins zu null.",
    "scene": {
     "type": "goal_replay",
     "pattern": "header_cross",
-    "team": "B",
-    "side": "right",
+    "team": "A",
+    "side": "left",
     "scorer": {
-     "name": "Angelos Charisteas",
-     "num": 9
+     "name": "Danny Welbeck",
+     "num": 19
     },
     "assist": {
-     "name": "Angelos Basinas",
-     "num": 6
+     "name": "Anderson",
+     "num": 8
     },
-    "keeper": "Ricardo",
+    "keeper": "Wojciech Szczęsny",
     "target": null,
-    "minute": "57'",
+    "minute": "22'",
     "score_before": "0 : 0",
-    "score_after": "0 : 1",
+    "score_after": "1 : 0",
     "goal_word": "vorbei",
     "goal_text": "TOR!",
-    "key": true,
     "play": {
      "actors": [
       {
-       "id": "basinas",
+       "id": "anderson",
        "team": "att",
-       "name": "Angelos Basinas",
-       "num": 6,
+       "name": "Anderson",
+       "num": 8,
        "role": "assist",
        "start": [
-        33.5,
-        0.5
+        -4,
+        28
        ],
        "foot": "right",
-       "skin": "light",
+       "skin": "tan",
        "hair": "black"
       },
       {
-       "id": "charisteas",
+       "id": "welbeck",
        "team": "att",
-       "name": "Angelos Charisteas",
-       "num": 9,
+       "name": "Danny Welbeck",
+       "num": 19,
        "role": "scorer",
        "start": [
-        3,
-        12
-       ],
-       "moves": [
-        [
-         1,
-         7.5,
-         1.2
-        ]
+        1,
+        14
        ],
        "foot": "right",
-       "skin": "light",
-       "hair": "black"
+       "skin": "dark",
+       "hair": "black",
+       "moves": [
+        [
+         0.5,
+         8,
+         1.2
+        ]
+       ]
       },
       {
-       "id": "ricardo",
+       "id": "djourou",
        "team": "def",
-       "name": "Ricardo",
-       "num": 1,
+       "name": "Johan Djourou",
+       "num": 20,
+       "role": null,
+       "start": [
+        2,
+        12
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black",
+       "moves": [
+        [
+         1.5,
+         8.5,
+         1.2
+        ]
+       ]
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
        "role": "keeper",
        "start": [
         0,
         1
        ],
+       "foot": "right",
        "skin": "light",
-       "hair": "black"
+       "hair": "brown"
       }
      ],
      "touches": [
       {
-       "by": "basinas",
+       "by": "anderson",
        "at": [
-        33.5,
-        0.5
+        -4,
+        28
        ],
-       "kind": "cross",
+       "kind": "chip",
        "height": "high"
       },
       {
-       "by": "charisteas",
+       "by": "welbeck",
        "at": [
-        1,
-        7.5
+        0.5,
+        8
        ],
        "kind": "header"
       }
      ],
      "goal": {
-      "x": 1.2,
-      "h": 1.2
+      "x": -1.5,
+      "h": 1.0
      },
      "result": "goal",
      "banner": null
@@ -220,266 +196,645 @@
    }
   },
   {
-   "text": "Portugal sucht den Ausgleich. 74. Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte!",
-   "spoken": "Portugal sucht den Ausgleich. Vierundsiebzigste Minute: Ronaldo läuft allein aufs Tor zu – und schießt über die Latte!",
+   "text": "Doch dann: Elfmeter für Arsenal! Van Persie läuft an – De Gea lenkt den Ball um den Pfosten.",
+   "spoken": "Doch dann: Elfmeter für Arsenal! Van Persie läuft an – De Chea lenkt den Ball um den Pfosten.",
    "scene": {
-    "type": "facts",
-    "title": "AUSGLEICH?",
-    "items": [
-     {
-      "big": "74'",
-      "sub": "Ronaldo schießt drüber",
-      "cue": "Latte"
-     }
-    ]
-   }
-  },
-  {
-   "text": "Griechenland hält durch: 1:0! Der erste Titel – bei erst der zweiten EM-Teilnahme.",
-   "spoken": "Griechenland hält durch: eins zu null! Der erste Titel – bei erst der zweiten EM-Teilnahme.",
-   "scene": {
-    "type": "trophy",
+    "type": "goal_replay",
+    "pattern": "penalty",
     "team": "B",
-    "title": "EM-SIEGER",
-    "sub": "Griechenland 2004"
+    "side": "left",
+    "scorer": {
+     "name": "Robin van Persie",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "David de Gea",
+    "target": null,
+    "minute": "27'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Pfosten",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "vanpersie",
+       "team": "att",
+       "name": "Robin van Persie",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "degea",
+       "team": "def",
+       "name": "David de Gea",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "vanpersie",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      },
+      {
+       "by": "degea",
+       "at": [
+        2.8,
+        0.3
+       ],
+       "kind": "save"
+      }
+     ],
+     "goal": {
+      "x": 3.0,
+      "h": 0.6
+     },
+     "result": "saved",
+     "banner": "ELFMETER!"
+    }
    }
   },
   {
-   "text": "Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Zagorakis: Spieler des Turniers.",
-   "spoken": "Trainer Otto Rehhagel: der Erste, der ein fremdes Land zum EM-Titel führt. Kapitän Sagorakis: Spieler des Turniers.",
+   "text": "Kurz danach zirkelt Young den Ball ins obere Eck. Dann Freistoß Rooney: 3:0.",
+   "spoken": "Kurz danach zirkelt Young den Ball ins obere Eck. Dann Freistoß Rooney: drei zu null.",
    "scene": {
-    "type": "facts",
-    "title": "HELDEN",
-    "items": [
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
      {
-      "big": "REHHAGEL",
-      "sub": "erster EM-Titel mit fremdem Land",
-      "cue": "Rehhagel"
+      "minute": "28'",
+      "scorer": "Ashley Young",
+      "team": "A"
      },
      {
-      "big": "ZAGORAKIS",
-      "sub": "Spieler des Turniers",
-      "cue": "Zagorakis"
+      "minute": "41'",
+      "scorer": "Wayne Rooney",
+      "team": "A"
      }
     ]
    }
   },
   {
-   "text": "Die größte Sensation der EM-Geschichte? Schreib's in die Kommentare!",
+   "text": "In der Nachspielzeit tunnelt Walcott De Gea: 3:1.",
+   "spoken": "In der Nachspielzeit tunnelt Walcott De Chea: drei zu eins.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "3:0",
+    "goals": [
+     {
+      "minute": "45+3'",
+      "scorer": "Theo Walcott",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "64. Minute, gleicher Freistoß-Trick: Rooney legt kurz auf Young, der stoppt – Rooney zirkelt ins Eck.",
+   "spoken": "Vierundsechzigste Minute, gleicher Freistoß-Trick: Rooney legt kurz auf Young, der stoppt – Rooney zirkelt ins Eck.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Wayne Rooney",
+     "num": 10
+    },
+    "assist": {
+     "name": "Ashley Young",
+     "num": 18
+    },
+    "keeper": "Wojciech Szczęsny",
+    "target": null,
+    "minute": "64'",
+    "score_before": "3 : 1",
+    "score_after": "4 : 1",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "rooney",
+       "team": "att",
+       "name": "Wayne Rooney",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -4.5,
+        19
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown",
+       "moves": [
+        [
+         -3.6,
+         19.6,
+         0.9
+        ]
+       ]
+      },
+      {
+       "id": "young",
+       "team": "att",
+       "name": "Ashley Young",
+       "num": 18,
+       "role": "assist",
+       "start": [
+        -3,
+        19.5
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "w1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -1.5,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "w2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -0.7,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "rooney",
+       "at": [
+        -4.5,
+        19
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "young",
+       "at": [
+        -3.2,
+        19.5
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "rooney",
+       "at": [
+        -3.2,
+        19.5
+       ],
+       "kind": "free_kick",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.0,
+      "h": 2.2
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
+   }
+  },
+  {
+   "text": "Rooney legt auf, der freie Nani lupft über Szczęsny: 5:1.",
+   "spoken": "Rooney legt auf, der freie Nani lupft über Schtschensny: fünf zu eins.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "chip",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Nani",
+     "num": 17
+    },
+    "assist": {
+     "name": "Wayne Rooney",
+     "num": 10
+    },
+    "keeper": "Wojciech Szczęsny",
+    "target": null,
+    "minute": "67'",
+    "score_before": "4 : 1",
+    "score_after": "5 : 1",
+    "goal_word": "Szczęsny",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "rooney",
+       "team": "att",
+       "name": "Wayne Rooney",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        8,
+        22
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "nani",
+       "team": "att",
+       "name": "Nani",
+       "num": 17,
+       "role": "scorer",
+       "start": [
+        6,
+        16
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "black",
+       "moves": [
+        [
+         1,
+         11.5,
+         1.0
+        ]
+       ]
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown",
+       "moves": [
+        [
+         0.5,
+         4,
+         1.2
+        ]
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "rooney",
+       "at": [
+        8,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "nani",
+       "at": [
+        1,
+        11.5
+       ],
+       "kind": "chip",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 0.5,
+      "h": 1.6
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Joker Park trifft, Van Persie verkürzt, Jenkinson fliegt mit Gelb-Rot. Rooney per Elfmeter: Hattrick!",
+   "spoken": "Joker Park trifft, Van Persie verkürzt, Jenkinson fliegt mit Gelb-Rot. Rooney per Elfmeter: Hattrick!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "5:1",
+    "goals": [
+     {
+      "minute": "70'",
+      "scorer": "Park Ji-sung",
+      "team": "A"
+     },
+     {
+      "minute": "74'",
+      "scorer": "Robin van Persie",
+      "team": "B"
+     },
+     {
+      "minute": "82'",
+      "scorer": "Wayne Rooney",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der Nachspielzeit zirkelt Young noch das 8:2.",
+   "spoken": "In der Nachspielzeit zirkelt Young noch das acht zu zwei.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "7:2",
+    "goals": [
+     {
+      "minute": "90+1'",
+      "scorer": "Ashley Young",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Arsenals höchste Liganiederlage seit 1927 – 8 Gegentore gab es zuletzt 1896.",
+   "spoken": "Arsenals höchste Liganiederlage seit neunzehnhundertsiebenundzwanzig – acht Gegentore gab es zuletzt achtzehnhundertsechsundneunzig.",
+   "scene": {
+    "type": "facts",
+    "title": "HISTORISCH",
+    "items": [
+     {
+      "big": "SEIT 1927",
+      "sub": "höchste Liganiederlage",
+      "cue": "1927"
+     },
+     {
+      "big": "8 GEGENTORE",
+      "sub": "zuletzt 1896",
+      "cue": "1896"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Arsenals schwärzester Tag? Schreib's in die Kommentare!",
    "spoken": null,
    "scene": {
     "type": "outro",
-    "line1": "GRIECHENLAND",
-    "line2": "EM 2004",
-    "question": "Größte EM-Sensation?"
+    "line1": "MAN UNITED",
+    "line2": "8 : 2 ARSENAL",
+    "question": "Schwärzester Tag?"
    }
   }
  ],
  "factcheck": [
   {
    "seg": [
+    1,
     "title",
-    1
+    11
    ],
-   "claim": "Buchmacherquote 150:1 vor dem Turnier",
-   "quote": "their pre-tournament odds, which were as long as 150–1 with some bookmakers",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+   "claim": "Manchester United gewinnt 8:2 gegen Arsenal",
+   "quote": "Manchester United won the match 8–2, making it Arsenal's heaviest league defeat since 1927",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
   },
   {
    "seg": [
     1,
-    "title",
-    "caption",
-    10
-   ],
-   "claim": "Griechenland gewinnt das Finale 1:0 und damit den ersten Titel",
-   "quote": "Greece held on to complete a shock 1–0 victory, winning their first title in just their second ever tournament appearance.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
     2
    ],
-   "claim": "4. Juli 2004, Estádio da Luz Lissabon, Gastgeber Portugal",
-   "quote": "The match was played at the Estádio da Luz in Lisbon, Portugal, on 4 July 2004, and was contested by Portugal, the tournament's hosts, and underdogs Greece",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+   "claim": "Spiel in Old Trafford am 28. August 2011",
+   "quote": "season was played on 28 August 2011 at Old Trafford in Manchester",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 2,
+   "claim": "75.448 Zuschauer",
+   "quote": "in front of a crowd of 75,448 at Manchester United's stadium, Old Trafford",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 3,
+   "claim": "Gervinho, Frimpong und Song fehlen",
+   "quote": "which meant Gervinho and Emmanuel Frimpong were ineligible to play, as was Alex Song",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 4,
+   "claim": "22. Minute Welbeck köpft nach Anderson-Pass an Szczęsny vorbei",
+   "quote": "United opened the scoring in the 22nd minute, when Welbeck beat Djourou to a scooped pass from Anderson and headed the ball past Szczęsny",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 4,
+   "claim": "Rückennummern Welbeck 19, Anderson 8, Djourou 20, Szczęsny 13 (Spielbox)",
+   "quote": "CF ||'''19'''||{{flagicon|ENG}} [[Danny Welbeck]]",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 5,
+   "claim": "Elfmeter für Arsenal, 5 Minuten nach dem 1:0 (27.)",
+   "quote": "five minutes later, when they were awarded a penalty for a foul on Walcott by Evans",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 5,
+   "claim": "De Gea ahnt die Ecke, lenkt Van Persies Elfmeter um den Pfosten",
+   "quote": "De Gea correctly guessed the direction of Van Persie's penalty kick and pushed the ball around the post",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 6,
+   "claim": "Kurz danach (eine Minute später) Young ins obere Eck",
+   "quote": "A minute later, Traoré could only clear a cross from Rooney as far as Ashley Young, who controlled the ball, shifted it onto his right foot and curled a shot into the top corner",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 6,
+   "claim": "Rooney Freistoß, 150. Tor für United (41.)",
+   "quote": "Rooney scored his 150th Manchester United goal in the 41st minute, from a free kick",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 7,
+   "claim": "Walcott in der Nachspielzeit durch De Geas Beine zum 3:1",
+   "quote": "Arsenal did ultimately pull a goal back in injury time at the end of the first half",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 7,
+   "claim": "durch die Beine",
+   "quote": "Van Persie allowed the ball to run through to Walcott, who shot through De Gea's legs",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "64. Minute wieder Rooney-Freistoß, gleicher Trick",
+   "quote": "Manchester United who did so in the 64th minute from another Rooney free kick",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "Trick: Rooney legt auf Young, der stoppt, Rooney zirkelt ins Eck",
+   "quote": "Rooney rolled the ball to Young, who stopped it, changing the angle for Rooney to curl it around the defensive wall into the top corner",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "gleiche Variante beim zweiten Freistoß",
+   "quote": "he ran the same set-piece routine as for his earlier goal with the same result",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 9,
+   "claim": "Rooney-Vorlage, freier Nani lupft über Szczęsny (67.)",
+   "quote": "Three minutes later, Rooney was again involved, as he provided the assist for an unmarked Nani to lob Szczęsny from near the penalty spot",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Park trifft zum 6:1",
+   "quote": "shooting low past Szczęsny into the far corner of the net to make the score 6–1",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Park als Joker eingewechselt",
+   "quote": "he and Anderson were substituted by Ryan Giggs and Park Ji-sung",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Van Persie verkürzt in der 74.",
+   "quote": "Van Persie pulled another one back for Arsenal in the 74th minute",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Jenkinson Gelb-Rot",
+   "quote": "Jenkinson received a second yellow card and was sent off for a professional foul on Hernández",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Rooney Hattrick per Elfmeter",
+   "quote": "Rooney completed his hat-trick, the sixth of his Manchester United career",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Torminuten laut Spielbox",
+   "quote": "[[Wayne Rooney|Rooney]] {{goal|41||64||82|pen.}}",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 11,
+   "claim": "Young in der Nachspielzeit zum 8:2 mit Schlenzer",
+   "quote": "Young made it 8–2 in injury time at the end of the game with a curling shot",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 12,
+   "claim": "höchste Liganiederlage seit 1927",
+   "quote": "making it Arsenal's heaviest league defeat since 1927, 84 years earlier",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
   },
   {
    "seg": [
-    3,
+    12,
     "caption"
    ],
-   "claim": "Griechenland schlug Portugal im Eröffnungsspiel 2:1",
-   "quote": "played each other in the opening game, with Greece winning 2–1 in what BBC Sport labelled a \"shock defeat\" for the hosts",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+   "claim": "8 Gegentore zuletzt 1896",
+   "quote": "It was also the first time they had conceded eight goals in a game since 1896",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": "title",
+   "claim": "Rooney-Hattrick",
+   "quote": "Rooney completed his hat-trick, the sixth of his Manchester United career",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": "caption",
+   "claim": "Arsenal ohne Sieg angereist / Wenger nannte es demütigend",
+   "quote": "Arsène Wenger described the result as \"humiliating\"",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
   },
   {
    "seg": [
-    4
-   ],
-   "claim": "Griechenland hatte nie zuvor ein Spiel bei einem großen Turnier gewonnen",
-   "quote": "May cited Greece's record of never having previously won a match at a major event",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "62.865 Zuschauer",
-   "quote": "with 62,865 spectators in attendance",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Griechenland zieht sich in die Abwehr zurück, Portugal hat die Initiative",
-   "quote": "characterised the opening as Greece \"[retreating] quickly into defence in typical style, leaving Portugal to take the early initiative\"",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    5
-   ],
-   "claim": "Figo, Ronaldo und Deco spielen für Portugal",
-   "quote": "Portugal made several early runs towards the Greek goal, first through Pauleta, who lost the ball to a tackle by Zagorakis, and then through Ronaldo, Deco and Figo",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "13. Minute Parade Nikopolidis gegen Miguel",
-   "quote": "Nikopolidis had to make the first save of the match in the 13th minute when he tipped behind a low shot on goal by Miguel.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    6
-   ],
-   "claim": "0:0 zur Pause, Guardian: langweilig",
-   "quote": "That was the last action of the half, which finished 0–0, as Barry Glendenning of The Guardian described the game thus far as \"dull\".",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    7,
-    8
-   ],
-   "claim": "57. Minute erste Ecke Griechenlands, Basinas tritt sie",
-   "quote": "Greece won their first corner of the match on 57 minutes, which Basinas took, sending the ball into the Portuguese penalty area.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Charisteas köpft aus rund 7 m wuchtig an Ricardo vorbei zur Führung",
-   "quote": "It was met by Charisteas around 8 yards (7 m) from goal; he sent a powerful header past Ricardo to give Greece the lead.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Rückennummern Basinas 6 und Charisteas 9",
-   "quote": "|CM ||'''6''' ||[[Angelos Basinas]] || {{yel|45+2}}\n|-\n|RW ||'''9''' ||[[Angelos Charisteas]]",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "74. Minute Ronaldo allein vor dem Tor, Schuss über die Latte",
-   "quote": "Ronaldo had what McNulty described as his best chance of the match on 74 minutes, when he was through on goal with only the goalkeeper to beat.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Ronaldo schießt über die Latte",
-   "quote": "when Nikopolidis ran towards him, he hit his shot over the crossbar",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    9
-   ],
-   "claim": "Portugal sucht den Ausgleich",
-   "quote": "Ronaldo had a chance to equalise shortly after the Greece goal",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Rehhagel erster Trainer, der ein fremdes Land zum EM-Titel führt",
-   "quote": "Otto Rehhagel became the first person to coach a nation other than his own to victory in the UEFA European Championship",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Zagorakis Spieler des Turniers",
-   "quote": "Zagorakis was named as man of the match, and was also given the player-of-the-tournament award by UEFA",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    11
-   ],
-   "claim": "Zagorakis Kapitän",
-   "quote": "[[Theodoros Zagorakis]] {{Kapitän}}, [[Stelios Giannakopoulos]] (76. [[Stylianos Venetidis]]) – [[Angelos Charisteas]]",
-   "source": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2004/Finalrunde"
-  },
-  {
-   "seg": [
-    8
-   ],
-   "claim": "Rückennummer Ricardo 1",
-   "quote": "|GK ||'''1''' ||[[Ricardo (footballer, born 1976)|Ricardo]]\n|-\n|RB ||'''13'''||[[Miguel Monteiro|Miguel]]",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
+    9,
     10
    ],
-   "claim": "zweite EM-Teilnahme (einzige vorherige 1980)",
-   "quote": "Greece's only prior appearance in a European Championship was in 1980, when they were eliminated in the group phase.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
-  },
-  {
-   "seg": [
-    "caption",
-    4
-   ],
-   "claim": "vor 2004 nie ein Spiel bei großem Turnier gewonnen (1980 Vorrunde, 1994 alle Gruppenspiele verloren)",
-   "quote": "Their only other major tournament appearance was at the 1994 FIFA World Cup, in which they also failed to qualify for the knockouts, losing all of their group games.",
-   "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+   "claim": "Tore Park 70, Van Persie 74, Young 90+1 laut Spielbox",
+   "quote": "[[Park Ji-sung]] {{goal|70}}",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
   }
  ],
- "no_facts": [
-  12
- ],
+ "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Ergebnis Portugal – Griechenland 0:1, Finale 4. Juli 2004, Estádio da Luz",
-   "url": "https://www.11v11.com/matches/portugal-v-greece-04-july-2004-253488/",
-   "found": "11v11: Greece 1-0 Portugal, EM-Finale am 4. Juli 2004 im Estádio da Luz, Lissabon, 62.865 Zuschauer, Schiedsrichter Markus Merk"
+   "claim": "Ergebnis 8:2, 28.8.2011, Old Trafford, 75.448 Zuschauer",
+   "url": "https://www.11v11.com/matches/manchester-united-v-arsenal-28-august-2011-295104/",
+   "found": "11v11: Manchester United 8-2 Arsenal am 28. August 2011 in Old Trafford, 75.448 Zuschauer, Rot für Jenkinson (77.)"
   },
   {
-   "claim": "Einziger Torschütze Charisteas, 57. Minute",
-   "url": "https://www.11v11.com/matches/portugal-v-greece-04-july-2004-253488/",
-   "found": "11v11 nennt als einziges Tor Angelos Charisteas in der 57. Minute"
+   "claim": "Alle Torschützen und Minuten: Welbeck 22, Young 28, Rooney 41, Walcott 45+3, Rooney 64, Nani 67, Park 70, Van Persie 74, Rooney 82 (Elfmeter), Young 90+1",
+   "url": "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401",
+   "found": "Sky Sports listet dieselben Tore: Welbeck 22, Young 28, Rooney 41, Walcott 48 (=45+3), Rooney 64, Nani 67, Park 70, van Persie 74, Rooney 82 Elfmeter, Young 91"
   },
   {
-   "claim": "Tor per Kopf nach Ecke von Basinas",
-   "url": "https://uefa.com/uefaeuro/history/news/0254-0d7b673abd33-d04e3bb2cd62-1000--greece-crowned-kings-of-europe-after-euro-2004-final-win-ag",
-   "found": "UEFA: Ecke von Angelos Basinas von rechts, Charisteas köpft aus kurzer Distanz ein kurz nach Wiederanpfiff; Trainer Rehhagel bzw. Scolari"
+   "claim": "De Gea hält Van Persies Elfmeter nach Foul von Evans an Walcott",
+   "url": "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401",
+   "found": "Sky: De Gea lenkte Van Persies Elfmeter in der ersten Halbzeit um den Pfosten, nach Evans' Foul an Walcott"
   }
  ],
  "script_by": "claude",
- "slot_key": "2027-01-01_1900"
+ "slot_key": "2027-01-02_1200"
 }

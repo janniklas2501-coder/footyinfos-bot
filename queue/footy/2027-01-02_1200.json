@@ -371,34 +371,6 @@
        "hair": "black"
       },
       {
-       "id": "w1",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -1.5,
-        10
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "brown"
-      },
-      {
-       "id": "w2",
-       "team": "def",
-       "name": null,
-       "num": null,
-       "role": null,
-       "start": [
-        -0.7,
-        10
-       ],
-       "foot": "right",
-       "skin": "light",
-       "hair": "black"
-      },
-      {
        "id": "szczesny",
        "team": "def",
        "name": "Wojciech Szczęsny",
@@ -571,7 +543,7 @@
     "goals": [
      {
       "minute": "70'",
-      "scorer": "Park Ji-sung",
+      "scorer": "Park",
       "team": "A"
      },
      {

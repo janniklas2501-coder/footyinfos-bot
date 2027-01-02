@@ -826,5 +826,14 @@
   "buffer_id": "6b37c6727dc5efb2734a40f2",
   "length": 32.0,
   "dry_run": false
+ },
+ "2027-01-02_1100": {
+  "topic": "Match: Luke Littler – Rob Cross (quarter-final)",
+  "title": "A 105.97 average… and Rob Cross still took Littler to 8 sets 😱",
+  "slot": "2027-01-02T11:00:00+01:00",
+  "asset_id": "6b38b5848396a525d2aebec1",
+  "buffer_id": "6b38b58585d68a419cabd61a",
+  "length": 31.0,
+  "dry_run": false
  }
 }

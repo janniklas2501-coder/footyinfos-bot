@@ -1,11 +1,12 @@
-Länge: 31.0 s
+Länge: 33.1 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. A 105.97 average, and it still took 8 sets! | A one hundred and five point nine seven average, and it still took eight sets!
-2. World Championship quarter-final, first to 5 sets. Rob Cross wins the first set against Luke Littler. | World Championship quarter-final, first to five sets. Rob Cross wins the first set against Luke Littler.
-3. Littler goes 4 sets to 2 up. But Cross hits back and wins set 7! | Littler goes four sets to two up. But Cross hits back and wins set seven!
-4. Then Littler takes set 8 and wins 5 sets to 3, with a 105.97 average. | Then Littler takes set eight and wins five sets to three, with a one hundred and five point nine seven average.
-5. Semi-final next: Littler or Luke Humphries? Comment 1 or 2! | Semi-final next: Littler or Luke Humphries? Comment one or two!
+1. Eight championship darts. All missed.
+2. 2014 Masters final: Mervyn King led James Wade 9-2. | Twenty fourteen Masters final: Mervyn King led James Wade nine legs to two.
+3. Then he missed eight championship darts, and Wade won 11-10. | Then he missed eight championship darts, and Wade won eleven-ten.
+4. 2020 Players Championship Finals: 11-10 again, this time to Michael van Gerwen. | Twenty twenty Players Championship Finals: eleven-ten again, this time to Michael van Gerwen.
+5. But he won the 2004 World Masters. And in 2009 he hit the first televised nine-darter outside Europe. | But he won the two thousand and four World Masters. And in two thousand and nine he hit the first televised nine-darter outside Europe.
+6. Which 11-10 hurt more: Wade or Van Gerwen? Comment 1 or 2! | Which eleven-ten hurt more: Wade or Van Gerwen? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-A 105 .97 average and he still took 8 sets! World Championship quarterfinal, first to 5 sets! Rob Cross wins the first set against Luke Littler. Littler goes 4 sets to 2 up but Cross hits back and wins set 7! Then Littler takes set 8 and wins 5 sets to 3 with a 105 .97 average! Semi -final next, Littler or Luke Humphreys, comment 1 or 2!
+8 championship darts, all missed! 2014 Masters Final, Mervyn King led James Wade 9 legs to 2, then he missed 8 championship darts and Wade won 11 -10. 2020 Players Championship Finals, 11 -10 again, this time to Michael van Goerwen. But he won the 2004 World Masters and in 2009 he hit the first televised 9 -data outside Europe. Which 11 -10 hurt more, Wade or van Goerwen? Comment one or two.

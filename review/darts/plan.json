@@ -1,64 +1,83 @@
 {
- "topic": "Match: Luke Littler – Rob Cross (quarter-final)",
- "mode": "drama",
- "title": "A 105.97 average… and Rob Cross still took Littler to 8 sets 😱",
- "caption": "8 sets of World Championship drama 😱\nLuke Littler beat Rob Cross 5 sets to 3 in the quarter-final.\nComment 1 for Littler or 2 for Humphries 👇",
- "hashtags": "#lukelittler #robcross #lukehumphries #worlddartschampionship #pdc",
+ "topic": "Mervyn King: The King",
+ "mode": "preview",
+ "title": "\"The King\" had 8 championship darts… and lost 😱",
+ "caption": "Eight darts for his first PDC major title 😱\nIn the 2014 Masters final Mervyn King led James Wade 9-2 and lost 11-10.\nComment 1 for Wade 2014 or 2 for Van Gerwen 2020 👇",
+ "hashtags": "#mervynking #darts #pdc #jameswade #michaelvangerwen",
  "sources": [
-  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
  ],
  "segments": [
   {
-   "text": "A 105.97 average, and it still took 8 sets!",
-   "spoken": "A one hundred and five point nine seven average, and it still took eight sets!",
+   "text": "Eight championship darts. All missed.",
+   "spoken": null,
    "scene": {
     "type": "hook",
-    "top": "WORLD CHAMPIONSHIP",
-    "big": "105.97",
-    "line": "LITTLER VS CROSS",
-    "reveal_word": "sets"
+    "top": "THE KING",
+    "big": "8",
+    "line": "CHAMPIONSHIP DARTS",
+    "reveal_word": "missed"
    }
   },
   {
-   "text": "World Championship quarter-final, first to 5 sets. Rob Cross wins the first set against Luke Littler.",
-   "spoken": "World Championship quarter-final, first to five sets. Rob Cross wins the first set against Luke Littler.",
+   "text": "2014 Masters final: Mervyn King led James Wade 9-2.",
+   "spoken": "Twenty fourteen Masters final: Mervyn King led James Wade nine legs to two.",
    "scene": {
     "type": "stat",
-    "top": "QUARTER-FINAL",
-    "big": "SET 1",
-    "small": "TO ROB CROSS"
+    "top": "MASTERS FINAL 2014",
+    "big": "9-2",
+    "small": "KING LED JAMES WADE"
    }
   },
   {
-   "text": "Littler goes 4 sets to 2 up. But Cross hits back and wins set 7!",
-   "spoken": "Littler goes four sets to two up. But Cross hits back and wins set seven!",
+   "text": "Then he missed eight championship darts, and Wade won 11-10.",
+   "spoken": "Then he missed eight championship darts, and Wade won eleven-ten.",
    "scene": {
     "type": "stat",
-    "top": "SET 7",
-    "big": "CROSS",
-    "small": "HITS BACK"
+    "top": "8 DARTS MISSED",
+    "big": "11-10",
+    "small": "WADE COMPLETES COMEBACK"
    }
   },
   {
-   "text": "Then Littler takes set 8 and wins 5 sets to 3, with a 105.97 average.",
-   "spoken": "Then Littler takes set eight and wins five sets to three, with a one hundred and five point nine seven average.",
+   "text": "2020 Players Championship Finals: 11-10 again, this time to Michael van Gerwen.",
+   "spoken": "Twenty twenty Players Championship Finals: eleven-ten again, this time to Michael van Gerwen.",
    "scene": {
     "type": "stat",
-    "top": "3-DART AVERAGE",
-    "big": "105.97",
-    "small": "LITTLER WINS 5-3"
+    "top": "PC FINALS 2020",
+    "big": "11-10",
+    "small": "LOST TO VAN GERWEN"
    }
   },
   {
-   "text": "Semi-final next: Littler or Luke Humphries? Comment 1 or 2!",
-   "spoken": "Semi-final next: Littler or Luke Humphries? Comment one or two!",
+   "text": "But he won the 2004 World Masters. And in 2009 he hit the first televised nine-darter outside Europe.",
+   "spoken": "But he won the two thousand and four World Masters. And in two thousand and nine he hit the first televised nine-darter outside Europe.",
+   "scene": {
+    "type": "facts",
+    "title": "THE KING'S CROWN",
+    "items": [
+     {
+      "big": "2004",
+      "sub": "WORLD MASTERS WINNER",
+      "cue": "Masters"
+     },
+     {
+      "big": "2009",
+      "sub": "1ST TV 9-DARTER OUTSIDE EUROPE",
+      "cue": "nine-darter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Which 11-10 hurt more: Wade or Van Gerwen? Comment 1 or 2!",
+   "spoken": "Which eleven-ten hurt more: Wade or Van Gerwen? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Who wins the semi?",
+    "question": "Which 11-10 hurt more?",
     "options": [
-     "Littler",
-     "Humphries"
+     "Wade 2014",
+     "Van Gerwen 2020"
     ]
    }
   }
@@ -67,70 +86,90 @@
   {
    "seg": [
     1,
-    4,
+    3,
     "title",
     "caption"
    ],
-   "claim": "Quarter-final (VF): Littler beat Cross 5-3, Littler average 105.97, 8 sets played: 2:3, 3:2, 3:1, 0:3, 3:0, 3:2, 2:3, 3:1",
-   "quote": "|124 |VF |{{ENG|#}} '''[[Luke Littler]]''' {{3DartAvg|105,97}} |'''5''':3 |{{ENG|#}} [[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1 |0:3 |3:0 |3:2 |2:3 |3:1",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "King missed eight championship darts in the Masters final against Wade, one leg from his first PDC major title",
+   "quote": "a 158 finish from King saw him stand one leg away from his first PDC major title. However, he would miss a total of eight championship darts as Wade completed his comeback with an 11–10 win",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
+  },
+  {
+   "seg": [
+    1,
+    "title"
+   ],
+   "claim": "Nickname The King",
+   "quote": "Nicknamed \"The King\", he has reached seven PDC major finals.",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
    "seg": [
     2,
     "caption"
    ],
-   "claim": "Quarter-final is first to five sets",
-   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier, im Viertelfinale fünf",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2014 Masters final against James Wade, King led 9-2",
+   "quote": "He built on his momentum in the final against James Wade to lead 5–0 after the first session with an average of 110 and was also 9–2 in front.",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
    "seg": [
     2,
+    6,
     "caption"
    ],
-   "claim": "Rob Cross went out in the quarter-finals (the match was the quarter-final)",
-   "quote": "{{seeds|24|2}} {{flagathlete|[[Rob Cross]]|ENG}} ''(quarter-finals)''",
-   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "claim": "The Masters final was in 2014 (runner-up at the PDC Masters in 2014)",
+   "quote": "was runner-up at the PDC Masters in both 2014 and 2021, the Players Championship Finals in 2010 and 2020",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
-   "seg": 2,
-   "claim": "Set 1 went to Cross (2:3 from Littler's side)",
-   "quote": "'''[[Luke Littler]]''' {{3DartAvg|105,97}} |'''5''':3 |{{ENG|#}} [[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "seg": [
+    3,
+    "caption"
+   ],
+   "claim": "Wade won 11-10 after a comeback",
+   "quote": "he would miss a total of eight championship darts as Wade completed his comeback with an 11–10 win",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
-   "seg": 3,
-   "claim": "After six sets Littler led 4 sets to 2 (won sets 2, 3, 5, 6; Cross sets 1, 4); Cross won set 7 (2:3); Littler won set 8 (3:1)",
-   "quote": "[[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1 |0:3 |3:0 |3:2 |2:3 |3:1",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "seg": [
+    4,
+    6
+   ],
+   "claim": "2020 Players Championship Finals final lost 11-10 to Michael van Gerwen",
+   "quote": "In November he reached his first major final in 6 years at the Players Championships Finals, where he eventually lost 11–10 to defending champion Michael van Gerwen.",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
    "seg": 5,
-   "claim": "Semi-final 2: Luke Littler vs Luke Humphries",
-   "quote": "'''Halbfinale 2:''' '''22:30 Uhr ([[Mitteleuropäische Zeit|MEZ]])''', Best of 11 Sets<br />Caller:",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "Won the 2004 World Masters",
+   "quote": "he was the 2004 World Masters winner, and both the Finder Masters and International Darts League champion in 2005",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   },
   {
    "seg": 5,
-   "claim": "Humphries reached the semi-final by beating Gilding 5-1 in the quarter-final",
-   "quote": "|123 |VF |{{ENG|#}} '''[[Luke Humphries]]''' {{3DartAvg|101,84}} |'''5''':1 |{{ENG|#}} [[Andrew Gilding]] {{3DartAvg|93,79}}",
-   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+   "claim": "2009 first televised nine-darter outside Europe",
+   "quote": "It came in September 2009 at the South African Masters against James Wade, and was the first ever televised nine dart finish outside of Europe.",
+   "source": "https://en.wikipedia.org/wiki/Mervyn_King_%28darts_player%29"
   }
  ],
- "no_facts": [],
  "crosscheck": [
   {
-   "claim": "Result and round: Littler beat Cross 5-3 in the quarter-final, Humphries next in the semi-final",
-   "url": "https://www.the42.ie/luke-littler-wins-thriller-to-set-up-luke-humphries-showdown-7272578-Jan2027/",
-   "found": "The42: Littler schlägt Cross im WM-Viertelfinale 5-3, nach 2-2 führt Littler 4-2, Cross verkürzt, Halbfinale gegen Humphries; Littler-Average 105.97"
+   "claim": "2014 Masters final: Wade beat King 11-10, King led 9-2",
+   "url": "https://www.skysports.com/darts/news/12288/9547233/unibet-masters-james-wade-comes-from-9-2-down-to-beat-mervyn-king-in-final",
+   "found": "Sky Sports: Wade won the Masters final 11-10 after being 9-2 down against King."
   },
   {
-   "claim": "Littler average 105.97; Cross won set 1; Cross won sets 1, 4 and 7",
-   "url": "https://dartsworld.com/2027/01/littler-humphries-set-up-dream-ally-pally-semi-final-showdown/",
-   "found": "Dartsworld: 5-3 für Littler, Cross gewinnt die Sätze 1, 4 und 7 (Satz 7 mit 3-2 Legs), Littler 2, 3, 5, 6, 8; dartsnews.com: Cross gewinnt Satz 1, Littler-Average 105.97"
+   "claim": "King missed eight darts for the title",
+   "url": "https://www.skysports.com/darts/news/12288/9547233/unibet-masters-james-wade-comes-from-9-2-down-to-beat-mervyn-king-in-final",
+   "found": "Sky Sports: King missed eight darts for victory, six of them in leg 17."
+  },
+  {
+   "claim": "2020 Players Championship Finals final: Van Gerwen beat King 11-10",
+   "url": "https://skysports.com/darts/news/12288/12146670/players-championship-finals-2020-michael-van-gerwen-wins-sixth-title",
+   "found": "Sky Sports results table: Michael van Gerwen 11-10 Mervyn King in the final, decided in a last leg."
   }
  ],
  "script_by": "claude",
- "slot_key": "2027-01-02_1100"
+ "slot_key": "2027-01-02_1800"
 }

@@ -1,73 +1,64 @@
 {
- "topic": "Simon Whitlock: The Wizard",
- "mode": "preview",
- "title": "The Wizard: two World finals and a major title 🧙",
- "caption": "Two World finals for the Wizard 🧙\nIn 2012 Simon Whitlock won the European Championship, beating Wes Newton 11-5.\nComment 1 for the Euro title or 2 for the World Cup 👇",
- "hashtags": "#simonwhitlock #thewizard #darts #pdc #worldcupofdarts",
+ "topic": "Match: Luke Littler – Rob Cross (quarter-final)",
+ "mode": "drama",
+ "title": "A 105.97 average… and Rob Cross still took Littler to 8 sets 😱",
+ "caption": "8 sets of World Championship drama 😱\nLuke Littler beat Rob Cross 5 sets to 3 in the quarter-final.\nComment 1 for Littler or 2 for Humphries 👇",
+ "hashtags": "#lukelittler #robcross #lukehumphries #worlddartschampionship #pdc",
  "sources": [
-  "https://en.wikipedia.org/wiki/Simon_Whitlock"
+  "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+  "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
  ],
  "segments": [
   {
-   "text": "Simon Whitlock, the Wizard: two World Championship finals!",
-   "spoken": null,
+   "text": "A 105.97 average, and it still took 8 sets!",
+   "spoken": "A one hundred and five point nine seven average, and it still took eight sets!",
    "scene": {
     "type": "hook",
-    "top": "THE WIZARD",
-    "big": "2",
-    "line": "WORLD FINALS",
-    "reveal_word": "finals"
+    "top": "WORLD CHAMPIONSHIP",
+    "big": "105.97",
+    "line": "LITTLER VS CROSS",
+    "reveal_word": "sets"
    }
   },
   {
-   "text": "2008: he lost the BDO World final 7-5 to Mark Webster. 2010: the PDC World final 7-3 to Phil Taylor.",
-   "spoken": "Two thousand and eight: he lost the BDO World final seven-five to Mark Webster. Twenty-ten: the PDC World final seven-three to Phil Taylor.",
-   "scene": {
-    "type": "facts",
-    "title": "WORLD FINALS",
-    "items": [
-     {
-      "big": "2008",
-      "sub": "BDO · lost 7-5 to Webster",
-      "cue": "BDO"
-     },
-     {
-      "big": "2010",
-      "sub": "PDC · lost 7-3 to Taylor",
-      "cue": "PDC"
-     }
-    ]
-   }
-  },
-  {
-   "text": "His first major title came in 2012: the European Championship, 11-5 against Wes Newton.",
-   "spoken": "His first major title came in twenty-twelve: the European Championship, eleven-five against Wes Newton.",
+   "text": "World Championship quarter-final, first to 5 sets. Rob Cross wins the first set against Luke Littler.",
+   "spoken": "World Championship quarter-final, first to five sets. Rob Cross wins the first set against Luke Littler.",
    "scene": {
     "type": "stat",
-    "top": "EURO CHAMPS 2012",
-    "big": "11-5",
-    "small": "BEAT WES NEWTON"
+    "top": "QUARTER-FINAL",
+    "big": "SET 1",
+    "small": "TO ROB CROSS"
    }
   },
   {
-   "text": "In 2022 he won the World Cup of Darts with Damon Heta, a first for Australia.",
-   "spoken": "In twenty-twenty-two he won the World Cup of Darts with Damon Heta, a first for Australia.",
+   "text": "Littler goes 4 sets to 2 up. But Cross hits back and wins set 7!",
+   "spoken": "Littler goes four sets to two up. But Cross hits back and wins set seven!",
    "scene": {
     "type": "stat",
-    "top": "WORLD CUP OF DARTS",
-    "big": "2022",
-    "small": "WITH DAMON HETA"
+    "top": "SET 7",
+    "big": "CROSS",
+    "small": "HITS BACK"
    }
   },
   {
-   "text": "Bigger moment: the Euro title or the World Cup? Comment 1 or 2!",
-   "spoken": "Bigger moment: the Euro title or the World Cup? Comment one or two!",
+   "text": "Then Littler takes set 8 and wins 5 sets to 3, with a 105.97 average.",
+   "spoken": "Then Littler takes set eight and wins five sets to three, with a one hundred and five point nine seven average.",
+   "scene": {
+    "type": "stat",
+    "top": "3-DART AVERAGE",
+    "big": "105.97",
+    "small": "LITTLER WINS 5-3"
+   }
+  },
+  {
+   "text": "Semi-final next: Littler or Luke Humphries? Comment 1 or 2!",
+   "spoken": "Semi-final next: Littler or Luke Humphries? Comment one or two!",
    "scene": {
     "type": "outro",
-    "question": "Bigger moment?",
+    "question": "Who wins the semi?",
     "options": [
-     "Euro title 2012",
-     "World Cup 2022"
+     "Littler",
+     "Humphries"
     ]
    }
   }
@@ -76,82 +67,70 @@
   {
    "seg": [
     1,
-    "title"
+    4,
+    "title",
+    "caption"
    ],
-   "claim": "Nickname 'the Wizard'; two-time World Championship finalist",
-   "quote": "Nicknamed \"the Wizard\", he won the 2012 European Championship and the 2022 World Cup of Darts for Australia, partnering Damon Heta. Whitlock is also a two-time World Championship finalist",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
+   "claim": "Quarter-final (VF): Littler beat Cross 5-3, Littler average 105.97, 8 sets played: 2:3, 3:2, 3:1, 0:3, 3:0, 3:2, 2:3, 3:1",
+   "quote": "|124 |VF |{{ENG|#}} '''[[Luke Littler]]''' {{3DartAvg|105,97}} |'''5''':3 |{{ENG|#}} [[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1 |0:3 |3:0 |3:2 |2:3 |3:1",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
     2,
     "caption"
    ],
-   "claim": "Runner-up BDO 2008 and PDC 2010",
-   "quote": "having been the runner-up at the BDO World Darts Championship in 2008, and the PDC World Darts Championship in 2010",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
-  },
-  {
-   "seg": 2,
-   "claim": "2008 BDO World final lost 7-5 to Mark Webster",
-   "quote": "2008: Runner-up (lost to Mark Webster 5–7)",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
-  },
-  {
-   "seg": 2,
-   "claim": "2010 PDC World final lost 7-3 to Phil Taylor",
-   "quote": "2010: Runner-up (lost to Phil Taylor 3–7)",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
+   "claim": "Quarter-final is first to five sets",
+   "quote": "In den Runden 1 und 2 mussten drei Sätze zum Match gewonnen werden, in den Runden 3 und 4 sind es vier, im Viertelfinale fünf",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
    "seg": [
-    3,
-    "title",
+    2,
     "caption"
    ],
-   "claim": "First major title: 2012 European Championship, 11-5 over Wes Newton",
-   "quote": "At the following week's European Championship, he won his first major title. Whitlock took the title with an 11–5 win over Wes Newton.",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
+   "claim": "Rob Cross went out in the quarter-finals (the match was the quarter-final)",
+   "quote": "{{seeds|24|2}} {{flagathlete|[[Rob Cross]]|ENG}} ''(quarter-finals)''",
+   "source": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "seg": [
-    3,
-    "caption"
-   ],
-   "claim": "European Championship was in 2012",
-   "quote": "Nicknamed \"the Wizard\", he won the 2012 European Championship",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
+   "seg": 2,
+   "claim": "Set 1 went to Cross (2:3 from Littler's side)",
+   "quote": "'''[[Luke Littler]]''' {{3DartAvg|105,97}} |'''5''':3 |{{ENG|#}} [[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   },
   {
-   "seg": 4,
-   "claim": "2022 World Cup of Darts won with Damon Heta, first time for Australia",
-   "quote": "At the 2022 PDC World Cup of Darts in June, Whitlock, alongside Damon Heta, won the tournament for Australia for the very first time",
-   "source": "https://en.wikipedia.org/wiki/Simon_Whitlock"
+   "seg": 3,
+   "claim": "After six sets Littler led 4 sets to 2 (won sets 2, 3, 5, 6; Cross sets 1, 4); Cross won set 7 (2:3); Littler won set 8 (3:1)",
+   "quote": "[[Rob Cross]] {{3DartAvg|103,64}} |2:3 |3:2 |3:1 |0:3 |3:0 |3:2 |2:3 |3:1",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": 5,
+   "claim": "Semi-final 2: Luke Littler vs Luke Humphries",
+   "quote": "'''Halbfinale 2:''' '''22:30 Uhr ([[Mitteleuropäische Zeit|MEZ]])''', Best of 11 Sets<br />Caller:",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
+  },
+  {
+   "seg": 5,
+   "claim": "Humphries reached the semi-final by beating Gilding 5-1 in the quarter-final",
+   "quote": "|123 |VF |{{ENG|#}} '''[[Luke Humphries]]''' {{3DartAvg|101,84}} |'''5''':1 |{{ENG|#}} [[Andrew Gilding]] {{3DartAvg|93,79}}",
+   "source": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
   }
  ],
  "no_facts": [],
  "crosscheck": [
   {
-   "claim": "2010 PDC World final: Taylor beat Whitlock 7-3",
-   "url": "https://www.irishtimes.com/news/taylor-powers-to-15th-world-title-1.1244322",
-   "found": "Irish Times: Taylor gewinnt das WM-Finale 2010 im Ally Pally mit 7-3 gegen Simon Whitlock"
+   "claim": "Result and round: Littler beat Cross 5-3 in the quarter-final, Humphries next in the semi-final",
+   "url": "https://www.the42.ie/luke-littler-wins-thriller-to-set-up-luke-humphries-showdown-7272578-Jan2027/",
+   "found": "The42: Littler schlägt Cross im WM-Viertelfinale 5-3, nach 2-2 führt Littler 4-2, Cross verkürzt, Halbfinale gegen Humphries; Littler-Average 105.97"
   },
   {
-   "claim": "2012 European Championship: Whitlock beat Wes Newton 11-5, first major title",
-   "url": "https://winmau.com/blogs/news/whitlock-claims-maiden-major-title-with-european-championship-triumph",
-   "found": "Winmau (24.09.2012): Whitlock holt mit 11-5 gegen Wes Newton im EM-Finale seinen ersten Major-Titel"
-  },
-  {
-   "claim": "2022 World Cup of Darts: Australia (Whitlock/Heta) beat Wales 3-1, first title",
-   "url": "https://www.skysports.com/darts/news/12288/12636527/world-cup-of-darts-australia-upset-england-and-wales-to-win-maiden-title-in-frankfurt",
-   "found": "Sky Sports: Whitlock und Heta gewinnen das Finale 3-1 gegen Wales (Price/Clayton), Australiens erster World-Cup-Titel"
-  },
-  {
-   "claim": "2008 BDO World final: Webster beat Whitlock 7-5",
-   "url": "https://www.irishexaminer.com/sport/arid-30344350.html",
-   "found": "Irish Examiner: Webster gewinnt das Finale in Frimley Green (Lakeside) mit 7-5"
+   "claim": "Littler average 105.97; Cross won set 1; Cross won sets 1, 4 and 7",
+   "url": "https://dartsworld.com/2027/01/littler-humphries-set-up-dream-ally-pally-semi-final-showdown/",
+   "found": "Dartsworld: 5-3 für Littler, Cross gewinnt die Sätze 1, 4 und 7 (Satz 7 mit 3-2 Legs), Littler 2, 3, 5, 6, 8; dartsnews.com: Cross gewinnt Satz 1, Littler-Average 105.97"
   }
  ],
  "script_by": "claude",
- "slot_key": "2027-01-01_1800"
+ "slot_key": "2027-01-02_1100"
 }

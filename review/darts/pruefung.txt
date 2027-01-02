@@ -1,11 +1,11 @@
-Länge: 32.0 s
+Länge: 31.0 s
 
 SOLL (Segmente, Text im Bild | gesprochen):
-1. Simon Whitlock, the Wizard: two World Championship finals!
-2. 2008: he lost the BDO World final 7-5 to Mark Webster. 2010: the PDC World final 7-3 to Phil Taylor. | Two thousand and eight: he lost the BDO World final seven-five to Mark Webster. Twenty-ten: the PDC World final seven-three to Phil Taylor.
-3. His first major title came in 2012: the European Championship, 11-5 against Wes Newton. | His first major title came in twenty-twelve: the European Championship, eleven-five against Wes Newton.
-4. In 2022 he won the World Cup of Darts with Damon Heta, a first for Australia. | In twenty-twenty-two he won the World Cup of Darts with Damon Heta, a first for Australia.
-5. Bigger moment: the Euro title or the World Cup? Comment 1 or 2! | Bigger moment: the Euro title or the World Cup? Comment one or two!
+1. A 105.97 average, and it still took 8 sets! | A one hundred and five point nine seven average, and it still took eight sets!
+2. World Championship quarter-final, first to 5 sets. Rob Cross wins the first set against Luke Littler. | World Championship quarter-final, first to five sets. Rob Cross wins the first set against Luke Littler.
+3. Littler goes 4 sets to 2 up. But Cross hits back and wins set 7! | Littler goes four sets to two up. But Cross hits back and wins set seven!
+4. Then Littler takes set 8 and wins 5 sets to 3, with a 105.97 average. | Then Littler takes set eight and wins five sets to three, with a one hundred and five point nine seven average.
+5. Semi-final next: Littler or Luke Humphries? Comment 1 or 2! | Semi-final next: Littler or Luke Humphries? Comment one or two!
 
 GEHÖRT (Spracherkennung des fertigen Tons, Namen oft ungenau):
-Simon Whitlock. The Wizard. Two World Championship Finals. 2008. He lost the BDO World Final 75 to Mark Webster. 2010. The PDC World Final 73 to Phil Taylor. His first major title came in 2012. The European Championship. 11 -5 against Wes Newton. In 2022, he won the World Cup of Darts with Damon Heater, a first for Australia. Bigger moment. The Euro title or the World Cup? Comment one or two.
+A 105 .97 average and he still took 8 sets! World Championship quarterfinal, first to 5 sets! Rob Cross wins the first set against Luke Littler. Littler goes 4 sets to 2 up but Cross hits back and wins set 7! Then Littler takes set 8 and wins 5 sets to 3 with a 105 .97 average! Semi -final next, Littler or Luke Humphreys, comment 1 or 2!

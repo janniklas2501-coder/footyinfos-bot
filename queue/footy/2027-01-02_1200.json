@@ -1,0 +1,837 @@
+{
+ "topic": "Premier League 2011: Manchester United – FC Arsenal 8:2",
+ "title": "8:2 gegen Arsenal – Rooney-Hattrick in Old Trafford 😳 Premier League 2011",
+ "caption": "Nach diesem Spiel nannte Arsène Wenger das Ergebnis „demütigend“ 😳\nSo viele Gegentore kassierte Arsenal zuletzt 1896.\nWar das Arsenals schwärzester Tag?",
+ "hashtags": "#premierleague #manutd #arsenal #rooney #oldtrafford #fußball",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C.",
+  "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401"
+ ],
+ "teams": {
+  "A": {
+   "short": "MUN",
+   "name": "Manchester United",
+   "color": "#E20E0E",
+   "color2": null,
+   "shorts": "#FFFFFF",
+   "socks": "#000000",
+   "keeper": "#808080"
+  },
+  "B": {
+   "short": "ARS",
+   "name": "FC Arsenal",
+   "color": "#000040",
+   "color2": null,
+   "shorts": "#000040",
+   "socks": "#409FFF",
+   "keeper": "#808080"
+  }
+ },
+ "segments": [
+  {
+   "text": "8:2! Der Tag, an dem Arsenal unterging.",
+   "spoken": "Acht zu zwei! Der Tag, an dem Arsenal unterging.",
+   "scene": {
+    "type": "hook",
+    "label": "PREMIER LEAGUE",
+    "big": "8 : 2",
+    "line": "Arsenals Debakel",
+    "reveal_word": "unterging",
+    "icon": null
+   }
+  },
+  {
+   "text": "28. August 2011, 75.448 Zuschauer in Old Trafford.",
+   "spoken": "Achtundzwanzigster August zweitausendelf, fünfundsiebzigtausendvierhundertachtundvierzig Zuschauer in Old Trafford.",
+   "scene": {
+    "type": "matchup",
+    "competition": "Premier League",
+    "headline": "Manchester 2011",
+    "place": "Old Trafford"
+   }
+  },
+  {
+   "text": "Arsenal fehlen Gervinho, Frimpong und Song. Rechts hinten: der 19-jährige Jenkinson.",
+   "spoken": "Arsenal fehlen Gervinho, Frimpong und Song. Rechts hinten: der neunzehnjährige Jenkinson.",
+   "scene": {
+    "type": "facts",
+    "title": "PERSONALNOT",
+    "items": [
+     {
+      "big": "3 FEHLEN",
+      "sub": "Gervinho, Frimpong, Song",
+      "cue": "Song"
+     },
+     {
+      "big": "19 JAHRE",
+      "sub": "Jenkinson rechts hinten",
+      "cue": "Jenkinson"
+     }
+    ]
+   }
+  },
+  {
+   "text": "22. Minute: Anderson löffelt den Ball nach vorn, Welbeck köpft an Szczęsny vorbei – 1:0.",
+   "spoken": "Zweiundzwanzigste Minute: Anderson löffelt den Ball nach vorn, Welbeck köpft an Schtschensny vorbei – eins zu null.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "header_cross",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Danny Welbeck",
+     "num": 19
+    },
+    "assist": {
+     "name": "Anderson",
+     "num": 8
+    },
+    "keeper": "Wojciech Szczęsny",
+    "target": null,
+    "minute": "22'",
+    "score_before": "0 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "vorbei",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "anderson",
+       "team": "att",
+       "name": "Anderson",
+       "num": 8,
+       "role": "assist",
+       "start": [
+        -4,
+        28
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "black"
+      },
+      {
+       "id": "welbeck",
+       "team": "att",
+       "name": "Danny Welbeck",
+       "num": 19,
+       "role": "scorer",
+       "start": [
+        1,
+        14
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black",
+       "moves": [
+        [
+         0.5,
+         8,
+         1.2
+        ]
+       ]
+      },
+      {
+       "id": "djourou",
+       "team": "def",
+       "name": "Johan Djourou",
+       "num": 20,
+       "role": null,
+       "start": [
+        2,
+        12
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black",
+       "moves": [
+        [
+         1.5,
+         8.5,
+         1.2
+        ]
+       ]
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "anderson",
+       "at": [
+        -4,
+        28
+       ],
+       "kind": "chip",
+       "height": "high"
+      },
+      {
+       "by": "welbeck",
+       "at": [
+        0.5,
+        8
+       ],
+       "kind": "header"
+      }
+     ],
+     "goal": {
+      "x": -1.5,
+      "h": 1.0
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Doch dann: Elfmeter für Arsenal! Van Persie läuft an – De Gea lenkt den Ball um den Pfosten.",
+   "spoken": "Doch dann: Elfmeter für Arsenal! Van Persie läuft an – De Chea lenkt den Ball um den Pfosten.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "penalty",
+    "team": "B",
+    "side": "left",
+    "scorer": {
+     "name": "Robin van Persie",
+     "num": 10
+    },
+    "assist": null,
+    "keeper": "David de Gea",
+    "target": null,
+    "minute": "27'",
+    "score_before": "1 : 0",
+    "score_after": "1 : 0",
+    "goal_word": "Pfosten",
+    "goal_text": "GEHALTEN!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "vanpersie",
+       "team": "att",
+       "name": "Robin van Persie",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        0,
+        11
+       ],
+       "foot": "left",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "degea",
+       "team": "def",
+       "name": "David de Gea",
+       "num": 1,
+       "role": "keeper",
+       "start": [
+        0,
+        0.5
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      }
+     ],
+     "touches": [
+      {
+       "by": "vanpersie",
+       "at": [
+        0,
+        11
+       ],
+       "kind": "penalty",
+       "height": "low"
+      },
+      {
+       "by": "degea",
+       "at": [
+        2.8,
+        0.3
+       ],
+       "kind": "save"
+      }
+     ],
+     "goal": {
+      "x": 3.0,
+      "h": 0.6
+     },
+     "result": "saved",
+     "banner": "ELFMETER!"
+    }
+   }
+  },
+  {
+   "text": "Kurz danach zirkelt Young den Ball ins obere Eck. Dann Freistoß Rooney: 3:0.",
+   "spoken": "Kurz danach zirkelt Young den Ball ins obere Eck. Dann Freistoß Rooney: drei zu null.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "1:0",
+    "goals": [
+     {
+      "minute": "28'",
+      "scorer": "Ashley Young",
+      "team": "A"
+     },
+     {
+      "minute": "41'",
+      "scorer": "Wayne Rooney",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der Nachspielzeit tunnelt Walcott De Gea: 3:1.",
+   "spoken": "In der Nachspielzeit tunnelt Walcott De Chea: drei zu eins.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "3:0",
+    "goals": [
+     {
+      "minute": "45+3'",
+      "scorer": "Theo Walcott",
+      "team": "B"
+     }
+    ]
+   }
+  },
+  {
+   "text": "64. Minute, gleicher Freistoß-Trick: Rooney legt kurz auf Young, der stoppt – Rooney zirkelt ins Eck.",
+   "spoken": "Vierundsechzigste Minute, gleicher Freistoß-Trick: Rooney legt kurz auf Young, der stoppt – Rooney zirkelt ins Eck.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "free_kick",
+    "team": "A",
+    "side": "left",
+    "scorer": {
+     "name": "Wayne Rooney",
+     "num": 10
+    },
+    "assist": {
+     "name": "Ashley Young",
+     "num": 18
+    },
+    "keeper": "Wojciech Szczęsny",
+    "target": null,
+    "minute": "64'",
+    "score_before": "3 : 1",
+    "score_after": "4 : 1",
+    "goal_word": "Eck",
+    "goal_text": "TOR!",
+    "key": true,
+    "play": {
+     "actors": [
+      {
+       "id": "rooney",
+       "team": "att",
+       "name": "Wayne Rooney",
+       "num": 10,
+       "role": "scorer",
+       "start": [
+        -4.5,
+        19
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown",
+       "moves": [
+        [
+         -3.6,
+         19.6,
+         0.9
+        ]
+       ]
+      },
+      {
+       "id": "young",
+       "team": "att",
+       "name": "Ashley Young",
+       "num": 18,
+       "role": "assist",
+       "start": [
+        -3,
+        19.5
+       ],
+       "foot": "right",
+       "skin": "dark",
+       "hair": "black"
+      },
+      {
+       "id": "w1",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -1.5,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "w2",
+       "team": "def",
+       "name": null,
+       "num": null,
+       "role": null,
+       "start": [
+        -0.7,
+        10
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "black"
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      }
+     ],
+     "touches": [
+      {
+       "by": "rooney",
+       "at": [
+        -4.5,
+        19
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "young",
+       "at": [
+        -3.2,
+        19.5
+       ],
+       "kind": "dribble",
+       "height": "low"
+      },
+      {
+       "by": "rooney",
+       "at": [
+        -3.2,
+        19.5
+       ],
+       "kind": "free_kick",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 3.0,
+      "h": 2.2
+     },
+     "result": "goal",
+     "banner": "FREISTOSS!"
+    }
+   }
+  },
+  {
+   "text": "Rooney legt auf, der freie Nani lupft über Szczęsny: 5:1.",
+   "spoken": "Rooney legt auf, der freie Nani lupft über Schtschensny: fünf zu eins.",
+   "scene": {
+    "type": "goal_replay",
+    "pattern": "chip",
+    "team": "A",
+    "side": "right",
+    "scorer": {
+     "name": "Nani",
+     "num": 17
+    },
+    "assist": {
+     "name": "Wayne Rooney",
+     "num": 10
+    },
+    "keeper": "Wojciech Szczęsny",
+    "target": null,
+    "minute": "67'",
+    "score_before": "4 : 1",
+    "score_after": "5 : 1",
+    "goal_word": "Szczęsny",
+    "goal_text": "TOR!",
+    "play": {
+     "actors": [
+      {
+       "id": "rooney",
+       "team": "att",
+       "name": "Wayne Rooney",
+       "num": 10,
+       "role": "assist",
+       "start": [
+        8,
+        22
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown"
+      },
+      {
+       "id": "nani",
+       "team": "att",
+       "name": "Nani",
+       "num": 17,
+       "role": "scorer",
+       "start": [
+        6,
+        16
+       ],
+       "foot": "right",
+       "skin": "tan",
+       "hair": "black",
+       "moves": [
+        [
+         1,
+         11.5,
+         1.0
+        ]
+       ]
+      },
+      {
+       "id": "szczesny",
+       "team": "def",
+       "name": "Wojciech Szczęsny",
+       "num": 13,
+       "role": "keeper",
+       "start": [
+        0,
+        1
+       ],
+       "foot": "right",
+       "skin": "light",
+       "hair": "brown",
+       "moves": [
+        [
+         0.5,
+         4,
+         1.2
+        ]
+       ]
+      }
+     ],
+     "touches": [
+      {
+       "by": "rooney",
+       "at": [
+        8,
+        22
+       ],
+       "kind": "pass",
+       "height": "low"
+      },
+      {
+       "by": "nani",
+       "at": [
+        1,
+        11.5
+       ],
+       "kind": "chip",
+       "height": "high"
+      }
+     ],
+     "goal": {
+      "x": 0.5,
+      "h": 1.6
+     },
+     "result": "goal",
+     "banner": null
+    }
+   }
+  },
+  {
+   "text": "Joker Park trifft, Van Persie verkürzt, Jenkinson fliegt mit Gelb-Rot. Rooney per Elfmeter: Hattrick!",
+   "spoken": "Joker Park trifft, Van Persie verkürzt, Jenkinson fliegt mit Gelb-Rot. Rooney per Elfmeter: Hattrick!",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "5:1",
+    "goals": [
+     {
+      "minute": "70'",
+      "scorer": "Park Ji-sung",
+      "team": "A"
+     },
+     {
+      "minute": "74'",
+      "scorer": "Robin van Persie",
+      "team": "B"
+     },
+     {
+      "minute": "82'",
+      "scorer": "Wayne Rooney",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "In der Nachspielzeit zirkelt Young noch das 8:2.",
+   "spoken": "In der Nachspielzeit zirkelt Young noch das acht zu zwei.",
+   "scene": {
+    "type": "goals_list",
+    "score_from": "7:2",
+    "goals": [
+     {
+      "minute": "90+1'",
+      "scorer": "Ashley Young",
+      "team": "A"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Arsenals höchste Liganiederlage seit 1927 – 8 Gegentore gab es zuletzt 1896.",
+   "spoken": "Arsenals höchste Liganiederlage seit neunzehnhundertsiebenundzwanzig – acht Gegentore gab es zuletzt achtzehnhundertsechsundneunzig.",
+   "scene": {
+    "type": "facts",
+    "title": "HISTORISCH",
+    "items": [
+     {
+      "big": "SEIT 1927",
+      "sub": "höchste Liganiederlage",
+      "cue": "1927"
+     },
+     {
+      "big": "8 GEGENTORE",
+      "sub": "zuletzt 1896",
+      "cue": "1896"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Arsenals schwärzester Tag? Schreib's in die Kommentare!",
+   "spoken": null,
+   "scene": {
+    "type": "outro",
+    "line1": "MAN UNITED",
+    "line2": "8 : 2 ARSENAL",
+    "question": "Schwärzester Tag?"
+   }
+  }
+ ],
+ "factcheck": [
+  {
+   "seg": [
+    1,
+    "title",
+    11
+   ],
+   "claim": "Manchester United gewinnt 8:2 gegen Arsenal",
+   "quote": "Manchester United won the match 8–2, making it Arsenal's heaviest league defeat since 1927",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": [
+    1,
+    2
+   ],
+   "claim": "Spiel in Old Trafford am 28. August 2011",
+   "quote": "season was played on 28 August 2011 at Old Trafford in Manchester",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 2,
+   "claim": "75.448 Zuschauer",
+   "quote": "in front of a crowd of 75,448 at Manchester United's stadium, Old Trafford",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 3,
+   "claim": "Gervinho, Frimpong und Song fehlen",
+   "quote": "which meant Gervinho and Emmanuel Frimpong were ineligible to play, as was Alex Song",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 4,
+   "claim": "22. Minute Welbeck köpft nach Anderson-Pass an Szczęsny vorbei",
+   "quote": "United opened the scoring in the 22nd minute, when Welbeck beat Djourou to a scooped pass from Anderson and headed the ball past Szczęsny",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 4,
+   "claim": "Rückennummern Welbeck 19, Anderson 8, Djourou 20, Szczęsny 13 (Spielbox)",
+   "quote": "CF ||'''19'''||{{flagicon|ENG}} [[Danny Welbeck]]",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 5,
+   "claim": "Elfmeter für Arsenal, 5 Minuten nach dem 1:0 (27.)",
+   "quote": "five minutes later, when they were awarded a penalty for a foul on Walcott by Evans",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 5,
+   "claim": "De Gea ahnt die Ecke, lenkt Van Persies Elfmeter um den Pfosten",
+   "quote": "De Gea correctly guessed the direction of Van Persie's penalty kick and pushed the ball around the post",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 6,
+   "claim": "Kurz danach (eine Minute später) Young ins obere Eck",
+   "quote": "A minute later, Traoré could only clear a cross from Rooney as far as Ashley Young, who controlled the ball, shifted it onto his right foot and curled a shot into the top corner",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 6,
+   "claim": "Rooney Freistoß, 150. Tor für United (41.)",
+   "quote": "Rooney scored his 150th Manchester United goal in the 41st minute, from a free kick",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 7,
+   "claim": "Walcott in der Nachspielzeit durch De Geas Beine zum 3:1",
+   "quote": "Arsenal did ultimately pull a goal back in injury time at the end of the first half",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 7,
+   "claim": "durch die Beine",
+   "quote": "Van Persie allowed the ball to run through to Walcott, who shot through De Gea's legs",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "64. Minute wieder Rooney-Freistoß, gleicher Trick",
+   "quote": "Manchester United who did so in the 64th minute from another Rooney free kick",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "Trick: Rooney legt auf Young, der stoppt, Rooney zirkelt ins Eck",
+   "quote": "Rooney rolled the ball to Young, who stopped it, changing the angle for Rooney to curl it around the defensive wall into the top corner",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 8,
+   "claim": "gleiche Variante beim zweiten Freistoß",
+   "quote": "he ran the same set-piece routine as for his earlier goal with the same result",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 9,
+   "claim": "Rooney-Vorlage, freier Nani lupft über Szczęsny (67.)",
+   "quote": "Three minutes later, Rooney was again involved, as he provided the assist for an unmarked Nani to lob Szczęsny from near the penalty spot",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Park trifft zum 6:1",
+   "quote": "shooting low past Szczęsny into the far corner of the net to make the score 6–1",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Park als Joker eingewechselt",
+   "quote": "he and Anderson were substituted by Ryan Giggs and Park Ji-sung",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Van Persie verkürzt in der 74.",
+   "quote": "Van Persie pulled another one back for Arsenal in the 74th minute",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Jenkinson Gelb-Rot",
+   "quote": "Jenkinson received a second yellow card and was sent off for a professional foul on Hernández",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Rooney Hattrick per Elfmeter",
+   "quote": "Rooney completed his hat-trick, the sixth of his Manchester United career",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 10,
+   "claim": "Torminuten laut Spielbox",
+   "quote": "[[Wayne Rooney|Rooney]] {{goal|41||64||82|pen.}}",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 11,
+   "claim": "Young in der Nachspielzeit zum 8:2 mit Schlenzer",
+   "quote": "Young made it 8–2 in injury time at the end of the game with a curling shot",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": 12,
+   "claim": "höchste Liganiederlage seit 1927",
+   "quote": "making it Arsenal's heaviest league defeat since 1927, 84 years earlier",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": [
+    12,
+    "caption"
+   ],
+   "claim": "8 Gegentore zuletzt 1896",
+   "quote": "It was also the first time they had conceded eight goals in a game since 1896",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": "title",
+   "claim": "Rooney-Hattrick",
+   "quote": "Rooney completed his hat-trick, the sixth of his Manchester United career",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": "caption",
+   "claim": "Arsenal ohne Sieg angereist / Wenger nannte es demütigend",
+   "quote": "Arsène Wenger described the result as \"humiliating\"",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  },
+  {
+   "seg": [
+    9,
+    10
+   ],
+   "claim": "Tore Park 70, Van Persie 74, Young 90+1 laut Spielbox",
+   "quote": "[[Park Ji-sung]] {{goal|70}}",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C._8%E2%80%932_Arsenal_F.C."
+  }
+ ],
+ "no_facts": [],
+ "crosscheck": [
+  {
+   "claim": "Ergebnis 8:2, 28.8.2011, Old Trafford, 75.448 Zuschauer",
+   "url": "https://www.11v11.com/matches/manchester-united-v-arsenal-28-august-2011-295104/",
+   "found": "11v11: Manchester United 8-2 Arsenal am 28. August 2011 in Old Trafford, 75.448 Zuschauer, Rot für Jenkinson (77.)"
+  },
+  {
+   "claim": "Alle Torschützen und Minuten: Welbeck 22, Young 28, Rooney 41, Walcott 45+3, Rooney 64, Nani 67, Park 70, Van Persie 74, Rooney 82 (Elfmeter), Young 90+1",
+   "url": "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401",
+   "found": "Sky Sports listet dieselben Tore: Welbeck 22, Young 28, Rooney 41, Walcott 48 (=45+3), Rooney 64, Nani 67, Park 70, van Persie 74, Rooney 82 Elfmeter, Young 91"
+  },
+  {
+   "claim": "De Gea hält Van Persies Elfmeter nach Foul von Evans an Walcott",
+   "url": "https://www.skysports.com/football/man-utd-vs-arsenal/report/245401",
+   "found": "Sky: De Gea lenkte Van Persies Elfmeter in der ersten Halbzeit um den Pfosten, nach Evans' Foul an Walcott"
+  }
+ ]
+}
